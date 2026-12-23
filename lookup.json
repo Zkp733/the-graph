@@ -1,0 +1,2964 @@
+{
+  "nodes": [
+    {
+      "id": "region_physical_world",
+      "label": "Physical World",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Spatial and geographic constraints that govern location, infrastructure, and Earth systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "region_living_systems",
+      "label": "Living Systems",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Biological and ecological rules governing organisms, health, and behavior.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "region_matter_energy",
+      "label": "Matter & Energy",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Physical and chemical laws governing matter, forces, and energy transformations.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "region_info_comp",
+      "label": "Information & Computation",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Formal, mathematical, and computational rules governing information processing.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "region_human_activity",
+      "label": "Human Activity",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Social, institutional, and historical patterns that govern human systems and activity.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "region_methods_tools",
+      "label": "Methods & Tools",
+      "parent": "",
+      "parent_id": "",
+      "type": "region",
+      "overview": "Procedural and methodological constraints governing how knowledge is produced and applied.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_earth_systems",
+      "label": "Earth Systems",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Interacting physical systems of the planet: atmosphere, hydrosphere, lithosphere, and biosphere interfaces.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geography",
+      "label": "Geography & Place",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "Spatial organization of locations, regions, and human-environment relationships.",
+      "tags": [
+        "place"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_organisms",
+      "label": "Organisms",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Individual living beings and their biological organization.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ecosystems",
+      "label": "Ecosystems",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Communities of living organisms together with their physical environment. A core subject studied by ecology.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_thermodynamics",
+      "label": "Thermodynamics & Energy",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Laws governing energy transfer, heat, work, and entropy.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_algorithms",
+      "label": "Algorithms & Computation",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Step-by-step procedures and models of computation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_data",
+      "label": "Data & Representation",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "How information is encoded, stored, and structured.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_social",
+      "label": "Social Structures",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Patterns of relationships, groups, and collective behavior.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_institutions",
+      "label": "Institutions & Governance",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Formal and informal rules, organizations, and decision systems that coordinate human activity.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_scientific_method",
+      "label": "Scientific Method",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Systematic processes for generating and testing knowledge.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_engineering",
+      "label": "Engineering Practices",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Methodical design, building, and optimization under constraints.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_atmosphere",
+      "label": "Atmosphere",
+      "parent": "Earth Systems",
+      "parent_id": "entity_earth_systems",
+      "type": "entity",
+      "overview": "The gaseous envelope surrounding Earth, governing weather and climate processes.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_hydrosphere",
+      "label": "Hydrosphere",
+      "parent": "Earth Systems",
+      "parent_id": "entity_earth_systems",
+      "type": "entity",
+      "overview": "All water on Earth\u2014oceans, rivers, groundwater\u2014and its cycles.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_continents",
+      "label": "Continents & Regions",
+      "parent": "Geography & Place",
+      "parent_id": "entity_geography",
+      "type": "entity",
+      "overview": "Large-scale land divisions and their characteristic features.",
+      "tags": [
+        "place"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cells",
+      "label": "Cells",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "The basic structural and functional units of living organisms.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_genetics",
+      "label": "Genetics & Heredity",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Mechanisms of inheritance and variation in living systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_food_webs",
+      "label": "Food Webs",
+      "parent": "Ecosystems",
+      "parent_id": "entity_ecosystems",
+      "type": "entity",
+      "overview": "Networks of feeding relationships that transfer energy through ecosystems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_electromagnetism",
+      "label": "Electromagnetism",
+      "parent": "Fundamental Forces",
+      "parent_id": "entity_fundamental_forces",
+      "type": "entity",
+      "overview": "The force governing electric and magnetic interactions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_gravity",
+      "label": "Gravity",
+      "parent": "Fundamental Forces",
+      "parent_id": "entity_fundamental_forces",
+      "type": "entity",
+      "overview": "The attractive force between masses.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_entropy",
+      "label": "Entropy",
+      "parent": "Thermodynamics & Energy",
+      "parent_id": "entity_thermodynamics",
+      "type": "entity",
+      "overview": "Measure of disorder and the direction of spontaneous processes.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_complexity",
+      "label": "Computational Complexity",
+      "parent": "Algorithms & Computation",
+      "parent_id": "entity_algorithms",
+      "type": "entity",
+      "overview": "How resource requirements grow with problem size.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_encoding",
+      "label": "Encoding & Formats",
+      "parent": "Data & Representation",
+      "parent_id": "entity_data",
+      "type": "entity",
+      "overview": "Ways of representing information in symbols and structures.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_networks",
+      "label": "Social Networks",
+      "parent": "Social Structures",
+      "parent_id": "entity_social",
+      "type": "entity",
+      "overview": "Patterns of relationships and influence among people and groups.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_law",
+      "label": "Law & Rules",
+      "parent": "Institutions & Governance",
+      "parent_id": "entity_institutions",
+      "type": "entity",
+      "overview": "Formalized systems of rules and enforcement.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_hypothesis",
+      "label": "Hypothesis & Testing",
+      "parent": "Scientific Method",
+      "parent_id": "entity_scientific_method",
+      "type": "entity",
+      "overview": "Formulating and empirically evaluating proposed explanations.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_constraints",
+      "label": "Constraints & Trade-offs",
+      "parent": "Engineering Practices",
+      "parent_id": "entity_engineering",
+      "type": "entity",
+      "overview": "Limits and competing objectives that shape design decisions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_climate",
+      "label": "Climate & Weather",
+      "parent": "Atmosphere",
+      "parent_id": "entity_atmosphere",
+      "type": "entity",
+      "overview": "Long-term patterns and short-term atmospheric conditions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geology",
+      "label": "Geology & Landforms",
+      "parent": "Earth Systems",
+      "parent_id": "entity_earth_systems",
+      "type": "entity",
+      "overview": "Structure, composition, and processes of the solid Earth.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cities",
+      "label": "Cities & Settlements",
+      "parent": "Geography & Place",
+      "parent_id": "entity_geography",
+      "type": "entity",
+      "overview": "Concentrated human places and their infrastructure.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_metabolism",
+      "label": "Metabolism",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Chemical processes that sustain life in organisms.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_evolution",
+      "label": "Evolution",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Change in heritable characteristics of populations over generations.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_biodiversity",
+      "label": "Biodiversity",
+      "parent": "Ecosystems",
+      "parent_id": "entity_ecosystems",
+      "type": "entity",
+      "overview": "Variety of life at genetic, species, and ecosystem levels.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_particles",
+      "label": "Particles & Fields",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Fundamental constituents of matter and the fields that mediate forces.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_materials",
+      "label": "Materials & Phases",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "States of matter and engineered or natural substances.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_logic",
+      "label": "Logic & Formal Systems",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Rules of valid inference and abstract symbolic systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_networks_comp",
+      "label": "Networks & Communication",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Structures and protocols for moving information.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_economy",
+      "label": "Economy & Exchange",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Systems of production, distribution, and consumption.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_culture",
+      "label": "Culture & Meaning",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Shared practices, symbols, and interpretations.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_history",
+      "label": "History & Change",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Recorded sequences of events and their causal patterns.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_measurement",
+      "label": "Measurement & Instrumentation",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Methods and devices for quantifying phenomena.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_modeling",
+      "label": "Modeling & Simulation",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Abstract representations used to understand or predict systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_oceans",
+      "label": "Oceans & Marine Systems",
+      "parent": "Earth Systems",
+      "parent_id": "entity_earth_systems",
+      "type": "entity",
+      "overview": "The global ocean system, its circulation, chemistry, and role in climate and life.",
+      "tags": [
+        "place"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_biosphere_phys",
+      "label": "Biosphere Interfaces",
+      "parent": "Earth Systems",
+      "parent_id": "entity_earth_systems",
+      "type": "entity",
+      "overview": "Zones where living systems measurably alter physical Earth processes.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cartography",
+      "label": "Cartography & Spatial Reference",
+      "parent": "Geography & Place",
+      "parent_id": "entity_geography",
+      "type": "entity",
+      "overview": "Systems for measuring, representing, and locating places on Earth.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_physiology",
+      "label": "Physiology",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Functions and mechanisms of living organisms and their parts.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_behavior",
+      "label": "Behavior",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Observable actions of organisms and the processes that produce them.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ecology",
+      "label": "Ecology",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "The scientific study of ecosystems \u2014 how organisms interact with each other and their environment. Ecology is the discipline; ecosystems are what it studies.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_microbiome",
+      "label": "Microbiomes",
+      "parent": "Ecosystems",
+      "parent_id": "entity_ecosystems",
+      "type": "entity",
+      "overview": "Communities of microorganisms and their interactions with hosts and environments.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_chemistry",
+      "label": "Chemistry",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Composition, structure, properties, and reactions of matter.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_quantum",
+      "label": "Quantum Phenomena",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Behavior of matter and energy at atomic and subatomic scales.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_waves",
+      "label": "Waves & Oscillations",
+      "parent": "Fundamental Forces",
+      "parent_id": "entity_fundamental_forces",
+      "type": "entity",
+      "overview": "Periodic disturbances that transfer energy through space or media.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_software",
+      "label": "Software Systems",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Programs, architectures, and engineering practices that implement computation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ai",
+      "label": "Artificial Intelligence",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Systems that perform tasks normally requiring human intelligence.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_information_theory",
+      "label": "Information Theory",
+      "parent": "Data & Representation",
+      "parent_id": "entity_data",
+      "type": "entity",
+      "overview": "Quantification, storage, and communication of information.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_algorithms_adv",
+      "label": "Algorithm Design",
+      "parent": "Algorithms & Computation",
+      "parent_id": "entity_algorithms",
+      "type": "entity",
+      "overview": "Principles and techniques for creating efficient and correct algorithms.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_language",
+      "label": "Language & Communication",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Systems of symbols and rules used by humans to convey meaning.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_politics",
+      "label": "Politics & Power",
+      "parent": "Institutions & Governance",
+      "parent_id": "entity_institutions",
+      "type": "entity",
+      "overview": "Processes by which groups make collective decisions and allocate power.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_technology_society",
+      "label": "Technology & Society",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Interactions between technological systems and human social structures.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ethics",
+      "label": "Ethics & Norms",
+      "parent": "Culture & Meaning",
+      "parent_id": "entity_culture",
+      "type": "entity",
+      "overview": "Principles and shared standards that guide judgment of right and wrong.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_statistics",
+      "label": "Statistics & Inference",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Methods for collecting, analyzing, and drawing conclusions from data under uncertainty.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_experiment",
+      "label": "Experimental Design",
+      "parent": "Scientific Method",
+      "parent_id": "entity_scientific_method",
+      "type": "entity",
+      "overview": "Structured approaches to testing hypotheses while controlling variables.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_peer_review",
+      "label": "Peer Review & Validation",
+      "parent": "Scientific Method",
+      "parent_id": "entity_scientific_method",
+      "type": "entity",
+      "overview": "Processes by which claims are scrutinized by qualified others before acceptance.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_systems_thinking",
+      "label": "Systems Thinking",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Approaches that emphasize relationships, feedback, and emergent properties.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_atmosphere_dyn",
+      "label": "Atmospheric Dynamics",
+      "parent": "Atmosphere",
+      "parent_id": "entity_atmosphere",
+      "type": "entity",
+      "overview": "Motion, circulation, and energy transfer within the atmosphere.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_water_cycle",
+      "label": "Water Cycle",
+      "parent": "Hydrosphere",
+      "parent_id": "entity_hydrosphere",
+      "type": "entity",
+      "overview": "Continuous movement of water through evaporation, condensation, precipitation, and runoff.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_plate_tectonics",
+      "label": "Plate Tectonics",
+      "parent": "Geology & Landforms",
+      "parent_id": "entity_geology",
+      "type": "entity",
+      "overview": "Large-scale motion of Earth's lithospheric plates and resulting geological activity.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_biomes",
+      "label": "Biomes",
+      "parent": "Geography & Place",
+      "parent_id": "entity_geography",
+      "type": "entity",
+      "overview": "Large geographic regions characterized by distinct climate, vegetation, and animal communities.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_development",
+      "label": "Development & Growth",
+      "parent": "Organisms",
+      "parent_id": "entity_organisms",
+      "type": "entity",
+      "overview": "Processes by which organisms grow and differentiate from conception to maturity.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_homeostasis",
+      "label": "Homeostasis",
+      "parent": "Physiology",
+      "parent_id": "entity_physiology",
+      "type": "entity",
+      "overview": "Maintenance of stable internal conditions despite external change.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_natural_selection",
+      "label": "Natural Selection",
+      "parent": "Evolution",
+      "parent_id": "entity_evolution",
+      "type": "entity",
+      "overview": "Differential survival and reproduction based on heritable traits.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_symbiosis",
+      "label": "Symbiosis",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Close, long-term interactions between different species.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_nutrient_cycles",
+      "label": "Nutrient Cycles",
+      "parent": "Ecosystems",
+      "parent_id": "entity_ecosystems",
+      "type": "entity",
+      "overview": "Movement and exchange of organic and inorganic matter through ecosystems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_atomic_structure",
+      "label": "Atomic Structure",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Organization of protons, neutrons, and electrons within atoms.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_chemical_bonds",
+      "label": "Chemical Bonds",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Forces that hold atoms together in molecules and compounds.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_conservation_laws",
+      "label": "Conservation Laws",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Principles that certain quantities (energy, momentum, charge) remain constant in isolated systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_thermodynamic_laws",
+      "label": "Laws of Thermodynamics",
+      "parent": "Thermodynamics & Energy",
+      "parent_id": "entity_thermodynamics",
+      "type": "entity",
+      "overview": "Fundamental constraints on energy transfer and the direction of physical processes.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_electromagnetic_spectrum",
+      "label": "Electromagnetic Spectrum",
+      "parent": "Electromagnetism",
+      "parent_id": "entity_electromagnetism",
+      "type": "entity",
+      "overview": "Range of all electromagnetic radiation by frequency and wavelength.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_data_structures",
+      "label": "Data Structures",
+      "parent": "Software Systems",
+      "parent_id": "entity_software",
+      "type": "entity",
+      "overview": "Organized ways of storing and accessing data for efficient computation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_computability",
+      "label": "Computability",
+      "parent": "Algorithms & Computation",
+      "parent_id": "entity_algorithms",
+      "type": "entity",
+      "overview": "Limits of what can be computed by mechanical or formal procedures.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_machine_learning",
+      "label": "Machine Learning",
+      "parent": "Artificial Intelligence",
+      "parent_id": "entity_ai",
+      "type": "entity",
+      "overview": "Algorithms that improve performance on tasks through experience or data.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cryptography",
+      "label": "Cryptography",
+      "parent": "Information Theory",
+      "parent_id": "entity_information_theory",
+      "type": "entity",
+      "overview": "Techniques for secure communication in the presence of adversaries.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_formal_languages",
+      "label": "Formal Languages",
+      "parent": "Logic & Formal Systems",
+      "parent_id": "entity_logic",
+      "type": "entity",
+      "overview": "Precisely defined sets of strings generated by formal grammars or automata.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_economics_micro",
+      "label": "Microeconomics",
+      "parent": "Economy & Exchange",
+      "parent_id": "entity_economy",
+      "type": "entity",
+      "overview": "Behavior of individuals and firms in making decisions about scarce resources.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_economics_macro",
+      "label": "Macroeconomics",
+      "parent": "Economy & Exchange",
+      "parent_id": "entity_economy",
+      "type": "entity",
+      "overview": "Economy-wide phenomena such as growth, inflation, and unemployment.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_governance",
+      "label": "Governance Systems",
+      "parent": "Institutions & Governance",
+      "parent_id": "entity_institutions",
+      "type": "entity",
+      "overview": "Structures and processes through which authority is exercised and decisions made.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_social_norms",
+      "label": "Social Norms",
+      "parent": "Social Structures",
+      "parent_id": "entity_social",
+      "type": "entity",
+      "overview": "Shared expectations of behavior that guide interaction within groups.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_historical_method",
+      "label": "Historical Method",
+      "parent": "History & Change",
+      "parent_id": "entity_history",
+      "type": "entity",
+      "overview": "Techniques for evaluating sources and constructing accounts of the past.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cognition",
+      "label": "Cognition & Mind",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Mental processes of knowing, including perception, memory, reasoning, and language use.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_probability",
+      "label": "Probability",
+      "parent": "Statistics & Inference",
+      "parent_id": "entity_statistics",
+      "type": "entity",
+      "overview": "Mathematical framework for quantifying uncertainty and random events.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_causal_inference",
+      "label": "Causal Inference",
+      "parent": "Statistics & Inference",
+      "parent_id": "entity_statistics",
+      "type": "entity",
+      "overview": "Methods for distinguishing causation from correlation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_modeling_math",
+      "label": "Mathematical Modeling",
+      "parent": "Modeling & Simulation",
+      "parent_id": "entity_modeling",
+      "type": "entity",
+      "overview": "Use of mathematical structures to represent and analyze real systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_optimization",
+      "label": "Optimization",
+      "parent": "Engineering Practices",
+      "parent_id": "entity_engineering",
+      "type": "entity",
+      "overview": "Finding the best solution among alternatives under given constraints.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_reproducibility",
+      "label": "Reproducibility",
+      "parent": "Peer Review & Validation",
+      "parent_id": "entity_peer_review",
+      "type": "entity",
+      "overview": "Ability of independent researchers to obtain consistent results using the same methods.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_climate_systems",
+      "label": "Climate Systems",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "Long-term patterns of temperature, precipitation, and atmospheric circulation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geomorphology",
+      "label": "Geomorphology",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "Study of landforms and the processes that shape them.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_evolution_broad",
+      "label": "Evolutionary Processes",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Mechanisms that produce heritable change in populations over time.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ecology_broad",
+      "label": "Ecological Interactions",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Relationships among organisms and between organisms and their environment.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_energy_transfer",
+      "label": "Energy Transfer",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Movement and transformation of energy between systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_computation_models",
+      "label": "Models of Computation",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Abstract machines and formalisms that define what can be computed.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_social_organization",
+      "label": "Social Organization",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Patterns by which human groups structure roles, status, and cooperation.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_validation_methods",
+      "label": "Validation Methods",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Techniques for assessing the reliability and correctness of claims or systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_fundamental_forces",
+      "label": "Fundamental Forces",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "The four fundamental forces of nature: electromagnetism, gravity, the strong nuclear force, and the weak nuclear force. These basic interactions govern matter and energy.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_classical_mechanics",
+      "label": "Classical Mechanics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Newtonian mechanics describing motion, forces, and energy at everyday scales.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_quantum_mechanics",
+      "label": "Quantum Mechanics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Framework describing nature at atomic and subatomic scales, including wave-particle duality and quantization.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_relativity",
+      "label": "Relativity",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Special and general relativity describing space, time, gravity, and high-speed motion.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_the_sun",
+      "label": "The Sun",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Our star; site of nuclear fusion that produces the light and energy reaching Earth. Photons take a long random walk from core to surface.",
+      "tags": [
+        "astronomy",
+        "energy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_optics",
+      "label": "Optics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of light, its behavior, and instruments that use or detect it.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_acoustics",
+      "label": "Acoustics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of sound, its generation, transmission, and effects.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_observational_astronomy",
+      "label": "Observational Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Gathering and interpreting data from telescopes and other instruments about celestial objects.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_stellar_astronomy",
+      "label": "Stellar Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Study of stars, their formation, evolution, and properties.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_biochemistry",
+      "label": "Biochemistry",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Chemical processes and substances that occur within living organisms.",
+      "tags": [
+        "chemistry",
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_inorganic_chemistry",
+      "label": "Inorganic Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry of compounds that are not based on carbon-hydrogen bonds.",
+      "tags": [
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_biophysics",
+      "label": "Biophysics",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Application of physical principles and methods to biological systems.",
+      "tags": [
+        "physics",
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cellular_biology",
+      "label": "Cellular Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of cells, their structure, function, and processes.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_organic_chemistry",
+      "label": "Organic Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry of carbon-based compounds.",
+      "tags": [
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_nuclear_chemistry",
+      "label": "Nuclear Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry of radioactive elements and nuclear processes.",
+      "tags": [
+        "chemistry",
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_jupiter",
+      "label": "Jupiter",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Largest planet in the solar system; gas giant.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_mars",
+      "label": "Mars",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Fourth planet from the Sun; rocky world with evidence of past water.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_galactic_astronomy",
+      "label": "Galactic Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Study of galaxies, their structure, formation, and evolution.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geophysics",
+      "label": "Geophysics",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Physics of the Earth and its environment.",
+      "tags": [
+        "earth-science",
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_venus",
+      "label": "Venus",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Second planet from the Sun; thick atmosphere.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_saturn",
+      "label": "Saturn",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Gas giant known for its prominent ring system.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_mercury",
+      "label": "Mercury",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Innermost planet; small and heavily cratered.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_neptune",
+      "label": "Neptune",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Ice giant; outermost planet in the solar system.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_uranus",
+      "label": "Uranus",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Ice giant with extreme axial tilt.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_molecular_biology",
+      "label": "Molecular Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Biology at the molecular level, including DNA, RNA, and proteins.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_analytical_chemistry",
+      "label": "Analytical Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry focused on identifying and quantifying substances.",
+      "tags": [
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_physical_chemistry",
+      "label": "Physical Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry that applies physics to chemical systems.",
+      "tags": [
+        "chemistry",
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_acoustics_wave",
+      "label": "Wave Phenomena",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "General study of waves beyond sound, including light and matter waves.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cosmology",
+      "label": "Cosmology",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Study of the origin, evolution, and large-scale structure of the universe.",
+      "tags": [
+        "astronomy",
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astrobiology",
+      "label": "Astrobiology",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Study of the origin, evolution, and distribution of life in the universe.",
+      "tags": [
+        "astronomy",
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astrochemistry",
+      "label": "Astrochemistry",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Study of the chemical composition and reactions in space.",
+      "tags": [
+        "astronomy",
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_chaos_theory",
+      "label": "Chaos Theory",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of complex systems whose behavior is highly sensitive to initial conditions.",
+      "tags": [
+        "physics",
+        "mathematics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_cryogenics",
+      "label": "Cryogenics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Study and production of very low temperatures and their effects on materials.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_condensed_matter",
+      "label": "Condensed Matter Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Physics of solids and liquids, including superconductivity and magnetism.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_environmental_science",
+      "label": "Environmental Science",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Interdisciplinary study of the environment and human impacts on it.",
+      "tags": [
+        "biology",
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_electronics",
+      "label": "Electronics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Study and application of devices that control the flow of electrons.",
+      "tags": [
+        "physics",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_elements",
+      "label": "Chemical Elements",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "The fundamental substances defined by proton number in the periodic table.",
+      "tags": [
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_formal_science",
+      "label": "Formal Science",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Disciplines concerned with formal systems, such as mathematics and logic.",
+      "tags": [
+        "mathematics",
+        "logic"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_applied_science",
+      "label": "Applied Science",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Use of scientific knowledge for practical purposes and technology.",
+      "tags": [
+        "science",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_earth",
+      "label": "Earth",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "The third planet from the Sun; our home world.",
+      "tags": [
+        "astronomy",
+        "earth-science",
+        "place"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_solar_system",
+      "label": "Solar System",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "The Sun and the planets, moons, and other bodies gravitationally bound to it.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astronomy",
+      "label": "Astronomy",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "The study of celestial objects, space, and the physical universe.",
+      "tags": [
+        "astronomy"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_relativity_special",
+      "label": "Special Relativity",
+      "parent": "Relativity",
+      "parent_id": "entity_relativity",
+      "type": "entity",
+      "overview": "Relativity restricted to inertial frames and the constancy of the speed of light.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_general_relativity",
+      "label": "General Relativity",
+      "parent": "Relativity",
+      "parent_id": "entity_relativity",
+      "type": "entity",
+      "overview": "Einstein\u2019s theory of gravitation as the curvature of spacetime.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_particle_physics",
+      "label": "Particle Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of the fundamental particles and the forces between them.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_fluid_dynamics",
+      "label": "Fluid Dynamics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of liquids and gases in motion.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_materials_science",
+      "label": "Materials Science",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Study of the structure, properties, and applications of materials.",
+      "tags": [
+        "materials",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_neuroscience",
+      "label": "Neuroscience",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of the nervous system and the brain.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_immunology",
+      "label": "Immunology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of the immune system.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_meteorology",
+      "label": "Meteorology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of the atmosphere and weather.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_oceanography",
+      "label": "Oceanography",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of the oceans.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_seismology",
+      "label": "Seismology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of earthquakes and elastic waves in the Earth.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_volcanology",
+      "label": "Volcanology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of volcanoes and related phenomena.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_mineralogy",
+      "label": "Mineralogy",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of minerals, their composition and structure.",
+      "tags": [
+        "earth-science",
+        "chemistry"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_petrology",
+      "label": "Petrology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of rocks and the conditions under which they form.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_optics_advanced",
+      "label": "Optical Physics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Physics of light, lenses, and optical phenomena.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_plasma_physics",
+      "label": "Plasma Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of ionized gases and their behavior.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_nuclear_physics",
+      "label": "Nuclear Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of atomic nuclei and nuclear reactions.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_botany",
+      "label": "Botany",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of plants.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_zoology",
+      "label": "Zoology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of animals.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_microbiology",
+      "label": "Microbiology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of microscopic organisms.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_control_systems",
+      "label": "Control Systems",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Engineering of systems that regulate themselves.",
+      "tags": [
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_paleontology",
+      "label": "Paleontology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of ancient life through fossils.",
+      "tags": [
+        "earth-science",
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_hydrology",
+      "label": "Hydrology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of the movement and distribution of water.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_soil_science",
+      "label": "Soil Science",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of soil as a natural resource.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_atmospheric_science",
+      "label": "Atmospheric Science",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Broad study of the atmosphere beyond day-to-day weather.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_thermodynamics_stat",
+      "label": "Statistical Mechanics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Physics that connects microscopic behavior to macroscopic thermodynamic properties.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_solid_state",
+      "label": "Solid State Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Physics of rigid matter, especially crystals and electronic properties.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_magnetism",
+      "label": "Magnetism",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Study of magnetic fields and magnetic materials.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_anatomy",
+      "label": "Anatomy",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of the structure of organisms.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_developmental_bio",
+      "label": "Developmental Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of how organisms grow and develop.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_computer_architecture",
+      "label": "Computer Architecture",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Design of computer systems and their components.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_operating_systems",
+      "label": "Operating Systems",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Software that manages computer hardware and provides services for programs.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_databases",
+      "label": "Databases",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Organized collections of data and the systems that manage them.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_metrology",
+      "label": "Metrology",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Science of measurement.",
+      "tags": [
+        "methods"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_glaciology",
+      "label": "Glaciology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of glaciers and ice sheets.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geomorphology_detail",
+      "label": "Landform Processes",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Processes that shape the Earth\u2019s surface.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_remote_sensing",
+      "label": "Remote Sensing",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "Gathering information about the Earth from a distance, typically by satellite or aircraft.",
+      "tags": [
+        "earth-science",
+        "methods"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_quantum_field",
+      "label": "Quantum Field Theory",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Framework combining quantum mechanics and special relativity to describe particle interactions.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_string_theory",
+      "label": "String Theory",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Theoretical framework in which point-like particles are replaced by one-dimensional strings.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_thermodynamics_non",
+      "label": "Non-equilibrium Thermodynamics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Thermodynamics of systems that are not in thermodynamic equilibrium.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ecology_pop",
+      "label": "Population Ecology",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Study of how populations of organisms change over time and space.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_behavioral_eco",
+      "label": "Behavioral Ecology",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Study of the ecological and evolutionary basis of animal behavior.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_conservation_bio",
+      "label": "Conservation Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of the protection and management of biodiversity.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_virology",
+      "label": "Virology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of viruses.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_networking",
+      "label": "Computer Networking",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Interconnection of computing devices and the protocols that allow them to communicate.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_quality_control",
+      "label": "Quality Control",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Processes for ensuring that products or results meet defined standards.",
+      "tags": [
+        "methods",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_risk_analysis",
+      "label": "Risk Analysis",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Identification and evaluation of potential adverse outcomes.",
+      "tags": [
+        "methods"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_stratigraphy",
+      "label": "Stratigraphy",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Study of rock layers and layering.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geochronology",
+      "label": "Geochronology",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Dating of Earth materials and events.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_photonics",
+      "label": "Photonics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Science and technology of generating, controlling, and detecting photons.",
+      "tags": [
+        "physics",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_nanotechnology",
+      "label": "Nanotechnology",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Manipulation of matter on the atomic and molecular scale.",
+      "tags": [
+        "materials",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_energy_systems",
+      "label": "Energy Systems",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Systems for the production, conversion, and distribution of energy.",
+      "tags": [
+        "energy",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_marine_biology",
+      "label": "Marine Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of organisms in the ocean and other saltwater environments.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_entomology",
+      "label": "Entomology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of insects.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ornithology",
+      "label": "Ornithology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Study of birds.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_human_anatomy",
+      "label": "Human Anatomy",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Structure of the human body.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_programming_languages",
+      "label": "Programming Languages",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Formal languages used to instruct computers.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_software_engineering",
+      "label": "Software Engineering",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Application of engineering principles to software design and development.",
+      "tags": [
+        "computation",
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_human_computer",
+      "label": "Human-Computer Interaction",
+      "parent": "Information & Computation",
+      "parent_id": "region_info_comp",
+      "type": "entity",
+      "overview": "Study of how people interact with computers and design of interfaces.",
+      "tags": [
+        "computation"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_systems_engineering",
+      "label": "Systems Engineering",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Interdisciplinary approach to designing and managing complex systems.",
+      "tags": [
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_reliability",
+      "label": "Reliability Engineering",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Ensuring systems perform their required functions under stated conditions.",
+      "tags": [
+        "engineering"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_earth_sciences",
+      "label": "Earth Sciences",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "Disciplines concerned with the solid Earth, its waters, and atmosphere.",
+      "tags": [
+        "earth-science"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_life_sciences",
+      "label": "Life Sciences",
+      "parent": "Living Systems",
+      "parent_id": "region_living_systems",
+      "type": "entity",
+      "overview": "Disciplines concerned with living organisms and life processes.",
+      "tags": [
+        "biology"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_physics",
+      "label": "Physics",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Study of matter, energy, space, and time, and the fundamental forces and laws that govern them.",
+      "tags": [
+        "physics"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_tissue_organ",
+      "label": "Tissue & Organ",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Levels of biological organization between cell and organism.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astrogeology",
+      "label": "Astrogeology",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Geology of planets, moons, and other bodies.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ice_age",
+      "label": "The Ice Age",
+      "parent": "Geology & Landforms",
+      "parent_id": "entity_geology",
+      "type": "entity",
+      "overview": "Periods of extensive glaciation and their evidence.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_gases",
+      "label": "Gases",
+      "parent": "Materials & Phases",
+      "parent_id": "entity_materials",
+      "type": "entity",
+      "overview": "The gas phase of matter.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_metals",
+      "label": "Metals",
+      "parent": "Materials & Phases",
+      "parent_id": "entity_materials",
+      "type": "entity",
+      "overview": "Metallic materials and their properties.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_liquids",
+      "label": "Liquids",
+      "parent": "Materials & Phases",
+      "parent_id": "entity_materials",
+      "type": "entity",
+      "overview": "The liquid phase of matter.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_theoretical_chem",
+      "label": "Theoretical Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Models and theory of chemical systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_solar_astronomy",
+      "label": "Solar Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "The Sun as an astronomical object.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_planetary_astronomy",
+      "label": "Planetary Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Planets and planetary systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geosphere",
+      "label": "Geology & Geosphere",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "The solid Earth.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_atomic_molecular",
+      "label": "Atomic & Molecular Physics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Atoms, molecules, and their interactions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_carnot",
+      "label": "Carnot Limit",
+      "parent": "Thermodynamics & Energy",
+      "parent_id": "entity_thermodynamics",
+      "type": "entity",
+      "overview": "The upper bound on heat-engine efficiency.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_golden_ratio",
+      "label": "Golden Ratio & Penrose Patterns",
+      "parent": "Mathematical Modeling",
+      "parent_id": "entity_modeling_math",
+      "type": "entity",
+      "overview": "The golden ratio and aperiodic Penrose tilings.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_medicinal_chem",
+      "label": "Medicinal Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemistry of medicines and drug design.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_polymer_chem",
+      "label": "Polymer Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Large molecules built from repeating units.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_env_chem",
+      "label": "Environmental Chemistry",
+      "parent": "Chemistry",
+      "parent_id": "entity_chemistry",
+      "type": "entity",
+      "overview": "Chemical processes in the environment.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_aerodynamics",
+      "label": "Aerodynamics",
+      "parent": "Physics",
+      "parent_id": "entity_physics",
+      "type": "entity",
+      "overview": "Air flow and the forces it produces.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_mechatronics",
+      "label": "Mechatronics",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Combined mechanical, electronic, and control systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_ecosystem_biosphere",
+      "label": "Ecosystem & Biosphere",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Ecosystems as the biosphere's working units.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_theoretical_astronomy",
+      "label": "Theoretical Astronomy",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Models of astronomical systems.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_organismal",
+      "label": "Organismal Biology",
+      "parent": "Life Sciences",
+      "parent_id": "entity_life_sciences",
+      "type": "entity",
+      "overview": "Whole organisms and how they function.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_population",
+      "label": "Population & Community",
+      "parent": "Ecology",
+      "parent_id": "entity_ecology",
+      "type": "entity",
+      "overview": "Populations and the communities they form.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_social_science",
+      "label": "Social Science",
+      "parent": "Human Activity",
+      "parent_id": "region_human_activity",
+      "type": "entity",
+      "overview": "Study of societies and human relationships.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_dry_ice",
+      "label": "Dry Ice",
+      "parent": "Materials & Phases",
+      "parent_id": "entity_materials",
+      "type": "entity",
+      "overview": "Solid carbon dioxide.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_pluto",
+      "label": "Pluto",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "The dwarf planet Pluto.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_moon",
+      "label": "The Moon",
+      "parent": "Solar System",
+      "parent_id": "entity_solar_system",
+      "type": "entity",
+      "overview": "Earth's moon.",
+      "tags": [
+        "place"
+      ],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astrometry",
+      "label": "Astrometry",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Precise measurement of positions and motions of celestial bodies.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_altermagnetism",
+      "label": "Altermagnetism",
+      "parent": "Fundamental Forces",
+      "parent_id": "entity_fundamental_forces",
+      "type": "entity",
+      "overview": "A form of magnetism distinct from ferro- and antiferromagnetism.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geodesy",
+      "label": "Geophysics & Geodesy",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Earth's physical processes and its shape and gravity.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_geochemistry",
+      "label": "Geochemistry",
+      "parent": "Earth Sciences",
+      "parent_id": "entity_earth_sciences",
+      "type": "entity",
+      "overview": "Chemistry of the Earth.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_instrumentation",
+      "label": "Instrumentation",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Instruments used to measure and observe.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_specialized_branches",
+      "label": "Specialized Branches",
+      "parent": "Methods & Tools",
+      "parent_id": "region_methods_tools",
+      "type": "entity",
+      "overview": "Named subfields that cut across the main regions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_astrophysics",
+      "label": "Astrophysics & Cosmology",
+      "parent": "Astronomy",
+      "parent_id": "entity_astronomy",
+      "type": "entity",
+      "overview": "Physical processes of celestial objects, tied to cosmology.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_physical_nonliving",
+      "label": "Physical Non-living",
+      "parent": "Matter & Energy",
+      "parent_id": "region_matter_energy",
+      "type": "entity",
+      "overview": "Non-living physical subject matter.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    },
+    {
+      "id": "entity_natural_science",
+      "label": "Natural Science",
+      "parent": "Physical World",
+      "parent_id": "region_physical_world",
+      "type": "entity",
+      "overview": "The natural sciences as a grouping across regions.",
+      "tags": [],
+      "icon": "",
+      "color": ""
+    }
+  ]
+}

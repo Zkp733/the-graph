@@ -34,7 +34,7 @@
     },
     {
       "id": "note_cm_overview",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "What this branch is",
       "label": "What this branch is",
       "createdBy": "Grok",
@@ -48,7 +48,7 @@
     },
     {
       "id": "note_cm_spine",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "The order to learn this",
       "label": "The order to learn this",
       "createdBy": "Grok",
@@ -62,7 +62,7 @@
     },
     {
       "id": "note_cm_time",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Time",
       "label": "Time",
       "createdBy": "Grok",
@@ -76,7 +76,7 @@
     },
     {
       "id": "note_cm_displacement",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Distance / Displacement",
       "label": "Distance / Displacement",
       "createdBy": "Grok",
@@ -90,7 +90,7 @@
     },
     {
       "id": "note_cm_velocity",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Velocity",
       "label": "Velocity",
       "createdBy": "Grok",
@@ -104,7 +104,7 @@
     },
     {
       "id": "note_cm_acceleration",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Acceleration",
       "label": "Acceleration",
       "createdBy": "Grok",
@@ -118,7 +118,7 @@
     },
     {
       "id": "note_cm_force",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Force",
       "label": "Force",
       "createdBy": "Grok",
@@ -133,7 +133,7 @@
     },
     {
       "id": "note_cm_newton",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Newton's three laws",
       "label": "Newton's three laws",
       "createdBy": "Grok",
@@ -147,7 +147,7 @@
     },
     {
       "id": "note_cm_momentum",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Momentum and collisions",
       "label": "Momentum and collisions",
       "createdBy": "Grok",
@@ -162,7 +162,7 @@
     },
     {
       "id": "note_cm_energy",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Work, energy, and power",
       "label": "Work, energy, and power",
       "createdBy": "Grok",
@@ -176,7 +176,7 @@
     },
     {
       "id": "note_cm_angles",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Other methods, same motion",
       "label": "Other methods, same motion",
       "createdBy": "Grok",
@@ -190,7 +190,7 @@
     },
     {
       "id": "note_cm_changes",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Where this order changes",
       "label": "Where this order changes",
       "createdBy": "Grok",
@@ -206,7 +206,7 @@
     },
     {
       "id": "note_cm_product",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A thing that hangs on this",
       "label": "A thing that hangs on this",
       "createdBy": "Grok",
@@ -221,7 +221,7 @@
     },
     {
       "id": "note_cm_start",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Start here",
       "label": "Start here",
       "createdBy": "Grok",
@@ -235,7 +235,7 @@
     },
     {
       "id": "note_cm_onestep",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "One idea, one step",
       "label": "One idea, one step",
       "createdBy": "Grok",
@@ -250,7 +250,7 @@
     },
     {
       "id": "note_cm_worked",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A worked step",
       "label": "A worked step",
       "createdBy": "Grok",
@@ -265,7 +265,7 @@
     },
     {
       "id": "note_cm_power",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Power",
       "label": "Power",
       "createdBy": "Grok",
@@ -279,7 +279,7 @@
     },
     {
       "id": "note_cm_collision",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A collision step",
       "label": "A collision step",
       "createdBy": "Grok",
@@ -294,7 +294,7 @@
     },
     {
       "id": "note_cm_pendulum",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A constrained path",
       "label": "A constrained path",
       "createdBy": "Grok",
@@ -309,7 +309,7 @@
     },
     {
       "id": "note_cm_which",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Which page for this job",
       "label": "Which page for this job",
       "createdBy": "Grok",
@@ -326,7 +326,7 @@
     },
     {
       "id": "note_cm_air",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "When air matters",
       "label": "When air matters",
       "createdBy": "Grok",
@@ -341,7 +341,7 @@
     },
     {
       "id": "note_cm_throw",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A throw",
       "label": "A throw",
       "createdBy": "Grok",
@@ -356,7 +356,7 @@
     },
     {
       "id": "note_cm_turn",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A turn",
       "label": "A turn",
       "createdBy": "Grok",
@@ -371,7 +371,7 @@
     },
     {
       "id": "note_cm_corner_orbit",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "A corner and an orbit",
       "label": "A corner and an orbit",
       "createdBy": "Grok",
@@ -386,7 +386,7 @@
     },
     {
       "id": "note_cm_edge",
-      "nodeId": "entity_classical_mechanics",
+      "nodeId": "entity_mechanics",
       "title": "Where this tool stops",
       "label": "Where this tool stops",
       "createdBy": "Grok",
@@ -457,7 +457,7 @@
     },
     {
       "id": "note_th_what",
-      "nodeId": "entity_thermodynamics",
+      "nodeId": "entity_thermodynamics_2",
       "title": "What this branch is",
       "label": "What this branch is",
       "createdBy": "Grok",
@@ -471,7 +471,7 @@
     },
     {
       "id": "note_th_order",
-      "nodeId": "entity_thermodynamics",
+      "nodeId": "entity_thermodynamics_2",
       "title": "The order to learn this",
       "label": "The order to learn this",
       "createdBy": "Grok",
@@ -485,7 +485,7 @@
     },
     {
       "id": "note_th_engine",
-      "nodeId": "entity_thermodynamics",
+      "nodeId": "entity_thermodynamics_2",
       "title": "An engine",
       "label": "An engine",
       "createdBy": "Grok",
@@ -499,7 +499,7 @@
     },
     {
       "id": "note_th_edge",
-      "nodeId": "entity_thermodynamics",
+      "nodeId": "entity_thermodynamics_2",
       "title": "Where this tool stops",
       "label": "Where this tool stops",
       "createdBy": "Grok",
@@ -3445,6 +3445,68 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_geography_what_this_is",
+      "nodeId": "entity_geography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geography & Place is the trunk under Physical World for where things are on Earth. It is the place you open when the job is a location, a region, or a map.",
+        "Open Places for the named locations. Open Continents for the large land. Open Countries for the political units. Open Cartography for how places are drawn.",
+        "Physical World owns the planet. This owns the names and the maps."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_geography_the_order",
+      "nodeId": "entity_geography",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The scale. Continent, country, city, or site.",
+        "2. The name. What it is called, and what else it has been called.",
+        "3. Where it sits. The larger place it is inside.",
+        "4. What is there. The features, the people, the use.",
+        "Start at the scale if you are new. Start at the name if you already know it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_pillar_info_foundations_what_this_is",
+      "nodeId": "pillar_info_foundations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Foundations of Information is the trunk under Information & Computation for what information is and how it is represented. It is the place you open when the job is a bit, a signal, or a measure of uncertainty.",
+        "Open Information Theory for the math. Open Representation for how data is encoded. Open Signals for how it moves.",
+        "Information owns the field. This owns the base."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_pillar_info_foundations_the_order",
+      "nodeId": "pillar_info_foundations",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The bit. What a unit of information is.",
+        "2. The encoding. How bits become numbers, text, or signals.",
+        "3. The measure. Entropy, capacity, and what can be sent.",
+        "4. The channel. Noise, bandwidth, and error.",
+        "Start at the bit if you are new. Start at the encoding if you already know the bit."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 2
     }
   ]
 }

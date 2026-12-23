@@ -1576,7 +1576,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry of compounds that are not based on carbon-hydrogen bonds.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -1619,7 +1619,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry of carbon-based compounds.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -1640,7 +1640,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry of radioactive elements and nuclear processes.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -1882,7 +1882,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry focused on identifying and quantifying substances.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -1903,7 +1903,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry that applies physics to chemical systems.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -3268,7 +3268,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Models and theory of chemical systems.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -3346,7 +3346,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemistry of medicines and drug design.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -3365,7 +3365,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Large molecules built from repeating units.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -3384,7 +3384,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Chemical processes in the environment.",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -32358,7 +32358,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_physical_props",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_physical_props"
       ],
@@ -33384,7 +33384,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_branches_of_chemistry",
+      "primary_parent": "entity_chemistry",
       "parents": [
         "entity_branches_of_chemistry"
       ],
@@ -43199,23 +43199,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemistry",
-      "target": "entity_inorganic_chemistry",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_life_sciences",
       "target": "entity_biophysics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_organic_chemistry",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_nuclear_chemistry",
       "relation_type": "contains"
     },
     {
@@ -43261,16 +43246,6 @@
     {
       "source": "entity_life_sciences",
       "target": "entity_molecular_biology",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_analytical_chemistry",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_physical_chemistry",
       "relation_type": "contains"
     },
     {
@@ -43404,11 +43379,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemistry",
-      "target": "entity_theoretical_chem",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_thermodynamics",
       "target": "entity_carnot",
       "relation_type": "contains"
@@ -43416,21 +43386,6 @@
     {
       "source": "entity_modeling_math",
       "target": "entity_golden_ratio",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_medicinal_chem",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_polymer_chem",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_env_chem",
       "relation_type": "contains"
     },
     {
@@ -55096,6 +55051,61 @@
     {
       "source": "entity_finance_banking",
       "target": "interest_rates",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_inorganic_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_organic_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_nuclear_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_analytical_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_physical_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_theoretical_chem",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_medicinal_chem",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_polymer_chem",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_env_chem",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_density",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_computational_chemistry",
       "relation_type": "contains"
     }
   ]

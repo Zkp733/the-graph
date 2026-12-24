@@ -3600,6 +3600,493 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_health_hygiene_what_this_is",
+      "nodeId": "entity_health_hygiene",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Health, Hygiene and Sleep is the trunk under Daily Life & Behavior for the daily practices that keep a body working. It is the place you open when the job is sleep, exercise, or cleaning.",
+        "Open Sleep for rest. Open Exercise for movement. Open Grooming for cleaning. Open Preventive for what you do before a problem.",
+        "Health owns the condition. This owns the daily practice."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_health_hygiene_the_order",
+      "nodeId": "entity_health_hygiene",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The need. Sleep, movement, cleaning, or prevention.",
+        "2. The practice. What you do, and how often.",
+        "3. The check. How you know it is enough.",
+        "4. The failure. What shows up when it is not.",
+        "Start at the need if you are new. Start at the practice if you already know the need."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galactic_astronomy_what_this_is",
+      "nodeId": "entity_galactic_astronomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galactic Astronomy is the trunk under Astronomy for galaxies. It is the place you open when the job is a galaxy, its parts, or how galaxies change.",
+        "Open The Milky Way for our own. Open Galaxy Types for the shapes. Open Active Galactic Nuclei for the bright centers. Open Supermassive Black Holes for the mass at the center.",
+        "Astronomy owns the field. This owns the galaxy scale."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_galactic_astronomy_the_order",
+      "nodeId": "entity_galactic_astronomy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The galaxy. Milky Way or another.",
+        "2. The type. Spiral, elliptical, irregular.",
+        "3. The parts. Disk, bulge, halo, nucleus.",
+        "4. The change. How it formed, and how it merges.",
+        "Start at the galaxy if you know it. Start at the type if you are classifying."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eng_process_what_this_is",
+      "nodeId": "entity_eng_process",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Engineering Design Process is the trunk under Methods for how a thing is designed. It is the place you open when the job is to go from a need to a tested design.",
+        "Open Requirements for what it must do. Open Prototype for the first build. Open Test for the check. Open Constraints for what limits the design.",
+        "Methods owns the how. This owns the design loop."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_eng_process_the_order",
+      "nodeId": "entity_eng_process",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The need. What the thing must do.",
+        "2. The constraints. Cost, material, time, safety.",
+        "3. The prototype. The first build that can be tested.",
+        "4. The test. Does it meet the need. What failed.",
+        "5. The revise. What changes, and why.",
+        "Start at the need if you are new. Start at the test if you already have a prototype."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_energy_production_what_this_is",
+      "nodeId": "entity_energy_production",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Energy Production is the trunk under Work & Production for how energy is made at scale. It is the place you open when the job is a power plant, a fuel, or a grid.",
+        "Open Fossil Fuels for coal, oil, and gas. Open Nuclear for fission. Open Renewables for sun, wind, and water. Open Storage for what holds it.",
+        "Energy owns the forms. This owns the production."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_energy_production_the_order",
+      "nodeId": "entity_energy_production",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The source. Fuel, sun, wind, water, or atom.",
+        "2. The conversion. How it becomes electricity or heat.",
+        "3. The storage. What holds it, and for how long.",
+        "4. The grid. How it reaches the load.",
+        "Start at the source if you are new. Start at the grid if the job is delivery."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrical_test_what_this_is",
+      "nodeId": "entity_electrical_test",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrical Test Equipment is the trunk under Tools & Instruments for tools that measure electricity. It is the place you open when the job is to check a voltage, a signal, or a circuit.",
+        "Open Multimeters for voltage, current, and resistance. Open Oscilloscopes for the signal over time. Open Clamp Meters for current without breaking the circuit.",
+        "Sensors owns the electronic measure. This owns the electrical test."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electrical_test_the_order",
+      "nodeId": "entity_electrical_test",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. What you are measuring. Voltage, current, resistance, or signal.",
+        "2. The tool. Meter, scope, clamp, generator.",
+        "3. The connection. Where the probes go, and what they must not touch.",
+        "4. The reading. What the number means, and what is wrong.",
+        "Start at what you are measuring. The tool follows."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_development_what_this_is",
+      "nodeId": "entity_development",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Development & Growth is the trunk under Organisms for how a living thing forms and grows. It is the place you open when the job is an embryo, a life cycle, or a stem cell.",
+        "Open Embryogenesis for the early form. Open Stem Cells for the cells that can become others. Open Life Cycles for the full path. Open Growth for the increase in size.",
+        "Organisms owns the living thing. This owns how it becomes one."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_development_the_order",
+      "nodeId": "entity_development",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The start. Fertilization, or the first cell.",
+        "2. The form. Embryogenesis, differentiation, the body plan.",
+        "3. The growth. How it gets larger, and what drives it.",
+        "4. The cycle. Birth, maturity, reproduction, aging.",
+        "Start at the start if you are new. Start at the stage the job is about."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_networking_what_this_is",
+      "nodeId": "entity_networking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computer Networking is the trunk under Systems & Architecture for how computers find and talk to each other. It is the place you open when the job is a network, a protocol, or a name.",
+        "Open TCP/IP for the stack. Open DNS for names. Open Packet Switching for how data moves.",
+        "Computing owns the machine. This owns the connection."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_networking_the_order",
+      "nodeId": "entity_networking",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The name. How a machine is found.",
+        "2. The path. How the packet gets there.",
+        "3. The protocol. What the two ends agree on.",
+        "4. The failure. What breaks, and how you find it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_timekeeping_what_this_is",
+      "nodeId": "entity_timekeeping",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Timekeeping Instruments is the trunk under Tools & Instruments for devices that measure time. It is the place you open when the job is a clock, a watch, or a timer.",
+        "Open Atomic Clocks for the precise. Open Quartz for the common. Open Pendulums for the mechanical.",
+        "Measuring Tools owns the measure. This owns the time measure."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_timekeeping_the_order",
+      "nodeId": "entity_timekeeping",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The precision. How accurate it must be.",
+        "2. The oscillator. What keeps the beat. Atom, quartz, pendulum.",
+        "3. The display. How the count is shown.",
+        "4. The check. Does it match a known time."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spectrometers_what_this_is",
+      "nodeId": "entity_spectrometers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spectrometers is the trunk under Tools & Instruments for tools that split light or mass into parts. It is the place you open when the job is to identify what something is made of.",
+        "Open Mass for molecules. Open Optical for light. Open Raman for the scatter.",
+        "Optical Instruments owns the seeing. This owns the splitting."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_spectrometers_the_order",
+      "nodeId": "entity_spectrometers",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. What you are identifying. Element, molecule, or compound.",
+        "2. The method. Mass, light, or scatter.",
+        "3. The instrument. The spectrometer that matches the method.",
+        "4. The reading. What the peaks mean."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_physiology_what_this_is",
+      "nodeId": "entity_physiology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Physiology is the trunk under Organisms for how a living body works. It is the place you open when the job is a process, not a structure.",
+        "Open Homeostasis for balance. Open Circulation for blood. Open Organ Systems for the major systems.",
+        "Anatomy owns the structure. This owns the function."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_physiology_the_order",
+      "nodeId": "entity_physiology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The system. Circulation, respiration, digestion, or another.",
+        "2. The process. What it does, and how.",
+        "3. The balance. What it keeps steady.",
+        "4. The failure. What happens when it does not."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philosophy_what_this_is",
+      "nodeId": "entity_philosophy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophy and Ethics is the trunk under Culture & Meaning for the questions about what is real, what is known, and what is right. It is the place you open when the job is an argument, not a fact.",
+        "Open Metaphysics for what exists. Open Epistemology for what can be known. Open Moral Frameworks for what is right.",
+        "Culture owns the field. This owns the arguments."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_philosophy_the_order",
+      "nodeId": "entity_philosophy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The question. What is real, what is known, or what is right.",
+        "2. The framework. The set of answers that travel together.",
+        "3. The argument. What is claimed, and what supports it.",
+        "4. The objection. What the other side says."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_logic_what_this_is",
+      "nodeId": "entity_logic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Logic & Formal Systems is the trunk under Models of Computation for the formal rules of valid reasoning. It is the place you open when the job is a proof, a language, or a system of rules.",
+        "Open First-Order Logic for the common system. Open Formal Languages for the strings. Open Axiomatic Method for how a system is built.",
+        "Mathematics owns the calculation. This owns the proof."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_logic_the_order",
+      "nodeId": "entity_logic",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The language. Symbols, rules, what counts as a sentence.",
+        "2. The system. Axioms and rules of inference.",
+        "3. The proof. What follows from what.",
+        "4. The limit. What cannot be proved inside the system."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_env_science_what_this_is",
+      "nodeId": "entity_env_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Environmental Science is the trunk under Ecology for how human activity changes the living world. It is the place you open when the job is pollution, restoration, or sustainability.",
+        "Open Pollution for the harm. Open Restoration for the repair. Open Sustainability for the ongoing balance.",
+        "Ecology owns the system. This owns the human impact."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_env_science_the_order",
+      "nodeId": "entity_env_science",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The impact. Pollution, loss, or change.",
+        "2. The cause. What produced it.",
+        "3. The repair. Restoration, regulation, or redesign.",
+        "4. The check. Did the repair hold."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_entrepreneurship_what_this_is",
+      "nodeId": "entity_entrepreneurship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Entrepreneurship and Firms is the trunk under Work & Production for how a business is started and run. It is the place you open when the job is a company, a startup, or the functions inside one.",
+        "Open Startups for the new. Open Accounting for the numbers. Open Marketing for the customer. Open Finance for the money.",
+        "Work owns the production. This owns the firm."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_entrepreneurship_the_order",
+      "nodeId": "entity_entrepreneurship",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The offer. What the firm sells.",
+        "2. The customer. Who buys it, and why.",
+        "3. The numbers. Cost, price, margin.",
+        "4. The growth. How it scales, or why it does not."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_education_what_this_is",
+      "nodeId": "entity_education",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Education Systems is the trunk under Institutions & Governance for how learning is organized. It is the place you open when the job is a school, a university, or a training path.",
+        "Open K-12 for the early years. Open Universities for higher. Open Vocational for the trade.",
+        "Institutions owns the bodies. This owns the learning ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_education_the_order",
+      "nodeId": "entity_education",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The stage. Early, primary, secondary, higher, or vocational.",
+        "2. The place. School, university, or shop.",
+        "3. The path. What is taught, and in what order.",
+        "4. The credential. What the learner leaves with."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computers_software_what_this_is",
+      "nodeId": "entity_computers_software",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computers and Software Tools is the trunk under Tools & Instruments for the software used to design, calculate, and document. It is the place you open when the job is a program, not a machine.",
+        "Open CAD for design. Open Spreadsheets for calculation. Open IDEs for code.",
+        "Computing owns the hardware. This owns the software tool."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_computers_software_the_order",
+      "nodeId": "entity_computers_software",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. Design, calculate, code, or document.",
+        "2. The tool. CAD, spreadsheet, IDE, or another.",
+        "3. The file. What it produces.",
+        "4. The check. Does the output match the need."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

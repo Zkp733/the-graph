@@ -8230,6 +8230,58 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 7
+    },
+    {
+      "id": "note_entity_circuits_troubleshooting_lights",
+      "nodeId": "entity_circuits",
+      "title": "Troubleshooting lights",
+      "label": "Troubleshooting lights",
+      "blocks": [
+        "A light that does not work has a short list of checks. Run them in order.",
+        "1. Power. Confirm the breaker is on and the circuit is live.",
+        "2. Bulb. Swap the bulb. A dead bulb is the most common cause.",
+        "3. Switch. The switch must break the hot. If the light stays on when the switch is off, the switch is on the neutral. Open Job: Add or move a light.",
+        "4. Connections. Look for a loose wire in the box. Backstabs fail. Re-terminate on the screws.",
+        "5. Off course. If voltage is present at the fixture and the bulb is good, the fixture is the fault.",
+        "Status: seed. Deepen with the fixture type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 14
+    },
+    {
+      "id": "note_entity_circuits_dedicated_circuit_examples",
+      "nodeId": "entity_circuits",
+      "title": "Dedicated circuit examples",
+      "label": "Dedicated circuit examples",
+      "blocks": [
+        "Common dedicated circuits and the starting sizes. Check the nameplate and the local code.",
+        "Range. 40 or 50 A. 8 or 6 AWG. Open Wire and sizing.",
+        "Dryer. 30 A. 10 AWG.",
+        "Water heater. 30 A. 10 AWG.",
+        "HVAC. The nameplate sets it. Often 30 or 40 A.",
+        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor and wet locations.",
+        "Status: seed. Deepen with the appliance sheet and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 15
+    },
+    {
+      "id": "note_entity_electrical_service_service_upgrade",
+      "nodeId": "entity_electrical_service",
+      "title": "Service upgrade",
+      "label": "Service upgrade",
+      "blocks": [
+        "A service upgrade raises the main size. The utility, the entrance wire, and the panel all change.",
+        "When. The existing main trips under normal load. You are adding a large load. The panel is full.",
+        "Steps. Call the utility. Size the new main. Match the entrance wire. Set the new panel. Bond the ground and the neutral once. Open Job: Replace a breaker panel.",
+        "Inspection. The utility and the local inspector both look at it. Do not close the wall before the inspection.",
+        "Status: seed. Deepen with the utility rules and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 8
     }
   ]
 }

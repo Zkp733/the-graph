@@ -7925,7 +7925,7 @@
       "order": 0
     },
     {
-      "id": "note_entity_nlp_what_this_is",
+      "id": "note_entity_nlp_what_this_is_2",
       "nodeId": "entity_nlp",
       "title": "What this is",
       "label": "What this is",
@@ -7940,7 +7940,7 @@
       "order": 2
     },
     {
-      "id": "note_entity_vision_what_this_is",
+      "id": "note_entity_vision_what_this_is_2",
       "nodeId": "entity_vision",
       "title": "What this is",
       "label": "What this is",
@@ -8436,7 +8436,8 @@
         "Type. Type 1 is before the main. Type 2 is at the panel. Type 3 is at the outlet.",
         "Install. The device matches the panel. It bonds to the ground bar. Open the maker sheet.",
         "Check. The indicator light is on. The device is not damaged after a storm.",
-        "Status: seed. Deepen with the panel model and the local code."
+        "Status: seed. Deepen with the panel model and the local code.",
+        "Whole-home. A Type 2 device at the panel protects every circuit. It bonds to the ground bar. The indicator is on after a storm."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8555,22 +8556,6 @@
       "order": 26
     },
     {
-      "id": "note_entity_electrical_service_whole-home_surge",
-      "nodeId": "entity_electrical_service",
-      "title": "Whole-home surge",
-      "label": "Whole-home surge",
-      "blocks": [
-        "A whole-home surge device sits at the panel. It protects every circuit.",
-        "Type. Type 2 is the common panel device. Open Surge protection for the types.",
-        "Install. It matches the panel. It bonds to the ground bar. The maker sheet sets the slot.",
-        "Check. The indicator is on. The device is not damaged after a storm.",
-        "Status: seed. Deepen with the panel model and the local code."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 15
-    },
-    {
       "id": "note_entity_circuits_recessed_lights",
       "nodeId": "entity_circuits",
       "title": "Recessed lights",
@@ -8617,6 +8602,118 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 16
+    },
+    {
+      "id": "note_entity_circuits_dimmers",
+      "nodeId": "entity_circuits",
+      "title": "Dimmers",
+      "label": "Dimmers",
+      "blocks": [
+        "A dimmer controls the brightness. It must match the load type.",
+        "Load. Incandescent, LED, or fluorescent. An LED needs a dimmer listed for LED. Open the dimmer sheet.",
+        "Neutral. Some dimmers need a neutral. Check the box. Open Smart switches for the smart case.",
+        "Check. The light dims smoothly. It does not flicker. The dimmer does not get hot.",
+        "Status: seed. Deepen with the dimmer model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 29
+    },
+    {
+      "id": "note_entity_circuits_occupancy_sensors",
+      "nodeId": "entity_circuits",
+      "title": "Occupancy sensors",
+      "label": "Occupancy sensors",
+      "blocks": [
+        "An occupancy sensor turns the light on when someone is present. It can replace a switch.",
+        "Type. Wall or ceiling. Passive infrared or ultrasonic. Match the room.",
+        "Wiring. Most need a neutral. The load matches the sensor rating.",
+        "Check. The light turns on when you enter. It turns off after the timeout. The neutral is correct.",
+        "Status: seed. Deepen with the sensor model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_emergency_lighting",
+      "nodeId": "entity_circuits",
+      "title": "Emergency lighting",
+      "label": "Emergency lighting",
+      "blocks": [
+        "Emergency lighting stays on when the power fails. It is required in specific places by code.",
+        "Type. Battery-backed fixtures or a central inverter. The battery is the source during an outage.",
+        "Placement. Exits, stairs, and the paths the code names. Check the local edition.",
+        "Check. The test button works. The battery holds for the required time. The fixture is listed.",
+        "Status: seed. Deepen with the fixture type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 31
+    },
+    {
+      "id": "note_entity_components_resistors",
+      "nodeId": "entity_components",
+      "title": "Resistors",
+      "label": "Resistors",
+      "blocks": [
+        "A resistor limits current. The color bands set the value. The watt rating sets how much heat it can take.",
+        "Value. Read the bands or the number. Open Ohm\u2019s Law on Circuits for the calculation.",
+        "Power. The watt rating must be higher than the heat the circuit makes. A 1/4 W part is the common starting point.",
+        "Check. Measure with a meter. The value should be close to the band reading.",
+        "Status: seed. Deepen with the color code and the local part sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_components_capacitors",
+      "nodeId": "entity_components",
+      "title": "Capacitors",
+      "label": "Capacitors",
+      "blocks": [
+        "A capacitor stores charge. It blocks DC and passes AC. Polarity matters on electrolytic parts.",
+        "Value. Marked in farads or a code. The voltage rating must be higher than the circuit voltage.",
+        "Polarity. Electrolytic and tantalum have a positive and a negative. Reverse it and it fails.",
+        "Check. A meter in capacitance mode. Or the charge and discharge time in the circuit.",
+        "Status: seed. Deepen with the part type and the circuit voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_components_diodes_and_leds",
+      "nodeId": "entity_components",
+      "title": "Diodes and LEDs",
+      "label": "Diodes and LEDs",
+      "blocks": [
+        "A diode lets current flow one way. An LED is a diode that emits light.",
+        "Direction. The band or the flat side is the cathode. Current flows anode to cathode.",
+        "LED. Needs a resistor. The forward voltage is on the sheet. Open Resistors for the size.",
+        "Check. The diode conducts one way. The LED lights with the resistor in place.",
+        "Status: seed. Deepen with the part sheet and the supply voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_components_transistors",
+      "nodeId": "entity_components",
+      "title": "Transistors",
+      "label": "Transistors",
+      "blocks": [
+        "A transistor switches or amplifies. BJT and MOSFET are the common types.",
+        "BJT. Base current controls collector current. Needs a base resistor.",
+        "MOSFET. Gate voltage controls the drain. Needs a gate resistor and a pull-down.",
+        "Check. The load switches when the base or the gate is driven. The part does not get hot.",
+        "Status: seed. Deepen with the part sheet and the load current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
     }
   ]
 }

@@ -43059,11 +43059,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_fundamental_forces",
-      "target": "entity_waves",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_data",
       "target": "entity_information_theory",
       "relation_type": "contains"
@@ -43121,11 +43116,6 @@
     {
       "source": "entity_chemistry",
       "target": "entity_atomic_structure",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_thermodynamics",
-      "target": "entity_thermodynamic_laws",
       "relation_type": "contains"
     },
     {
@@ -43376,11 +43366,6 @@
     {
       "source": "entity_geomorphology_detail",
       "target": "entity_ice_age",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_thermodynamics",
-      "target": "entity_carnot",
       "relation_type": "contains"
     },
     {
@@ -43775,16 +43760,6 @@
     },
     {
       "source": "entity_fields_quantum",
-      "target": "entity_particles",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_fields_quantum",
-      "target": "entity_quantum",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_fields_quantum",
       "target": "entity_string_theory",
       "relation_type": "contains"
     },
@@ -43794,23 +43769,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_fields_quantum",
-      "target": "entity_optics_advanced",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_physics",
       "target": "entity_waves_matter",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_waves_matter",
-      "target": "entity_acoustics_wave",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_waves_matter",
-      "target": "entity_physical_nonliving",
       "relation_type": "contains"
     },
     {
@@ -43890,36 +43850,6 @@
     },
     {
       "source": "entity_physics",
-      "target": "entity_classical",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_classical",
-      "target": "entity_classical_mechanics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_classical",
-      "target": "entity_fluid_dynamics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_classical",
-      "target": "entity_aerodynamics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_classical",
-      "target": "entity_acoustics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_classical",
-      "target": "entity_thermodynamics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_physics",
       "target": "entity_quantum_particles",
       "relation_type": "contains"
     },
@@ -43974,11 +43904,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
-      "target": "entity_solid_state",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_physics",
       "target": "entity_relativity_chaos",
       "relation_type": "contains"
@@ -43986,11 +43911,6 @@
     {
       "source": "entity_relativity_chaos",
       "target": "entity_relativity",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_relativity_chaos",
-      "target": "entity_chaos_theory",
       "relation_type": "contains"
     },
     {
@@ -44030,37 +43950,12 @@
     },
     {
       "source": "entity_materials_branch",
-      "target": "entity_materials",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials_branch",
       "target": "entity_materials_science",
       "relation_type": "contains"
     },
     {
       "source": "entity_materials_branch",
       "target": "entity_nanotechnology",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_gases",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_metals",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_liquids",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_dry_ice",
       "relation_type": "contains"
     },
     {
@@ -44360,7 +44255,7 @@
     },
     {
       "source": "entity_physics",
-      "target": "entity_thermodynamics",
+      "target": "entity_thermodynamics_2",
       "relation_type": "contains"
     },
     {
@@ -44401,11 +44296,6 @@
     {
       "source": "entity_mechanics",
       "target": "entity_statics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_thermodynamics",
-      "target": "entity_heat_transfer",
       "relation_type": "contains"
     },
     {
@@ -45369,31 +45259,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_materials",
-      "target": "entity_solids",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_polymers",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_ceramics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_composites",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_materials",
-      "target": "entity_semiconductors_mat",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_energy",
       "target": "entity_sound",
       "relation_type": "contains"
@@ -45445,22 +45310,12 @@
     },
     {
       "source": "entity_chemistry",
-      "target": "entity_pure_vs_mixtures",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
       "target": "entity_elements_compounds",
       "relation_type": "contains"
     },
     {
       "source": "entity_chemistry",
       "target": "entity_mixtures",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_atoms_molecules",
       "relation_type": "contains"
     },
     {
@@ -45505,11 +45360,6 @@
     },
     {
       "source": "entity_energy",
-      "target": "entity_sound_energy",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_energy",
       "target": "entity_nuclear",
       "relation_type": "contains"
     },
@@ -45530,11 +45380,6 @@
     },
     {
       "source": "entity_physics",
-      "target": "entity_latent_heat",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_physics",
       "target": "entity_endo_exo",
       "relation_type": "contains"
     },
@@ -45545,7 +45390,7 @@
     },
     {
       "source": "entity_light_matter",
-      "target": "entity_light_matter_interact",
+      "target": "entity_light_matter",
       "relation_type": "contains"
     },
     {
@@ -45609,23 +45454,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_conservation",
-      "target": "entity_cons_mass_energy",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_thermodynamic_laws",
       "target": "entity_entropy_2nd",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_thermodynamics_2",
-      "target": "entity_rev_irrev",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_thermodynamics_2",
-      "target": "entity_system_types",
       "relation_type": "contains"
     },
     {
@@ -45890,27 +45720,12 @@
     },
     {
       "source": "pillar_matter_class",
-      "target": "entity_subatomic",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_fluids",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_matter_class",
       "target": "entity_exotic_states",
       "relation_type": "contains"
     },
     {
       "source": "entity_chemistry",
       "target": "entity_chemical_bonding",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_energy",
-      "target": "entity_rest_mass",
       "relation_type": "contains"
     },
     {
@@ -47894,21 +47709,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_subatomic",
-      "target": "entity_protons",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_subatomic",
-      "target": "entity_neutrons",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_subatomic",
-      "target": "entity_electrons",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_chemical_bonding",
       "target": "entity_ionic",
       "relation_type": "contains"
@@ -47921,16 +47721,6 @@
     {
       "source": "entity_chemical_bonding",
       "target": "entity_metallic_bond",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_mixtures",
-      "target": "entity_homogeneous",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_mixtures",
-      "target": "entity_heterogeneous",
       "relation_type": "contains"
     },
     {
@@ -47949,18 +47739,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_materials",
-      "target": "entity_alloys_mat",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_biological_energy",
       "target": "entity_atp",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cosmic_energy",
-      "target": "entity_stellar_fusion",
       "relation_type": "contains"
     },
     {
@@ -47974,33 +47754,13 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter_interact",
-      "target": "entity_absorption",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_light_matter_interact",
-      "target": "entity_emission",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_light_matter_interact",
-      "target": "entity_reflection",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_light_matter_interact",
-      "target": "entity_refraction",
+      "source": "entity_nuclear_reactions",
+      "target": "entity_nuclear_fission",
       "relation_type": "contains"
     },
     {
       "source": "entity_nuclear_reactions",
-      "target": "entity_fission",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_nuclear_reactions",
-      "target": "entity_fusion",
+      "target": "entity_nuclear_fusion",
       "relation_type": "contains"
     },
     {
@@ -48011,16 +47771,6 @@
     {
       "source": "entity_cons_conditions",
       "target": "entity_noether",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_energy_units",
-      "target": "entity_joules",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_energy_units",
-      "target": "entity_watts",
       "relation_type": "contains"
     },
     {

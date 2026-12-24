@@ -3302,11 +3302,37 @@
     };
     document.getElementById("btn-timeline-view").onclick = () => showTimeline();
     document.getElementById("btn-jobs").onclick = () => {
-      const jobs = (notebookNotes || []).filter(n => /job/i.test(n.title || ""));
+      const jobs = (notebookNotes || []).filter(n => (n.title || "").startsWith("Job:"));
       const list = document.getElementById("notebook-list");
       if (!list) { setStatus("Open notes first"); return; }
-      list.innerHTML = "<div style='padding:8px; color:#aaa;'>Jobs</div>" +
-        (jobs.length ? jobs.map(j => `<div class="nb-item" style="padding:6px 8px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("") : "<div style='padding:8px;'>No job pages yet.</div>");
+      const groups = {
+        Electrical: ["circuit", "panel", "breaker", "light", "wire", "electrical"],
+        Plumbing: ["plumb", "pipe", "fixture", "drain"],
+        Framing: ["frame", "wall", "door", "roof", "shingle"],
+        Auto: ["tint", "wrap", "car", "auto"],
+        Other: []
+      };
+      function groupOf(title) {
+        const t = title.toLowerCase();
+        for (const [name, keys] of Object.entries(groups)) {
+          if (name === "Other") continue;
+          if (keys.some(k => t.includes(k))) return name;
+        }
+        return "Other";
+      }
+      const byGroup = {};
+      jobs.forEach(j => {
+        const g = groupOf(j.title);
+        (byGroup[g] = byGroup[g] || []).push(j);
+      });
+      let html = "<div style='padding:8px; color:#aaa;'>Jobs</div>";
+      for (const name of Object.keys(groups)) {
+        const items = byGroup[name] || [];
+        if (!items.length) continue;
+        html += `<div style='padding:6px 8px; color:#888; font-size:12px;'>${name}</div>`;
+        html += items.map(j => `<div class="nb-item" style="padding:6px 8px 6px 16px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("");
+      }
+      list.innerHTML = html || "<div style='padding:8px;'>No job pages yet.</div>";
       list.querySelectorAll("[data-id]").forEach(el => {
         el.onclick = () => {
           const note = jobs.find(n => n.id === el.dataset.id);

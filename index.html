@@ -1193,6 +1193,7 @@
       const words = term.split(/\s+/).filter(Boolean);
       const hasWords = (text) => words.every(w => text.includes(w));
       const notes = notebookNotes.filter(n => {
+        if ((n.nodeId || "").startsWith("guide_")) return false;
         const text = [n.title, n.label, n.content, ...(n.blocks || [])].filter(Boolean).join(" ").toLowerCase();
         return hasWords(text);
       }).slice(0, 12);

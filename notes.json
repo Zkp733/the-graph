@@ -4087,6 +4087,306 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_environmental_science_what_this_is",
+      "nodeId": "entity_environmental_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Environmental Science is the trunk under Ecology for how human activity changes the living world. It is the place you open when the job is pollution, restoration, or sustainability.",
+        "Open Pollution for the harm. Open Restoration for the repair. Open Sustainability for the ongoing balance.",
+        "Ecology owns the system. This owns the human impact."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_environmental_science_the_order",
+      "nodeId": "entity_environmental_science",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The impact. Pollution, loss, or change.",
+        "2. The cause. What produced it.",
+        "3. The repair. Restoration, regulation, or redesign.",
+        "4. The check. Did the repair hold."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_firms_what_this_is",
+      "nodeId": "entity_firms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Entrepreneurship and Firms is the trunk under Work & Production for how a business is started and run. It is the place you open when the job is a company, a startup, or the functions inside one.",
+        "Open Accounting for the numbers. Open Marketing for the customer. Open Finance for the money.",
+        "Work owns the production. This owns the firm."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_firms_the_order",
+      "nodeId": "entity_firms",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The offer. What the firm sells.",
+        "2. The customer. Who buys it, and why.",
+        "3. The numbers. Cost, price, margin.",
+        "4. The growth. How it scales, or why it does not."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_education_systems_what_this_is",
+      "nodeId": "entity_education_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Education Systems is the trunk under Institutions & Governance for how learning is organized. It is the place you open when the job is a school, a university, or a training path.",
+        "Open K-12 for the early years. Open Universities for higher. Open Vocational for the trade.",
+        "Institutions owns the bodies. This owns the learning ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_education_systems_the_order",
+      "nodeId": "entity_education_systems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The stage. Early, primary, secondary, higher, or vocational.",
+        "2. The place. School, university, or shop.",
+        "3. The path. What is taught, and in what order.",
+        "4. The credential. What the learner leaves with."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computers_tools_what_this_is",
+      "nodeId": "entity_computers_tools",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computers and Software Tools is the trunk under Tools & Instruments for the software used to design, calculate, and document. It is the place you open when the job is a program, not a machine.",
+        "Open CAD for design. Open Spreadsheets for calculation. Open IDEs for code.",
+        "Computing owns the hardware. This owns the software tool."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_computers_tools_the_order",
+      "nodeId": "entity_computers_tools",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. Design, calculate, code, or document.",
+        "2. The tool. CAD, spreadsheet, IDE, or another.",
+        "3. The file. What it produces.",
+        "4. The check. Does the output match the need."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_systems_what_this_is",
+      "nodeId": "entity_climate_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate Systems is the trunk under Earth Sciences for the long-term patterns of weather. It is the place you open when the job is climate, not a single storm.",
+        "Open Weather for the short term. Open Climate Change for the shift. Open Climate Zones for the regions.",
+        "Earth Sciences owns the systems. This owns the climate ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_climate_systems_the_order",
+      "nodeId": "entity_climate_systems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The scale. Local, regional, or global.",
+        "2. The driver. Sun, ocean, atmosphere, or human.",
+        "3. The pattern. Zone, season, or trend.",
+        "4. The change. What is shifting, and how fast."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ai_what_this_is",
+      "nodeId": "entity_ai",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Artificial Intelligence is the trunk under Intelligent & Biological Computation for systems that search, plan, or decide. It is the place you open when the job is a search, a constraint, or a game.",
+        "Open State-Space Search for the basic search. Open Heuristic Search for the informed one. Open Constraint Satisfaction for the rules.",
+        "Machine Learning owns the learning. This owns the search and the plan."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_ai_the_order",
+      "nodeId": "entity_ai",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The problem. Search, constraint, or game.",
+        "2. The space. What the states are, and how they connect.",
+        "3. The method. Blind, heuristic, or adversarial.",
+        "4. The check. Did it find a solution, and is it good."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_weapons_tech_what_this_is",
+      "nodeId": "entity_weapons_tech",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Weapons and Defense Technology is the trunk under Technology & Tools for the tools of conflict. It is the place you open when the job is a weapon, armor, or a defense system.",
+        "Open Firearms for the gun. Open Armor for the protection. Open Melee for the hand weapon.",
+        "Technology owns the tools. This owns the conflict ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_weapons_tech_the_order",
+      "nodeId": "entity_weapons_tech",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The role. Offense or defense.",
+        "2. The type. Melee, firearm, armor, or system.",
+        "3. The mechanism. How it works.",
+        "4. The limit. Range, rate, or protection."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_technology_society_what_this_is",
+      "nodeId": "entity_technology_society",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Technology & Society is the trunk under Technology & Tools for how technology changes what people do. It is the place you open when the job is the effect, not the tool.",
+        "Open Industrial Revolution for the historical shift. Open Automation for the current one. Open Ethics for the questions.",
+        "Technology owns the tools. This owns the social effect."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_technology_society_the_order",
+      "nodeId": "entity_technology_society",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The change. What the technology made possible.",
+        "2. The adoption. Who used it, and how fast.",
+        "3. The effect. What work, power, or life changed.",
+        "4. The question. What is right, and what is not."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stellar_astronomy_what_this_is",
+      "nodeId": "entity_stellar_astronomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stellar Astronomy is the trunk under Astronomy for stars. It is the place you open when the job is a star, its type, or its life.",
+        "Open Star Formation for the birth. Open Stellar Classification for the type. Open Stellar Evolution for the life.",
+        "Astronomy owns the field. This owns the star scale."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_stellar_astronomy_the_order",
+      "nodeId": "entity_stellar_astronomy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The star. What it is, and where it is.",
+        "2. The type. Mass, temperature, luminosity.",
+        "3. The life. Formation, main sequence, end.",
+        "4. The end. White dwarf, neutron star, or black hole."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_shelter_what_this_is",
+      "nodeId": "entity_shelter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Shelter and Housing is the trunk under Daily Life & Behavior for where people live. It is the place you open when the job is a house, a rental, or a repair.",
+        "Open Houses for the owned. Open Apartments for the rented. Open Mortgages for the loan. Open Home Improvement for the work.",
+        "Daily Life owns the practice. This owns the place."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_shelter_the_order",
+      "nodeId": "entity_shelter",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The need. Own, rent, or repair.",
+        "2. The place. House, apartment, or other.",
+        "3. The cost. Mortgage, lease, or materials.",
+        "4. The work. What has to be done, and in what order."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

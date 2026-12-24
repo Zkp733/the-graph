@@ -4387,6 +4387,306 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_mental_models_what_this_is",
+      "nodeId": "mental_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mental Models is the trunk under Methods for the patterns people use to think. It is the place you open when the job is a way of seeing, not a calculation.",
+        "Open First Principles for the base. Open Compounding for the growth. Open Stress for the load.",
+        "Methods owns the how. This owns the thinking patterns."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_mental_models_the_order",
+      "nodeId": "mental_models",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The situation. What you are looking at.",
+        "2. The model. The pattern that fits.",
+        "3. The prediction. What the model says happens next.",
+        "4. The check. Did it happen."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rights_what_this_is",
+      "nodeId": "entity_rights",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rights and Citizenship is the trunk under Institutions & Governance for what a person is owed and what they owe. It is the place you open when the job is a right, a vote, or a status.",
+        "Open Human Rights for the universal. Open Civil Liberties for the protected. Open Voting for the franchise.",
+        "Law owns the rules. This owns the rights."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_rights_the_order",
+      "nodeId": "entity_rights",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The right. What is claimed.",
+        "2. The source. Constitution, law, or treaty.",
+        "3. The limit. What restricts it.",
+        "4. The remedy. What happens when it is denied."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_relationships_what_this_is",
+      "nodeId": "entity_relationships",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Relationships and Social Interaction is the trunk under Daily Life & Behavior for how people connect. It is the place you open when the job is a family, a friendship, or a partnership.",
+        "Open Family for the household. Open Friendships for the chosen. Open Romantic for the pair.",
+        "Social Structures owns the patterns. This owns the personal ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_relationships_the_order",
+      "nodeId": "entity_relationships",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The tie. Family, friend, or partner.",
+        "2. The expectation. What each side owes.",
+        "3. The change. How it forms, holds, or ends.",
+        "4. The conflict. What breaks it, and how it is repaired."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_political_systems_what_this_is",
+      "nodeId": "entity_political_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Political Systems is the trunk under Institutions & Governance for how power is organized. It is the place you open when the job is a government type.",
+        "Open Democracies for the vote. Open Republics for the representative. Open Monarchies for the inherited.",
+        "Institutions owns the bodies. This owns the system type."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_political_systems_the_order",
+      "nodeId": "entity_political_systems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The type. Democracy, republic, monarchy, or another.",
+        "2. Who decides. The voter, the representative, or the ruler.",
+        "3. How it changes. Election, succession, or coup.",
+        "4. What it produces. Law, order, or conflict."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_modeling_what_this_is",
+      "nodeId": "entity_modeling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Modeling & Simulation is the trunk under Methods for building a stand-in for a real system. It is the place you open when the job is to test without the real thing.",
+        "Open Mathematical for the equations. Open Monte Carlo for the random. Open Agent-Based for the individuals.",
+        "Methods owns the how. This owns the model."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_modeling_the_order",
+      "nodeId": "entity_modeling",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The system. What you are standing in for.",
+        "2. The model. Equations, agents, or random draws.",
+        "3. The run. What you vary, and what you measure.",
+        "4. The check. Does it match the real system."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metabolism_what_this_is",
+      "nodeId": "entity_metabolism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metabolism is the trunk under Organisms for how a cell gets and uses energy. It is the place you open when the job is a pathway, not a structure.",
+        "Open Photosynthesis for the plant path. Open Cellular Respiration for the animal path. Open Metabolic Pathways for the routes.",
+        "Physiology owns the body process. This owns the cell energy."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_metabolism_the_order",
+      "nodeId": "entity_metabolism",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The input. Light, food, or fuel.",
+        "2. The path. What breaks it down, and what builds.",
+        "3. The output. ATP, heat, or growth.",
+        "4. The control. What speeds it up or stops it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_manufacturing_what_this_is",
+      "nodeId": "entity_manufacturing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Manufacturing is the trunk under Work & Production for how things are made at scale. It is the place you open when the job is a production line, a standard, or a quality check.",
+        "Open Quality Control for the check. Open Mass Production for the scale. Open Standards for the rule.",
+        "Work owns the production. This owns the factory."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_manufacturing_the_order",
+      "nodeId": "entity_manufacturing",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The part. What is being made.",
+        "2. The process. How it is made, and in what order.",
+        "3. The standard. What it must meet.",
+        "4. The check. Does it meet it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_machines_what_this_is",
+      "nodeId": "entity_machines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Machines and Mechanisms is the trunk under Technology & Tools for devices that transfer force or motion. It is the place you open when the job is a machine, not a tool.",
+        "Open Simple Machines for the base. Open Engines for the power. Open Clocks for the precision.",
+        "Tools owns the hand. This owns the machine."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_machines_the_order",
+      "nodeId": "entity_machines",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. Lift, turn, cut, or time.",
+        "2. The mechanism. Lever, gear, engine, or clock.",
+        "3. The input. Force, fuel, or spring.",
+        "4. The output. Motion, work, or time."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_leisure_what_this_is",
+      "nodeId": "entity_leisure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Leisure, Play and Recreation is the trunk under Daily Life & Behavior for what people do when they are not working. It is the place you open when the job is a hobby, a game, or outdoor time.",
+        "Open Hobbies for the craft. Open Games for the play. Open Outdoor for the outside.",
+        "Daily Life owns the practice. This owns the free time."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_leisure_the_order",
+      "nodeId": "entity_leisure",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The activity. Hobby, game, or outdoor.",
+        "2. The rule. What makes it that activity.",
+        "3. The place. Where it happens.",
+        "4. The outcome. Skill, rest, or social."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_international_what_this_is",
+      "nodeId": "entity_international",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "International Relations and Organizations is the trunk under Institutions & Governance for how countries deal with each other. It is the place you open when the job is a treaty, a body, or a conflict between states.",
+        "Open Diplomacy for the talk. Open Treaties for the agreement. Open United Nations for the body.",
+        "Institutions owns the bodies. This owns the international ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_international_the_order",
+      "nodeId": "entity_international",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The parties. Which states or bodies.",
+        "2. The issue. Trade, security, or law.",
+        "3. The form. Treaty, organization, or talk.",
+        "4. The outcome. Agreement, sanction, or conflict."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

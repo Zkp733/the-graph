@@ -412,10 +412,11 @@
     #search-notes.has-hits { display: block !important; }
     #search-split {
       display: none;
-      height: 12px;
-      margin: 2px 0 8px;
+      height: 16px;
+      margin: 4px 0 8px;
       cursor: ns-resize;
-      background: linear-gradient(#3a3a3a, #3a3a3a) center/100% 2px no-repeat;
+      background: linear-gradient(#555, #555) center/40px 4px no-repeat;
+      border-radius: 2px;
     }
     #search-split.show { display: block; }
     #search-input {
@@ -1094,6 +1095,21 @@
         node.__unlocked = false;
         if (typeof Graph.enableNodeDrag === "function") Graph.enableNodeDrag(false);
         setStatus("Pinned: " + node.label);
+      })
+      .onNodeHover(node => {
+        let tip = document.getElementById("node-tip");
+        if (!tip) {
+          tip = document.createElement("div");
+          tip.id = "node-tip";
+          tip.style.cssText = "position:fixed; z-index:40; pointer-events:none; background:rgba(0,0,0,.75); color:#fff; padding:4px 8px; border-radius:4px; font:13px system-ui; display:none;";
+          document.body.appendChild(tip);
+          document.addEventListener("pointermove", (e) => { window.__mx = e.clientX; window.__my = e.clientY; });
+        }
+        if (!node) { tip.style.display = "none"; return; }
+        tip.textContent = node.label || "";
+        tip.style.display = "block";
+        tip.style.left = (window.__mx || 0) + 12 + "px";
+        tip.style.top = (window.__my || 0) + 12 + "px";
       })
       .onNodeClick(node => {
         if (node.__dimmed && node.node_type !== "region") return;
@@ -4679,15 +4695,18 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         const hits = fullData.nodes.filter(n => (n.label || "").toLowerCase().includes(term));
         const pathIds = new Set();
         hits.forEach(h => lightPath(h).forEach(id => pathIds.add(id)));
+        fullData.nodes.forEach(n => {
+          n.__path = pathIds.has(n.id);
+          n.__dimmed = !pathIds.has(n.id);
+        });
         fullData.links.forEach(l => {
           const sid = typeof l.source === "object" ? l.source.id : l.source;
           const tid = typeof l.target === "object" ? l.target.id : l.target;
           l.__path = pathIds.has(sid) && pathIds.has(tid);
         });
-        fullData.nodes.forEach(n => n.__path = pathIds.has(n.id));
       } else {
         fullData.links.forEach(l => delete l.__path);
-        fullData.nodes.forEach(n => delete n.__path);
+        fullData.nodes.forEach(n => { delete n.__path; delete n.__dimmed; });
       }
       try { applyFilter(); } catch (e) { setStatus("Search list is up. Graph filter skipped."); }
     }

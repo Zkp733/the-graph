@@ -5587,6 +5587,1716 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_vision_what_this_is",
+      "nodeId": "entity_vision",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computer Vision is the trunk under Intelligent & Biological Computation for how machines see. It is the place you open when the job is an image, an edge, or an object.",
+        "Open Edge Detection for the boundary. Open Object Detection for the thing. Open Segmentation for the region.",
+        "AI owns the search. This owns the seeing."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_vision_the_order",
+      "nodeId": "entity_vision",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The image. What is being seen.",
+        "2. The feature. Edge, color, or shape.",
+        "3. The task. Detect, segment, or classify.",
+        "4. The check. Did it find the right thing."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_virology_what_this_is",
+      "nodeId": "entity_virology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Virology is the trunk under Life Sciences for viruses. It is the place you open when the job is a virus, its structure, or how it copies.",
+        "Open Viral Structure for the form. Open Replication for the copy. Open Bacteriophages for the ones that infect bacteria.",
+        "Microbiology owns the small. This owns the virus."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_virology_the_order",
+      "nodeId": "entity_virology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The virus. What it is.",
+        "2. The structure. Capsid, envelope, genome.",
+        "3. The host. What it infects.",
+        "4. The copy. How it replicates."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_troubleshooting_what_this_is",
+      "nodeId": "entity_troubleshooting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Troubleshooting and Root-Cause Analysis is the trunk under Methods for finding why something failed. It is the place you open when the job is a fault, not a design.",
+        "Open Isolation for the step. Open 5 Whys for the question. Open Fishbone for the categories.",
+        "Methods owns the how. This owns the diagnosis."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_troubleshooting_the_order",
+      "nodeId": "entity_troubleshooting",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The symptom. What is wrong.",
+        "2. The isolation. What still works, and what does not.",
+        "3. The cause. Why it failed.",
+        "4. The fix. What stops it from happening again."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trees_ds_what_this_is",
+      "nodeId": "entity_trees_ds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tree Structures is the trunk under Data Structures for data organized in branches. It is the place you open when the job is a search tree, a heap, or a balanced tree.",
+        "Open Binary Search for the ordered. Open Self-Balancing for the even. Open Heaps for the priority.",
+        "Data Structures owns the form. This owns the tree."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_trees_ds_the_order",
+      "nodeId": "entity_trees_ds",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The order. What is larger, and what is smaller.",
+        "2. The tree. Binary, balanced, or heap.",
+        "3. The operation. Insert, search, or delete.",
+        "4. The cost. How long it takes."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tech_change_what_this_is",
+      "nodeId": "entity_tech_change",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Technological Change and Innovation is the trunk under Technology & Tools for how new tools spread. It is the place you open when the job is an invention, a diffusion, or a disruption.",
+        "Open Inventors for the person. Open Diffusion for the spread. Open Disruptive for the shift.",
+        "Technology owns the tools. This owns the change."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_tech_change_the_order",
+      "nodeId": "entity_tech_change",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The invention. What is new.",
+        "2. The adoption. Who uses it, and how fast.",
+        "3. The effect. What it replaces.",
+        "4. The limit. What stops the spread."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_taxonomy_what_this_is",
+      "nodeId": "entity_taxonomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Classification and Taxonomy is the trunk under Methods for how things are named and grouped. It is the place you open when the job is a name, a hierarchy, or a category.",
+        "Open Nomenclature for the name. Open Hierarchical for the tree. Open Faceted for the multiple.",
+        "Methods owns the how. This owns the grouping."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_taxonomy_the_order",
+      "nodeId": "entity_taxonomy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The thing. What is being classified.",
+        "2. The name. What it is called.",
+        "3. The group. What it belongs with.",
+        "4. The rule. Why it is there, and not elsewhere."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sorting_what_this_is",
+      "nodeId": "entity_sorting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sorting Algorithms is the trunk under Algorithms for putting items in order. It is the place you open when the job is a sort, a comparison, or a cost.",
+        "Open Comparison for the ones that compare. Open Non-Comparison for the ones that do not. Open Merge for the divide.",
+        "Algorithms owns the method. This owns the sort."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_sorting_the_order",
+      "nodeId": "entity_sorting",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The items. What is being sorted.",
+        "2. The order. Ascending, descending, or custom.",
+        "3. The method. Comparison or not.",
+        "4. The cost. How long it takes."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_branch_what_this_is",
+      "nodeId": "entity_software_branch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Software is the trunk under Systems & Architecture for the programs that run on a machine. It is the place you open when the job is a program, an interface, or an API.",
+        "Open Software Engineering for the process. Open HCI for the interface. Open APIs for the connection.",
+        "Computing owns the machine. This owns the program."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_software_branch_the_order",
+      "nodeId": "entity_software_branch",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. What the program does.",
+        "2. The interface. How a person or a program uses it.",
+        "3. The parts. Modules, libraries, or services.",
+        "4. The check. Does it do the job."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scientific_method_what_this_is",
+      "nodeId": "entity_scientific_method",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Scientific Method is the trunk under Methods for how a claim is tested. It is the place you open when the job is a hypothesis, an experiment, or a review.",
+        "Open Hypothesis for the claim. Open Experimental Design for the test. Open Peer Review for the check.",
+        "Methods owns the how. This owns the science loop."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_scientific_method_the_order",
+      "nodeId": "entity_scientific_method",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The question. What is being asked.",
+        "2. The hypothesis. What is claimed.",
+        "3. The test. How it is checked.",
+        "4. The review. What others say."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_comp_what_this_is",
+      "nodeId": "entity_quantum_comp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum Computation is the trunk under Models of Computation for computation that uses quantum states. It is the place you open when the job is a qubit, entanglement, or a quantum gate.",
+        "Open Qubits for the unit. Open Entanglement for the link. Open Quantum Gates for the operation.",
+        "Computation owns the model. This owns the quantum one."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_quantum_comp_the_order",
+      "nodeId": "entity_quantum_comp",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The unit. Qubit, not bit.",
+        "2. The state. Superposition or entangled.",
+        "3. The gate. What operation is applied.",
+        "4. The measure. What the readout shows."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_population_what_this_is",
+      "nodeId": "entity_population",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Population & Community is the trunk under Ecology for how groups of organisms live together. It is the place you open when the job is a succession, a niche, or a community.",
+        "Open Succession for the change. Open Niche for the role. Open Community for the group.",
+        "Ecology owns the system. This owns the group."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_population_the_order",
+      "nodeId": "entity_population",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The group. What lives together.",
+        "2. The niche. What each does.",
+        "3. The change. Succession, or a shift.",
+        "4. The structure. Who dominates, and who follows."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_os_what_this_is",
+      "nodeId": "entity_os",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Operating Systems is the trunk under Systems & Architecture for the software that manages a machine. It is the place you open when the job is a process, a schedule, or a container.",
+        "Open Processes for the running. Open Scheduling for the order. Open Virtualization for the isolation.",
+        "Computing owns the machine. This owns the manager."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_os_the_order",
+      "nodeId": "entity_os",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The process. What is running.",
+        "2. The schedule. Who gets the CPU.",
+        "3. The memory. What is loaded.",
+        "4. The isolation. Container, virtual, or bare."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_myth_ritual_what_this_is",
+      "nodeId": "entity_myth_ritual",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Myth, Ritual and Tradition is the trunk under Culture & Meaning for the stories and practices that repeat. It is the place you open when the job is a myth, a festival, or a folklore.",
+        "Open Creation Myths for the origin. Open Folklore for the story. Open Holidays for the repeat.",
+        "Culture owns the meaning. This owns the repeat."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_myth_ritual_the_order",
+      "nodeId": "entity_myth_ritual",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The story. What is told.",
+        "2. The practice. What is done.",
+        "3. The repeat. When it happens again.",
+        "4. The meaning. What it stands for."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mycology_what_this_is",
+      "nodeId": "entity_mycology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mycology is the trunk under Life Sciences for fungi. It is the place you open when the job is a yeast, a mold, or a mushroom.",
+        "Open Yeasts for the single. Open Molds for the thread. Open Mushrooms for the fruit.",
+        "Organisms owns the living. This owns the fungus."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_mycology_the_order",
+      "nodeId": "entity_mycology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The fungus. Yeast, mold, or mushroom.",
+        "2. The habitat. Where it grows.",
+        "3. The role. Decomposer, pathogen, or food.",
+        "4. The use. What it is used for."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_music_what_this_is",
+      "nodeId": "entity_music",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Music and Performance is the trunk under Culture & Meaning for organized sound and movement. It is the place you open when the job is a genre, an instrument, or a dance.",
+        "Open Genres for the style. Open Instruments for the tool. Open Dance for the movement.",
+        "Culture owns the meaning. This owns the performance."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_music_the_order",
+      "nodeId": "entity_music",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The form. Genre, instrument, or dance.",
+        "2. The structure. Rhythm, melody, or movement.",
+        "3. The performance. Who does it, and where.",
+        "4. The tradition. What it comes from."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_markets_money_what_this_is",
+      "nodeId": "entity_markets_money",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Markets, Money and Exchange is the trunk under Work & Production for how value is stored and traded. It is the place you open when the job is a currency, a bank, or a market.",
+        "Open Currencies for the money. Open Central Banking for the control. Open Stock for the market.",
+        "Economy owns the exchange. This owns the money."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_markets_money_the_order",
+      "nodeId": "entity_markets_money",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The money. What counts as payment.",
+        "2. The market. Where it is traded.",
+        "3. The bank. Who controls the supply.",
+        "4. The price. What it costs, and why."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_labor_what_this_is",
+      "nodeId": "entity_labor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Labor and Employment is the trunk under Work & Production for how people are hired and paid. It is the place you open when the job is a wage, a hire, or unemployment.",
+        "Open Wages for the pay. Open Hiring for the start. Open Unemployment for the gap.",
+        "Work owns the production. This owns the worker."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_labor_the_order",
+      "nodeId": "entity_labor",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. What is done.",
+        "2. The hire. How someone gets it.",
+        "3. The pay. Wage, salary, or other.",
+        "4. The end. Quit, fire, or layoff."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_identity_what_this_is",
+      "nodeId": "entity_identity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Identity is the trunk under Culture & Meaning for how people see themselves and are seen. It is the place you open when the job is a heritage, a subculture, or a norm.",
+        "Open Heritage for the past. Open Subcultures for the group. Open Norms for the rule.",
+        "Culture owns the meaning. This owns the self."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_identity_the_order",
+      "nodeId": "entity_identity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The group. Heritage, subculture, or generation.",
+        "2. The marker. What identifies it.",
+        "3. The norm. What is expected.",
+        "4. The change. How it shifts."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_graph_algos_what_this_is",
+      "nodeId": "entity_graph_algos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Graph Algorithms is the trunk under Algorithms for methods that walk a graph. It is the place you open when the job is a search, a path, or a spanning tree.",
+        "Open BFS for the level. Open DFS for the depth. Open Shortest Path for the least.",
+        "Algorithms owns the method. This owns the graph walk."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_graph_algos_the_order",
+      "nodeId": "entity_graph_algos",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The graph. Nodes and edges.",
+        "2. The start. Where the walk begins.",
+        "3. The method. Breadth, depth, or shortest.",
+        "4. The result. Path, tree, or order."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_government_what_this_is",
+      "nodeId": "entity_government",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Government and the State is the trunk under Institutions & Governance for how a state is organized. It is the place you open when the job is a branch, a tax, or a level of government.",
+        "Open Branches for the split. Open Taxation for the money. Open Local for the near.",
+        "Institutions owns the bodies. This owns the state."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_government_the_order",
+      "nodeId": "entity_government",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The level. Local, regional, or national.",
+        "2. The branch. Executive, legislative, or judicial.",
+        "3. The power. What it can do.",
+        "4. The limit. What constrains it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forensics_what_this_is",
+      "nodeId": "entity_forensics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forensics and Material Testing is the trunk under Methods for testing a material or a device without destroying it, or for examining evidence. It is the place you open when the job is a test, a trace, or a failure analysis.",
+        "Open Non-Destructive for the intact test. Open Mechanical for the load. Open Digital for the data.",
+        "Methods owns the how. This owns the test."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_forensics_the_order",
+      "nodeId": "entity_forensics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The thing. Material, device, or evidence.",
+        "2. The test. Non-destructive, mechanical, or digital.",
+        "3. The measure. What is recorded.",
+        "4. The conclusion. What the test shows."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ecosystems_what_this_is",
+      "nodeId": "entity_ecosystems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ecosystems is the trunk under Ecology for how living things and their environment interact. It is the place you open when the job is a food web, a biodiversity count, or a microbiome.",
+        "Open Food Webs for the flow. Open Biodiversity for the variety. Open Microbiomes for the small.",
+        "Ecology owns the system. This owns the web."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_ecosystems_the_order",
+      "nodeId": "entity_ecosystems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The place. What environment.",
+        "2. The flow. Who eats whom.",
+        "3. The variety. How many kinds.",
+        "4. The change. What shifts the web."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_design_paradigms_what_this_is",
+      "nodeId": "entity_design_paradigms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Algorithm Design Paradigms is the trunk under Algorithms for the patterns used to build an algorithm. It is the place you open when the job is a divide, a backtrack, or an approximation.",
+        "Open Divide and Conquer for the split. Open Backtracking for the undo. Open Approximation for the near.",
+        "Algorithms owns the method. This owns the pattern."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_design_paradigms_the_order",
+      "nodeId": "entity_design_paradigms",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The problem. What is being solved.",
+        "2. The pattern. Divide, backtrack, or approximate.",
+        "3. The step. How the pattern is applied.",
+        "4. The cost. How long it takes."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crypto_basics_what_this_is",
+      "nodeId": "entity_crypto_basics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cryptography Basics is the trunk under Information & Computation for how information is hidden and checked. It is the place you open when the job is encryption, a key, or a hash.",
+        "Open Symmetric for the shared key. Open Public-Key for the pair. Open Hash for the check.",
+        "Information owns the field. This owns the hiding."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_crypto_basics_the_order",
+      "nodeId": "entity_crypto_basics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The goal. Hide, check, or both.",
+        "2. The key. Shared, public, or none.",
+        "3. The method. Symmetric, public-key, or hash.",
+        "4. The strength. What it resists."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_construction_what_this_is",
+      "nodeId": "entity_construction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Construction and Infrastructure is the trunk under Work & Production for how buildings and systems are built. It is the place you open when the job is a building, a road, or a water system.",
+        "Open Residential for the house. Open Roads for the path. Open Water for the pipe.",
+        "Work owns the production. This owns the build."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_construction_the_order",
+      "nodeId": "entity_construction",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The thing. Building, road, or system.",
+        "2. The site. Where it goes.",
+        "3. The materials. What it is made of.",
+        "4. The code. What it must meet."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biochemistry_what_this_is",
+      "nodeId": "entity_biochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biochemistry is the trunk under Chemistry for the chemistry of living things. It is the place you open when the job is a protein, an enzyme, or a carbohydrate.",
+        "Open Proteins for the structure. Open Enzymes for the catalyst. Open Carbohydrates for the sugar.",
+        "Chemistry owns the reactions. This owns the living ones."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_biochemistry_the_order",
+      "nodeId": "entity_biochemistry",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The molecule. Protein, enzyme, or carbohydrate.",
+        "2. The structure. How it is built.",
+        "3. The function. What it does.",
+        "4. The change. What alters it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_astrobiology_what_this_is",
+      "nodeId": "entity_astrobiology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Astrobiology is the trunk under Astronomy for life beyond Earth. It is the place you open when the job is habitability, a search, or an extremophile.",
+        "Open Habitability for the conditions. Open Search for the effort. Open Extremophiles for the Earth analog.",
+        "Astronomy owns the field. This owns the life question."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_astrobiology_the_order",
+      "nodeId": "entity_astrobiology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The condition. What life needs.",
+        "2. The place. Where those conditions exist.",
+        "3. The search. How it is looked for.",
+        "4. The analog. What on Earth survives the extreme."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_waste_management_what_this_is",
+      "nodeId": "entity_waste_management",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Waste Management is the trunk under Work & Production for how waste is handled. It is the place you open when the job is a landfill, a hazard, or a compost.",
+        "Open Landfills for the bury. Open Hazardous for the dangerous. Open Composting for the return.",
+        "Work owns the production. This owns the after."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_waste_management_the_order",
+      "nodeId": "entity_waste_management",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The waste. What is left.",
+        "2. The type. Ordinary, hazardous, or organic.",
+        "3. The method. Bury, treat, or compost.",
+        "4. The check. Did it stay contained."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supply_chains_what_this_is",
+      "nodeId": "entity_supply_chains",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supply Chains and Logistics is the trunk under Work & Production for how goods move from source to user. It is the place you open when the job is a source, a warehouse, or a freight.",
+        "Open Sourcing for the start. Open Warehousing for the hold. Open Freight for the move.",
+        "Work owns the production. This owns the movement."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_supply_chains_the_order",
+      "nodeId": "entity_supply_chains",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The source. Where it comes from.",
+        "2. The hold. Where it waits.",
+        "3. The move. How it travels.",
+        "4. The arrival. When it gets there."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_services_trade_what_this_is",
+      "nodeId": "entity_services_trade",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Services and Trade is the trunk under Work & Production for the exchange of services and goods. It is the place you open when the job is retail, hospitality, or finance.",
+        "Open Retail for the sale. Open Hospitality for the stay. Open Finance for the money service.",
+        "Work owns the production. This owns the service."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_services_trade_the_order",
+      "nodeId": "entity_services_trade",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The service. What is offered.",
+        "2. The customer. Who buys it.",
+        "3. The place. Store, hotel, or bank.",
+        "4. The exchange. What is paid."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_robotics_what_this_is",
+      "nodeId": "entity_robotics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Robotics and Control is the trunk under Intelligent & Biological Computation for machines that move and decide. It is the place you open when the job is a robot, a controller, or a path.",
+        "Open SLAM for the map. Open PID for the control. Open Path Planning for the route.",
+        "AI owns the decision. This owns the motion."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_robotics_the_order",
+      "nodeId": "entity_robotics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The task. What the robot does.",
+        "2. The sense. How it sees or measures.",
+        "3. The control. How it moves.",
+        "4. The path. How it gets there."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mobility_what_this_is",
+      "nodeId": "entity_mobility",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transportation and Mobility is the trunk under Daily Life & Behavior for how people move. It is the place you open when the job is walking, driving, or transit.",
+        "Open Walking for the foot. Open Vehicles for the car. Open Transit for the public.",
+        "Daily Life owns the practice. This owns the movement."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_mobility_the_order",
+      "nodeId": "entity_mobility",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The distance. Near or far.",
+        "2. The mode. Walk, cycle, drive, or transit.",
+        "3. The cost. Time, money, or effort.",
+        "4. The limit. What stops it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metallurgy_what_this_is",
+      "nodeId": "entity_metallurgy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metallurgy is the trunk under Technology & Tools for how metals are made and shaped. It is the place you open when the job is a smelt, an alloy, or a forge.",
+        "Open Smelting for the extract. Open Alloys for the mix. Open Forging for the shape.",
+        "Materials owns the substance. This owns the metal process."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_metallurgy_the_order",
+      "nodeId": "entity_metallurgy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The ore. What is extracted.",
+        "2. The metal. What is produced.",
+        "3. The alloy. What is mixed.",
+        "4. The shape. How it is formed."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_memory_hierarchy_what_this_is",
+      "nodeId": "entity_memory_hierarchy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Memory Hierarchy is the trunk under Systems & Architecture for how a computer stores data at different speeds. It is the place you open when the job is a cache, RAM, or a layout.",
+        "Open Caches for the fast. Open RAM for the main. Open Layout for the arrangement.",
+        "Computing owns the machine. This owns the storage speed."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_memory_hierarchy_the_order",
+      "nodeId": "entity_memory_hierarchy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The speed. Cache, RAM, or disk.",
+        "2. The size. How much fits.",
+        "3. The layout. How it is arranged.",
+        "4. The miss. What happens when it is not there."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_measurement_units_what_this_is",
+      "nodeId": "entity_measurement_units",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Measurement and Units is the trunk under Methods for how quantities are measured and compared. It is the place you open when the job is a unit, a conversion, or an uncertainty.",
+        "Open SI for the standard. Open Conversion for the change. Open Uncertainty for the error.",
+        "Methods owns the how. This owns the measure."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_measurement_units_the_order",
+      "nodeId": "entity_measurement_units",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The quantity. What is measured.",
+        "2. The unit. What it is counted in.",
+        "3. The conversion. How it changes.",
+        "4. The uncertainty. How sure the number is."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ecology_broad_what_this_is",
+      "nodeId": "entity_ecology_broad",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ecological Interactions is the trunk under Ecology for how organisms affect each other. It is the place you open when the job is a predation, a symbiosis, or a herbivory.",
+        "Open Predation for the hunt. Open Symbiosis for the live-together. Open Herbivory for the plant-eat.",
+        "Ecology owns the system. This owns the interaction."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_ecology_broad_the_order",
+      "nodeId": "entity_ecology_broad",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The pair. Who interacts.",
+        "2. The type. Predation, symbiosis, or herbivory.",
+        "3. The effect. Who gains, who loses.",
+        "4. The change. How it shifts over time."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_earth_systems_what_this_is",
+      "nodeId": "entity_earth_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Earth Systems is the trunk under Earth Sciences for the major parts of the planet. It is the place you open when the job is the atmosphere, the water, or the ocean.",
+        "Open Atmosphere for the air. Open Hydrosphere for the water. Open Oceans for the sea.",
+        "Earth Sciences owns the field. This owns the parts."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_earth_systems_the_order",
+      "nodeId": "entity_earth_systems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The part. Air, water, or land.",
+        "2. The cycle. How it moves.",
+        "3. The interaction. How it affects the others.",
+        "4. The change. What shifts it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_data_what_this_is",
+      "nodeId": "entity_data",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Data & Representation is the trunk under Foundations of Information for how information is stored as numbers and text. It is the place you open when the job is a type, an encoding, or a theory.",
+        "Open Primitive Types for the base. Open ASCII for the text. Open Information Theory for the measure.",
+        "Information owns the field. This owns the representation."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_data_the_order",
+      "nodeId": "entity_data",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The data. Number, text, or other.",
+        "2. The type. Integer, float, or character.",
+        "3. The encoding. How it is stored.",
+        "4. The measure. How much information it holds."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_consumption_what_this_is",
+      "nodeId": "entity_consumption",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Consumption and Personal Finance is the trunk under Daily Life & Behavior for how a person spends and saves. It is the place you open when the job is a budget, a purchase, or an investment.",
+        "Open Budgeting for the plan. Open Shopping for the buy. Open Investing for the growth.",
+        "Daily Life owns the practice. This owns the money."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_consumption_the_order",
+      "nodeId": "entity_consumption",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The income. What comes in.",
+        "2. The spend. What goes out.",
+        "3. The save. What is kept.",
+        "4. The grow. What is invested."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cartography_what_this_is",
+      "nodeId": "entity_cartography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cartography & Spatial Reference is the trunk under Geography & Place for how places are drawn and located. It is the place you open when the job is a map, a coordinate, or a projection.",
+        "Open Coordinates for the location. Open Projections for the flatten. Open GIS for the system.",
+        "Geography owns the place. This owns the map."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_cartography_the_order",
+      "nodeId": "entity_cartography",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The place. What is being mapped.",
+        "2. The coordinate. How it is located.",
+        "3. The projection. How the sphere becomes flat.",
+        "4. The map. What is drawn."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bio_neural_what_this_is",
+      "nodeId": "entity_bio_neural",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biological Neural Computation is the trunk under Intelligent & Biological Computation for how nervous systems process information. It is the place you open when the job is a neuron, a synapse, or a spike.",
+        "Open Action Potentials for the signal. Open Synapses for the connection. Open Spiking for the model.",
+        "Neuroscience owns the system. This owns the computation."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_bio_neural_the_order",
+      "nodeId": "entity_bio_neural",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The neuron. What fires.",
+        "2. The signal. Action potential.",
+        "3. The connection. Synapse and plasticity.",
+        "4. The network. How spikes combine."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_astrophysics_what_this_is",
+      "nodeId": "entity_astrophysics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Astrophysics is the trunk under Astronomy for the physics of astronomical objects. It is the place you open when the job is a wave, a high-energy event, or a celestial motion.",
+        "Open Celestial Mechanics for the orbit. Open High-Energy for the extreme. Open Gravitational Waves for the ripple.",
+        "Astronomy owns the field. This owns the physics."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_astrophysics_the_order",
+      "nodeId": "entity_astrophysics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The object. Star, galaxy, or black hole.",
+        "2. The force. Gravity, radiation, or magnetic.",
+        "3. The event. Orbit, burst, or wave.",
+        "4. The measure. How it is detected."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_agriculture_what_this_is",
+      "nodeId": "entity_agriculture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Agriculture and Food Production is the trunk under Work & Production for how food is grown and raised. It is the place you open when the job is a crop, a livestock, or a fishery.",
+        "Open Crops for the plant. Open Livestock for the animal. Open Fishing for the catch.",
+        "Work owns the production. This owns the food."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_agriculture_the_order",
+      "nodeId": "entity_agriculture",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The food. Crop, animal, or fish.",
+        "2. The method. Grow, raise, or catch.",
+        "3. The scale. Farm, ranch, or fleet.",
+        "4. The yield. What is produced."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ag_tech_what_this_is",
+      "nodeId": "entity_ag_tech",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Agriculture Technology is the trunk under Technology & Tools for the tools used in farming. It is the place you open when the job is a plow, a tractor, or a fertilizer.",
+        "Open Plows for the early. Open Tractors for the machine. Open Fertilizers for the input.",
+        "Agriculture owns the production. This owns the tool."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_ag_tech_the_order",
+      "nodeId": "entity_ag_tech",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The job. Till, plant, or feed.",
+        "2. The tool. Plow, tractor, or spreader.",
+        "3. The input. Seed, fertilizer, or water.",
+        "4. The output. Yield, or soil change."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_life_on_earth_what_this_is",
+      "nodeId": "life_on_earth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Life On Earth is the trunk under Living Systems for the history and distribution of life. It is the place you open when the job is an origin, a tree, or a biogeography.",
+        "Open Origin for the start. Open Tree of Life for the branches. Open Biogeography for the places.",
+        "Living Systems owns the field. This owns the history."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_life_on_earth_the_order",
+      "nodeId": "life_on_earth",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The origin. How life started.",
+        "2. The tree. How it branched.",
+        "3. The place. Where each branch lives.",
+        "4. The change. Extinction, or spread."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_security_access_what_this_is",
+      "nodeId": "entity_security_access",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Security and Access Control is the trunk under Systems & Architecture for how access is granted and denied. It is the place you open when the job is an authentication, a vulnerability, or a network defense.",
+        "Open Authentication for the check. Open Vulnerabilities for the weakness. Open Network for the defense.",
+        "Computing owns the machine. This owns the access."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_security_access_the_order",
+      "nodeId": "entity_security_access",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The asset. What is protected.",
+        "2. The check. Authentication or authorization.",
+        "3. The weakness. What can be exploited.",
+        "4. The defense. What stops it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quasi_experimental_what_this_is",
+      "nodeId": "entity_quasi_experimental",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Experimental and Quasi-Experimental Design is the trunk under Methods for how a test is structured. It is the place you open when the job is a trial, a factorial, or an A/B test.",
+        "Open Clinical for the medical. Open Factorial for the multi. Open A/B for the compare.",
+        "Methods owns the how. This owns the design."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_quasi_experimental_the_order",
+      "nodeId": "entity_quasi_experimental",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The question. What is being tested.",
+        "2. The groups. Treatment and control.",
+        "3. The measure. What is recorded.",
+        "4. The comparison. What differs."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prog_languages_what_this_is",
+      "nodeId": "entity_prog_languages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Programming Languages and Paradigms is the trunk under Systems & Architecture for how code is written. It is the place you open when the job is a language style, an object, or a function.",
+        "Open Imperative for the step. Open Object-Oriented for the thing. Open Functional for the pure.",
+        "Software owns the program. This owns the language."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_prog_languages_the_order",
+      "nodeId": "entity_prog_languages",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The style. Imperative, object, or functional.",
+        "2. The unit. Statement, object, or function.",
+        "3. The flow. How control moves.",
+        "4. The limit. What the style makes hard."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_particle_open_what_this_is",
+      "nodeId": "entity_particle_open",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Open Questions in Particle Physics is the trunk under Frontiers for the questions that are not settled. It is the place you open when the job is a known gap, not a known fact.",
+        "Open Asymmetry for the matter. Open Neutrino for the mass. Open Hierarchy for the scale.",
+        "Particle Physics owns the known. This owns the open."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_particle_open_the_order",
+      "nodeId": "entity_particle_open",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The question. What is not known.",
+        "2. The evidence. What points at it.",
+        "3. The candidate. What might answer it.",
+        "4. The test. What would settle it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parallel_what_this_is",
+      "nodeId": "entity_parallel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Parallel and Concurrent Computing is the trunk under Systems & Architecture for computation that runs at the same time. It is the place you open when the job is a race, a speedup, or a lock.",
+        "Open Race for the conflict. Open Amdahl for the limit. Open Synchronization for the lock.",
+        "Computing owns the machine. This owns the parallel."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_parallel_the_order",
+      "nodeId": "entity_parallel",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The tasks. What runs together.",
+        "2. The share. What they both touch.",
+        "3. The conflict. Race, or deadlock.",
+        "4. The limit. How much speedup is possible."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_error_correction_what_this_is",
+      "nodeId": "entity_error_correction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Error Detection and Correction is the trunk under Foundations of Information for how errors in data are found and fixed. It is the place you open when the job is a parity, a checksum, or a code.",
+        "Open Parity for the simple. Open Checksums for the sum. Open Hamming for the correction.",
+        "Information owns the field. This owns the error."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_error_correction_the_order",
+      "nodeId": "entity_error_correction",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The error. What can go wrong.",
+        "2. The detection. Parity, checksum, or CRC.",
+        "3. The correction. What fixes it.",
+        "4. The cost. How much extra data."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eng_design_what_this_is",
+      "nodeId": "entity_eng_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Engineering and Design Process is the trunk under Methods for how a design moves from need to tested thing. It is the place you open when the job is a requirement, a prototype, or a test.",
+        "Open Requirements for the need. Open Prototyping for the first build. Open Testing for the check.",
+        "Methods owns the how. This owns the design loop."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_eng_design_the_order",
+      "nodeId": "entity_eng_design",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The need. What it must do.",
+        "2. The prototype. The first build.",
+        "3. The test. Does it meet the need.",
+        "4. The revise. What changes."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cpu_arch_what_this_is",
+      "nodeId": "entity_cpu_arch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CPU Architecture is the trunk under Systems & Architecture for how a processor is organized. It is the place you open when the job is an instruction set, a pipeline, or a memory model.",
+        "Open Von Neumann for the classic. Open Instruction Set for the commands. Open Pipelining for the overlap.",
+        "Computing owns the machine. This owns the processor."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_cpu_arch_the_order",
+      "nodeId": "entity_cpu_arch",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The model. Von Neumann or Harvard.",
+        "2. The instructions. What it can do.",
+        "3. The pipeline. How instructions overlap.",
+        "4. The limit. What slows it."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comm_use_what_this_is",
+      "nodeId": "entity_comm_use",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Communication and Language Use is the trunk under Daily Life & Behavior for how people talk. It is the place you open when the job is a conversation, a listen, or a nonverbal cue.",
+        "Open Conversation for the talk. Open Listening for the hear. Open Nonverbal for the body.",
+        "Language owns the structure. This owns the use."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_comm_use_the_order",
+      "nodeId": "entity_comm_use",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The message. What is said.",
+        "2. The listen. What is heard.",
+        "3. The cue. What the body adds.",
+        "4. The miss. What was not understood."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_calibration_what_this_is",
+      "nodeId": "entity_calibration",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Calibration and Standards is the trunk under Methods for how a measurement is checked against a known. It is the place you open when the job is a standard, a trace, or a gauge.",
+        "Open Traceability for the chain. Open Standards for the known. Open Gauges for the tool.",
+        "Measurement owns the unit. This owns the check."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_calibration_the_order",
+      "nodeId": "entity_calibration",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The instrument. What is being checked.",
+        "2. The standard. What it is compared to.",
+        "3. The trace. How the standard is known.",
+        "4. The correction. What is adjusted."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_balances_what_this_is",
+      "nodeId": "entity_balances",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Balances and Scales is the trunk under Tools & Instruments for tools that measure mass. It is the place you open when the job is a balance, a scale, or a weight.",
+        "Open Analytical for the precise. Open Spring for the common. Open Beam for the comparison.",
+        "Measuring Tools owns the measure. This owns the mass."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_balances_the_order",
+      "nodeId": "entity_balances",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The mass. What is being weighed.",
+        "2. The type. Analytical, spring, or beam.",
+        "3. The precision. How fine the reading.",
+        "4. The check. Does it match a known."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_algo_analysis_what_this_is",
+      "nodeId": "entity_algo_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Algorithm Analysis is the trunk under Algorithms for how an algorithm is judged. It is the place you open when the job is correctness, termination, or cost.",
+        "Open Correctness for the right answer. Open Termination for the end. Open Asymptotic for the growth.",
+        "Algorithms owns the method. This owns the judgment."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_algo_analysis_the_order",
+      "nodeId": "entity_algo_analysis",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The algorithm. What is being judged.",
+        "2. The correctness. Does it give the right answer.",
+        "3. The termination. Does it end.",
+        "4. The cost. How it grows with input."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

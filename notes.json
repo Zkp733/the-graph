@@ -8282,6 +8282,341 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 8
+    },
+    {
+      "id": "note_entity_circuits_three-way_and_four-way_switche",
+      "nodeId": "entity_circuits",
+      "title": "Three-way and four-way switches",
+      "label": "Three-way and four-way switches",
+      "blocks": [
+        "A three-way lets two switches control one light. A four-way adds a third switch in the middle.",
+        "Three-way. Two traveler wires between the switches. The common on each switch is the hot or the switched hot. The neutral stays continuous.",
+        "Four-way. Sits between two three-ways. It swaps the travelers.",
+        "Check. Power off. Continuity on the travelers. The light responds to either switch.",
+        "Status: seed. Deepen with the wire colors and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 16
+    },
+    {
+      "id": "note_entity_circuits_box_fill",
+      "nodeId": "entity_circuits",
+      "title": "Box fill",
+      "label": "Box fill",
+      "blocks": [
+        "Box fill is the number of wires a box can hold. Too many wires is a code fail and a heat risk.",
+        "Count. Each hot and neutral counts as one. All grounds count as one. A device counts as two. A clamp counts as one.",
+        "Size. The box volume must match the count and the wire size. Open the box maker sheet.",
+        "Status: seed. Deepen with the box volume and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 17
+    },
+    {
+      "id": "note_entity_circuits_smoke_and_co_detectors",
+      "nodeId": "entity_circuits",
+      "title": "Smoke and CO detectors",
+      "label": "Smoke and CO detectors",
+      "blocks": [
+        "Smoke and CO detectors are required in specific places. Interconnected ones trip together.",
+        "Placement. Smoke in every bedroom and outside sleeping areas. CO near sleeping areas and on each level. Check the local code.",
+        "Power. Hardwired with battery backup is the common rule. The circuit can be dedicated or shared. Open Dedicated circuits.",
+        "Interconnect. A third wire or a wireless link ties them. When one alarms, they all alarm.",
+        "Status: seed. Deepen with the local code and the detector sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 18
+    },
+    {
+      "id": "note_entity_circuits_ground_fault_troubleshooting",
+      "nodeId": "entity_circuits",
+      "title": "Ground fault troubleshooting",
+      "label": "Ground fault troubleshooting",
+      "blocks": [
+        "A ground fault is current leaving the circuit through ground or a person. The GFCI or the breaker trips.",
+        "Signs. The GFCI trips when a load is plugged in. The breaker trips with no obvious overload.",
+        "Check. Unplug everything. Reset. Plug loads back one at a time. The one that trips is the fault.",
+        "Fix. Replace the bad device or the damaged cord. Check for a pinched wire in a box.",
+        "Status: seed. Deepen with the GFCI type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 19
+    },
+    {
+      "id": "note_entity_circuits_arc_fault_troubleshooting",
+      "nodeId": "entity_circuits",
+      "title": "Arc fault troubleshooting",
+      "label": "Arc fault troubleshooting",
+      "blocks": [
+        "An arc fault is a sparking connection. The AFCI trips. It is not the same as an overload.",
+        "Signs. The AFCI trips when a load starts. A loose wire or a damaged cord is the common cause.",
+        "Check. Look for loose terminals, backstabs, and damaged insulation. Tighten or re-terminate.",
+        "Fix. Replace the damaged device or the cord. Do not defeat the AFCI.",
+        "Status: seed. Deepen with the AFCI type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 20
+    },
+    {
+      "id": "note_entity_electrical_service_subpanel",
+      "nodeId": "entity_electrical_service",
+      "title": "Subpanel",
+      "label": "Subpanel",
+      "blocks": [
+        "A subpanel is a second panel fed from the main. It has its own breakers. The neutral and the ground stay separate.",
+        "Feed. A breaker in the main panel. The wire size matches that breaker. Open Wire and sizing.",
+        "Bonding. Do not bond the neutral and the ground in the subpanel. The bond is only at the main.",
+        "Ground. A separate ground wire runs with the feed. Open Ground and bonding.",
+        "Status: seed. Deepen with the subpanel size and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 9
+    },
+    {
+      "id": "note_entity_electrical_service_generator_interlock",
+      "nodeId": "entity_electrical_service",
+      "title": "Generator interlock",
+      "label": "Generator interlock",
+      "blocks": [
+        "An interlock lets a portable generator feed the panel without backfeeding the utility. It is a mechanical lock on the breakers.",
+        "Rule. The main and the generator breaker cannot both be on. The interlock enforces that.",
+        "Install. The interlock kit matches the panel. The generator breaker is in a specific slot. Open the panel maker sheet.",
+        "Check. With the main on, the generator breaker cannot close. With the main off, it can.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_ev_charger_circuit",
+      "nodeId": "entity_circuits",
+      "title": "EV charger circuit",
+      "label": "EV charger circuit",
+      "blocks": [
+        "An EV charger is a dedicated circuit. The nameplate sets the size.",
+        "Size. Level 2 is often 40 or 50 A. The wire matches the breaker. Open Wire and sizing.",
+        "Location. Garage or outdoor. GFCI if the code requires it. Open Outdoor and wet locations.",
+        "Check. The charger sheet. The local code for the continuous load rule.",
+        "Status: seed. Deepen with the charger model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 21
+    },
+    {
+      "id": "note_entity_electrical_service_solar_backfeed",
+      "nodeId": "entity_electrical_service",
+      "title": "Solar backfeed",
+      "label": "Solar backfeed",
+      "blocks": [
+        "A solar system can backfeed the panel. The utility and the local code both govern it.",
+        "Rule. The backfeed breaker is at the opposite end of the bus from the main. The bus rating must allow it.",
+        "Disconnect. A visible disconnect is often required. The utility sets the rule.",
+        "Check. The inverter sheet. The utility interconnection agreement. Open the local code.",
+        "Status: seed. Deepen with the system size and the utility rules."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
+    },
+    {
+      "id": "note_entity_electrical_service_surge_protection",
+      "nodeId": "entity_electrical_service",
+      "title": "Surge protection",
+      "label": "Surge protection",
+      "blocks": [
+        "A surge protector at the panel catches spikes before they reach the circuits.",
+        "Type. Type 1 is before the main. Type 2 is at the panel. Type 3 is at the outlet.",
+        "Install. The device matches the panel. It bonds to the ground bar. Open the maker sheet.",
+        "Check. The indicator light is on. The device is not damaged after a storm.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 12
+    },
+    {
+      "id": "note_entity_electrical_service_whole-house_generator",
+      "nodeId": "entity_electrical_service",
+      "title": "Whole-house generator",
+      "label": "Whole-house generator",
+      "blocks": [
+        "A whole-house generator feeds the panel through a transfer switch. It is not a portable interlock.",
+        "Transfer switch. Automatic or manual. It isolates the utility. Open Generator interlock for the portable case.",
+        "Size. The generator matches the loads you want to run. The transfer switch matches the panel.",
+        "Check. The utility is disconnected when the generator runs. The neutral and ground stay correct.",
+        "Status: seed. Deepen with the generator model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 13
+    },
+    {
+      "id": "note_entity_circuits_low-voltage_lighting",
+      "nodeId": "entity_circuits",
+      "title": "Low-voltage lighting",
+      "label": "Low-voltage lighting",
+      "blocks": [
+        "Low-voltage lighting runs at 12 or 24 V. A transformer steps the voltage down.",
+        "Transformer. Matches the total load. It is the source. The wire after it is low voltage.",
+        "Wire. Larger than line voltage for the same load because the current is higher. Open Wire and sizing.",
+        "Check. The transformer is listed. The connections are tight. The lights do not flicker.",
+        "Status: seed. Deepen with the transformer sheet and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 22
+    },
+    {
+      "id": "note_entity_circuits_smart_switches",
+      "nodeId": "entity_circuits",
+      "title": "Smart switches",
+      "label": "Smart switches",
+      "blocks": [
+        "A smart switch needs a neutral in most cases. It replaces a standard switch.",
+        "Neutral. The switch needs a neutral to power itself. If the box has no neutral, use a no-neutral model or run a neutral.",
+        "Load. Match the switch rating to the load. A dimmer needs a dimmable load.",
+        "Check. The app sees the switch. The light responds. The neutral is not swapped.",
+        "Status: seed. Deepen with the switch model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 23
+    },
+    {
+      "id": "note_entity_circuits_usb_outlets",
+      "nodeId": "entity_circuits",
+      "title": "USB outlets",
+      "label": "USB outlets",
+      "blocks": [
+        "A USB outlet adds low-voltage ports to a standard receptacle. It still needs a proper box and a ground.",
+        "Type. USB-A, USB-C, or both. The port rating is on the device.",
+        "Box. The device is deeper. Check the box fill. Open Box fill.",
+        "Check. The ports charge. The receptacle still works. The ground is continuous.",
+        "Status: seed. Deepen with the device sheet and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 24
+    },
+    {
+      "id": "note_entity_electrical_service_temporary_power",
+      "nodeId": "entity_electrical_service",
+      "title": "Temporary power",
+      "label": "Temporary power",
+      "blocks": [
+        "Temporary power is a panel or a spider box used during construction. It is not the final service.",
+        "Source. A utility temporary or a generator. The panel is weatherproof.",
+        "GFCI. Required on the receptacles. Open Outdoor and wet locations.",
+        "Check. The panel is grounded. The cords are rated for outdoor. The inspection is done before use.",
+        "Status: seed. Deepen with the local code and the utility rules."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 14
+    },
+    {
+      "id": "note_entity_circuits_ceiling_fans",
+      "nodeId": "entity_circuits",
+      "title": "Ceiling fans",
+      "label": "Ceiling fans",
+      "blocks": [
+        "A ceiling fan needs a listed box and a proper support. The switch can control the fan, the light, or both.",
+        "Box. A fan-rated box. The standard light box is not enough. Open Box fill.",
+        "Wiring. Hot for the fan. Separate hot for the light if it has one. Neutral and ground.",
+        "Check. The fan is secure. The light and the fan respond to their controls. No wobble.",
+        "Status: seed. Deepen with the fan model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 25
+    },
+    {
+      "id": "note_entity_circuits_under-cabinet_lighting",
+      "nodeId": "entity_circuits",
+      "title": "Under-cabinet lighting",
+      "label": "Under-cabinet lighting",
+      "blocks": [
+        "Under-cabinet lighting is a low-load circuit. It can be line voltage or low voltage.",
+        "Line voltage. Hardwired or plug-in. GFCI if the code requires it near a sink. Open GFCI and AFCI placement.",
+        "Low voltage. A transformer. Open Low-voltage lighting.",
+        "Check. The lights are even. The connections are tight. The GFCI holds if it is required.",
+        "Status: seed. Deepen with the fixture type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 26
+    },
+    {
+      "id": "note_entity_electrical_service_whole-home_surge",
+      "nodeId": "entity_electrical_service",
+      "title": "Whole-home surge",
+      "label": "Whole-home surge",
+      "blocks": [
+        "A whole-home surge device sits at the panel. It protects every circuit.",
+        "Type. Type 2 is the common panel device. Open Surge protection for the types.",
+        "Install. It matches the panel. It bonds to the ground bar. The maker sheet sets the slot.",
+        "Check. The indicator is on. The device is not damaged after a storm.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 15
+    },
+    {
+      "id": "note_entity_circuits_recessed_lights",
+      "nodeId": "entity_circuits",
+      "title": "Recessed lights",
+      "label": "Recessed lights",
+      "blocks": [
+        "A recessed light needs an IC-rated can if it touches insulation. The box fill and the wire type still apply.",
+        "Can. IC-rated for insulation contact. Non-IC if the insulation is kept clear. Open the fixture sheet.",
+        "Wiring. The can is the box. Match the wire type. Open Box fill.",
+        "Check. The trim sits flush. The light does not overheat. The insulation is clear if the can is non-IC.",
+        "Status: seed. Deepen with the can model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 27
+    },
+    {
+      "id": "note_entity_circuits_outdoor_lighting",
+      "nodeId": "entity_circuits",
+      "title": "Outdoor lighting",
+      "label": "Outdoor lighting",
+      "blocks": [
+        "Outdoor lighting needs a wet-rated fixture and GFCI protection.",
+        "Fixture. Listed for wet or damp. The box is weatherproof. Open Outdoor and wet locations.",
+        "Control. A switch, a photocell, or a timer. The hot is switched. The neutral stays continuous.",
+        "Check. The fixture is sealed. The GFCI holds. The light responds to the control.",
+        "Status: seed. Deepen with the fixture type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 28
+    },
+    {
+      "id": "note_entity_electrical_service_panel_schedule",
+      "nodeId": "entity_electrical_service",
+      "title": "Panel schedule",
+      "label": "Panel schedule",
+      "blocks": [
+        "A panel schedule is the list of what each breaker feeds. It lives on the panel door.",
+        "What it holds. Breaker number. Amps. What it feeds. The room or the load.",
+        "Why. You need it to turn the right circuit off. An inspector looks for it.",
+        "Update. When you add or move a circuit, write it on the schedule. Open Job: Run a new circuit.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 16
     }
   ]
 }

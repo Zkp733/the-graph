@@ -3302,22 +3302,18 @@
     };
     document.getElementById("btn-timeline-view").onclick = () => showTimeline();
     document.getElementById("btn-jobs").onclick = () => {
-      const jobs = (notebookNotes || []).filter(n => (n.title || "").startsWith("Job:"));
-      const panel = document.getElementById("notes-panel") || document.getElementById("notebook");
-      if (!panel) return;
-      let box = document.getElementById("jobs-list");
-      if (!box) {
-        box = document.createElement("div");
-        box.id = "jobs-list";
-        box.style.cssText = "position:absolute; top:60px; left:20px; background:#1b1b1b; color:#ddd; padding:12px; border-radius:8px; max-width:320px; max-height:70vh; overflow:auto; z-index:20;";
-        document.body.appendChild(box);
-      }
-      box.innerHTML = "<strong>Jobs</strong><br>" + (jobs.length ? jobs.map(j => `<div style="margin:6px 0; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("") : "No job pages yet.");
-      box.querySelectorAll("[data-id]").forEach(el => {
+      const jobs = (notebookNotes || []).filter(n => /job/i.test(n.title || ""));
+      const list = document.getElementById("notebook-list") || document.getElementById("tree-list");
+      if (!list) { alert("Open notes first."); return; }
+      list.innerHTML = "<div style='padding:8px; color:#aaa;'>Jobs</div>" +
+        (jobs.length ? jobs.map(j => `<div class="nb-item" style="padding:6px 8px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("") : "<div style='padding:8px;'>No job pages yet.</div>");
+      list.querySelectorAll("[data-id]").forEach(el => {
         el.onclick = () => {
           const note = jobs.find(n => n.id === el.dataset.id);
-          if (note && window.openNote) window.openNote(note);
-          else alert((note && note.blocks || []).join("\n"));
+          if (note) {
+            const page = document.getElementById("page-content") || document.getElementById("notebook-page");
+            if (page) page.innerHTML = "<h3>" + note.title + "</h3>" + (note.blocks || []).map(b => "<p>" + b + "</p>").join("");
+          }
         };
       });
     };

@@ -7816,6 +7816,52 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0
+    },
+    {
+      "id": "note_entity_automobiles_job:_window_tint",
+      "nodeId": "entity_automobiles",
+      "title": "Job: Window tint",
+      "label": "Job: Window tint",
+      "blocks": [
+        "A job checklist for tinting car windows. The order is the path.",
+        "1. Legal limit. Check the local law for the front side windows. Rear and back can be darker. Open the state code.",
+        "2. Film. Ceramic for heat. Dyed for cost. Metalized if you want privacy and do not mind signal loss. Open Materials for the film type.",
+        "3. Tools. Spray bottle, squeegee, knife, heat gun. Most kits include them.",
+        "4. Clean. The glass must be free of dust and old film. Use the solution that comes with the film.",
+        "5. Cut. Rough cut outside, then shrink with the heat gun so it fits the curve.",
+        "6. Install. Spray the glass, peel the liner, place, squeegee out the water from the center out.",
+        "7. Cure. Do not roll the window for the time the film maker says. Usually a few days.",
+        "8. Off course. Bubbles that do not leave, or the film lifts at the edge. Check the clean step and the heat shrink. One problem at a time.",
+        "Where to get it. Auto parts store or a film supplier online. Look for the film maker name and the VLT number.",
+        "What to look out for. Cheap film that fades or peels in a year. A shop that does not name the film. The legal limit on the front windows.",
+        "Status: seed. Deepen with local law and specific film brands."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_automobiles_job:_car_wrap",
+      "nodeId": "entity_automobiles",
+      "title": "Job: Car wrap",
+      "label": "Job: Car wrap",
+      "blocks": [
+        "A job checklist for wrapping a car or a panel. The order is the path.",
+        "1. Surface. Clean, then clay bar, then isopropyl. No wax left. Open the prep page.",
+        "2. Film. Cast vinyl for a full wrap. Calendered for flat panels. Open Materials for the vinyl type.",
+        "3. Tools. Squeegee, knife, heat gun, gloves. Most kits include them.",
+        "4. Plan. Which panel first. Usually the roof or a flat door. Do not start on a curve.",
+        "5. Apply. Peel a little, place, squeegee from the center out. Heat the film on curves so it stretches without tearing.",
+        "6. Trim. Knife along the edge. Do not cut the paint. Leave a little overhang and tuck it.",
+        "7. Post heat. Go over the edges with the heat gun so the film locks.",
+        "8. Off course. Wrinkles that will not leave, or the film lifts in a day. Check the clean step and the heat. One problem at a time.",
+        "Where to get it. Vinyl supplier online or a sign shop. Look for the brand and the cast or calendered label.",
+        "What to look out for. Cheap vinyl that shrinks or fades. A surface that was not cleaned. Cutting into the paint.",
+        "Status: seed. Deepen with specific vinyl brands and panel-by-panel order."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

@@ -7769,6 +7769,7 @@
       "label": "Job: Run a new circuit",
       "blocks": [
         "A job checklist. The order is the path. Each line points to where the answer lives.",
+        "Photo and measurements. Put the picture of the room, the panel, or the window here. Write the sizes. This is the input the rest of the steps use.",
         "1. Load. What the circuit powers. Lights are low. A heater or hot tub is high. Open the load page for the device.",
         "2. Amps. 15 for lights and outlets. 20 for a kitchen or garage. More for a dedicated load. Open Breaker sizing.",
         "3. Type. Standard, AFCI, GFCI, or dual. The local code decides. Open the code for the place.",
@@ -7831,6 +7832,7 @@
       "label": "Job: Window tint",
       "blocks": [
         "A job checklist for tinting car windows. The order is the path.",
+        "Photo and measurements. Put the picture of the room, the panel, or the window here. Write the sizes. This is the input the rest of the steps use.",
         "1. Legal limit. Check the local law for the front side windows. Rear and back can be darker. Open the state code.",
         "2. Film. Ceramic for heat. Dyed for cost. Metalized if you want privacy and do not mind signal loss. Open Materials for the film type.",
         "3. Tools. Spray bottle, squeegee, knife, heat gun. Most kits include them.",
@@ -7970,6 +7972,7 @@
       "label": "Job: Plumbing a fixture",
       "blocks": [
         "A job checklist for replacing a faucet or a toilet. The order is the path.",
+        "Photo and measurements. Put the picture of the room, the panel, or the window here. Write the sizes. This is the input the rest of the steps use.",
         "1. Shut off. The supply valves. Open a faucet to drain.",
         "2. Remove. The old fixture. Cap or plug if you leave it open.",
         "3. Fit. The new fixture. Check the supply lines and the drain.",
@@ -8002,6 +8005,242 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0
+    },
+    {
+      "id": "note_entity_automobiles_product:_window_film",
+      "nodeId": "entity_automobiles",
+      "title": "Product: Window film",
+      "label": "Product: Window film",
+      "blocks": [
+        "A product comparison. Same shape every time.",
+        "What it must do. Block heat, keep the legal VLT on the front windows, last more than a year.",
+        "Models. 3M Crystalline and Ceramic IR. Llumar IRX and ATC. SunTek CIR. XPEL XR Plus. Ceramic blocks more heat than dyed. Metalized can interfere with radio and GPS.",
+        "Reliability. Named by shops. Check the maker sheet for the warranty years. Reviews are claims until checked.",
+        "Install. Clean, cut, shrink, squeegee, cure. Do not roll the window for the days the maker says.",
+        "Cost. Ceramic is higher. Dyed is lower. Match the budget and the timeframe.",
+        "Prior use. Note the brand you have used and what happened.",
+        "Timeframe. A year favors lower cost. Ten years favors the ceramic with the longer warranty.",
+        "Where to get it. Maker site for the data sheet. Auto parts for kits. Tint supplier for rolls.",
+        "Status: seed. Deepen with local prices and what you have used."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_circuits_product:_breakers",
+      "nodeId": "entity_circuits",
+      "title": "Product: Breakers",
+      "label": "Product: Breakers",
+      "blocks": [
+        "A product comparison. Same shape every time.",
+        "What it must do. Protect the circuit at the right amps. AFCI or GFCI where the code requires it.",
+        "Models. Standard thermal-magnetic. AFCI. GFCI. Dual AFCI/GFCI. Match the panel brand. Siemens, Square D, Eaton, GE are the common panel makers.",
+        "Reliability. Use the breaker the panel maker lists. A mismatched breaker is a claim until the panel sheet says it is allowed.",
+        "Install. Match the panel. Torque the wire to the sheet. Label the circuit.",
+        "Cost. Dual is higher. Standard is lower. Match the code and the budget.",
+        "Prior use. Note the panel brand and the breaker you have used.",
+        "Timeframe. A repair favors the matching breaker. A new panel favors the current code type.",
+        "Where to get it. The panel maker sheet. An electrical supplier. Do not use a breaker the sheet does not list.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_construction_job:_replace_roof_shingles",
+      "nodeId": "entity_construction",
+      "title": "Job: Replace roof shingles",
+      "label": "Job: Replace roof shingles",
+      "blocks": [
+        "A job checklist for replacing asphalt shingles on a simple roof. The order is the path.",
+        "Photo and measurements. Put the picture of the roof and the measurements here. Note the pitch and the existing layers.",
+        "1. Tear off. Remove the old shingles and the underlayment. Check the deck.",
+        "2. Underlayment. Ice and water at the eaves and valleys. Felt or synthetic on the field.",
+        "3. Shingles. Starter, then courses. Nail to the maker pattern.",
+        "4. Flashing. Valleys, chimneys, and the edge. Open the flashing page.",
+        "5. Check. No exposed nails. The courses are straight. The vents are clear.",
+        "6. Off course. If a course runs crooked, check the starter line. One course at a time.",
+        "Resources: the shingle maker sheet. Local code for the underlayment and the nailing.",
+        "Status: seed. Deepen with the roof pitch and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_wire_and_sizing",
+      "nodeId": "entity_circuits",
+      "title": "Wire and sizing",
+      "label": "Wire and sizing",
+      "blocks": [
+        "Wire size is set by the load and the length. The breaker protects the wire. The wire must be large enough for the load and the distance.",
+        "Common sizes. 14 AWG for 15 A. 12 AWG for 20 A. 10 AWG for 30 A. These are the starting points. Check the local code and the length.",
+        "Voltage drop. Long runs need a larger wire. Open the code page for the limit.",
+        "Type. NM-B for dry indoor. UF for outdoor or wet. THHN in conduit. Match the location.",
+        "Color. Black or red for hot. White for neutral. Green or bare for ground. Do not swap them.",
+        "Status: seed. Deepen with local code and specific run lengths."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 7
+    },
+    {
+      "id": "note_entity_circuits_outlets_and_boxes",
+      "nodeId": "entity_circuits",
+      "title": "Outlets and boxes",
+      "label": "Outlets and boxes",
+      "blocks": [
+        "An outlet is the point where the load plugs in. The box holds it. Both must match the wire and the breaker.",
+        "Types. Standard duplex. GFCI where water is near. AFCI where the code requires it. USB or smart if the job asks.",
+        "Boxes. Plastic for NM. Metal for conduit or where the code requires it. The box must be large enough for the wires.",
+        "Placement. Height and spacing follow the code and the room use. Put the photo and the measurements on the job page.",
+        "Status: seed. Deepen with local code and the room type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 8
+    },
+    {
+      "id": "note_entity_circuits_ground_and_bonding",
+      "nodeId": "entity_circuits",
+      "title": "Ground and bonding",
+      "label": "Ground and bonding",
+      "blocks": [
+        "Ground is the safety path. Bonding ties metal parts together so a fault trips the breaker.",
+        "Ground wire. Green or bare. Continuous from the outlet to the panel. Do not cut it.",
+        "Bonding. Metal boxes, pipes, and the panel must be bonded. Open the panel page for the bonding screw.",
+        "Check. Continuity from the ground pin to the panel. Open Electrical Test Equipment for the meter.",
+        "Status: seed. Deepen with the panel type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 9
+    },
+    {
+      "id": "note_entity_electrical_service_panel_brands_and_breakers",
+      "nodeId": "entity_electrical_service",
+      "title": "Panel brands and breakers",
+      "label": "Panel brands and breakers",
+      "blocks": [
+        "The breaker must match the panel. A mismatched breaker is not allowed unless the panel sheet says it is.",
+        "Common panels. Square D, Siemens, Eaton, GE. The label is on the panel door.",
+        "Breaker types. Standard, AFCI, GFCI, dual. Use the type the code and the circuit require.",
+        "Open Product: Breakers on Circuits for the comparison shape.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_circuits_voltage_drop",
+      "nodeId": "entity_circuits",
+      "title": "Voltage drop",
+      "label": "Voltage drop",
+      "blocks": [
+        "Voltage drop is the loss of voltage over a long wire. The load sees less than the panel sends.",
+        "Rule of thumb. Keep the drop under 3 percent for a branch. Open the code page for the local limit.",
+        "What raises it. Longer run. Smaller wire. Higher load.",
+        "Fix. Larger wire. Shorter path. Split the load.",
+        "Status: seed. Deepen with the run length and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_gfci_and_afci_placement",
+      "nodeId": "entity_circuits",
+      "title": "GFCI and AFCI placement",
+      "label": "GFCI and AFCI placement",
+      "blocks": [
+        "GFCI trips on a ground fault. AFCI trips on an arc. Both are required in specific places by code.",
+        "GFCI. Kitchen counters, bathrooms, outdoors, garage, laundry, basement. Anywhere water is near.",
+        "AFCI. Bedrooms, living areas, and other living spaces the code names. Check the local edition.",
+        "Dual. Some circuits need both. The breaker or the outlet can do the job. Match the code.",
+        "Status: seed. Deepen with the local code edition and the room list."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
+    },
+    {
+      "id": "note_entity_electrical_service_job:_replace_a_breaker_panel",
+      "nodeId": "entity_electrical_service",
+      "title": "Job: Replace a breaker panel",
+      "label": "Job: Replace a breaker panel",
+      "blocks": [
+        "A job checklist for replacing a residential panel. The order is the path.",
+        "Photo and measurements. Put the picture of the old panel and the measurements here. Note the main size and the existing circuits.",
+        "1. Power off. The utility pulls the meter or you use the main. Confirm dead.",
+        "2. Label. Mark every circuit before you disconnect.",
+        "3. Remove. Take the old panel. Check the service entrance.",
+        "4. Set the new panel. Bond the ground and the neutral per the sheet. Do not bond them twice.",
+        "5. Reconnect. Match the wire size to the breaker. Torque to the sheet.",
+        "6. Check. Continuity on ground. No double-lugged neutrals. Label the door.",
+        "7. Off course. If a breaker does not seat, stop. The panel and the breaker must match.",
+        "Resources: the panel maker sheet. Local code for the bonding and the inspection.",
+        "Status: seed. Deepen with the panel model and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_circuits_dedicated_circuits",
+      "nodeId": "entity_circuits",
+      "title": "Dedicated circuits",
+      "label": "Dedicated circuits",
+      "blocks": [
+        "A dedicated circuit serves one load. The breaker and the wire match that load only.",
+        "Common ones. Range. Dryer. Water heater. HVAC. Hot tub. A large appliance the code names.",
+        "Size. The nameplate sets the amps. The wire matches the breaker. Open Wire and sizing.",
+        "Why. A shared circuit trips or overheats when the load runs with other things.",
+        "Status: seed. Deepen with the appliance nameplate and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 12
+    },
+    {
+      "id": "note_entity_circuits_job:_add_or_move_a_light",
+      "nodeId": "entity_circuits",
+      "title": "Job: Add or move a light",
+      "label": "Job: Add or move a light",
+      "blocks": [
+        "A job checklist for adding or moving a light on an existing circuit. The order is the path.",
+        "Photo and measurements. Put the picture of the room and the measurements here. Note the switch location and the ceiling box.",
+        "1. Power off. Confirm the circuit is dead.",
+        "2. Box. Set the ceiling box or the wall box. Match the wire type.",
+        "3. Wire. Run the cable. Hot, neutral, ground. Do not swap.",
+        "4. Switch. The switch breaks the hot. The neutral stays continuous.",
+        "5. Fixture. Match the box fill. Connect ground.",
+        "6. Check. Continuity on ground. The switch controls the light. No trip on load.",
+        "7. Off course. If the light stays on when the switch is off, the switch is on the neutral. Fix it.",
+        "Resources: the fixture sheet. Local code for the box and the wire.",
+        "Status: seed. Deepen with the fixture type and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 13
+    },
+    {
+      "id": "note_entity_electrical_service_meter_and_service_entrance",
+      "nodeId": "entity_electrical_service",
+      "title": "Meter and service entrance",
+      "label": "Meter and service entrance",
+      "blocks": [
+        "The meter is the utility point. The service entrance is the wire from the meter to the panel.",
+        "Meter. The utility owns it. You do not open it. The main breaker is after the meter.",
+        "Entrance. Overhead or underground. The wire size matches the main. Open the panel page for the main size.",
+        "Grounding electrode. The service must bond to the grounding electrode. Open Ground and bonding.",
+        "Status: seed. Deepen with the utility rules and the local code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 7
     }
   ]
 }

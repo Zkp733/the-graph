@@ -3436,11 +3436,18 @@
       "label": "The order",
       "blocks": [
         "This is the default order. It is not a law. It changes when the job changes.",
-        "1. The data. What you have, and whether it is labeled.",
-        "2. The method. Supervised, unsupervised, or reinforcement.",
-        "3. The model. What it learns, and how it is trained.",
-        "4. The check. Does it work on data it has not seen.",
-        "Start at the data if you are new. Start at the method if you already know the problem."
+        "1. What AI is. Open Elements of AI if you do not code. Open Intro to AI with Python if you already code in Python.",
+        "2. Machine learning basics. Open Machine Learning Crash Course. It is short and practical.",
+        "3. Deep learning. Open Intro to Deep Learning (MIT 6.S191) for a short bootcamp. Open Deep Learning (MIT 6.7960) if you want the longer course.",
+        "4. Applied. Open Practical Deep Learning for Coders if you want to build and deploy.",
+        "5. Language. Open Large Language Models. Open Advanced Natural Language Processing for the older foundations.",
+        "6. Vision. Open Computer Vision.",
+        "7. Generative. Open Generative Adversarial Networks, then Diffusion Models.",
+        "8. Agents and control. Open AI Agents. Open Robotics. Open Deep Reinforcement Learning.",
+        "9. Other. Open Recommendation Systems. Open Decision Forests for tabular data. Open Machine Learning for Games if you work in Unity.",
+        "10. Responsibility. Open AI Ethics. It is marked legacy but the ideas are still useful.",
+        "Each course page holds the official URL, the first module, the prerequisite, and a note if the page is old. Open the course page before you start.",
+        "Status: seed. Deepen with what you actually finish and what you skip."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -7315,7 +7322,7 @@
     },
     {
       "id": "note_entity_materials_drywall_and_mold",
-      "nodeId": "entity_materials",
+      "nodeId": "entity_materials_science",
       "title": "Drywall and mold",
       "label": "Drywall and mold",
       "blocks": [
@@ -7375,7 +7382,7 @@
     },
     {
       "id": "note_entity_machine_learning_free_ai_courses",
-      "nodeId": "entity_machine_learning",
+      "nodeId": "entity_ml",
       "title": "Free AI courses",
       "label": "Free AI courses",
       "blocks": [
@@ -7799,7 +7806,7 @@
     },
     {
       "id": "note_entity_coding_job:_write_a_small_program",
-      "nodeId": "entity_coding",
+      "nodeId": "entity_prog_languages",
       "title": "Job: Write a small program",
       "label": "Job: Write a small program",
       "blocks": [
@@ -7834,7 +7841,11 @@
         "8. Off course. Bubbles that do not leave, or the film lifts at the edge. Check the clean step and the heat shrink. One problem at a time.",
         "Where to get it. Auto parts store or a film supplier online. Look for the film maker name and the VLT number.",
         "What to look out for. Cheap film that fades or peels in a year. A shop that does not name the film. The legal limit on the front windows.",
-        "Status: seed. Deepen with local law and specific film brands."
+        "Status: seed. Deepen with local law and specific film brands.",
+        "Film brands. 3M Crystalline and Ceramic IR. Llumar IRX and ATC. SunTek CIR. XPEL XR Plus. These are the ones shops name. Ceramic blocks heat better than dyed. Metalized can interfere with radio and GPS.",
+        "VLT numbers. 5% is dark. 20% is common for rear. 35% or higher is what many states allow on the front sides. Check the number on the box against the local law.",
+        "Where to buy. The film maker site for the data sheet. Auto parts stores for small kits. A tint supplier for full rolls. Ask the shop which brand they use before you book.",
+        "What to look out for. A shop that will not name the film. Film that has no VLT printed on the liner. Bubbles that stay after a week. Edges that lift in the first month."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -7857,11 +7868,140 @@
         "8. Off course. Wrinkles that will not leave, or the film lifts in a day. Check the clean step and the heat. One problem at a time.",
         "Where to get it. Vinyl supplier online or a sign shop. Look for the brand and the cast or calendered label.",
         "What to look out for. Cheap vinyl that shrinks or fades. A surface that was not cleaned. Cutting into the paint.",
-        "Status: seed. Deepen with specific vinyl brands and panel-by-panel order."
+        "Status: seed. Deepen with specific vinyl brands and panel-by-panel order.",
+        "Vinyl brands. 3M 2080. Avery Dennison SW900. Hexis. Oracal 970RA. These are the cast vinyls shops use for full wraps. Calendered is cheaper and fine for flat panels or short term.",
+        "Where to buy. The vinyl maker site for the color chart and the data sheet. A sign shop or a wrap supplier for the roll. Ask for the brand and the series before you order.",
+        "What to look out for. Vinyl that is not cast on a full wrap. A surface that still has wax. A knife that cuts the paint. Edges that lift after the first rain. A shop that will not name the vinyl.",
+        "Panel order. Roof first if you can. Then flat doors. Then the hood. Curves last. Heat the film before you stretch it. Post heat the edges when you are done."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_construction_job:_frame_a_wall",
+      "nodeId": "entity_construction",
+      "title": "Job: Frame a wall",
+      "label": "Job: Frame a wall",
+      "blocks": [
+        "A job checklist for framing a simple wall. The order is the path.",
+        "1. Layout. Mark the bottom plate. Check for square. Open the layout page.",
+        "2. Plates. Cut the top and bottom plates. Mark the stud centers.",
+        "3. Studs. Cut to length. Nail to the plates. Check plumb.",
+        "4. Openings. Header, king stud, jack stud for a door or window. Open the opening page.",
+        "5. Check. Square, plumb, and the opening size before you stand it.",
+        "6. Off course. If it is out of square, check the layout marks. One corner at a time.",
+        "Resources: local code for stud spacing and header size. A framing square.",
+        "Status: seed. Deepen with local code and specific opening sizes."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_construction_job:_hang_a_door",
+      "nodeId": "entity_construction",
+      "title": "Job: Hang a door",
+      "label": "Job: Hang a door",
+      "blocks": [
+        "A job checklist for hanging a prehung door. The order is the path.",
+        "1. Opening. Check the rough opening size against the door. Open the opening page.",
+        "2. Level. The sill and the hinge side must be plumb and level.",
+        "3. Shim. Behind the hinges and the strike. Do not over-shim.",
+        "4. Fasten. Screws through the shims. Check the gap all around.",
+        "5. Check. The door closes, latches, and the gap is even.",
+        "6. Off course. If it binds, check the hinge side plumb. One shim at a time.",
+        "Resources: the door maker sheet. A level and shims.",
+        "Status: seed. Deepen with specific door types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_neural_what_this_is",
+      "nodeId": "entity_neural",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Deep learning is the part of machine learning that uses layered networks. It is where most of the current tools live.",
+        "You meet it when a model has more than one hidden layer, or when the course says neural network, transformer, or diffusion.",
+        "Open Machine Learning for the broader field. Open Natural Language Processing for language. Open Computer Vision for images. Open Robotics for control.",
+        "The order page on Machine Learning lists the courses that start here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_nlp_what_this_is",
+      "nodeId": "entity_nlp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Natural language processing is how a computer handles text and speech. It covers parsing, translation, summarization, and the models that do them.",
+        "You meet it when a course says language model, transformer, or text.",
+        "Open Machine Learning for the broader field. Open Large Language Models on the Machine Learning node for the Hugging Face course. Open Advanced Natural Language Processing for the older MIT foundations.",
+        "The order page on Machine Learning lists the path."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_vision_what_this_is",
+      "nodeId": "entity_vision",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computer vision is how a computer handles images and video. It covers classification, detection, and generation.",
+        "You meet it when a course says image, camera, or visual.",
+        "Open Machine Learning for the broader field. Open the Computer Vision course page on Machine Learning for the Hugging Face course.",
+        "The order page on Machine Learning lists the path."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_home_diy_job:_plumbing_a_fixture",
+      "nodeId": "entity_home_diy",
+      "title": "Job: Plumbing a fixture",
+      "label": "Job: Plumbing a fixture",
+      "blocks": [
+        "A job checklist for replacing a faucet or a toilet. The order is the path.",
+        "1. Shut off. The supply valves. Open a faucet to drain.",
+        "2. Remove. The old fixture. Cap or plug if you leave it open.",
+        "3. Fit. The new fixture. Check the supply lines and the drain.",
+        "4. Seal. Tape or dope on the threads. Do not over-tighten.",
+        "5. Check. Turn the water on. Look for leaks.",
+        "6. Off course. If it leaks, shut off, then check the seal and the connection. One joint at a time.",
+        "Resources: the fixture maker sheet. Local code for the shutoff.",
+        "Status: seed. Deepen with specific fixture types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_home_maintenance_job:_hvac_filter",
+      "nodeId": "entity_home_maintenance",
+      "title": "Job: HVAC filter",
+      "label": "Job: HVAC filter",
+      "blocks": [
+        "A job checklist for changing a furnace or air handler filter. The order is the path.",
+        "1. Power. Turn the system off. Open the panel.",
+        "2. Size. Read the old filter. Match the size and the airflow direction.",
+        "3. Replace. Slide the new filter in. Arrow points with the airflow.",
+        "4. Close. The panel. Turn the system on.",
+        "5. Check. The system runs and the filter stays in place.",
+        "6. Off course. If the system does not start, check the power and the panel switch. One thing at a time.",
+        "Resources: the filter maker sheet. The system manual for the location.",
+        "Status: seed. Deepen with specific system types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
     }
   ]
 }

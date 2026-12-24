@@ -3970,7 +3970,7 @@
     },
     {
       "id": "note_entity_env_science_what_this_is",
-      "nodeId": "entity_env_science",
+      "nodeId": "entity_environmental_science",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -3984,7 +3984,7 @@
     },
     {
       "id": "note_entity_env_science_the_order",
-      "nodeId": "entity_env_science",
+      "nodeId": "entity_environmental_science",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -4000,7 +4000,7 @@
     },
     {
       "id": "note_entity_entrepreneurship_what_this_is",
-      "nodeId": "entity_entrepreneurship",
+      "nodeId": "entity_firms",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -4014,7 +4014,7 @@
     },
     {
       "id": "note_entity_entrepreneurship_the_order",
-      "nodeId": "entity_entrepreneurship",
+      "nodeId": "entity_firms",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -4030,7 +4030,7 @@
     },
     {
       "id": "note_entity_education_what_this_is",
-      "nodeId": "entity_education",
+      "nodeId": "entity_education_systems",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -4044,7 +4044,7 @@
     },
     {
       "id": "note_entity_education_the_order",
-      "nodeId": "entity_education",
+      "nodeId": "entity_education_systems",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -4060,7 +4060,7 @@
     },
     {
       "id": "note_entity_computers_software_what_this_is",
-      "nodeId": "entity_computers_software",
+      "nodeId": "entity_computers_tools",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -4074,7 +4074,7 @@
     },
     {
       "id": "note_entity_computers_software_the_order",
-      "nodeId": "entity_computers_software",
+      "nodeId": "entity_computers_tools",
       "title": "The order",
       "label": "The order",
       "blocks": [

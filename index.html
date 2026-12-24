@@ -2069,7 +2069,7 @@
     function loadNotes() {
       try { notebookNotes = JSON.parse(storeGet("sk_notes") || "[]"); }
       catch (e) { notebookNotes = []; }
-      fetch("notes.json").then(r => r.json()).then(data => {
+      fetch("notes.json?v=" + Date.now()).then(r => r.json()).then(data => {
         const fileNotes = (data.notes || []).map(n => ({ ...n, __main: true }));
         const localNotes = notebookNotes.filter(n => !n.__main);
         const byId = new Map();
@@ -4767,7 +4767,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
     async function loadGraph() {
       setStatus("Loading graph…");
       try {
-        const response = await fetch("example_graph.json");
+        const response = await fetch("example_graph.json?v=" + Date.now());
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         if (!data.nodes || !data.edges) throw new Error("Invalid graph format");

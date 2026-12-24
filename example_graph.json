@@ -192,7 +192,7 @@
       "description": "How information is encoded, stored, and structured.",
       "primary_parent": "pillar_info_foundations",
       "parents": [
-        "entity_networks_data"
+        "pillar_info_foundations"
       ],
       "entered_at": "2026-10-24T00:00:00Z",
       "last_verified": "2026-10-24T00:00:00Z",
@@ -422,7 +422,7 @@
       "description": "Rules that are written and enforced.",
       "primary_parent": "pillar_ha_institutions",
       "parents": [
-        "entity_institutions"
+        "pillar_ha_institutions"
       ],
       "entered_at": "2026-10-24T12:00:00Z",
       "last_verified": "2026-10-24T12:00:00Z",
@@ -574,7 +574,7 @@
       "description": "Rules of valid inference and abstract symbolic systems.",
       "primary_parent": "pillar_models_comp",
       "parents": [
-        "entity_computation"
+        "pillar_models_comp"
       ],
       "entered_at": "2026-10-24T18:00:00Z",
       "last_verified": "2026-10-24T18:00:00Z",
@@ -772,7 +772,7 @@
       "description": "Systems that perform tasks normally requiring human intelligence.",
       "primary_parent": "pillar_intelligent",
       "parents": [
-        "entity_networks_data"
+        "pillar_intelligent"
       ],
       "structural_confidence": 0.87,
       "entered_at": "2026-10-27T02:42:20Z",
@@ -1578,7 +1578,7 @@
       "description": "Chemistry of compounds that are not based on carbon-hydrogen bonds.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "structural_confidence": 0.86,
       "tags": [
@@ -1621,7 +1621,7 @@
       "description": "Chemistry of carbon-based compounds.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "structural_confidence": 0.87,
       "tags": [
@@ -1642,7 +1642,7 @@
       "description": "Chemistry of radioactive elements and nuclear processes.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "structural_confidence": 0.85,
       "tags": [
@@ -1884,7 +1884,7 @@
       "description": "Chemistry focused on identifying and quantifying substances.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "structural_confidence": 0.85,
       "tags": [
@@ -1905,7 +1905,7 @@
       "description": "Chemistry that applies physics to chemical systems.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "structural_confidence": 0.85,
       "tags": [
@@ -2765,7 +2765,7 @@
       "description": "Interconnection of computing devices and the protocols that allow them to communicate.",
       "primary_parent": "pillar_systems",
       "parents": [
-        "entity_networks_data"
+        "pillar_systems"
       ],
       "structural_confidence": 0.81,
       "tags": [
@@ -3270,7 +3270,7 @@
       "description": "Models and theory of chemical systems.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
@@ -3348,7 +3348,7 @@
       "description": "Chemistry of medicines and drug design.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
@@ -3367,7 +3367,7 @@
       "description": "Large molecules built from repeating units.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
@@ -3386,7 +3386,7 @@
       "description": "Chemical processes in the environment.",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
@@ -6988,7 +6988,7 @@
       "node_type": "entity",
       "primary_parent": "entity_language_writing",
       "parents": [
-        "entity_language"
+        "entity_language_writing"
       ],
       "description": "",
       "layer": "verified",
@@ -7558,7 +7558,7 @@
       "node_type": "entity",
       "primary_parent": "entity_evolution",
       "parents": [
-        "entity_evolution_broad"
+        "entity_evolution"
       ],
       "description": "",
       "layer": "verified",
@@ -7653,7 +7653,7 @@
       "node_type": "entity",
       "primary_parent": "pillar_methods",
       "parents": [
-        "entity_natural_science"
+        "pillar_methods"
       ],
       "description": "A method. Watching and recording. Cross-link from Physical World is not a second node.",
       "layer": "verified",
@@ -32360,7 +32360,7 @@
       "description": "",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_physical_props"
+        "entity_chemistry"
       ],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
@@ -33386,7 +33386,7 @@
       "description": "",
       "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_branches_of_chemistry"
+        "entity_chemistry"
       ],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",

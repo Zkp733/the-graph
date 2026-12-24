@@ -10,9 +10,9 @@
       "order": 0,
       "blocks": [
         "The graph is the map. A node is a thing you can go to. The six regions are the top of the map. Everything else hangs under one of them.",
-        "Notes are the course and the checklist. Open a node and its pages are in the left panel. The course explains. The checklist is the decisions you should not be able to miss while you are doing the thing.",
+        "Notes are the course and the checklist. Open a node and its pages are in the left panel. A job page is an ordered checklist with a photo and measurement line. A product page is a comparison of models, reliability, install, cost, and timeframe.",
         "Mushroom is the whole map. Isolate is one region and what hangs under it. Geo is places on an earth. Poly and Timeline are separate views and still early.",
-        "What is well established is written as the page. A choice of order is marked as the default, not as a fact. What is still open is noted and does not get equal weight."
+        "The graph is hosted at https://zkp733.github.io/the-graph/. Bots read the live files. A page you add on your phone or PC is in the same files after the push."
       ]
     },
     {
@@ -26,9 +26,9 @@
       "blocks": [
         "Find or make one node for the thing. Read what has been collected. Merge what says the same thing. Keep what is actually a different angle as another page.",
         "Another name or another method is a page, not a new node. An outlet, a receptacle, and a plug are one node. A product hangs on the thing it is. It is not a concept node of its own.",
+        "A job is a checklist of variables. Each line points to the node or page that answers it. The user runs the list.",
         "Unsorted material stays as a page, or under Notes to be sorted. It is kept. It is not placed on the graph until it is a thing of its own.",
-        "A place, a time, and a size sit at their own scale. A state is not a country. A fact is not a discipline.",
-        "A layer is finished when every branch has its real splits. It is not finished when every branch has the same number. Do not invent a child to match a count."
+        "After a bot answers, it lists what was used, what was thin, and what should be added. That list is the next page."
       ],
       "content": "Find or make one node for the thing. Read what has been collected. Merge what says the same thing. Keep what is actually a different angle as another page.\n\nAnother name or another method is a page, not a new node. An outlet, a receptacle, and a plug are one node. A product hangs on the thing it is. It is not a concept node of its own.\n\nUnsorted material stays as a page, or under Notes to be sorted. It is kept. It is not placed on the graph until it is a thing of its own.\n\nA place, a time, and a size sit at their own scale. A state is not a country. A fact is not a discipline.\n\nA layer is finished when every branch has its real splits. It is not finished when every branch has the same number. Do not invent a child to match a count."
     },
@@ -1877,14 +1877,13 @@
       "order": 0,
       "blocks": [
         "Six regions. Each one is a place to start, not a pile. Open the one that matches the question.",
-        "Physical World is where. A place, the sky, or the planet. Geography & Place for location. Astronomy for the sky. Earth Sciences for the ground, the air, and the water.",
-        "Living Systems is life. An organism, a body, or the web around it. Organisms for the living thing. Ecology for how they live together. Life Sciences for how life works as a subject.",
-        "Matter & Energy is the stuff and what moves it. Classification if you are asking what it is made of. Forms of Energy if you are asking what is powering a change. How Matter & Energy Interact if you are asking how. Conservation Laws to check the account. Frontiers for what is still open.",
-        "Information & Computation is data, programs, and machines. Foundations if the question is what information is. Algorithms if you have a task. Systems if you are building or fixing a machine. Models if the question is whether it can be done at all.",
-        "Human Activity is people acting. Work for a job or something being made. Daily Life for how people live. Institutions for a rule or an organization. Culture for meaning or the past. Technology for a made tool or system.",
-        "Methods & Tools is the how and the with-what. Methods for the approach. Tools & Instruments for the instrument. The subject you are studying lives in its own region.",
-        "If you are not sure, ask what the question is about. A place, a living thing, a material, a computation, a human activity, or a method. That picks the region. The about on the region picks the branch.",
-        "A region does not hold a copy of another region. A cross-link in the about is enough. Examples stay on a page until they earn a stop."
+        "Physical World is where. A place, the sky, or the planet.",
+        "Living Systems is life. An organism, a body, or the web around it.",
+        "Matter & Energy is what things are made of and how they move.",
+        "Information & Computation is how information is stored and processed.",
+        "Human Activity is what people do. Work, daily life, institutions, culture, technology.",
+        "Methods & Tools is how you do the work and what you do it with.",
+        "For a job, open the job page on the node. For a product, open the product page. For a person or a past job, open People & Work. For health or training, open Health & Training."
       ],
       "content": "Six regions. Each one is a place to start, not a pile. Open the one that matches the question.\n\nPhysical World is where. A place, the sky, or the planet. Geography & Place for location. Astronomy for the sky. Earth Sciences for the ground, the air, and the water.\n\nLiving Systems is life. An organism, a body, or the web around it. Organisms for the living thing. Ecology for how they live together. Life Sciences for how life works as a subject.\n\nMatter & Energy is the stuff and what moves it. Classification if you are asking what it is made of. Forms of Energy if you are asking what is powering a change. How Matter & Energy Interact if you are asking how. Conservation Laws to check the account. Frontiers for what is still open.\n\nInformation & Computation is data, programs, and machines. Foundations if the question is what information is. Algorithms if you have a task. Systems if you are building or fixing a machine. Models if the question is whether it can be done at all.\n\nHuman Activity is people acting. Work for a job or something being made. Daily Life for how people live. Institutions for a rule or an organization. Culture for meaning or the past. Technology for a made tool or system.\n\nMethods & Tools is the how and the with-what. Methods for the approach. Tools & Instruments for the instrument. The subject you are studying lives in its own region.\n\nIf you are not sure, ask what the question is about. A place, a living thing, a material, a computation, a human activity, or a method. That picks the region. The about on the region picks the branch.\n\nA region does not hold a copy of another region. A cross-link in the about is enough. Examples stay on a page until they earn a stop."
     },
@@ -2000,22 +1999,12 @@
       "order": 5,
       "blocks": [
         "Run every node through these questions. A region and a leaf use the same list. The answer changes.",
+        "What is it. Where do you meet it. Which child answers which question. What belongs in another region.",
+        "What is the order to learn or do it. What are the pieces. What products or examples hang on it.",
         "An answer is a link to a node, a page on this node, or a mark that it does not apply. It is not a new node by default.",
-        "Empty, and it should not be, means go deeper or add the piece. A leaf is a node where every question is answered or marked.",
-        "1. What is it. The short define.",
-        "2. What principles govern it. The rules that do not change when the job changes.",
-        "3. What are its parts. The next layer down.",
-        "4. What does it run on. What feeds it, or has to be true for it to work.",
-        "5. What runs on it. What it powers, carries, or makes possible.",
-        "6. What does it store, and how. Data, energy, material, memory. Or it stores nothing.",
-        "7. Who uses it. People, roles, systems.",
-        "8. Where is it found. Place, product, source.",
-        "9. How is it regulated. Laws, codes, standards. Or it is not.",
-        "10. What are the other names. Angles, methods, the ways people refer to the same thing.",
-        "11. What is the order to learn it. The default path. Where it changes for a different job.",
-        "Two more only when they apply. What fails, and how do you check. When did it appear, and how did it change. Do not add them to every node.",
-        "Filters are the common words a person uses to slice the graph. People, places, products. The checklist is the questions the system asks of every node. Define is the checklist read back. Ask define and the filled answers come up. A filter shows the nodes where that answer is filled."
-      ]
+        "Empty, and it should not be, means go deeper or add the piece. A leaf is a node where every question is answered or marked."
+      ],
+      "updatedBy": "Grok"
     },
     {
       "id": "note_guide_start_136",
@@ -2026,10 +2015,10 @@
         "Every node has the same shape. Depth lives on the pages, not in more nodes.",
         "What this is. One short page. What it is. Where you meet it. Which child to open for which question. What belongs in another region.",
         "The order. The spine. First principles down. A default, not a law. It says where the order changes for a different job.",
-        "The pieces. One page per step on the spine, only where the step is a thing you do or decide.",
-        "Products and examples hang on the concept. Where to get it. What it offers. How it compares. They are not concept nodes.",
-        "Previous holds older wording, dated, not in the main list.",
-        "A leaf gets the first page only. A trunk gets all five. A job is a checklist of variables that points at the pages."
+        "The pieces. The parts that make it up. Each piece can have its own page.",
+        "Products or examples. What you can buy or use. A comparison page holds models, reliability, install, cost, and timeframe.",
+        "Job pages. An ordered checklist. Photo and measurements at the top. Off-course check at the bottom.",
+        "Previous. Older wordings stay on the page, dated, not in the main list."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",

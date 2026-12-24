@@ -880,6 +880,7 @@
       <button id="btn-geo" title="Geographic view: places on a globe, seen from outside">Geo</button>
       <button id="btn-poly" title="Show links across regions, not only the primary parent">Poly</button>
       <button id="btn-timeline-view" title="Timeline as its own view">Timeline</button>
+      <button id="btn-jobs" title="Job checklists for trades and processes">Jobs</button>
     </div>
     <div class="dock-label">Node controls</div>
     <button id="btn-toggle-chain" title="Show or hide node controls">More</button>
@@ -3300,6 +3301,26 @@
       document.getElementById("poly-job-2").style.display = "none";
     };
     document.getElementById("btn-timeline-view").onclick = () => showTimeline();
+    document.getElementById("btn-jobs").onclick = () => {
+      const jobs = (notebookNotes || []).filter(n => (n.title || "").startsWith("Job:"));
+      const panel = document.getElementById("notes-panel") || document.getElementById("notebook");
+      if (!panel) return;
+      let box = document.getElementById("jobs-list");
+      if (!box) {
+        box = document.createElement("div");
+        box.id = "jobs-list";
+        box.style.cssText = "position:absolute; top:60px; left:20px; background:#1b1b1b; color:#ddd; padding:12px; border-radius:8px; max-width:320px; max-height:70vh; overflow:auto; z-index:20;";
+        document.body.appendChild(box);
+      }
+      box.innerHTML = "<strong>Jobs</strong><br>" + (jobs.length ? jobs.map(j => `<div style="margin:6px 0; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("") : "No job pages yet.");
+      box.querySelectorAll("[data-id]").forEach(el => {
+        el.onclick = () => {
+          const note = jobs.find(n => n.id === el.dataset.id);
+          if (note && window.openNote) window.openNote(note);
+          else alert((note && note.blocks || []).join("\n"));
+        };
+      });
+    };
     document.getElementById("btn-all").onclick = () => {
       openAllMushroom();
       showMushroom();

@@ -7297,6 +7297,525 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_measurement_units_a_reference_scale",
+      "nodeId": "entity_measurement_units",
+      "title": "A reference scale",
+      "label": "A reference scale",
+      "blocks": [
+        "Hunter asked: what is the best thing to reference everything else off of so that physics comes into place easier?",
+        "A scale is a choice. Once you pick a unit, the rest hangs off it. The meter is length. The second is time. The kilogram is mass. The joule is energy. Most of physics is a relation between these.",
+        "Open Measurement and Units for the units. Open Physics for the relations. This page holds the question of which unit makes the others easiest to remember.",
+        "Status: open angle. Not a settled claim."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_materials_drywall_and_mold",
+      "nodeId": "entity_materials",
+      "title": "Drywall and mold",
+      "label": "Drywall and mold",
+      "blocks": [
+        "Hunter asked: why does drywall grow mold in a house but 2x4s do not?",
+        "Drywall is gypsum between paper. The paper is cellulose. It holds moisture and gives mold a surface. A 2x4 is wood. It is denser, and most framing is kiln-dried. Moisture does not sit on it the same way.",
+        "Open Materials for the substances. Open Home & Daily for the house. This page holds the materials difference.",
+        "Status: open angle. Not a settled claim."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_breakers_and_sensors",
+      "nodeId": "entity_circuits",
+      "title": "Breakers and sensors",
+      "label": "Breakers and sensors",
+      "blocks": [
+        "Hunter noted: breakers and sensors are what you use to make a circuit smart, just like in electronics.",
+        "A breaker is a decision. It opens when current is too high. A sensor is a measurement. It reports temperature, light, or motion. Together they turn a wire into a system that reacts.",
+        "Open Circuits for the path. Open Sensors for the measurement. Open Electronics for the control. This page holds the connection.",
+        "Status: open angle. Not a settled claim."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_cognition_when_a_mind_is_made_up",
+      "nodeId": "entity_cognition",
+      "title": "When a mind is made up",
+      "label": "When a mind is made up",
+      "blocks": [
+        "Hunter asked: how to find out when a person has made up their mind, as if they decide to change they could potentially have a period of hesitation or real focus towards what they decided and will take more effort to talk out of it.",
+        "A decision has a moment. Before it, the person is open. After it, they defend. The hesitation or the focus is the sign. The effort to talk them out rises after the moment.",
+        "Open Cognition & Mind for the process. Open Decision Making for the choice. This page holds the question of how to see the moment.",
+        "Status: open angle. Not a settled claim."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_cognition_why_everything_is_diffic",
+      "nodeId": "entity_cognition",
+      "title": "Why everything is difficult",
+      "label": "Why everything is difficult",
+      "blocks": [
+        "Hunter asked: when people ask how come everything is difficult for them? Is it that we are products of our environment growing up and we expect it / create the same environment as we grow up?",
+        "Difficulty can be the task, or it can be the expectation. If the environment taught that things are hard, the person may recreate that. The question is which part is the task and which part is the pattern.",
+        "Open Cognition & Mind for the pattern. Open Behavioral & Daily Life for the environment. This page holds the question.",
+        "Status: open angle. Not a settled claim."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_machine_learning_free_ai_courses",
+      "nodeId": "entity_machine_learning",
+      "title": "Free AI courses",
+      "label": "Free AI courses",
+      "blocks": [
+        "Twenty free AI courses listed in a short video. Each is a starting point, not a full curriculum.",
+        "Open Machine Learning for the methods. Open Deep Learning for the networks. Open Natural Language Processing for the language. Open Computer Vision for the image. Open Robotics for the control.",
+        "Status: list only. Links not verified. Use as a checklist of places to start.",
+        "1. Intro to AI with Python \u2014 Harvard",
+        "2. Machine Learning Crash Course \u2014 Google",
+        "3. Intro to Deep Learning \u2014 MIT",
+        "4. AI Agents \u2014 Hugging Face",
+        "5. Elements of AI \u2014 University of Helsinki",
+        "6. Practical Deep Learning for Coders \u2014 FastAI",
+        "7. Large Language Models \u2014 Hugging Face",
+        "8. Building AI \u2014 University of Helsinki",
+        "9. AI Ethics \u2014 Kaggle",
+        "10. Computer Vision \u2014 Hugging Face",
+        "11. Recommendation Systems \u2014 Google",
+        "12. Advanced Natural Language Processing \u2014 MIT",
+        "13. Robotics \u2014 Hugging Face",
+        "14. Generative Adversarial Networks \u2014 Google",
+        "15. LLM Bootcamp \u2014 Full Stack Deep Learning",
+        "16. Diffusion Models \u2014 Hugging Face",
+        "17. Decision Forests \u2014 Google",
+        "18. Deep Reinforcement Learning \u2014 Hugging Face",
+        "19. Machine Learning for Games \u2014 Hugging Face",
+        "20. Deep Learning \u2014 MIT"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_breaker_sizing",
+      "nodeId": "entity_circuits",
+      "title": "Breaker sizing",
+      "label": "Breaker sizing",
+      "blocks": [
+        "A job page. The variables for picking a breaker.",
+        "Load. What the circuit powers. Lights are low. A heater or a hot tub is high.",
+        "Amps. 15 for lights and outlets. 20 for a kitchen or a garage. More for a dedicated load.",
+        "Type. Standard for a simple circuit. AFCI where the code requires arc fault. GFCI where the code requires ground fault. Dual where both are required.",
+        "Code. The local code decides the type. Open the code for the place.",
+        "Fix. When it trips, open the load, then the breaker, then the wire. Do not reset a breaker that trips again until the fault is found.",
+        "Open Circuits for the path. Open Sensors for the measurement. Open Electronics for the control. This page is the checklist.",
+        "Status: seed. Deepen with local code and product examples."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_ml_intro_to_ai_with_python_(harva",
+      "nodeId": "entity_ml",
+      "title": "Intro to AI with Python (Harvard CS50 AI)",
+      "label": "Intro to AI with Python (Harvard CS50 AI)",
+      "blocks": [
+        "Official: https://cs50.harvard.edu/ai/",
+        "Covers the ideas and algorithms behind modern AI: search, classification, optimization, machine learning, and large language models. Taught through Python projects.",
+        "Starts with Week 0: Search.",
+        "Prerequisite: CS50x or at least a year of Python.",
+        "Useful for: first structured path into AI if you already code in Python."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_ml_machine_learning_crash_course_",
+      "nodeId": "entity_ml",
+      "title": "Machine Learning Crash Course (Google)",
+      "label": "Machine Learning Crash Course (Google)",
+      "blocks": [
+        "Official: https://developers.google.com/machine-learning/crash-course",
+        "Fast practical introduction with videos, interactive visuals, and exercises.",
+        "Starts with Linear Regression. \"Introduction to ML\" is listed as prework.",
+        "Prerequisite: basic algebra and statistics. Python preferred. No prior ML required.",
+        "Useful for: quick grounding before other Google courses."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_ml_intro_to_deep_learning_(mit_6.",
+      "nodeId": "entity_ml",
+      "title": "Intro to Deep Learning (MIT 6.S191)",
+      "label": "Intro to Deep Learning (MIT 6.S191)",
+      "blocks": [
+        "Official: https://introtodeeplearning.com/",
+        "Intensive bootcamp on deep learning basics including large language models and generative AI. Applications in language, vision, and biology.",
+        "Starts with Lecture 1: Intro to Deep Learning.",
+        "Prerequisite: basic linear algebra and calculus. Python helps but is not required.",
+        "Note: 2027 materials marked coming soon. 2026 archive is available.",
+        "Useful for: short intensive entry to deep learning."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_ml_ai_agents_(hugging_face)",
+      "nodeId": "entity_ml",
+      "title": "AI Agents (Hugging Face)",
+      "label": "AI Agents (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/agents-course",
+        "Understanding and building AI agents with smolagents, LlamaIndex, and LangGraph.",
+        "Starts with Unit 0 (welcome), then Unit 1: Introduction to Agents.",
+        "Prerequisite: basic Python and a basic understanding of large language models.",
+        "Useful for: moving from models to agents that take actions."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_ml_elements_of_ai_(university_of_",
+      "nodeId": "entity_ml",
+      "title": "Elements of AI (University of Helsinki)",
+      "label": "Elements of AI (University of Helsinki)",
+      "blocks": [
+        "Official: https://www.elementsofai.com/",
+        "What AI is, what it can and cannot do, and how it affects daily life.",
+        "Starts with \"What is AI?\"",
+        "Prerequisite: no programming. Basic math only.",
+        "Useful for: non-coders who want the concepts before tools."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_ml_practical_deep_learning_for_co",
+      "nodeId": "entity_ml",
+      "title": "Practical Deep Learning for Coders (fast.ai)",
+      "label": "Practical Deep Learning for Coders (fast.ai)",
+      "blocks": [
+        "Official: https://course.fast.ai/",
+        "Applied deep learning for coders. Topics: images, language, tabular data, recommendation, random forests, deploying models.",
+        "Starts with Lesson 1: Getting started.",
+        "Prerequisite: about a year of coding (Python preferred) and high school math.",
+        "Useful for: coders who want to build and deploy quickly."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 7
+    },
+    {
+      "id": "note_entity_ml_large_language_models_(hugging",
+      "nodeId": "entity_ml",
+      "title": "Large Language Models (Hugging Face)",
+      "label": "Large Language Models (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/llm-course",
+        "Large language models and language processing with Hugging Face libraries and the model hub.",
+        "Starts with Setup, then Transformer models.",
+        "Prerequisite: good Python. Best after an introductory deep learning course.",
+        "Useful for: hands-on with transformers and the HF ecosystem."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 8
+    },
+    {
+      "id": "note_entity_ml_building_ai_(university_of_hel",
+      "nodeId": "entity_ml",
+      "title": "Building AI (University of Helsinki)",
+      "label": "Building AI (University of Helsinki)",
+      "blocks": [
+        "Official: https://buildingai.elementsofai.com/",
+        "Practical methods behind AI such as machine learning and neural networks. Exercises at three difficulty levels.",
+        "Starts with Chapter 1: Getting started with AI.",
+        "Prerequisite: basic Python recommended. Beginner exercises need no programming.",
+        "Useful for: follow-on after Elements of AI."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 9
+    },
+    {
+      "id": "note_entity_ml_ai_ethics_(kaggle)",
+      "nodeId": "entity_ml",
+      "title": "AI Ethics (Kaggle)",
+      "label": "AI Ethics (Kaggle)",
+      "blocks": [
+        "Official: https://www.kaggle.com/learn/intro-to-ai-ethics",
+        "Practical tools for designing AI responsibly: human-centered design, bias, fairness, model cards.",
+        "Starts with Introduction to AI Ethics.",
+        "Prerequisite: none stated.",
+        "Note: marked Legacy by Kaggle (no longer maintained). Still useful for the concepts.",
+        "Useful for: the responsibility layer before shipping."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_ml_computer_vision_(hugging_face)",
+      "nodeId": "entity_ml",
+      "title": "Computer Vision (Hugging Face)",
+      "label": "Computer Vision (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/computer-vision-course",
+        "Community course on computer vision from basics to recent advances.",
+        "Starts with Unit 0 (welcome), then Unit 1: Fundamentals.",
+        "Prerequisite: some Python plus familiarity with machine learning, neural networks, and transformers.",
+        "Useful for: vision work inside the HF stack."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
+    },
+    {
+      "id": "note_entity_ml_recommendation_systems_(google",
+      "nodeId": "entity_ml",
+      "title": "Recommendation Systems (Google)",
+      "label": "Recommendation Systems (Google)",
+      "blocks": [
+        "Official: https://developers.google.com/machine-learning/recommendation",
+        "Recommendation systems including matrix factorization and deep neural network models. About 4 hours.",
+        "Starts with Introduction, then large-scale recommendation systems.",
+        "Prerequisite: Machine Learning Crash Course or equivalent, plus basic linear algebra.",
+        "Useful for: ranking and personalization."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 12
+    },
+    {
+      "id": "note_entity_ml_advanced_natural_language_proc",
+      "nodeId": "entity_ml",
+      "title": "Advanced Natural Language Processing (MIT 6.864, Fall 2005)",
+      "label": "Advanced Natural Language Processing (MIT 6.864, Fall 2005)",
+      "blocks": [
+        "Official: https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/",
+        "Graduate course on language processing with machine learning: parsing, information extraction, translation, dialogue, summarization.",
+        "Starts with Lecture 1: Introduction and Overview.",
+        "Prerequisite: MIT 6.034 and 6.046J or instructor permission.",
+        "Note: archived from 2005. Older but free and structured. Use for foundations, not current tools.",
+        "Useful for: classic NLP topics before transformers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 13
+    },
+    {
+      "id": "note_entity_ml_robotics_(hugging_face)",
+      "nodeId": "entity_ml",
+      "title": "Robotics (Hugging Face)",
+      "label": "Robotics (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/robotics-course",
+        "Classical robotics through modern learning-based methods. Uses LeRobot library and real robot datasets.",
+        "Starts with Unit 0 (welcome).",
+        "Prerequisite: basic Python. Linear algebra and calculus help.",
+        "Note: Units 5\u20137 listed as coming soon.",
+        "Useful for: connecting models to robot control."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 14
+    },
+    {
+      "id": "note_entity_ml_generative_adversarial_network",
+      "nodeId": "entity_ml",
+      "title": "Generative Adversarial Networks (Google)",
+      "label": "Generative Adversarial Networks (Google)",
+      "blocks": [
+        "Official: https://developers.google.com/machine-learning/gan",
+        "How GANs work (generator and discriminator), loss functions, common training problems, TF-GAN library.",
+        "Starts with Introduction, then Generative Models.",
+        "Prerequisite: Machine Learning Crash Course and a little TensorFlow.",
+        "Note: still live, last updated August 2025.",
+        "Useful for: generative models before diffusion."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 15
+    },
+    {
+      "id": "note_entity_ml_llm_bootcamp_(full_stack_deep_",
+      "nodeId": "entity_ml",
+      "title": "LLM Bootcamp (Full Stack Deep Learning, April 2023)",
+      "label": "LLM Bootcamp (Full Stack Deep Learning, April 2023)",
+      "blocks": [
+        "Official: https://fullstackdeeplearning.com/llm-bootcamp/",
+        "Recordings from the April 2023 bootcamp on building apps with large language models: prompt engineering to user-centered design.",
+        "Starts with \"Learn to Spell: Prompt Engineering and Other Magic.\"",
+        "Prerequisite: Python. Machine learning, frontend, or backend experience is very helpful.",
+        "Note: the page itself says the tools have moved on since 2023. Use for the design pattern, not the exact libraries.",
+        "Useful for: how to ship an LLM app."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 16
+    },
+    {
+      "id": "note_entity_ml_diffusion_models_(hugging_face",
+      "nodeId": "entity_ml",
+      "title": "Diffusion Models (Hugging Face)",
+      "label": "Diffusion Models (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/diffusion-course",
+        "How diffusion models work. Generating images and audio with Diffusers library. Training, fine-tuning, conditional generation.",
+        "Starts with course introduction, then Unit 1: Introduction to diffusion models.",
+        "Prerequisite: good Python plus a grounding in deep learning and PyTorch.",
+        "Useful for: current generative image and audio work."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 17
+    },
+    {
+      "id": "note_entity_ml_decision_forests_(google)",
+      "nodeId": "entity_ml",
+      "title": "Decision Forests (Google)",
+      "label": "Decision Forests (Google)",
+      "blocks": [
+        "Official: https://developers.google.com/machine-learning/decision-forests",
+        "Decision trees and decision forests. Interpretable and strong on tabular data. About 2.5 hours.",
+        "Starts with course introduction, then Appropriate data.",
+        "Prerequisite: Machine Learning Crash Course, Problem Framing, and Data Prep and Feature Engineering or equivalent.",
+        "Useful for: tabular data where a forest beats a neural net."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 18
+    },
+    {
+      "id": "note_entity_ml_deep_reinforcement_learning_(h",
+      "nodeId": "entity_ml",
+      "title": "Deep Reinforcement Learning (Hugging Face)",
+      "label": "Deep Reinforcement Learning (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/deep-rl-course",
+        "Deep reinforcement learning in theory and practice. Uses Stable Baselines3 and CleanRL.",
+        "Starts with Unit 0 (welcome), then Unit 1: Introduction to Deep RL.",
+        "Prerequisite: none stated.",
+        "Note: low-maintenance mode. Unit 7 AI-vs-AI and the leaderboard no longer work.",
+        "Useful for: agents that learn by reward."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 19
+    },
+    {
+      "id": "note_entity_ml_machine_learning_for_games_(hu",
+      "nodeId": "entity_ml",
+      "title": "Machine Learning for Games (Hugging Face)",
+      "label": "Machine Learning for Games (Hugging Face)",
+      "blocks": [
+        "Official: https://huggingface.co/learn/ml-games-course",
+        "Putting AI models into games (smart non-player characters) and using AI tools in game development.",
+        "Starts with Unit 0 (welcome).",
+        "Prerequisite: some Unity. Not an introduction to game development or AI.",
+        "Note: no new units coming, no certificate.",
+        "Useful for: game-specific ML patterns."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 20
+    },
+    {
+      "id": "note_entity_ml_deep_learning_(mit_6.7960,_fal",
+      "nodeId": "entity_ml",
+      "title": "Deep Learning (MIT 6.7960, Fall 2024)",
+      "label": "Deep Learning (MIT 6.7960, Fall 2024)",
+      "blocks": [
+        "Official: https://ocw.mit.edu/courses/6-7960-deep-learning-fall-2024/",
+        "Deep learning fundamentals, theory, and applications. Network types (feedforward, convolutional, recurrent, graph, transformer), backpropagation, generalization. Applications in vision, language, and robotics.",
+        "Starts with Lecture 1: Introduction to Deep Learning. A PyTorch tutorial comes before it.",
+        "Prerequisite: MIT 18.05 (probability and statistics) plus one of 6.3720, 6.3900, or 6.C01.",
+        "Note: chosen over 6.S191 because the short bootcamp is already listed. This is the longer course.",
+        "Useful for: deeper theory after the short intro."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 21
+    },
+    {
+      "id": "note_entity_circuits_job:_run_a_new_circuit",
+      "nodeId": "entity_circuits",
+      "title": "Job: Run a new circuit",
+      "label": "Job: Run a new circuit",
+      "blocks": [
+        "A job checklist. The order is the path. Each line points to where the answer lives.",
+        "1. Load. What the circuit powers. Lights are low. A heater or hot tub is high. Open the load page for the device.",
+        "2. Amps. 15 for lights and outlets. 20 for a kitchen or garage. More for a dedicated load. Open Breaker sizing.",
+        "3. Type. Standard, AFCI, GFCI, or dual. The local code decides. Open the code for the place.",
+        "4. Path. From panel to the first device, then the rest. Draw it before you pull wire.",
+        "5. Wire. Size and type for the amps and the run length. Open Materials or the code table.",
+        "6. Check. Voltage, continuity, and the breaker trip before you close the wall. Open Sensors for the meter.",
+        "7. Off course. If the breaker trips again, open the load, then the breaker, then the wire. Do not reset until the fault is found.",
+        "Resources: local code, manufacturer sheet for the load, breaker chart.",
+        "Status: seed. Deepen with local code and product examples."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_fabrication_job:_3d_print_a_box",
+      "nodeId": "entity_fabrication",
+      "title": "Job: 3D print a box",
+      "label": "Job: 3D print a box",
+      "blocks": [
+        "A job checklist for a simple printed part. The order is the path.",
+        "1. Measurements. Inside size, wall thickness, lid clearance. Measure the thing that goes in the box.",
+        "2. Opening. How the lid or door works. Hinge, snap, or separate top.",
+        "3. Filament. PLA for most. PETG if it sees heat or water. Open Materials for the choice.",
+        "4. Settings. Layer height, infill, supports. Start with the printer default for the filament.",
+        "5. Layers. How many solid layers on top and bottom. More if it holds weight.",
+        "6. Finish. Sand, paint, or leave. Open the finish page if you want a surface.",
+        "7. Off course. If the print fails, check bed level, then temperature, then speed. One change at a time.",
+        "Resources: printer manual, filament data sheet, a test print of the corner.",
+        "Status: seed. Deepen with specific printer models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_coding_job:_write_a_small_program",
+      "nodeId": "entity_coding",
+      "title": "Job: Write a small program",
+      "label": "Job: Write a small program",
+      "blocks": [
+        "A job checklist for a small piece of code. The order is the path.",
+        "1. What it must do. One sentence. Open the requirement before the editor.",
+        "2. Inputs. What goes in. Open the data page.",
+        "3. Outputs. What comes out. Open the same.",
+        "4. Steps. The order the program runs. Write them before you code.",
+        "5. Test. One case that should pass. One that should fail. Run them.",
+        "6. Off course. If it fails, read the error, then the last change. Do not change two things at once.",
+        "Resources: the language docs, a small example that already works.",
+        "Status: seed. Deepen with language-specific checklists."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
     }
   ]
 }

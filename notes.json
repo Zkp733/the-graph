@@ -1158,7 +1158,7 @@
     },
     {
       "id": "note_entity_natural_science_81",
-      "nodeId": "entity_natural_science",
+      "nodeId": "entity_science_culture",
       "title": "What natural science is",
       "blocks": [
         "Natural science studies the physical world through observation and experiment. It asks what is, not what should be."
@@ -1365,7 +1365,7 @@
     },
     {
       "id": "page_formal_sciences",
-      "nodeId": "formal_sciences",
+      "nodeId": "entity_science_culture",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "page_natural_sciences",
-      "nodeId": "natural_sciences",
+      "nodeId": "entity_science_culture",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -1395,7 +1395,7 @@
     },
     {
       "id": "page_social_sciences",
-      "nodeId": "social_sciences",
+      "nodeId": "entity_science_culture",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -1410,7 +1410,7 @@
     },
     {
       "id": "page_applied_sciences",
-      "nodeId": "applied_sciences",
+      "nodeId": "entity_science_culture",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -1597,7 +1597,7 @@
     },
     {
       "id": "page_animals_examples",
-      "nodeId": "animals",
+      "nodeId": "entity_zoology",
       "title": "Examples",
       "label": "Examples",
       "createdBy": "Grok",
@@ -1612,7 +1612,7 @@
     },
     {
       "id": "page_plants_examples",
-      "nodeId": "plants",
+      "nodeId": "entity_botany",
       "title": "Examples",
       "label": "Examples",
       "createdBy": "Grok",
@@ -3507,6 +3507,99 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 2
+    },
+    {
+      "id": "note_entity_optical_what_this_is",
+      "nodeId": "entity_optical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Optical Instruments is the trunk under Tools & Instruments for tools that use light. It is the place you open when the job is to see something small, far, or through a lens.",
+        "Open Microscopes for the small. Open Telescopes for the far. Open Lenses for the part. Open Binoculars for the hand-held far.",
+        "Sensors owns the electronic measure. This owns the optical one."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_optical_the_order",
+      "nodeId": "entity_optical",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. What you are looking at. Small, far, or a beam.",
+        "2. The instrument. Microscope, telescope, projector, theodolite.",
+        "3. The optics. Lens, mirror, prism. What bends the light.",
+        "4. The check. Is the image sharp. Is the scale right.",
+        "Start at what you are looking at. The instrument follows."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_observational_astronomy_what_this_is",
+      "nodeId": "entity_observational_astronomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Observational Astronomy is the trunk under Astronomy for how the sky is measured. It is the place you open when the job is a telescope, a measurement, or a wavelength.",
+        "Open Telescopes for the tool. Open Spectroscopy for the light split. Open Astrometry for the position. Open Wavelength Bands for the range.",
+        "Astronomy owns the field. This owns the measurement."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_observational_astronomy_the_order",
+      "nodeId": "entity_observational_astronomy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The target. Star, planet, galaxy, or the background.",
+        "2. The band. Visible, radio, infrared, or another.",
+        "3. The instrument. Telescope, spectrograph, detector.",
+        "4. The measure. Position, brightness, spectrum, or motion.",
+        "Start at the target if you know it. Start at the band if you are choosing an instrument."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_healthcare_systems_what_this_is",
+      "nodeId": "entity_healthcare_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Healthcare Systems is the trunk under Institutions & Governance for how care is organized and paid for. It is the place you open when the job is a hospital, an insurer, or a public health body.",
+        "Open Hospitals for the place. Open Insurance for the payment. Open Public Health for the population. Open Emergency for the urgent.",
+        "Health owns the condition. This owns the system that delivers care."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_healthcare_systems_the_order",
+      "nodeId": "entity_healthcare_systems",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default order. It is not a law. It changes when the job changes.",
+        "1. The need. Acute, chronic, preventive, or emergency.",
+        "2. The place. Hospital, clinic, home, or agency.",
+        "3. The payment. Insurance, public, or out of pocket.",
+        "4. The rule. What is covered, and what is required.",
+        "Start at the need if you are new. Start at the place if you already know the system."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

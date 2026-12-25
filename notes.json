@@ -8187,7 +8187,15 @@
         "Common ones. Range. Dryer. Water heater. HVAC. Hot tub. A large appliance the code names.",
         "Size. The nameplate sets the amps. The wire matches the breaker. Open Wire and sizing.",
         "Why. A shared circuit trips or overheats when the load runs with other things.",
-        "Status: seed. Deepen with the appliance nameplate and the local code."
+        "Status: seed. Deepen with the appliance nameplate and the local code.",
+        "",
+        "Common dedicated circuits and the starting sizes. Check the nameplate and the local code.",
+        "Range. 40 or 50 A. 8 or 6 AWG. Open Wire and sizing.",
+        "Dryer. 30 A. 10 AWG.",
+        "Water heater. 30 A. 10 AWG.",
+        "HVAC. The nameplate sets it. Often 30 or 40 A.",
+        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor lighting.",
+        "Status: seed. Deepen with the appliance sheet and the local code."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8248,24 +8256,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 14
-    },
-    {
-      "id": "note_entity_circuits_dedicated_circuit_examples",
-      "nodeId": "entity_circuits",
-      "title": "Dedicated circuit examples",
-      "label": "Dedicated circuit examples",
-      "blocks": [
-        "Common dedicated circuits and the starting sizes. Check the nameplate and the local code.",
-        "Range. 40 or 50 A. 8 or 6 AWG. Open Wire and sizing.",
-        "Dryer. 30 A. 10 AWG.",
-        "Water heater. 30 A. 10 AWG.",
-        "HVAC. The nameplate sets it. Often 30 or 40 A.",
-        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor lighting.",
-        "Status: seed. Deepen with the appliance sheet and the local code."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 15
     },
     {
       "id": "note_entity_electrical_service_service_upgrade",
@@ -9054,7 +9044,13 @@
         "Type. Mechanical or optical. Mechanical is a contact. Optical is a beam.",
         "Wiring. Normally open or normally closed. The code must see the stop.",
         "Check. The switch changes state at the end of travel. The motor stops.",
-        "Status: seed. Deepen with the switch type and the motion range."
+        "Status: seed. Deepen with the switch type and the motion range.",
+        "",
+        "An endstop is the hard stop at the end of travel. It is the limit switch plus the mechanical stop.",
+        "Switch. Open Limit switches.",
+        "Mechanical. A hard stop the part cannot pass. The switch trips before the hard stop.",
+        "Check. The switch trips. The motor stops. The part does not hit the hard stop.",
+        "Status: seed. Deepen with the motion range and the switch type."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -9096,22 +9092,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 39
-    },
-    {
-      "id": "note_entity_electronics_endstops",
-      "nodeId": "entity_electronics",
-      "title": "Endstops",
-      "label": "Endstops",
-      "blocks": [
-        "An endstop is the hard stop at the end of travel. It is the limit switch plus the mechanical stop.",
-        "Switch. Open Limit switches.",
-        "Mechanical. A hard stop the part cannot pass. The switch trips before the hard stop.",
-        "Check. The switch trips. The motor stops. The part does not hit the hard stop.",
-        "Status: seed. Deepen with the motion range and the switch type."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 40
     },
     {
       "id": "note_entity_electronics_jobs_to_add_later",

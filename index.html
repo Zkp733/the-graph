@@ -4199,7 +4199,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div>`;
       html += `<div class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
-      const order = ["Jobs", "Parts", "Process", "Reference"];
+      const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
       for (const name of order) {
         const items = groups[name];

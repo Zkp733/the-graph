@@ -2182,7 +2182,7 @@
       "blocks": [
         "Tools & Instruments is the with-what. The thing you use to do the method.",
         "You meet it when you are asking what instrument, what sensor, what software.",
-        "Open Measuring Tools for length and angle. Open Sensors for a reading. Open Laboratory Equipment for a bench. Open Hand Tools for a hand.",
+        "Open Measuring Tools for length and angle. Open Current sensors for a reading. Open Laboratory Equipment for a bench. Open Hand Tools for a hand.",
         "The approach is Methods. A product hangs on the tool it is, with where to get it and how it compares."
       ],
       "createdBy": "Grok",
@@ -7317,7 +7317,7 @@
       "blocks": [
         "Hunter asked: why does drywall grow mold in a house but 2x4s do not?",
         "Drywall is gypsum between paper. The paper is cellulose. It holds moisture and gives mold a surface. A 2x4 is wood. It is denser, and most framing is kiln-dried. Moisture does not sit on it the same way.",
-        "Open Materials for the substances. Open Home & Daily for the house. This page holds the materials difference.",
+        "Open Materials Science for the substances. Open Home & Daily for the house. This page holds the materials difference.",
         "Status: open angle. Not a settled claim."
       ],
       "createdBy": "Hunter",
@@ -7332,7 +7332,7 @@
       "blocks": [
         "Hunter noted: breakers and sensors are what you use to make a circuit smart, just like in electronics.",
         "A breaker is a decision. It opens when current is too high. A sensor is a measurement. It reports temperature, light, or motion. Together they turn a wire into a system that reacts.",
-        "Open Circuits for the path. Open Sensors for the measurement. Open Electronics for the control. This page holds the connection.",
+        "Open Circuits for the path. Open Current sensors for the measurement. Open Electronics for the control. This page holds the connection.",
         "Status: open angle. Not a settled claim."
       ],
       "createdBy": "Hunter",
@@ -7415,7 +7415,7 @@
         "Type. Standard for a simple circuit. AFCI where the code requires arc fault. GFCI where the code requires ground fault. Dual where both are required.",
         "Code. The local code decides the type. Open the code for the place.",
         "Fix. When it trips, open the load, then the breaker, then the wire. Do not reset a breaker that trips again until the fault is found.",
-        "Open Circuits for the path. Open Sensors for the measurement. Open Electronics for the control. This page is the checklist.",
+        "Open Circuits for the path. Open Current sensors for the measurement. Open Electronics for the control. This page is the checklist.",
         "Status: seed. Deepen with local code and product examples."
       ],
       "createdBy": "Hunter",
@@ -7763,8 +7763,8 @@
         "2. Amps. 15 for lights and outlets. 20 for a kitchen or garage. More for a dedicated load. Open Breaker sizing.",
         "3. Type. Standard, AFCI, GFCI, or dual. The local code decides. Open the code for the place.",
         "4. Path. From panel to the first device, then the rest. Draw it before you pull wire.",
-        "5. Wire. Size and type for the amps and the run length. Open Materials or the code table.",
-        "6. Check. Voltage, continuity, and the breaker trip before you close the wall. Open Sensors for the meter.",
+        "5. Wire. Size and type for the amps and the run length. Open Materials Science or the code table.",
+        "6. Check. Voltage, continuity, and the breaker trip before you close the wall. Open Current sensors for the meter.",
         "7. Off course. If the breaker trips again, open the load, then the breaker, then the wire. Do not reset until the fault is found.",
         "Resources: local code, manufacturer sheet for the load, breaker chart.",
         "Status: seed. Deepen with local code and product examples."
@@ -7782,7 +7782,7 @@
         "A job checklist for a simple printed part. The order is the path.",
         "1. Measurements. Inside size, wall thickness, lid clearance. Measure the thing that goes in the box.",
         "2. Opening. How the lid or door works. Hinge, snap, or separate top.",
-        "3. Filament. PLA for most. PETG if it sees heat or water. Open Materials for the choice.",
+        "3. Filament. PLA for most. PETG if it sees heat or water. Open Materials Science for the choice.",
         "4. Settings. Layer height, infill, supports. Start with the printer default for the filament.",
         "5. Layers. How many solid layers on top and bottom. More if it holds weight.",
         "6. Finish. Sand, paint, or leave. Open the finish page if you want a surface.",
@@ -7823,7 +7823,7 @@
         "A job checklist for tinting car windows. The order is the path.",
         "Photo and measurements. Put the picture of the room, the panel, or the window here. Write the sizes. This is the input the rest of the steps use.",
         "1. Legal limit. Check the local law for the front side windows. Rear and back can be darker. Open the state code.",
-        "2. Film. Ceramic for heat. Dyed for cost. Metalized if you want privacy and do not mind signal loss. Open Materials for the film type.",
+        "2. Film. Ceramic for heat. Dyed for cost. Metalized if you want privacy and do not mind signal loss. Open Materials Science for the film type.",
         "3. Tools. Spray bottle, squeegee, knife, heat gun. Most kits include them.",
         "4. Clean. The glass must be free of dust and old film. Use the solution that comes with the film.",
         "5. Cut. Rough cut outside, then shrink with the heat gun so it fits the curve.",
@@ -7850,7 +7850,7 @@
       "blocks": [
         "A job checklist for wrapping a car or a panel. The order is the path.",
         "1. Surface. Clean, then clay bar, then isopropyl. No wax left. Open the prep page.",
-        "2. Film. Cast vinyl for a full wrap. Calendered for flat panels. Open Materials for the vinyl type.",
+        "2. Film. Cast vinyl for a full wrap. Calendered for flat panels. Open Materials Science for the vinyl type.",
         "3. Tools. Squeegee, knife, heat gun, gloves. Most kits include them.",
         "4. Plan. Which panel first. Usually the roof or a flat door. Do not start on a curve.",
         "5. Apply. Peel a little, place, squeegee from the center out. Heat the film on curves so it stretches without tearing.",
@@ -8260,7 +8260,7 @@
         "Dryer. 30 A. 10 AWG.",
         "Water heater. 30 A. 10 AWG.",
         "HVAC. The nameplate sets it. Often 30 or 40 A.",
-        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor and wet locations.",
+        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor lighting.",
         "Status: seed. Deepen with the appliance sheet and the local code."
       ],
       "createdBy": "Hunter",
@@ -8402,7 +8402,7 @@
       "blocks": [
         "An EV charger is a dedicated circuit. The nameplate sets the size.",
         "Size. Level 2 is often 40 or 50 A. The wire matches the breaker. Open Wire and sizing.",
-        "Location. Garage or outdoor. GFCI if the code requires it. Open Outdoor and wet locations.",
+        "Location. Garage or outdoor. GFCI if the code requires it. Open Outdoor lighting.",
         "Check. The charger sheet. The local code for the continuous load rule.",
         "Status: seed. Deepen with the charger model and the local code."
       ],
@@ -8515,7 +8515,7 @@
       "blocks": [
         "Temporary power is a panel or a spider box used during construction. It is not the final service.",
         "Source. A utility temporary or a generator. The panel is weatherproof.",
-        "GFCI. Required on the receptacles. Open Outdoor and wet locations.",
+        "GFCI. Required on the receptacles. Open Outdoor lighting.",
         "Check. The panel is grounded. The cords are rated for outdoor. The inspection is done before use.",
         "Status: seed. Deepen with the local code and the utility rules."
       ],
@@ -8578,7 +8578,7 @@
       "label": "Outdoor lighting",
       "blocks": [
         "Outdoor lighting needs a wet-rated fixture and GFCI protection.",
-        "Fixture. Listed for wet or damp. The box is weatherproof. Open Outdoor and wet locations.",
+        "Fixture. Listed for wet or damp. The box is weatherproof. Open Outdoor lighting.",
         "Control. A switch, a photocell, or a timer. The hot is switched. The neutral stays continuous.",
         "Check. The fixture is sealed. The GFCI holds. The light responds to the control.",
         "Status: seed. Deepen with the fixture type and the local code."
@@ -8653,7 +8653,7 @@
     },
     {
       "id": "note_entity_components_resistors",
-      "nodeId": "entity_components",
+      "nodeId": "resistors",
       "title": "Resistors",
       "label": "Resistors",
       "blocks": [
@@ -8669,7 +8669,7 @@
     },
     {
       "id": "note_entity_components_capacitors",
-      "nodeId": "entity_components",
+      "nodeId": "capacitors",
       "title": "Capacitors",
       "label": "Capacitors",
       "blocks": [
@@ -8685,7 +8685,7 @@
     },
     {
       "id": "note_entity_components_diodes_and_leds",
-      "nodeId": "entity_components",
+      "nodeId": "diodes",
       "title": "Diodes and LEDs",
       "label": "Diodes and LEDs",
       "blocks": [
@@ -8701,7 +8701,7 @@
     },
     {
       "id": "note_entity_components_transistors",
-      "nodeId": "entity_components",
+      "nodeId": "transistors",
       "title": "Transistors",
       "label": "Transistors",
       "blocks": [
@@ -9459,6 +9459,570 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 57
+    },
+    {
+      "id": "note_entity_electronics_soldering",
+      "nodeId": "entity_electronics",
+      "title": "Soldering",
+      "label": "Soldering",
+      "blocks": [
+        "Soldering joins the parts to the board. Heat, flux, and solder.",
+        "Iron. The tip is clean and at the right temperature. Too hot damages the part.",
+        "Joint. The solder flows onto both the pad and the lead. It is shiny and concave.",
+        "Check. The joint is solid. No bridges. No cold joints. The part is not damaged.",
+        "Status: seed. Deepen with the iron and the part type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 58
+    },
+    {
+      "id": "note_entity_electronics_inspection",
+      "nodeId": "entity_electronics",
+      "title": "Inspection",
+      "label": "Inspection",
+      "blocks": [
+        "Inspection checks the board before power. Eyes, a meter, and a microscope if needed.",
+        "Visual. No bridges, no missing parts, no reversed polarity.",
+        "Meter. Continuity on ground. No shorts between power and ground.",
+        "Check. The board matches the schematic. It is safe to power.",
+        "Status: seed. Deepen with the board and the checklist."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 59
+    },
+    {
+      "id": "note_entity_electronics_job:_bring_up_a_board",
+      "nodeId": "entity_electronics",
+      "title": "Job: Bring up a board",
+      "label": "Job: Bring up a board",
+      "blocks": [
+        "A job checklist for bringing up a new board. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the power supply here. Note the expected voltages.",
+        "1. Inspect. Visual and meter. Open Inspection.",
+        "2. Power. Apply power with a current limit. Confirm the rails.",
+        "3. Smoke. Watch for heat or smoke. Power off if anything is wrong.",
+        "4. Function. Test each section. Confirm it matches the schematic.",
+        "5. Off course. If a rail is wrong, power off. Check the regulator and the shorts. Open Voltage regulators.",
+        "Resources: the schematic. The expected voltages. The part sheets.",
+        "Status: seed. Deepen with the board and the expected voltages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 60
+    },
+    {
+      "id": "note_entity_electronics_debugging",
+      "nodeId": "entity_electronics",
+      "title": "Debugging",
+      "label": "Debugging",
+      "blocks": [
+        "Debugging finds why the board does not do what the schematic says.",
+        "Power first. Confirm the rails. A wrong rail hides everything else.",
+        "Section. Test one section at a time. Isolate the fault.",
+        "Check. The fault is found. The fix is confirmed. The board does what the schematic says.",
+        "Status: seed. Deepen with the board and the symptom."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 61
+    },
+    {
+      "id": "note_entity_electronics_rework",
+      "nodeId": "entity_electronics",
+      "title": "Rework",
+      "label": "Rework",
+      "blocks": [
+        "Rework fixes a bad joint or a wrong part. Heat, flux, and a steady hand.",
+        "Joint. Reheat and add flux. The solder should flow clean.",
+        "Part. Remove the old part. Clean the pads. Place the new part.",
+        "Check. The joint is solid. The part is the right one. The board still works.",
+        "Status: seed. Deepen with the part and the tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 62
+    },
+    {
+      "id": "note_entity_electronics_job:_debug_a_board",
+      "nodeId": "entity_electronics",
+      "title": "Job: Debug a board",
+      "label": "Job: Debug a board",
+      "blocks": [
+        "A job checklist for debugging a board that does not work. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the meter readings here. Note the symptom.",
+        "1. Power. Confirm the rails. Open Job: Bring up a board.",
+        "2. Section. Test one section. Open Debugging.",
+        "3. Fix. Rework the joint or replace the part. Open Rework.",
+        "4. Confirm. The board does what the schematic says.",
+        "5. Off course. If the fault moves, check the power again. Open Voltage regulators.",
+        "Resources: the schematic. The meter. The part sheets.",
+        "Status: seed. Deepen with the symptom and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 63
+    },
+    {
+      "id": "note_entity_electronics_firmware",
+      "nodeId": "entity_electronics",
+      "title": "Firmware",
+      "label": "Firmware",
+      "blocks": [
+        "Firmware is the code that runs on the board. It is stored in the board memory.",
+        "Write. The code matches the schematic. The pins match the board.",
+        "Load. The programmer or the USB loads the code. The board restarts.",
+        "Check. The board does what the code says. It survives a power cycle.",
+        "Status: seed. Deepen with the board and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 64
+    },
+    {
+      "id": "note_entity_electronics_bootloaders",
+      "nodeId": "entity_electronics",
+      "title": "Bootloaders",
+      "label": "Bootloaders",
+      "blocks": [
+        "A bootloader lets you load new firmware without a separate programmer.",
+        "How. The board starts in the bootloader for a short time. The tool sends the new code.",
+        "When. After the first program, or when the board has a USB or a serial port.",
+        "Check. The new code loads. The board restarts into the new code.",
+        "Status: seed. Deepen with the board and the tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 65
+    },
+    {
+      "id": "note_entity_electronics_job:_update_firmware",
+      "nodeId": "entity_electronics",
+      "title": "Job: Update firmware",
+      "label": "Job: Update firmware",
+      "blocks": [
+        "A job checklist for updating the firmware on a board. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the cable here. Note the current version.",
+        "1. Cable. Connect the programmer or the USB. Open The cable.",
+        "2. Tool. Open the programmer or the IDE. Select the board.",
+        "3. Load. Send the new firmware. Open Bootloaders if the board has one.",
+        "4. Check. The board restarts. The new code runs. The version matches.",
+        "5. Off course. If the load fails, check the cable and the port. Open The port.",
+        "Resources: the board sheet. The firmware file. The tool.",
+        "Status: seed. Deepen with the board and the firmware version."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 66
+    },
+    {
+      "id": "note_entity_electronics_firmware_version_control",
+      "nodeId": "entity_electronics",
+      "title": "Firmware version control",
+      "label": "Firmware version control",
+      "blocks": [
+        "Version control keeps the firmware history. Git is the common tool.",
+        "Commit. Every change has a message. The message says what and why.",
+        "Tag. A release gets a tag. The tag matches the version on the board.",
+        "Check. You can go back to any version. The tag matches the running code.",
+        "Status: seed. Deepen with the repo and the release process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 67
+    },
+    {
+      "id": "note_entity_electronics_release_notes",
+      "nodeId": "entity_electronics",
+      "title": "Release notes",
+      "label": "Release notes",
+      "blocks": [
+        "Release notes tell what changed. They sit with the firmware file.",
+        "What. The new features and the fixes. The version number.",
+        "How. How to load it. Open Job: Update firmware.",
+        "Check. The notes match the code. The user can load it from the notes.",
+        "Status: seed. Deepen with the release and the audience."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 68
+    },
+    {
+      "id": "note_entity_electronics_job:_release_firmware",
+      "nodeId": "entity_electronics",
+      "title": "Job: Release firmware",
+      "label": "Job: Release firmware",
+      "blocks": [
+        "A job checklist for releasing a firmware version. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the version screen here. Note the current and the new version.",
+        "1. Test. The code passes the checks. Open Job: Debug a board if it does not.",
+        "2. Tag. Tag the commit. Open Firmware version control.",
+        "3. Notes. Write the release notes. Open Release notes.",
+        "4. Load. Load it on a board. Confirm the version. Open Job: Update firmware.",
+        "5. Off course. If the version does not match, stop. Check the tag and the file.",
+        "Resources: the repo. The release notes. The board.",
+        "Status: seed. Deepen with the repo and the release process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 69
+    },
+    {
+      "id": "note_entity_electronics_test_fixtures",
+      "nodeId": "entity_electronics",
+      "title": "Test fixtures",
+      "label": "Test fixtures",
+      "blocks": [
+        "A test fixture holds the board and connects the probes. It makes the same test every time.",
+        "Bed of nails. Spring pins hit the test points. The board sits in a frame.",
+        "Cable. A cable that plugs into the board. Good for a small run.",
+        "Check. The fixture connects every time. The test is the same.",
+        "Status: seed. Deepen with the board and the test points."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 70
+    },
+    {
+      "id": "note_entity_electronics_automated_tests",
+      "nodeId": "entity_electronics",
+      "title": "Automated tests",
+      "label": "Automated tests",
+      "blocks": [
+        "Automated tests run the checks without a person. A script or a tester.",
+        "Script. A program that sends commands and reads the answers. It passes or fails.",
+        "Tester. A box that runs the script and reports the result.",
+        "Check. The test runs the same every time. A bad board fails. A good board passes.",
+        "Status: seed. Deepen with the script and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 71
+    },
+    {
+      "id": "note_entity_electronics_job:_test_a_board",
+      "nodeId": "entity_electronics",
+      "title": "Job: Test a board",
+      "label": "Job: Test a board",
+      "blocks": [
+        "A job checklist for testing a board. The order is the path.",
+        "Photo and measurements. Put the picture of the board in the fixture here. Note the test points.",
+        "1. Fixture. Seat the board. Open Test fixtures.",
+        "2. Run. Run the tests. Open Automated tests if the tests are scripted.",
+        "3. Result. Pass or fail. Note the failed step.",
+        "4. Off course. If a good board fails, check the fixture and the test. Open Test fixtures.",
+        "Resources: the test script. The fixture. The expected results.",
+        "Status: seed. Deepen with the board and the test script."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 72
+    },
+    {
+      "id": "note_entity_electronics_calibration",
+      "nodeId": "entity_electronics",
+      "title": "Calibration",
+      "label": "Calibration",
+      "blocks": [
+        "Calibration makes the reading match a known standard.",
+        "Standard. A known voltage, current, or temperature. The meter or the sensor is adjusted to match it.",
+        "When. After a repair, after a long time, or when the reading is off.",
+        "Check. The reading matches the standard. It stays matched after a power cycle.",
+        "Status: seed. Deepen with the standard and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 73
+    },
+    {
+      "id": "note_entity_electronics_environmental_testing",
+      "nodeId": "entity_electronics",
+      "title": "Environmental testing",
+      "label": "Environmental testing",
+      "blocks": [
+        "Environmental testing checks the board under heat, cold, or vibration.",
+        "Heat. The board runs at the high end of the range. It does not fail.",
+        "Cold. The board starts at the low end. It still works.",
+        "Check. The board survives the range. The readings stay in tolerance.",
+        "Status: seed. Deepen with the range and the test setup."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 74
+    },
+    {
+      "id": "note_entity_electronics_job:_qualify_a_board",
+      "nodeId": "entity_electronics",
+      "title": "Job: Qualify a board",
+      "label": "Job: Qualify a board",
+      "blocks": [
+        "A job checklist for qualifying a board for use. The order is the path.",
+        "Photo and measurements. Put the picture of the board in the test setup here. Note the temperature and the time.",
+        "1. Calibrate. Calibrate the sensors. Open Calibration.",
+        "2. Environment. Run the heat and cold tests. Open Environmental testing.",
+        "3. Function. Confirm the board does what the schematic says across the range.",
+        "4. Off course. If it fails at one end, note the temperature and the symptom. Open Debugging.",
+        "Resources: the test setup. The expected range. The schematic.",
+        "Status: seed. Deepen with the board and the required range."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 75
+    },
+    {
+      "id": "note_entity_electronics_reliability",
+      "nodeId": "entity_electronics",
+      "title": "Reliability",
+      "label": "Reliability",
+      "blocks": [
+        "Reliability is how long the board lasts under normal use.",
+        "MTBF. Mean time between failures. A number from the parts or from testing.",
+        "Derating. Run the parts below their maximum. Heat and voltage are the common derates.",
+        "Check. The board runs for the expected life. Failures are rare and understood.",
+        "Status: seed. Deepen with the parts and the use conditions."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 76
+    },
+    {
+      "id": "note_entity_electronics_failure_analysis",
+      "nodeId": "entity_electronics",
+      "title": "Failure analysis",
+      "label": "Failure analysis",
+      "blocks": [
+        "Failure analysis finds why a board failed. It is debugging after the fact.",
+        "Symptom. What stopped working. When. Under what conditions.",
+        "Cause. The part, the joint, or the condition that caused it. Open Debugging.",
+        "Check. The cause is found. The fix prevents the same failure.",
+        "Status: seed. Deepen with the failed board and the conditions."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 77
+    },
+    {
+      "id": "note_entity_electronics_job:_check_reliability",
+      "nodeId": "entity_electronics",
+      "title": "Job: Check reliability",
+      "label": "Job: Check reliability",
+      "blocks": [
+        "A job checklist for checking the reliability of a board. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the failed part here. Note the hours and the conditions.",
+        "1. History. How long it ran. What the conditions were.",
+        "2. Failure. If it failed, find the cause. Open Failure analysis.",
+        "3. Derate. Confirm the parts are run below their maximum. Open Reliability.",
+        "4. Off course. If the same failure repeats, stop. Change the part or the condition.",
+        "Resources: the part sheets. The use log. The failed board.",
+        "Status: seed. Deepen with the board and the use conditions."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 78
+    },
+    {
+      "id": "note_entity_electronics_emc",
+      "nodeId": "entity_electronics",
+      "title": "EMC",
+      "label": "EMC",
+      "blocks": [
+        "EMC is electromagnetic compatibility. The board does not interfere with other devices and is not interfered with.",
+        "Emissions. What the board radiates or conducts. Keep it below the limit.",
+        "Immunity. What the board can tolerate. A nearby radio or a static discharge.",
+        "Check. The board passes the emissions and the immunity tests. It still works.",
+        "Status: seed. Deepen with the standard and the test lab."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 79
+    },
+    {
+      "id": "note_entity_electronics_safety_standards",
+      "nodeId": "entity_electronics",
+      "title": "Safety standards",
+      "label": "Safety standards",
+      "blocks": [
+        "Safety standards set the rules for a product that people use. UL, IEC, and local codes are common.",
+        "Creepage and clearance. The distance between high voltage and low voltage. The standard sets the minimum.",
+        "Insulation. The materials and the thickness. Match the standard.",
+        "Check. The board meets the distances and the insulation. It is safe to use.",
+        "Status: seed. Deepen with the standard and the product type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 80
+    },
+    {
+      "id": "note_entity_electronics_job:_check_compliance",
+      "nodeId": "entity_electronics",
+      "title": "Job: Check compliance",
+      "label": "Job: Check compliance",
+      "blocks": [
+        "A job checklist for checking a board against EMC and safety standards. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the test setup here. Note the standard.",
+        "1. EMC. Run the emissions and immunity tests. Open EMC.",
+        "2. Safety. Check the creepage, clearance, and insulation. Open Safety standards.",
+        "3. Result. Pass or fail. Note the failed clause.",
+        "4. Off course. If it fails, stop. Fix the layout or the insulation before retesting.",
+        "Resources: the standard. The test lab. The schematic.",
+        "Status: seed. Deepen with the standard and the product."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 81
+    },
+    {
+      "id": "note_entity_electronics_certification",
+      "nodeId": "entity_electronics",
+      "title": "Certification",
+      "label": "Certification",
+      "blocks": [
+        "Certification is the official approval that the product meets the standards.",
+        "Lab. A recognized lab runs the tests. You get a report.",
+        "Mark. The mark (UL, CE, FCC) goes on the product. It matches the report.",
+        "Check. The report is current. The mark is on the product. The product matches the tested version.",
+        "Status: seed. Deepen with the standard and the lab."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 82
+    },
+    {
+      "id": "note_entity_electronics_labeling",
+      "nodeId": "entity_electronics",
+      "title": "Labeling",
+      "label": "Labeling",
+      "blocks": [
+        "Labeling tells the user what the product is and how to use it safely.",
+        "Required. Voltage, current, warnings, and the certification marks. The standard sets the minimum.",
+        "Clear. The text is readable. The warnings are where the user will see them.",
+        "Check. The label matches the product. The marks are correct. The warnings are present.",
+        "Status: seed. Deepen with the standard and the product."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 83
+    },
+    {
+      "id": "note_entity_electronics_job:_release_a_product",
+      "nodeId": "entity_electronics",
+      "title": "Job: Release a product",
+      "label": "Job: Release a product",
+      "blocks": [
+        "A job checklist for releasing a product. The order is the path.",
+        "Photo and measurements. Put the picture of the product and the label here. Note the version and the marks.",
+        "1. Compliance. Confirm EMC and safety. Open Job: Check compliance.",
+        "2. Certification. Get the lab report and the marks. Open Certification.",
+        "3. Label. Apply the label. Open Labeling.",
+        "4. Firmware. Load the release firmware. Open Job: Release firmware.",
+        "5. Off course. If the product does not match the tested version, stop. Retest before release.",
+        "Resources: the lab report. The label. The firmware. The schematic.",
+        "Status: seed. Deepen with the product and the standards."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 84
+    },
+    {
+      "id": "note_entity_electronics_field_returns",
+      "nodeId": "entity_electronics",
+      "title": "Field returns",
+      "label": "Field returns",
+      "blocks": [
+        "A field return is a product that failed in use and came back.",
+        "Log. What failed, when, and under what conditions. Open Failure analysis.",
+        "Fix. Repair or replace. Confirm the fix. Open Rework.",
+        "Check. The return is logged. The fix is confirmed. The same failure does not repeat.",
+        "Status: seed. Deepen with the return log and the product."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 85
+    },
+    {
+      "id": "note_entity_electronics_warranty",
+      "nodeId": "entity_electronics",
+      "title": "Warranty",
+      "label": "Warranty",
+      "blocks": [
+        "Warranty is the promise to repair or replace for a set time.",
+        "Term. The time and the conditions. What is covered and what is not.",
+        "Process. The user reports. You log. You repair or replace. Open Field returns.",
+        "Check. The warranty terms are clear. The process is followed. The user is informed.",
+        "Status: seed. Deepen with the product and the terms."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 86
+    },
+    {
+      "id": "note_entity_electronics_job:_handle_a_return",
+      "nodeId": "entity_electronics",
+      "title": "Job: Handle a return",
+      "label": "Job: Handle a return",
+      "blocks": [
+        "A job checklist for handling a field return. The order is the path.",
+        "Photo and measurements. Put the picture of the returned board and the symptom here. Note the date and the conditions.",
+        "1. Log. Record the symptom and the conditions. Open Field returns.",
+        "2. Analyze. Find the cause. Open Failure analysis.",
+        "3. Fix. Repair or replace. Open Rework.",
+        "4. Confirm. The board works. The same failure does not repeat.",
+        "5. Off course. If the cause is unclear, stop. Ask for more conditions or a second board.",
+        "Resources: the return log. The schematic. The part sheets.",
+        "Status: seed. Deepen with the product and the return log."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 87
+    },
+    {
+      "id": "note_entity_electronics_esd",
+      "nodeId": "entity_electronics",
+      "title": "ESD",
+      "label": "ESD",
+      "blocks": [
+        "ESD is electrostatic discharge. A static shock can damage a part.",
+        "Prevention. A grounded wrist strap, a grounded mat, and conductive packaging.",
+        "Handling. Touch the ground before you touch the board. Keep the board in the bag until you use it.",
+        "Check. The workspace is grounded. The board is handled with the strap. No unexplained failures after handling.",
+        "Status: seed. Deepen with the workspace and the parts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 88
+    },
+    {
+      "id": "note_entity_electronics_moisture",
+      "nodeId": "entity_electronics",
+      "title": "Moisture",
+      "label": "Moisture",
+      "blocks": [
+        "Moisture can corrode contacts or cause leakage. Conformal coating or a sealed enclosure protects the board.",
+        "Coating. A thin layer over the board. It keeps water off the traces.",
+        "Enclosure. A sealed box. It keeps water out.",
+        "Check. The board survives a damp test. No corrosion after the test.",
+        "Status: seed. Deepen with the environment and the protection."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 89
+    },
+    {
+      "id": "note_entity_electronics_obsolescence",
+      "nodeId": "entity_electronics",
+      "title": "Obsolescence",
+      "label": "Obsolescence",
+      "blocks": [
+        "Obsolescence is when a part is no longer made. You need a replacement or a redesign.",
+        "Watch. Track the parts that are hard to get. Note the last-time-buy date.",
+        "Replace. Find a drop-in or a close match. Open Bill of materials.",
+        "Check. The replacement fits and works. The board still meets the schematic.",
+        "Status: seed. Deepen with the parts and the suppliers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 90
     }
   ]
 }

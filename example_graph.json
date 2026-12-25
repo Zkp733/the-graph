@@ -44204,11 +44204,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_social",
-      "target": "entity_networks",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_social_science",
       "target": "entity_psychology",
       "relation_type": "contains"
@@ -45386,11 +45381,6 @@
     {
       "source": "entity_physics",
       "target": "entity_work_energy",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_light_matter",
-      "target": "entity_light_matter",
       "relation_type": "contains"
     },
     {
@@ -49854,11 +49844,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "continents",
-      "target": "antartica",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_complex_systems",
       "target": "entity_emergence",
       "relation_type": "contains"
@@ -50001,11 +49986,6 @@
     {
       "source": "entity_magnetism",
       "target": "entity_altermagnetism",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_physics",
-      "target": "entity_thermodynamics_2",
       "relation_type": "contains"
     },
     {
@@ -50276,16 +50256,6 @@
     {
       "source": "entity_fundamental_forces",
       "target": "entity_weak_force",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_nuclear_reactions",
-      "target": "entity_nuclear_fission",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_nuclear_reactions",
-      "target": "entity_nuclear_fusion",
       "relation_type": "contains"
     },
     {

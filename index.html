@@ -4188,16 +4188,31 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const about = current.description || `The ${current.label} branch. It holds what falls under this topic.`;
       const pageCount = (n) => notebookNotes.filter(x => x.nodeId === n.id).length;
       const pages = attached.slice().sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+      function pageType(title) {
+        const t = (title || "").toLowerCase();
+        if (t.startsWith("job:")) return "Jobs";
+        if (t.startsWith("product:") || t.includes("resistor") || t.includes("capacitor") || t.includes("diode") || t.includes("transistor") || t.includes("relay") || t.includes("fuse") || t.includes("connector")) return "Parts";
+        if (t.includes("order") || t.includes("wiring") || t.includes("first") || t.includes("before") || t.includes("check") || t.includes("test") || t.includes("debug") || t.includes("bring") || t.includes("layout") || t.includes("solder")) return "Process";
+        return "Reference";
+      }
+      const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
+      pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div>`;
       html += `<div class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
-      html += `<div class="nb-section">Pages <span class="nb-count">${pages.length}</span></div>`;
-      html += pages.length
-        ? pages.map(n => {
-            const st = n.props?.status || "";
-            const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
-            return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div>`;
-          }).join("")
-        : `<div class="nb-empty">No pages yet</div>`;
+      const order = ["Jobs", "Parts", "Process", "Reference"];
+      let any = false;
+      for (const name of order) {
+        const items = groups[name];
+        if (!items.length) continue;
+        any = true;
+        html += `<div class="nb-section">${name} <span class="nb-count">${items.length}</span></div>`;
+        html += items.map(n => {
+          const st = n.props?.status || "";
+          const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
+          return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div>`;
+        }).join("");
+      }
+      if (!any) html += `<div class="nb-empty">No pages yet</div>`;
       html += `<div class="nb-section">Children</div>`;
       html += `<div id="children-list">${children.length
         ? children.map(c => {

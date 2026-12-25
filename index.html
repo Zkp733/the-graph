@@ -4140,7 +4140,6 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           html += `<div class="nb-section">Notes to be sorted</div>`;
           html += unsorted.map(n => nodeRow(n)).join("");
         }
-        if (current.node_type !== "region") html += `<button data-new-note="1" style="margin:8px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
       list.innerHTML = html;
         document.getElementById("note-editor-wrap").classList.remove("open");
         const regionsList = document.getElementById("regions-list");

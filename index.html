@@ -197,8 +197,10 @@
       min-height: 0;
       overflow: hidden;
     }
+    #ui.notes-open { overflow-y: auto; }
     #notebook-list { display: none; }
-    #ui.notes-open #notebook-list { display: block; }
+    #ui.notes-open #ui.notes-open { overflow-y: auto; }
+    #notebook-list { display: block; }
     #notes-split {
       flex: 0 0 auto;
       height: 20px;
@@ -328,6 +330,7 @@
       padding: 6px 0;
     }
     #btn-add-block:hover, #btn-save-note:hover { color: #d0d4dc; background: transparent; }
+    #ui.notes-open { overflow-y: auto; }
     #notebook-list {
       flex: 0 0 auto;
       height: 220px;
@@ -336,7 +339,8 @@
       margin-bottom: 0;
       min-height: 80px;
     }
-    #ui.notes-open #notebook-list { display: block; }
+    #ui.notes-open #ui.notes-open { overflow-y: auto; }
+    #notebook-list { display: block; }
     .nb-section {
       font-size: 10px;
       letter-spacing: 0.08em;
@@ -3329,7 +3333,7 @@
         const items = byGroup[name] || [];
         if (!items.length) continue;
         const gid = "job-" + name.toLowerCase().replace(/\s+/g, "-");
-        html += `<div class="nb-section" data-job-toggle="${gid}" style="cursor:pointer; padding:6px 8px;"><span class="group-arrow">▸</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div class="nb-section" data-job-toggle="${gid}" style="cursor:pointer; padding:6px 8px;"><span class="group-arrow" style="margin-right:4px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
         html += `<div id="${gid}" style="display:none;">`;
         html += items.map(j => `<div class="nb-item" style="padding:6px 8px 6px 16px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("");
         html += `</div>`;
@@ -4233,8 +4237,8 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
       pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div></div>`;
-      html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow">▾</span> About</div><div id="about-box" class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
-      html += `<div class="nb-section" data-group-toggle="children" style="cursor:pointer;"><span class="group-arrow">▾</span> Children</div>`;
+      html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▼</span> About</div><div id="about-box" class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
+      html += `<div class="nb-section" data-group-toggle="children" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▼</span> Children</div>`;
       html += `<div id="group-children">${children.length ? children.map(c => { const n = pageCount(c); return nodeRow(c).replace("</div>", `${n ? `<span class="nb-count" title="Pages">${n}</span>` : ""}</div>`); }).join("") : `<div class="nb-empty">No further items</div>`}</div></div>`;
       const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
@@ -4243,7 +4247,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         if (!items.length) continue;
         any = true;
         const gid = name.toLowerCase();
-        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow">▸</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
         html += `<div id="group-${gid}" style="display:none;">`;
         html += items.map(n => {
           const st = n.props?.status || "";
@@ -4262,7 +4266,16 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll("[data-new-note]").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
-          document.getElementById("btn-new-note")?.click();
+          const node = fullData.nodes.find(n => n.id === current.id);
+          if (!node) return;
+          const id = "note_local_" + Date.now();
+          const note = { id, nodeId: node.id, title: "New note", label: "New note", blocks: [""], createdBy: "Hunter", updatedBy: "Hunter", order: 999, local: true };
+          notebookNotes.push(note);
+          saveNotes();
+          fillEditor(note);
+          document.getElementById("note-editor-wrap").classList.add("open");
+          document.getElementById("note-editor-wrap").style.display = "";
+          setStatus("New note added. It is local only.");
         };
       });
       list.querySelectorAll("[data-about-toggle]").forEach(el => {

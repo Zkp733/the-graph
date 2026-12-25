@@ -819,8 +819,8 @@
         </div>
         <input id="note-icon" type="hidden" />
         <input id="note-color" type="hidden" value="#8a8a8a" />
-        <button id="btn-props" type="button">Properties</button>
-        <div class="note-props" id="note-props">
+        <button id="btn-props" type="button">Properties ▸</button>
+        <div class="note-props" id="note-props" style="display:none;">
           <input id="note-type" class="note-prop" placeholder="Type" />
           <input id="note-source" class="note-prop" placeholder="Source" />
           <input id="note-location" class="note-prop" placeholder="Location (page, time, URL)" />
@@ -837,8 +837,7 @@
         </div>
         <div id="note-read" style="display:none; color:#d7d7d7; font-size:14px; line-height:1.5; margin:8px 0;"></div>
         <div id="note-blocks"></div>
-        <button id="btn-add-block" type="button">+ Block</button>
-        <button id="btn-read-toggle" type="button" title="Read the page, or edit it">Read</button>
+        <div style="display:flex; gap:6px; margin:8px 0;"><button id="btn-add-block" type="button">+ Block</button><button id="btn-read-toggle" type="button" title="Read the page, or edit it">Read</button></div>
         <textarea id="notebook-editor" style="display:none;"></textarea>
         <div id="note-author"></div>
         <div id="note-previous"></div>
@@ -3329,10 +3328,24 @@
       for (const name of Object.keys(groups)) {
         const items = byGroup[name] || [];
         if (!items.length) continue;
-        html += `<div style='padding:6px 8px; color:#888; font-size:12px;'>${name}</div>`;
+        const gid = "job-" + name.toLowerCase().replace(/\s+/g, "-");
+        html += `<div class="nb-section" data-job-toggle="${gid}" style="cursor:pointer; padding:6px 8px;"><span class="group-arrow">▸</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div id="${gid}" style="display:none;">`;
         html += items.map(j => `<div class="nb-item" style="padding:6px 8px 6px 16px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("");
+        html += `</div>`;
       }
       list.innerHTML = html || "<div style='padding:8px;'>No job pages yet.</div>";
+      list.querySelectorAll("[data-job-toggle]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          const gid = el.dataset.jobToggle;
+          const box = document.getElementById(gid);
+          if (!box) return;
+          const open = box.style.display !== "none";
+          box.style.display = open ? "none" : "block";
+          el.querySelector(".group-arrow").textContent = open ? "▸" : "▾";
+        };
+      });
       
       let dragSrc = null;
       list.querySelectorAll(".nb-row[data-id]").forEach(row => {
@@ -4219,7 +4232,10 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
       pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div>`;
+      html += `<button data-new-note="1" style="margin:6px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
       html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow">▾</span> About</div><div id="about-box" class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
+      html += `<div class="nb-section">Children</div>`;
+      html += `<div id="children-list">${children.length ? children.map(c => { const n = pageCount(c); return nodeRow(c).replace("</div>", `${n ? `<span class="nb-count" title="Pages">${n}</span>` : ""}</div>`); }).join("") : `<div class="nb-empty">No further items</div>`}</div>`;
       const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
       for (const name of order) {
@@ -4227,8 +4243,8 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         if (!items.length) continue;
         any = true;
         const gid = name.toLowerCase();
-        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow">▾</span> ${name} <span class="nb-count">${items.length}</span></div>`;
-        html += `<div id="group-${gid}">`;
+        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow">▸</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div id="group-${gid}" style="display:none;">`;
         html += items.map(n => {
           const st = n.props?.status || "";
           const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
@@ -4237,15 +4253,22 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         html += `</div>`;
       }
       if (!any) html += `<div class="nb-empty">No pages yet</div>`;
-      html += `<div class="nb-section">Children</div>`;
-      html += `<div id="children-list">${children.length
-        ? children.map(c => {
-            const n = pageCount(c);
-            return nodeRow(c).replace("</div>", `${n ? `<span class="nb-count" title="Pages">${n}</span>` : ""}</div>`);
-          }).join("")
-        : `<div class="nb-empty">No further items</div>`}</div>`;
+      html += `<div class="nb-section" style="margin-top:8px;">Reorganize</div>`;
+      html += `<div style="display:flex; gap:6px; padding:4px 8px; flex-wrap:wrap;">`;
+      html += `<button data-sort="name" style="padding:2px 6px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">Name</button>`;
+      html += `<button data-sort="date" style="padding:2px 6px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">Date</button>`;
+      html += `<button data-sort="root" style="padding:2px 6px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">Root</button>`;
+      html += `</div>`;
+
+
       list.innerHTML = html;
       
+      list.querySelectorAll("[data-new-note]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          document.getElementById("btn-new-note")?.click();
+        };
+      });
       list.querySelectorAll("[data-about-toggle]").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
@@ -4254,6 +4277,21 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           const open = box.style.display !== "none";
           box.style.display = open ? "none" : "block";
           el.querySelector(".group-arrow").textContent = open ? "▸" : "▾";
+        };
+      });
+
+      
+      list.querySelectorAll("[data-sort]").forEach(btn => {
+        btn.onclick = (e) => {
+          e.stopPropagation();
+          const mode = btn.dataset.sort;
+          const pages = notebookNotes.filter(n => n.nodeId === current.id);
+          if (mode === "name") pages.sort((a, b) => (a.title || "").localeCompare(b.title || ""));
+          else if (mode === "date") pages.sort((a, b) => (b.props?.date || "").localeCompare(a.props?.date || ""));
+          else pages.sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+          pages.forEach((n, i) => n.order = i);
+          saveNotes();
+          renderNotebookList();
         };
       });
 

@@ -8714,6 +8714,751 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 3
+    },
+    {
+      "id": "note_entity_integrated_circuits_integrated_circuits",
+      "nodeId": "entity_integrated_circuits",
+      "title": "Integrated circuits",
+      "label": "Integrated circuits",
+      "blocks": [
+        "An integrated circuit packs many parts into one package. The pinout is on the sheet.",
+        "Pinout. The notch or the dot marks pin 1. Count from there. Open the maker sheet.",
+        "Power. Most need a supply and a ground. Some need a second supply. Match the sheet.",
+        "Check. The supply is correct. The outputs match the sheet. The part does not get hot.",
+        "Status: seed. Deepen with the part number and the sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_power_supplies_power_supplies",
+      "nodeId": "entity_power_supplies",
+      "title": "Power supplies",
+      "label": "Power supplies",
+      "blocks": [
+        "A power supply turns wall power or a battery into the voltage the circuit needs.",
+        "Types. Linear, switching, or a battery pack. The output voltage and the current rating are on the label.",
+        "Match. The voltage must match the circuit. The current rating must be higher than the load.",
+        "Check. Measure the output with no load. Then with the load. It should stay in range.",
+        "Status: seed. Deepen with the supply model and the circuit voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electronics_job:_add_a_sensor",
+      "nodeId": "entity_electronics",
+      "title": "Job: Add a sensor",
+      "label": "Job: Add a sensor",
+      "blocks": [
+        "A job checklist for adding a sensor to a board. The order is the path.",
+        "Photo and measurements. Put the picture of the sensor and the board here. Note the pin labels.",
+        "1. Power. Match the sensor voltage to the board. Open Power supplies.",
+        "2. Ground. Common ground between the sensor and the board.",
+        "3. Signal. Connect the signal pin to an input. Open What a pin can do.",
+        "4. Code. Read the value. Print it. Confirm it changes when the sensor does.",
+        "5. Off course. If the value is stuck, check the power and the ground first.",
+        "Resources: the sensor sheet. The board pinout.",
+        "Status: seed. Deepen with the sensor model and the board type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 26
+    },
+    {
+      "id": "note_entity_components_relays",
+      "nodeId": "entity_components",
+      "title": "Relays",
+      "label": "Relays",
+      "blocks": [
+        "A relay is a switch controlled by a coil. It lets a small signal control a larger load.",
+        "Coil. The control side. It needs the right voltage. A diode across the coil stops the spike.",
+        "Contacts. The load side. Match the contact rating to the load current.",
+        "Check. The coil clicks. The contacts close. The load turns on. The diode is present.",
+        "Status: seed. Deepen with the relay sheet and the load current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_motors",
+      "nodeId": "entity_electronics",
+      "title": "Motors",
+      "label": "Motors",
+      "blocks": [
+        "A motor turns electrical energy into motion. DC, stepper, and servo are the common types.",
+        "DC. Two wires. Reverse them to reverse the direction. Needs a driver if the board cannot supply the current.",
+        "Stepper. Multiple wires. Needs a driver. The step count sets the angle.",
+        "Servo. Three wires. Power, ground, and signal. The pulse width sets the angle.",
+        "Check. The motor turns. It does not stall. The driver does not get hot.",
+        "Status: seed. Deepen with the motor type and the driver sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 27
+    },
+    {
+      "id": "note_entity_electronics_job:_build_on_a_breadboard",
+      "nodeId": "entity_electronics",
+      "title": "Job: Build on a breadboard",
+      "label": "Job: Build on a breadboard",
+      "blocks": [
+        "A job checklist for building a circuit on a breadboard. The order is the path.",
+        "Photo and measurements. Put the picture of the breadboard and the parts here. Note the pin rows.",
+        "1. Power. Connect the supply rails. Red for positive. Blue for ground.",
+        "2. Parts. Place the parts. Match the pinout. Open Integrated circuits for the pin 1 mark.",
+        "3. Wires. Connect the signals. Keep the wires short. Do not cross power and ground.",
+        "4. Check. Continuity on ground. No shorts between power and ground. The circuit does what the sheet says.",
+        "5. Off course. If a part gets hot, power off. Check the pinout and the supply.",
+        "Resources: the part sheets. The board pinout.",
+        "Status: seed. Deepen with the circuit and the part list."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 28
+    },
+    {
+      "id": "note_entity_components_mosfet_drivers",
+      "nodeId": "entity_components",
+      "title": "MOSFET drivers",
+      "label": "MOSFET drivers",
+      "blocks": [
+        "A MOSFET driver switches a MOSFET fast and clean. It sits between the board pin and the gate.",
+        "Why. A board pin cannot charge the gate fast enough for a large MOSFET. The driver can.",
+        "Pins. Input from the board. Output to the gate. Supply and ground. Open the driver sheet.",
+        "Check. The gate voltage rises and falls cleanly. The MOSFET does not get hot. The load switches.",
+        "Status: seed. Deepen with the driver part and the MOSFET sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_electronics_displays",
+      "nodeId": "entity_electronics",
+      "title": "Displays",
+      "label": "Displays",
+      "blocks": [
+        "A display shows numbers or text. LCD, OLED, and LED matrix are the common types.",
+        "Interface. I2C, SPI, or parallel. Match the board pins. Open What a pin can do.",
+        "Power. Match the voltage. Some need a level shifter.",
+        "Check. The display lights. The text is readable. The contrast is set.",
+        "Status: seed. Deepen with the display model and the board type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 29
+    },
+    {
+      "id": "note_entity_electronics_job:_first_arduino_build",
+      "nodeId": "entity_electronics",
+      "title": "Job: First Arduino build",
+      "label": "Job: First Arduino build",
+      "blocks": [
+        "A job checklist for the first Arduino build. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the parts here. Note the pin labels.",
+        "1. Board. Arduino Uno or the board you have. Open A board: Arduino Uno.",
+        "2. Power. USB or the barrel jack. Confirm the power LED.",
+        "3. Blink. Load the blink sketch. The onboard LED should blink. Open The first run.",
+        "4. Sensor or button. Add one input. Open Job: Add a sensor or A button.",
+        "5. Off course. If the board is not seen, check the cable and the port. Open The cable and The port.",
+        "Resources: the board pinout. The Arduino IDE.",
+        "Status: seed. Deepen with the board model and the sketch."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_components_level_shifters",
+      "nodeId": "entity_components",
+      "title": "Level shifters",
+      "label": "Level shifters",
+      "blocks": [
+        "A level shifter lets a 3.3 V board talk to a 5 V part, or the other way.",
+        "When. The board and the part use different logic voltages. A direct connection can damage the lower-voltage side.",
+        "Type. Bidirectional for I2C. Unidirectional for most other signals. Open the shifter sheet.",
+        "Check. The signal arrives at the right voltage. Neither side gets hot.",
+        "Status: seed. Deepen with the board voltage and the part voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_electronics_buzzers",
+      "nodeId": "entity_electronics",
+      "title": "Buzzers",
+      "label": "Buzzers",
+      "blocks": [
+        "A buzzer makes sound. Active buzzers have their own oscillator. Passive buzzers need a signal.",
+        "Active. Power and ground. It beeps when powered.",
+        "Passive. Needs a square wave. The frequency sets the tone.",
+        "Check. The buzzer sounds. It does not stay on when it should be off. The pin can drive it.",
+        "Status: seed. Deepen with the buzzer type and the board pin."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 31
+    },
+    {
+      "id": "note_entity_electronics_job:_sensor_dashboard",
+      "nodeId": "entity_electronics",
+      "title": "Job: Sensor dashboard",
+      "label": "Job: Sensor dashboard",
+      "blocks": [
+        "A job checklist for showing sensor values on a display. The order is the path.",
+        "Photo and measurements. Put the picture of the board, the sensor, and the display here. Note the pin labels.",
+        "1. Sensor. Add the sensor. Open Job: Add a sensor.",
+        "2. Display. Add the display. Open Displays.",
+        "3. Code. Read the sensor. Write the value to the display. Update it on a timer.",
+        "4. Check. The value changes when the sensor does. The display stays readable.",
+        "5. Off course. If the display is blank, check the power and the address. Open Displays.",
+        "Resources: the sensor sheet. The display sheet. The board pinout.",
+        "Status: seed. Deepen with the sensor and the display models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 32
+    },
+    {
+      "id": "note_entity_power_supplies_voltage_regulators",
+      "nodeId": "entity_power_supplies",
+      "title": "Voltage regulators",
+      "label": "Voltage regulators",
+      "blocks": [
+        "A voltage regulator holds a steady output voltage. Linear and switching are the common types.",
+        "Linear. Simple. Wastes the extra voltage as heat. Needs a heatsink if the drop is large.",
+        "Switching. Efficient. Needs the inductor and the capacitors the sheet names.",
+        "Check. The output stays in range with and without the load. The part does not get too hot.",
+        "Status: seed. Deepen with the regulator part and the input voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_components_connectors",
+      "nodeId": "entity_components",
+      "title": "Connectors",
+      "label": "Connectors",
+      "blocks": [
+        "A connector joins wires or boards. The type must match the current and the environment.",
+        "Types. Header, terminal block, barrel jack, USB, or a locking connector. Match the current and the vibration.",
+        "Polarity. Keyed connectors prevent reverse connection. Use them on power.",
+        "Check. The connector seats fully. The contacts are clean. The current rating is higher than the load.",
+        "Status: seed. Deepen with the connector type and the load current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 7
+    },
+    {
+      "id": "note_entity_electronics_job:_data_logger",
+      "nodeId": "entity_electronics",
+      "title": "Job: Data logger",
+      "label": "Job: Data logger",
+      "blocks": [
+        "A job checklist for logging sensor values over time. The order is the path.",
+        "Photo and measurements. Put the picture of the board, the sensor, and the storage here. Note the pin labels.",
+        "1. Sensor. Add the sensor. Open Job: Add a sensor.",
+        "2. Storage. SD card or the board memory. Match the interface.",
+        "3. Code. Read the sensor on a timer. Write the value and the time. Confirm the file grows.",
+        "4. Check. The file has new lines. The values change when the sensor does.",
+        "5. Off course. If the file is empty, check the card and the power. Open Power supplies.",
+        "Resources: the sensor sheet. The storage sheet. The board pinout.",
+        "Status: seed. Deepen with the sensor and the storage type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 33
+    },
+    {
+      "id": "note_entity_components_optocouplers",
+      "nodeId": "entity_components",
+      "title": "Optocouplers",
+      "label": "Optocouplers",
+      "blocks": [
+        "An optocoupler isolates two circuits with light. The input side drives an LED. The output side is a phototransistor.",
+        "Why. It keeps high voltage or noisy ground away from the board.",
+        "Pins. Input LED and output transistor. Match the sheet. A resistor on the LED is required.",
+        "Check. The output switches when the input is driven. No direct electrical path between the sides.",
+        "Status: seed. Deepen with the part sheet and the voltages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 8
+    },
+    {
+      "id": "note_entity_electronics_current_sensors",
+      "nodeId": "entity_electronics",
+      "title": "Current sensors",
+      "label": "Current sensors",
+      "blocks": [
+        "A current sensor measures the current in a wire. Hall-effect and shunt are the common types.",
+        "Hall-effect. Clips around the wire. No break in the circuit. Open Hall Effect Sensors.",
+        "Shunt. A small resistor in the path. The voltage across it is the current. Needs an amplifier.",
+        "Check. The reading matches a known load. The sensor does not get hot.",
+        "Status: seed. Deepen with the sensor type and the expected current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 34
+    },
+    {
+      "id": "note_entity_electronics_job:_motor_control",
+      "nodeId": "entity_electronics",
+      "title": "Job: Motor control",
+      "label": "Job: Motor control",
+      "blocks": [
+        "A job checklist for controlling a motor from a board. The order is the path.",
+        "Photo and measurements. Put the picture of the motor, the driver, and the board here. Note the pin labels.",
+        "1. Driver. Match the motor type. Open Motors.",
+        "2. Power. Separate supply for the motor if the board cannot handle the current. Common ground.",
+        "3. Signal. Connect the control pins. Open What a pin can do.",
+        "4. Code. Start, stop, and reverse. Confirm the motor responds.",
+        "5. Off course. If the driver gets hot, check the current and the heatsink. Open MOSFET drivers.",
+        "Resources: the motor sheet. The driver sheet. The board pinout.",
+        "Status: seed. Deepen with the motor and the driver models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 35
+    },
+    {
+      "id": "note_entity_electronics_encoders",
+      "nodeId": "entity_electronics",
+      "title": "Encoders",
+      "label": "Encoders",
+      "blocks": [
+        "An encoder reports position or speed. Incremental and absolute are the common types.",
+        "Incremental. Two signals in quadrature. The count tracks the movement. Needs a reference for absolute position.",
+        "Absolute. Reports the position directly. No count needed.",
+        "Check. The count or the position changes when the shaft turns. The direction is correct.",
+        "Status: seed. Deepen with the encoder type and the resolution."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 36
+    },
+    {
+      "id": "note_entity_electronics_limit_switches",
+      "nodeId": "entity_electronics",
+      "title": "Limit switches",
+      "label": "Limit switches",
+      "blocks": [
+        "A limit switch stops motion at the end of travel. It is a simple switch on a moving part.",
+        "Type. Mechanical or optical. Mechanical is a contact. Optical is a beam.",
+        "Wiring. Normally open or normally closed. The code must see the stop.",
+        "Check. The switch changes state at the end of travel. The motor stops.",
+        "Status: seed. Deepen with the switch type and the motion range."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 37
+    },
+    {
+      "id": "note_entity_electronics_job:_closed-loop_control",
+      "nodeId": "entity_electronics",
+      "title": "Job: Closed-loop control",
+      "label": "Job: Closed-loop control",
+      "blocks": [
+        "A job checklist for closed-loop control. The order is the path.",
+        "Photo and measurements. Put the picture of the motor, the encoder, and the board here. Note the pin labels.",
+        "1. Motor. Add the motor and the driver. Open Job: Motor control.",
+        "2. Encoder. Add the encoder. Open Encoders.",
+        "3. Code. Read the encoder. Compare to the target. Adjust the motor. Confirm it holds the position.",
+        "4. Check. The position stays at the target. It recovers when you move it.",
+        "5. Off course. If it oscillates, lower the gain. Open Encoders.",
+        "Resources: the motor sheet. The encoder sheet. The board pinout.",
+        "Status: seed. Deepen with the motor and the encoder models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 38
+    },
+    {
+      "id": "note_entity_electronics_pid_basics",
+      "nodeId": "entity_electronics",
+      "title": "PID basics",
+      "label": "PID basics",
+      "blocks": [
+        "PID is a control loop. It adjusts the output to hold a target.",
+        "P. Proportional. Bigger error, bigger correction.",
+        "I. Integral. Fixes the steady error that P leaves.",
+        "D. Derivative. Slows the correction as the error shrinks.",
+        "Check. The value reaches the target and stays. It does not oscillate. Open Job: Closed-loop control.",
+        "Status: seed. Deepen with the plant and the gains."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 39
+    },
+    {
+      "id": "note_entity_electronics_endstops",
+      "nodeId": "entity_electronics",
+      "title": "Endstops",
+      "label": "Endstops",
+      "blocks": [
+        "An endstop is the hard stop at the end of travel. It is the limit switch plus the mechanical stop.",
+        "Switch. Open Limit switches.",
+        "Mechanical. A hard stop the part cannot pass. The switch trips before the hard stop.",
+        "Check. The switch trips. The motor stops. The part does not hit the hard stop.",
+        "Status: seed. Deepen with the motion range and the switch type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 40
+    },
+    {
+      "id": "note_entity_electronics_jobs_to_add_later",
+      "nodeId": "entity_electronics",
+      "title": "Jobs to add later",
+      "label": "Jobs to add later",
+      "blocks": [
+        "Jobs that came up while filling this field. Add them when the field is ready.",
+        "CNC motion. A job that uses motors, encoders, and endstops together.",
+        "3D printer axis. A job for one axis with a stepper, an endstop, and a limit.",
+        "Temperature control. A job that holds a temperature with a sensor and a heater.",
+        "Status: list. Add the pages when the parts are in place."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 41
+    },
+    {
+      "id": "note_entity_circuits_jobs_to_add_later",
+      "nodeId": "entity_circuits",
+      "title": "Jobs to add later",
+      "label": "Jobs to add later",
+      "blocks": [
+        "Jobs that came up while filling this field. Add them when the field is ready.",
+        "Whole-house rewire. A job that covers every circuit in a house.",
+        "Panel upgrade with utility. A job that includes the utility disconnect and the inspection.",
+        "EV charger install. A job for a Level 2 charger with the dedicated circuit and the permit.",
+        "Solar interconnection. A job that covers the backfeed, the disconnect, and the utility agreement.",
+        "Status: list. Add the pages when the parts are in place."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 32
+    },
+    {
+      "id": "note_entity_electronics_heaters",
+      "nodeId": "entity_electronics",
+      "title": "Heaters",
+      "label": "Heaters",
+      "blocks": [
+        "A heater turns electrical energy into heat. Resistive and PTC are the common types.",
+        "Resistive. A wire or a element. The power is voltage times current. Needs a control if it can overheat.",
+        "PTC. Resistance rises with temperature. It self-limits.",
+        "Check. The heater warms. It does not exceed the temperature the job allows. The control works.",
+        "Status: seed. Deepen with the heater type and the temperature limit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 42
+    },
+    {
+      "id": "note_entity_electronics_thermistors",
+      "nodeId": "entity_electronics",
+      "title": "Thermistors",
+      "label": "Thermistors",
+      "blocks": [
+        "A thermistor changes resistance with temperature. NTC and PTC are the common types.",
+        "NTC. Resistance falls as temperature rises. The common sensor type.",
+        "PTC. Resistance rises as temperature rises.",
+        "Check. The resistance changes when you warm or cool it. The reading matches a known temperature.",
+        "Status: seed. Deepen with the thermistor type and the expected range."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 43
+    },
+    {
+      "id": "note_entity_electronics_job:_temperature_control",
+      "nodeId": "entity_electronics",
+      "title": "Job: Temperature control",
+      "label": "Job: Temperature control",
+      "blocks": [
+        "A job checklist for holding a temperature. The order is the path.",
+        "Photo and measurements. Put the picture of the heater, the sensor, and the board here. Note the pin labels.",
+        "1. Sensor. Add the thermistor or the sensor. Open Thermistors.",
+        "2. Heater. Add the heater. Open Heaters. Use a driver if the board cannot switch it.",
+        "3. Code. Read the temperature. Compare to the target. Switch the heater. Open PID basics.",
+        "4. Check. The temperature reaches the target and holds. It does not overshoot badly.",
+        "5. Off course. If it runs away, power off. Check the sensor and the control. Open Thermistors.",
+        "Resources: the heater sheet. The sensor sheet. The board pinout.",
+        "Status: seed. Deepen with the heater and the sensor models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 44
+    },
+    {
+      "id": "note_entity_components_solid-state_relays",
+      "nodeId": "entity_components",
+      "title": "Solid-state relays",
+      "label": "Solid-state relays",
+      "blocks": [
+        "A solid-state relay switches with no moving parts. It uses a semiconductor instead of a coil and contacts.",
+        "Input. A low-voltage signal. Often opto-isolated. Open Optocouplers.",
+        "Output. The load side. Match the voltage and the current. No arc.",
+        "Check. The load switches. The relay does not get hot. No click.",
+        "Status: seed. Deepen with the relay sheet and the load current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 9
+    },
+    {
+      "id": "note_entity_electronics_contactors",
+      "nodeId": "entity_electronics",
+      "title": "Contactors",
+      "label": "Contactors",
+      "blocks": [
+        "A contactor is a heavy-duty relay for motors and large loads. It has a coil and high-current contacts.",
+        "Coil. The control voltage. Match the sheet.",
+        "Contacts. The load current. Often three-phase for motors.",
+        "Check. The contactor pulls in. The load starts. The coil does not buzz.",
+        "Status: seed. Deepen with the contactor sheet and the motor current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 45
+    },
+    {
+      "id": "note_entity_electronics_job:_heater_control",
+      "nodeId": "entity_electronics",
+      "title": "Job: Heater control",
+      "label": "Job: Heater control",
+      "blocks": [
+        "A job checklist for switching a heater with a solid-state relay or a contactor. The order is the path.",
+        "Photo and measurements. Put the picture of the heater, the relay, and the board here. Note the pin labels.",
+        "1. Relay. Match the heater current. Open Solid-state relays or Contactors.",
+        "2. Sensor. Add the temperature sensor. Open Thermistors.",
+        "3. Code. Read the temperature. Switch the relay. Open Job: Temperature control.",
+        "4. Check. The heater turns on and off. The temperature holds. The relay does not get hot.",
+        "5. Off course. If the heater stays on, power off. Check the relay and the code.",
+        "Resources: the heater sheet. The relay sheet. The board pinout.",
+        "Status: seed. Deepen with the heater and the relay models."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 46
+    },
+    {
+      "id": "note_entity_components_fuses",
+      "nodeId": "entity_components",
+      "title": "Fuses",
+      "label": "Fuses",
+      "blocks": [
+        "A fuse opens when the current is too high. It protects the wire and the parts.",
+        "Type. Fast-blow or slow-blow. Match the load. A motor needs slow-blow.",
+        "Rating. The current rating is higher than the normal load and lower than the wire rating.",
+        "Check. The fuse is the right size. It opens on a short. It does not open on a normal start.",
+        "Status: seed. Deepen with the load current and the wire size."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_circuit_protection",
+      "nodeId": "entity_electronics",
+      "title": "Circuit protection",
+      "label": "Circuit protection",
+      "blocks": [
+        "Circuit protection stops a fault from damaging the board or starting a fire.",
+        "Fuse. Opens on overcurrent. Open Fuses.",
+        "PTC. Resets when it cools. Good for a board that can recover.",
+        "Crowbar. Shorts the supply on overvoltage. Needs a fuse upstream.",
+        "Check. The protection opens or limits on a fault. The board survives.",
+        "Status: seed. Deepen with the fault current and the part ratings."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 47
+    },
+    {
+      "id": "note_entity_electronics_job:_add_protection",
+      "nodeId": "entity_electronics",
+      "title": "Job: Add protection",
+      "label": "Job: Add protection",
+      "blocks": [
+        "A job checklist for adding protection to a build. The order is the path.",
+        "Photo and measurements. Put the picture of the supply, the fuse, and the board here. Note the ratings.",
+        "1. Fuse. Match the wire and the load. Open Fuses.",
+        "2. PTC or crowbar. Add if the board can recover or if overvoltage is a risk. Open Circuit protection.",
+        "3. Check. A short opens the fuse. An overvoltage trips the crowbar. The board is not damaged.",
+        "4. Off course. If the fuse opens on a normal load, the rating is too low. Raise it or fix the load.",
+        "Resources: the fuse sheet. The board current draw.",
+        "Status: seed. Deepen with the supply and the load current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 48
+    },
+    {
+      "id": "note_entity_electronics_grounding",
+      "nodeId": "entity_electronics",
+      "title": "Grounding",
+      "label": "Grounding",
+      "blocks": [
+        "Ground is the common return path. A clean ground keeps the signals clean.",
+        "Star. All grounds meet at one point. Good for a small board.",
+        "Plane. A solid copper plane. Good for a larger board.",
+        "Check. No ground loops. The signals are clean. The board does not reset on a load switch.",
+        "Status: seed. Deepen with the board layout and the load currents."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 49
+    },
+    {
+      "id": "note_entity_electronics_shielding",
+      "nodeId": "entity_electronics",
+      "title": "Shielding",
+      "label": "Shielding",
+      "blocks": [
+        "Shielding keeps noise out or in. A metal can or a braid around a cable.",
+        "Cable. A shield around the signal wires. Ground the shield at one end.",
+        "Board. A metal can over a noisy part. Ground the can.",
+        "Check. The noise drops when the shield is in place. The signal is still there.",
+        "Status: seed. Deepen with the noise source and the shield type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 50
+    },
+    {
+      "id": "note_entity_electronics_job:_reduce_noise",
+      "nodeId": "entity_electronics",
+      "title": "Job: Reduce noise",
+      "label": "Job: Reduce noise",
+      "blocks": [
+        "A job checklist for reducing noise in a build. The order is the path.",
+        "Photo and measurements. Put the picture of the board and the noisy wires here. Note the ground points.",
+        "1. Ground. Clean the ground. Open Grounding.",
+        "2. Shield. Add a shield if the noise is from outside. Open Shielding.",
+        "3. Decouple. Add capacitors near the noisy parts. Open Capacitors.",
+        "4. Check. The noise is lower. The signal is still clean.",
+        "5. Off course. If the noise is worse, check the ground path. Open Grounding.",
+        "Resources: the board layout. The part sheets.",
+        "Status: seed. Deepen with the noise source and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 51
+    },
+    {
+      "id": "note_entity_electronics_decoupling",
+      "nodeId": "entity_electronics",
+      "title": "Decoupling",
+      "label": "Decoupling",
+      "blocks": [
+        "Decoupling keeps the supply clean at the part. A capacitor near the power pins.",
+        "Where. As close as possible to the power and ground pins of the noisy or fast part.",
+        "Value. A small ceramic for high frequency. A larger one for lower frequency. Open Capacitors.",
+        "Check. The supply stays clean when the part switches. The part does not reset.",
+        "Status: seed. Deepen with the part and the frequency."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 52
+    },
+    {
+      "id": "note_entity_electronics_layout_rules",
+      "nodeId": "entity_electronics",
+      "title": "Layout rules",
+      "label": "Layout rules",
+      "blocks": [
+        "Layout rules keep the board quiet and reliable.",
+        "Short. Keep high-current and high-speed traces short.",
+        "Separate. Keep noisy traces away from sensitive ones.",
+        "Ground. Use a plane or a star. Open Grounding.",
+        "Check. The board works. The signals are clean. Nothing gets hot that should not.",
+        "Status: seed. Deepen with the board and the signals."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 53
+    },
+    {
+      "id": "note_entity_electronics_job:_lay_out_a_board",
+      "nodeId": "entity_electronics",
+      "title": "Job: Lay out a board",
+      "label": "Job: Lay out a board",
+      "blocks": [
+        "A job checklist for laying out a board. The order is the path.",
+        "Photo and measurements. Put the picture of the schematic and the board outline here. Note the connector positions.",
+        "1. Parts. Place the parts. Match the schematic. Open Layout rules.",
+        "2. Power. Route the power and ground first. Open Grounding and Decoupling.",
+        "3. Signals. Route the signals. Keep them short and separated.",
+        "4. Check. The board matches the schematic. The power is clean. The signals are clean.",
+        "5. Off course. If a signal is noisy, check the ground and the decoupling. Open Decoupling.",
+        "Resources: the schematic. The part sheets.",
+        "Status: seed. Deepen with the schematic and the board size."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 54
+    },
+    {
+      "id": "note_entity_electronics_schematic_capture",
+      "nodeId": "entity_electronics",
+      "title": "Schematic capture",
+      "label": "Schematic capture",
+      "blocks": [
+        "A schematic is the drawing of the circuit. It shows every part and every connection.",
+        "Parts. Every part has a symbol and a value. Match the sheet.",
+        "Nets. Every wire has a name. Power and ground are named.",
+        "Check. The schematic matches the intent. No floating pins. No shorts.",
+        "Status: seed. Deepen with the tool and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 55
+    },
+    {
+      "id": "note_entity_electronics_bill_of_materials",
+      "nodeId": "entity_electronics",
+      "title": "Bill of materials",
+      "label": "Bill of materials",
+      "blocks": [
+        "A bill of materials lists every part, the quantity, and where to get it.",
+        "Columns. Part number, value, package, quantity, supplier, and price.",
+        "Match. The BOM matches the schematic. No missing parts.",
+        "Check. You can order from the BOM. The parts arrive and fit.",
+        "Status: seed. Deepen with the suppliers and the quantities."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 56
+    },
+    {
+      "id": "note_entity_electronics_job:_order_and_build",
+      "nodeId": "entity_electronics",
+      "title": "Job: Order and build",
+      "label": "Job: Order and build",
+      "blocks": [
+        "A job checklist for ordering the parts and building the board. The order is the path.",
+        "Photo and measurements. Put the picture of the schematic and the board outline here. Note the quantities.",
+        "1. Schematic. Capture the schematic. Open Schematic capture.",
+        "2. BOM. Make the BOM. Open Bill of materials.",
+        "3. Order. Order the parts. Confirm the packages match.",
+        "4. Build. Place and solder. Open Job: Lay out a board if you are making the board.",
+        "5. Check. The board powers. The circuit does what the schematic says.",
+        "6. Off course. If a part is wrong, stop. Check the BOM against the schematic.",
+        "Resources: the schematic. The BOM. The part sheets.",
+        "Status: seed. Deepen with the circuit and the suppliers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 57
     }
   ]
 }

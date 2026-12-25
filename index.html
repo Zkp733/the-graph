@@ -80,6 +80,7 @@
       height: 36px;
     }
     #ui { overflow-y: auto; scrollbar-gutter: stable; direction: rtl; }
+    #ui.notes-open #notebook-list, #ui.notes-open #note-editor-wrap { overflow: visible; max-height: none; }
     #ui > * { direction: ltr; }
     #ui::-webkit-scrollbar { width: 6px; background: #1a1a1a; }
     #ui::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
@@ -4139,7 +4140,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           html += `<div class="nb-section">Notes to be sorted</div>`;
           html += unsorted.map(n => nodeRow(n)).join("");
         }
-        html += `<button data-new-note="1" style="margin:8px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
+        if (current.node_type !== "region") html += `<button data-new-note="1" style="margin:8px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
       list.innerHTML = html;
         document.getElementById("note-editor-wrap").classList.remove("open");
         const regionsList = document.getElementById("regions-list");
@@ -4260,7 +4261,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
 
 
 
-      html += `<button data-new-note="1" style="margin:8px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
+      if (current.node_type !== "region") html += `<button data-new-note="1" style="margin:8px 0; padding:4px 8px; background:#333; color:#fff; border-radius:4px; cursor:pointer;">+ New note</button>`;
       list.innerHTML = html;
       
       list.querySelectorAll("[data-new-note]").forEach(el => {
@@ -4311,8 +4312,9 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           const box = document.getElementById("group-" + gid);
           if (!box) return;
           const open = box.style.display !== "none";
-          box.style.display = open ? "none" : "block";
-          el.querySelector(".group-arrow").textContent = open ? "▸" : "▾";
+          box.style.display = open ? "none" : "";
+          const arrow = el.querySelector(".group-arrow");
+          if (arrow) arrow.textContent = open ? "▶" : "▼";
         };
       });
 

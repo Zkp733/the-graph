@@ -185,7 +185,7 @@
     .tree-item.hit-selected, .nb-row.selected { background: #243044; }
     #search-row #search-notes { display: none; }
     #search-row.open #search-notes.has-hits { display: block; }
-    #notebook-panel {
+    #notebook-panel { background: #1b1b1b;
       margin-top: 0;
       padding-top: 0;
       display: none;
@@ -3333,6 +3333,27 @@
         html += items.map(j => `<div class="nb-item" style="padding:6px 8px 6px 16px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("");
       }
       list.innerHTML = html || "<div style='padding:8px;'>No job pages yet.</div>";
+      
+      let dragSrc = null;
+      list.querySelectorAll(".nb-row[data-id]").forEach(row => {
+        row.draggable = true;
+        row.ondragstart = (e) => { dragSrc = row; e.dataTransfer.effectAllowed = "move"; };
+        row.ondragover = (e) => { e.preventDefault(); };
+        row.ondrop = (e) => {
+          e.preventDefault();
+          if (!dragSrc || dragSrc === row) return;
+          const parent = row.parentNode;
+          if (dragSrc.parentNode !== parent) return;
+          parent.insertBefore(dragSrc, row);
+          const ids = [...parent.querySelectorAll("[data-id]")].map(el => el.dataset.id);
+          ids.forEach((id, i) => {
+            const n = notebookNotes.find(x => x.id === id);
+            if (n) n.order = i;
+          });
+          saveNotes();
+        };
+      });
+
       list.querySelectorAll("[data-id]").forEach(el => {
         el.onclick = () => {
           const note = jobs.find(n => n.id === el.dataset.id);
@@ -4198,19 +4219,22 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
       pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div>`;
-      html += `<div class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
+      html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow">▾</span> About</div><div id="about-box" class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
       const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
       for (const name of order) {
         const items = groups[name];
         if (!items.length) continue;
         any = true;
-        html += `<div class="nb-section">${name} <span class="nb-count">${items.length}</span></div>`;
+        const gid = name.toLowerCase();
+        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow">▾</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div id="group-${gid}">`;
         html += items.map(n => {
           const st = n.props?.status || "";
           const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
           return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div>`;
         }).join("");
+        html += `</div>`;
       }
       if (!any) html += `<div class="nb-empty">No pages yet</div>`;
       html += `<div class="nb-section">Children</div>`;
@@ -4221,6 +4245,30 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           }).join("")
         : `<div class="nb-empty">No further items</div>`}</div>`;
       list.innerHTML = html;
+      
+      list.querySelectorAll("[data-about-toggle]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          const box = document.getElementById("about-box");
+          if (!box) return;
+          const open = box.style.display !== "none";
+          box.style.display = open ? "none" : "block";
+          el.querySelector(".group-arrow").textContent = open ? "▸" : "▾";
+        };
+      });
+
+      list.querySelectorAll("[data-group-toggle]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          const gid = el.dataset.groupToggle;
+          const box = document.getElementById("group-" + gid);
+          if (!box) return;
+          const open = box.style.display !== "none";
+          box.style.display = open ? "none" : "block";
+          el.querySelector(".group-arrow").textContent = open ? "▸" : "▾";
+        };
+      });
+
       list.querySelectorAll("[data-id]").forEach(el => {
         el.onclick = () => {
           const note = notebookNotes.find(n => n.id === el.dataset.id);

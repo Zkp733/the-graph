@@ -14970,6 +14970,51 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 6
+    },
+    {
+      "id": "note_entity_nikola_tesla_about",
+      "nodeId": "entity_nikola_tesla",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nikola Tesla worked on alternating current, motors, and wireless power.",
+        "His work on AC systems made long-distance power transmission practical. His induction motor is still used. His ideas on wireless power are still being explored.",
+        "He connects to Electromagnetism, Power & Electrical, and the physics of generators and motors.",
+        "Status: condensed. This is a person node. The work is in the connected topics."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_elon_musk_about",
+      "nodeId": "entity_elon_musk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Elon Musk and his teams work on electric vehicles, batteries, solar, and energy storage.",
+        "Tesla (the company) builds electric cars and energy products. SpaceX works on rockets. The work pushes battery technology, solar, and electric transport.",
+        "He connects to Power & Electrical, Electronics, and the practical use of electricity.",
+        "Status: condensed. This is a person node. The work is in the connected topics."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_building_circuits_siemens",
+      "nodeId": "entity_building_circuits",
+      "title": "Siemens panels and breakers",
+      "label": "Siemens panels and breakers",
+      "blocks": [
+        "Siemens makes panels and breakers for residential and commercial use.",
+        "The panels are load centers. The breakers are available in standard, AFCI, and GFCI types. They are a common brand in the field.",
+        "This is a product note. It sits under Building Circuits because that is where the panel and the breaker work lives.",
+        "Status: condensed. This is a brand. The concept pages cover the panel and the breaker."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 100
     }
   ]
 }

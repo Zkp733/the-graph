@@ -28294,7 +28294,7 @@
     {
       "id": "entity_electrical_service",
       "label": "Electrical Service",
-      "primary_parent": "entity_power_electrical",
+      "primary_parent": "entity_services_trade",
       "description": "The job of getting power to a building and using it safely. It sits under Power & Electrical. The physics of current is Electrical Energy, in Matter & Energy. Codes and inspection are the check. A house, a panel, a generator, and solar are the cases that hang on the steps. This page is how those connect for the job.",
       "node_type": "concept",
       "confidence": 5,
@@ -28306,7 +28306,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_services_trade"
+      ]
     },
     {
       "id": "entity_telecommunications",
@@ -42923,6 +42926,14 @@
         "entity_electrical_service"
       ],
       "primary_parent": "entity_electrical_service"
+    },
+    {
+      "id": "entity_nikola_tesla",
+      "label": "Nikola Tesla",
+      "parents": [
+        "entity_electromagnetism"
+      ],
+      "primary_parent": "entity_electromagnetism"
     }
   ],
   "edges": [
@@ -49902,7 +49913,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_power_electrical",
+      "source": "entity_services_trade",
       "target": "entity_electrical_service",
       "relation_type": "contains"
     },
@@ -54839,6 +54850,11 @@
     {
       "source": "entity_electrical_service",
       "target": "entity_building_circuits",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_electromagnetism",
+      "target": "entity_nikola_tesla",
       "relation_type": "contains"
     }
   ]

@@ -12978,6 +12978,846 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_governor",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: governor",
+      "label": "What this is: governor",
+      "blocks": [
+        "A governor controls the speed of a generator engine.",
+        "It holds the frequency under changing load. It can be mechanical or electronic.",
+        "It is the part that keeps the AC stable.",
+        "Status: seed. Deepen with the generator and the governor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_avr",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: AVR",
+      "label": "What this is: AVR",
+      "blocks": [
+        "An AVR is an automatic voltage regulator.",
+        "It holds the voltage of a generator under changing load. It adjusts the field.",
+        "It is the part that keeps the voltage stable.",
+        "Status: seed. Deepen with the generator and the AVR."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_fault_current",
+      "nodeId": "entity_circuits",
+      "title": "What this is: fault current",
+      "label": "What this is: fault current",
+      "blocks": [
+        "Fault current is the current that flows during a short.",
+        "It is large. The breaker must interrupt it. The wire must survive it.",
+        "It is a check on the protection.",
+        "Status: seed. Deepen with the breaker and the available fault current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_available_fault_current",
+      "nodeId": "entity_circuits",
+      "title": "What this is: available fault current",
+      "label": "What this is: available fault current",
+      "blocks": [
+        "Available fault current is the maximum current the utility can deliver to a short.",
+        "The breaker must be rated to interrupt it. A breaker that cannot will fail.",
+        "It is a check on the main breaker.",
+        "Status: seed. Deepen with the utility and the breaker."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_trace",
+      "nodeId": "entity_electronics",
+      "title": "What this is: trace",
+      "label": "What this is: trace",
+      "blocks": [
+        "A trace is the copper path on a board.",
+        "It has a width and a thickness. The width must carry the current. The length affects the signal.",
+        "It is the wire on a board.",
+        "Status: seed. Deepen with the board and the current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_pad",
+      "nodeId": "entity_electronics",
+      "title": "What this is: pad",
+      "label": "What this is: pad",
+      "blocks": [
+        "A pad is the copper area where a part is soldered.",
+        "It has a size and a shape. It must match the part. It must hold the solder.",
+        "It is the landing for a part.",
+        "Status: seed. Deepen with the part and the footprint."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_transfer_time",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: transfer time",
+      "label": "What this is: transfer time",
+      "blocks": [
+        "Transfer time is the time a transfer switch takes to move from one source to the other.",
+        "A shorter time is better for sensitive loads. Some loads can ride through a short transfer.",
+        "It is a check on the switch.",
+        "Status: seed. Deepen with the switch sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_selective_coordination",
+      "nodeId": "entity_circuits",
+      "title": "What this is: selective coordination",
+      "label": "What this is: selective coordination",
+      "blocks": [
+        "Selective coordination is the arrangement of breakers so the one closest to the fault opens first.",
+        "It keeps the rest of the system on. It requires breakers that work together.",
+        "It is a check on multi-level systems.",
+        "Status: seed. Deepen with the breakers and the fault."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_alternator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: alternator",
+      "label": "What this is: alternator",
+      "blocks": [
+        "An alternator is the part of a generator that makes the electricity.",
+        "It is driven by the engine. It has a field and a stator. The AVR controls the field.",
+        "It is the electrical half of a generator.",
+        "Status: seed. Deepen with the generator and the AVR."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_starter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: starter",
+      "label": "What this is: starter",
+      "blocks": [
+        "A starter is the motor that cranks a generator engine.",
+        "It needs a battery. It needs a solenoid. It must crank long enough for the engine to start.",
+        "It is the part that starts the generator.",
+        "Status: seed. Deepen with the generator and the battery."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_load_calculation",
+      "nodeId": "entity_circuits",
+      "title": "What this is: load calculation",
+      "label": "What this is: load calculation",
+      "blocks": [
+        "A load calculation is the sum of the loads a service or a generator must carry.",
+        "It includes the general load, the fixed appliances, and the largest motor. It sets the size of the service or the generator.",
+        "It is the first step for a panel or a generator.",
+        "Status: seed. Deepen with the loads and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_demand_factor",
+      "nodeId": "entity_circuits",
+      "title": "What this is: demand factor",
+      "label": "What this is: demand factor",
+      "blocks": [
+        "A demand factor is the reduction applied to a load because not every load runs at once.",
+        "It is used in a load calculation. It is set by the code. It is not a guess.",
+        "It is a part of the load calculation.",
+        "Status: seed. Deepen with the code and the loads."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_footprint",
+      "nodeId": "entity_electronics",
+      "title": "What this is: footprint",
+      "label": "What this is: footprint",
+      "blocks": [
+        "A footprint is the pattern of pads for a part on a board.",
+        "It must match the part. A wrong footprint means the part will not fit or will not solder.",
+        "It is the landing for a part.",
+        "Status: seed. Deepen with the part and the datasheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_silkscreen",
+      "nodeId": "entity_electronics",
+      "title": "What this is: silkscreen",
+      "label": "What this is: silkscreen",
+      "blocks": [
+        "Silkscreen is the ink on a board that labels the parts and the pins.",
+        "It shows the reference, the polarity, and the pin 1. It does not carry current.",
+        "It is the guide for assembly and for debug.",
+        "Status: seed. Deepen with the board and the labels."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_battery_charger",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: battery charger",
+      "label": "What this is: battery charger",
+      "blocks": [
+        "A battery charger keeps the starter battery of a generator charged.",
+        "It can be a trickle charger or a maintainer. It is required for a standby generator.",
+        "It is the part that keeps the generator ready to start.",
+        "Status: seed. Deepen with the generator and the battery."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_service_size",
+      "nodeId": "entity_circuits",
+      "title": "What this is: service size",
+      "label": "What this is: service size",
+      "blocks": [
+        "The service size is the amperage of the main service.",
+        "It is set by the load calculation. It is 100 A, 200 A, or larger. It sets the main breaker and the wire.",
+        "It is the capacity of the building.",
+        "Status: seed. Deepen with the load calculation and the utility."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_block_heater",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: block heater",
+      "label": "What this is: block heater",
+      "blocks": [
+        "A block heater warms the engine of a generator so it can start in the cold.",
+        "It is plugged in. It is required in cold climates. It is part of the cold-start system.",
+        "It is the part that makes a cold start possible.",
+        "Status: seed. Deepen with the generator and the climate."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_battery_heater",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: battery heater",
+      "label": "What this is: battery heater",
+      "blocks": [
+        "A battery heater keeps the starter battery warm so it can crank.",
+        "It is used with a block heater. It is required in cold climates.",
+        "It is the part that keeps the battery ready.",
+        "Status: seed. Deepen with the battery and the climate."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_panel_schedule",
+      "nodeId": "entity_circuits",
+      "title": "What this is: panel schedule",
+      "label": "What this is: panel schedule",
+      "blocks": [
+        "A panel schedule is the list of what each breaker feeds.",
+        "It is on the panel door. It must be accurate. It is the map of the system.",
+        "It is required for service and for troubleshooting.",
+        "Status: seed. Deepen with the panel and the circuits."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_circuit_directory",
+      "nodeId": "entity_circuits",
+      "title": "What this is: circuit directory",
+      "label": "What this is: circuit directory",
+      "blocks": [
+        "A circuit directory is another name for the panel schedule.",
+        "It lists the breaker, the load, and the location. It must match the actual wiring.",
+        "It is the map of the panel.",
+        "Status: seed. Deepen with the panel and the circuits."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_solder_mask",
+      "nodeId": "entity_electronics",
+      "title": "What this is: solder mask",
+      "label": "What this is: solder mask",
+      "blocks": [
+        "Solder mask is the coating that keeps solder off the traces.",
+        "It is usually green. It leaves the pads open. It prevents bridges.",
+        "It is the protection on a board.",
+        "Status: seed. Deepen with the board and the process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_copper_weight",
+      "nodeId": "entity_electronics",
+      "title": "What this is: copper weight",
+      "label": "What this is: copper weight",
+      "blocks": [
+        "Copper weight is the thickness of the copper on a board.",
+        "It is measured in ounces. A heavier copper carries more current. It is a choice in the layout.",
+        "It is a check on the current a trace can carry.",
+        "Status: seed. Deepen with the board and the current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_exercise_timer",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: exercise timer",
+      "label": "What this is: exercise timer",
+      "blocks": [
+        "An exercise timer is the clock that starts a standby generator on a schedule.",
+        "It is usually weekly. It runs the generator under no load or light load. It keeps the generator ready.",
+        "It is part of the generator controller.",
+        "Status: seed. Deepen with the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_breaker_lockout",
+      "nodeId": "entity_circuits",
+      "title": "What this is: breaker lockout",
+      "label": "What this is: breaker lockout",
+      "blocks": [
+        "A breaker lockout is a device that keeps a breaker off.",
+        "It is used for safety during work. It can be a lock or a tag. It prevents the breaker from being turned on.",
+        "It is a safety tool.",
+        "Status: seed. Deepen with the breaker and the work."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_oil_sensor",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: oil sensor",
+      "label": "What this is: oil sensor",
+      "blocks": [
+        "An oil sensor shuts a generator down when the oil pressure is low.",
+        "It protects the engine. It is a safety shutdown. It must be checked.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_temperature_sensor",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: temperature sensor",
+      "label": "What this is: temperature sensor",
+      "blocks": [
+        "A temperature sensor shuts a generator down when the engine is too hot.",
+        "It protects the engine. It is a safety shutdown. It must be checked.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_multi-wire_branch_circuit",
+      "nodeId": "entity_circuits",
+      "title": "What this is: multi-wire branch circuit",
+      "label": "What this is: multi-wire branch circuit",
+      "blocks": [
+        "A multi-wire branch circuit is two circuits that share a neutral.",
+        "The breakers must be tied so they open together. The neutral must be sized for the unbalanced load.",
+        "It is a common way to save wire.",
+        "Status: seed. Deepen with the breakers and the neutral."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_handle_tie",
+      "nodeId": "entity_circuits",
+      "title": "What this is: handle tie",
+      "label": "What this is: handle tie",
+      "blocks": [
+        "A handle tie connects two breakers so they open together.",
+        "It is required on a multi-wire branch circuit. It is not a common trip.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the breakers and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_test_point",
+      "nodeId": "entity_electronics",
+      "title": "What this is: test point",
+      "label": "What this is: test point",
+      "blocks": [
+        "A test point is a pad or a pin on a board that is meant to be probed.",
+        "It gives access to a signal or a voltage. It is labeled. It is used for debug.",
+        "It is a tool for checking a board.",
+        "Status: seed. Deepen with the board and the signals."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_fiducial",
+      "nodeId": "entity_electronics",
+      "title": "What this is: fiducial",
+      "label": "What this is: fiducial",
+      "blocks": [
+        "A fiducial is a mark on a board that a machine uses to align the parts.",
+        "It is a copper circle. It is not a part. It is required for automated assembly.",
+        "It is a guide for the machine.",
+        "Status: seed. Deepen with the board and the process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_overspeed_shutdown",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: overspeed shutdown",
+      "label": "What this is: overspeed shutdown",
+      "blocks": [
+        "An overspeed shutdown stops a generator when the engine runs too fast.",
+        "It protects the alternator and the loads. It is a safety shutdown.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_common_trip",
+      "nodeId": "entity_circuits",
+      "title": "What this is: common trip",
+      "label": "What this is: common trip",
+      "blocks": [
+        "A common trip is a breaker that opens both poles when either pole sees a fault.",
+        "It is stronger than a handle tie. It is used on 240 V circuits.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the breaker and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_low_oil_shutdown",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: low oil shutdown",
+      "label": "What this is: low oil shutdown",
+      "blocks": [
+        "A low oil shutdown stops a generator when the oil is low.",
+        "It protects the engine. It is a safety shutdown. It must be checked.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_high_temperature_shutdown",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: high temperature shutdown",
+      "label": "What this is: high temperature shutdown",
+      "blocks": [
+        "A high temperature shutdown stops a generator when the engine is too hot.",
+        "It protects the engine. It is a safety shutdown. It must be checked.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_tandem_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: tandem breaker",
+      "label": "What this is: tandem breaker",
+      "blocks": [
+        "A tandem breaker is two breakers in one slot.",
+        "It saves space in a panel. It is not allowed in every panel. It must be listed for the panel.",
+        "It is a way to add circuits.",
+        "Status: seed. Deepen with the panel and the breaker."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_quad_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: quad breaker",
+      "label": "What this is: quad breaker",
+      "blocks": [
+        "A quad breaker is four poles in two slots.",
+        "It can be two 240 V circuits or a mix. It must be listed for the panel.",
+        "It is a way to add 240 V circuits in a full panel.",
+        "Status: seed. Deepen with the panel and the breaker."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_reference_designator",
+      "nodeId": "entity_electronics",
+      "title": "What this is: reference designator",
+      "label": "What this is: reference designator",
+      "blocks": [
+        "A reference designator is the label for a part on a board.",
+        "It is R1 for a resistor, C1 for a capacitor, U1 for a chip. It matches the schematic.",
+        "It is the name of the part on the board.",
+        "Status: seed. Deepen with the schematic and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_net",
+      "nodeId": "entity_electronics",
+      "title": "What this is: net",
+      "label": "What this is: net",
+      "blocks": [
+        "A net is a set of pins that are connected.",
+        "It has a name. It is the connection in a schematic. It becomes a trace on a board.",
+        "It is the path a signal takes.",
+        "Status: seed. Deepen with the schematic and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_low_coolant_shutdown",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: low coolant shutdown",
+      "label": "What this is: low coolant shutdown",
+      "blocks": [
+        "A low coolant shutdown stops a generator when the coolant is low.",
+        "It protects the engine. It is a safety shutdown. It is on liquid-cooled generators.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_gfci_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: GFCI breaker",
+      "label": "What this is: GFCI breaker",
+      "blocks": [
+        "A GFCI breaker is a breaker that also protects against ground faults.",
+        "It protects the whole circuit. It is used when the outlets are not GFCI.",
+        "It is a breaker with extra protection.",
+        "Status: seed. Deepen with the breaker and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_coolant",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: coolant",
+      "label": "What this is: coolant",
+      "blocks": [
+        "Coolant is the liquid that carries heat away from a liquid-cooled generator engine.",
+        "It must be the right mix. It must be full. A low level triggers a shutdown.",
+        "It is part of the cooling system.",
+        "Status: seed. Deepen with the generator and the coolant."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_air_filter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: air filter",
+      "label": "What this is: air filter",
+      "blocks": [
+        "An air filter keeps dirt out of a generator engine.",
+        "It must be clean. A dirty filter reduces power and can stall the engine.",
+        "It is part of the maintenance.",
+        "Status: seed. Deepen with the generator and the filter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_afci_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: AFCI breaker",
+      "label": "What this is: AFCI breaker",
+      "blocks": [
+        "An AFCI breaker is a breaker that also protects against arc faults.",
+        "It protects the whole circuit. It is required in living areas.",
+        "It is a breaker with extra protection.",
+        "Status: seed. Deepen with the breaker and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_dual-function_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: dual-function breaker",
+      "label": "What this is: dual-function breaker",
+      "blocks": [
+        "A dual-function breaker is a breaker that does both AFCI and GFCI.",
+        "It protects against arcs and ground faults. It is used where both are required.",
+        "It is a breaker with two protections.",
+        "Status: seed. Deepen with the breaker and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_schematic",
+      "nodeId": "entity_electronics",
+      "title": "What this is: schematic",
+      "label": "What this is: schematic",
+      "blocks": [
+        "A schematic is the drawing of how the parts are connected.",
+        "It shows the nets, the parts, and the values. It is the plan for the board.",
+        "It is the source of truth for the circuit.",
+        "Status: seed. Deepen with the circuit and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_bill_of_materials",
+      "nodeId": "entity_electronics",
+      "title": "What this is: bill of materials",
+      "label": "What this is: bill of materials",
+      "blocks": [
+        "A bill of materials is the list of parts for a board.",
+        "It has the reference, the value, the package, and the quantity. It is used to order and to assemble.",
+        "It is the list of what is on the board.",
+        "Status: seed. Deepen with the board and the parts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_spark_plug",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: spark plug",
+      "label": "What this is: spark plug",
+      "blocks": [
+        "A spark plug ignites the fuel in a generator engine.",
+        "It has a gap. It must be the right type. A worn plug makes the engine hard to start.",
+        "It is part of the maintenance.",
+        "Status: seed. Deepen with the generator and the plug."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_panel_cover",
+      "nodeId": "entity_circuits",
+      "title": "What this is: panel cover",
+      "label": "What this is: panel cover",
+      "blocks": [
+        "A panel cover is the door that covers the breakers.",
+        "It must be in place. It must be labeled. It keeps fingers out of the live parts.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the panel and the schedule."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_oil_filter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: oil filter",
+      "label": "What this is: oil filter",
+      "blocks": [
+        "An oil filter keeps dirt out of a generator engine.",
+        "It must be changed with the oil. A dirty filter reduces oil flow and can damage the engine.",
+        "It is part of the maintenance.",
+        "Status: seed. Deepen with the generator and the filter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_fuel_filter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: fuel filter",
+      "label": "What this is: fuel filter",
+      "blocks": [
+        "A fuel filter keeps dirt out of a generator fuel system.",
+        "It must be clean. A dirty filter can stall the engine or prevent a start.",
+        "It is part of the maintenance.",
+        "Status: seed. Deepen with the generator and the filter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_dead_front",
+      "nodeId": "entity_circuits",
+      "title": "What this is: dead front",
+      "label": "What this is: dead front",
+      "blocks": [
+        "A dead front is the cover inside a panel that covers the live parts.",
+        "It leaves only the breaker handles exposed. It must be in place.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the panel and the cover."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_knockout",
+      "nodeId": "entity_circuits",
+      "title": "What this is: knockout",
+      "label": "What this is: knockout",
+      "blocks": [
+        "A knockout is a removable piece in a panel or a box that makes a hole for a conduit or a cable.",
+        "It must be removed cleanly. The unused ones must stay in place.",
+        "It is the entry for the wire.",
+        "Status: seed. Deepen with the panel and the conduit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_gerber",
+      "nodeId": "entity_electronics",
+      "title": "What this is: gerber",
+      "label": "What this is: gerber",
+      "blocks": [
+        "A Gerber is the file that describes a board for manufacturing.",
+        "It has the copper, the mask, the silkscreen, and the drill. It is what the board house uses.",
+        "It is the output of the layout.",
+        "Status: seed. Deepen with the board and the process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_pick_and_place",
+      "nodeId": "entity_electronics",
+      "title": "What this is: pick and place",
+      "label": "What this is: pick and place",
+      "blocks": [
+        "A pick and place file is the list of where each part goes on a board.",
+        "It has the reference, the position, and the rotation. It is used by the assembly machine.",
+        "It is the guide for assembly.",
+        "Status: seed. Deepen with the board and the process."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_hour_meter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: hour meter",
+      "label": "What this is: hour meter",
+      "blocks": [
+        "An hour meter counts the hours a generator has run.",
+        "It is used to schedule maintenance. It is on most generators.",
+        "It is the clock for the maintenance.",
+        "Status: seed. Deepen with the generator and the meter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_bushing",
+      "nodeId": "entity_circuits",
+      "title": "What this is: bushing",
+      "label": "What this is: bushing",
+      "blocks": [
+        "A bushing protects a wire where it enters a box or a panel.",
+        "It prevents the sharp edge from cutting the insulation. It is required.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the box and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
     }
   ]
 }

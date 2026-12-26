@@ -10045,6 +10045,418 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_personal_vehicles_job_job_check_a_used_car",
+      "nodeId": "entity_personal_vehicles",
+      "title": "Job: Check a used car",
+      "label": "Job: Check a used car",
+      "blocks": [
+        "A checklist for looking at a used car before you buy it.",
+        "Photo and measurements. Put the picture of the car, the odometer, and the title here. Note the year, the miles, and the asking price.",
+        "1. History. Get the vehicle history. Open Vehicle history.",
+        "2. Body. Walk the outside. Look for mismatched paint, rust, and uneven gaps. Open Body inspection.",
+        "3. Engine. Cold start. Listen for knocks. Check the oil and the coolant. Open Engine check.",
+        "4. Test drive. Brakes, steering, transmission, and alignment. Open Test drive.",
+        "5. Off course. If the title does not match the seller, stop. Do not pay until the title is clean.",
+        "Resources: the history report. A trusted mechanic. The local title office.",
+        "Status: seed. Deepen with the car and the mechanic."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_consumption_job_job_set_a_monthly_budget",
+      "nodeId": "entity_consumption",
+      "title": "Job: Set a monthly budget",
+      "label": "Job: Set a monthly budget",
+      "blocks": [
+        "A checklist for setting a monthly budget you can keep.",
+        "Photo and measurements. Put the picture of your accounts and the last month of spending here. Note the income and the fixed costs.",
+        "1. Income. Write what comes in. Open Income.",
+        "2. Fixed. List rent, utilities, insurance, and debt. Open Fixed costs.",
+        "3. Variable. List food, fuel, and the rest. Open Variable costs.",
+        "4. Save. Decide what is left and where it goes. Open Savings.",
+        "5. Off course. If the fixed costs are more than the income, stop. Cut a fixed cost before you spend.",
+        "Resources: the bank statements. A simple sheet. The debt list.",
+        "Status: seed. Deepen with the accounts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_home_maintenance_job_job_seasonal_home_check",
+      "nodeId": "entity_home_maintenance",
+      "title": "Job: Seasonal home check",
+      "label": "Job: Seasonal home check",
+      "blocks": [
+        "A checklist for checking the house at the change of season.",
+        "Photo and measurements. Put the picture of the roof, the gutters, and the furnace here. Note the season and what was last done.",
+        "1. Roof. Look for missing shingles and leaks. Open Roof.",
+        "2. Gutters. Clear the downspouts. Open Gutters.",
+        "3. HVAC. Change the filter. Test the heat or the cool. Open HVAC filter.",
+        "4. Water. Check the water heater and the hoses. Open Water heater.",
+        "5. Off course. If the roof is leaking, stop. Fix the leak before the next rain.",
+        "Resources: the filter size. The water heater manual. A ladder.",
+        "Status: seed. Deepen with the house."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_friendships_job_job_start_a_friendship",
+      "nodeId": "entity_friendships",
+      "title": "Job: Start a friendship",
+      "label": "Job: Start a friendship",
+      "blocks": [
+        "A checklist for starting a friendship that lasts.",
+        "Photo and measurements. Put the note of who and where you met here. Note what you have in common.",
+        "1. Meet. Be where people who share the interest are. Open Meeting people.",
+        "2. Talk. Ask about them. Listen. Open Conversation.",
+        "3. Follow. Do the next thing you said you would. Open Follow through.",
+        "4. Repeat. See them again in the same place. Open Consistency.",
+        "5. Off course. If they do not reply, stop. Do not push. Leave the door open.",
+        "Resources: the place. The shared interest. The next plan.",
+        "Status: seed. Deepen with the person."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_small_business_job_job_open_a_small_business",
+      "nodeId": "entity_small_business",
+      "title": "Job: Open a small business",
+      "label": "Job: Open a small business",
+      "blocks": [
+        "A checklist for opening a small business.",
+        "Photo and measurements. Put the picture of the product or the service here. Note the cost to start and the first customer.",
+        "1. Offer. Write what you sell and who buys it. Open Offer.",
+        "2. Cost. List what it costs to make and to sell. Open Cost.",
+        "3. Legal. Register the name. Get the license. Open Business license.",
+        "4. First sale. Get the first customer. Open First sale.",
+        "5. Off course. If the cost is more than the price, stop. Fix the price or the cost before you open.",
+        "Resources: the license office. The bank. The first customer.",
+        "Status: seed. Deepen with the offer."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_habits_job_job_build_a_daily_habit",
+      "nodeId": "entity_habits",
+      "title": "Job: Build a daily habit",
+      "label": "Job: Build a daily habit",
+      "blocks": [
+        "A checklist for building a habit you can keep.",
+        "Photo and measurements. Put the note of the habit and the time here. Note what you will do and when.",
+        "1. Cue. Pick the time and the place. Open Cue.",
+        "2. Action. Make the action small. Open Action.",
+        "3. Reward. Give yourself the reward right after. Open Reward.",
+        "4. Track. Mark the day. Open Tracking.",
+        "5. Off course. If you miss two days, stop. Do the small version the next day.",
+        "Resources: a calendar. The cue. The reward.",
+        "Status: seed. Deepen with the habit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_wire_a_dedicated_circuit",
+      "nodeId": "entity_circuits",
+      "title": "Job: Wire a dedicated circuit",
+      "label": "Job: Wire a dedicated circuit",
+      "blocks": [
+        "A checklist for wiring a dedicated circuit for a single load.",
+        "Photo and measurements. Put the picture of the panel and the load here. Note the load amps and the wire length.",
+        "1. Load. Confirm the load needs its own circuit. Open Load calculation.",
+        "2. Breaker. Pick the breaker size. Open Breaker sizing.",
+        "3. Wire. Run the wire from the panel to the load. Open Wire sizing.",
+        "4. Connect. Land the wire on the breaker and the device. Open Terminations.",
+        "5. Check. The load runs. The breaker holds. No heat at the terminations.",
+        "6. Off course. If the wire is too small for the load, stop. Upsize the wire before you land it.",
+        "Resources: the load nameplate. The wire chart. The local code.",
+        "Status: seed. Deepen with the load and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electronics_job_job_add_a_relay",
+      "nodeId": "entity_electronics",
+      "title": "Job: Add a relay",
+      "label": "Job: Add a relay",
+      "blocks": [
+        "A checklist for adding a relay so a small signal can switch a larger load.",
+        "Photo and measurements. Put the picture of the relay and the load here. Note the coil voltage and the load amps.",
+        "1. Coil. Confirm the coil voltage matches the control signal. Open Relay coil.",
+        "2. Contacts. Confirm the contacts can carry the load. Open Relay contacts.",
+        "3. Wire. Wire the coil to the control and the contacts to the load. Open Relay wiring.",
+        "4. Flyback. Add the diode across the coil if the control is a transistor. Open Flyback diode.",
+        "5. Check. The relay clicks. The load switches. The control stays cool.",
+        "6. Off course. If the contacts weld, stop. The load is too large for the relay.",
+        "Resources: the relay datasheet. The load nameplate. The control voltage.",
+        "Status: seed. Deepen with the relay and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_power_electrical_job_job_add_a_solar_interconnect",
+      "nodeId": "entity_power_electrical",
+      "title": "Job: Add a solar interconnect",
+      "label": "Job: Add a solar interconnect",
+      "blocks": [
+        "A checklist for connecting a solar system to the panel.",
+        "Photo and measurements. Put the picture of the panels, the inverter, and the panel here. Note the system size and the utility rules.",
+        "1. Utility. Get the interconnection agreement. Open Interconnection.",
+        "2. Disconnect. Install the utility disconnect. Open Disconnect.",
+        "3. Wire. Run the conductors from the inverter to the panel. Open Wire sizing.",
+        "4. Ground. Bond the system ground. Open Grounding.",
+        "5. Check. The utility can isolate the system. The inverter shuts down when the grid is down.",
+        "6. Off course. If the system can back-feed the utility without the disconnect, stop. Fix the disconnect before you turn it on.",
+        "Resources: the utility sheet. The inverter manual. The local code.",
+        "Status: seed. Deepen with the utility and the inverter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_home_diy_job_job_replace_a_faucet",
+      "nodeId": "entity_home_diy",
+      "title": "Job: Replace a faucet",
+      "label": "Job: Replace a faucet",
+      "blocks": [
+        "A checklist for replacing a faucet.",
+        "Photo and measurements. Put the picture of the old faucet and the new one here. Note the hole spacing and the supply size.",
+        "1. Shut off. Turn off the water. Open Shut off.",
+        "2. Remove. Disconnect the supplies and the drain. Open Removal.",
+        "3. Fit. Check the new faucet fits the holes. Open Fit.",
+        "4. Connect. Connect the supplies and the drain. Open Connections.",
+        "5. Check. The water runs. No leaks. The drain holds.",
+        "6. Off course. If the supply leaks, stop. Tighten or reseat the connection before you leave it.",
+        "Resources: the faucet sheet. The shut-off valves. A basin wrench.",
+        "Status: seed. Deepen with the faucet and the sink."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_automobiles_job_job_change_the_oil",
+      "nodeId": "entity_automobiles",
+      "title": "Job: Change the oil",
+      "label": "Job: Change the oil",
+      "blocks": [
+        "A checklist for changing the oil.",
+        "Photo and measurements. Put the picture of the oil cap and the filter here. Note the oil type and the filter number.",
+        "1. Warm. Run the engine until it is warm. Open Warm up.",
+        "2. Drain. Remove the drain plug and the filter. Open Drain.",
+        "3. Fill. Put the new filter on and fill the oil. Open Fill.",
+        "4. Check. Start the engine. Check the level. Look for leaks.",
+        "5. Off course. If the oil light stays on, stop. Check the level and the filter before you drive.",
+        "Resources: the oil type. The filter number. The drain plug size.",
+        "Status: seed. Deepen with the car."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_habit_formation_job_job_break_a_habit",
+      "nodeId": "entity_habit_formation",
+      "title": "Job: Break a habit",
+      "label": "Job: Break a habit",
+      "blocks": [
+        "A checklist for breaking a habit.",
+        "Photo and measurements. Put the note of the habit and the cue here. Note when it happens and what follows.",
+        "1. Cue. Write the cue that starts it. Open Cue.",
+        "2. Replace. Pick a small action that takes its place. Open Replacement.",
+        "3. Remove. Take the cue out of the path if you can. Open Removal.",
+        "4. Track. Mark the days you skip it. Open Tracking.",
+        "5. Off course. If you do it twice in a row, stop. Do the replacement the next time the cue shows up.",
+        "Resources: the cue. The replacement. A calendar.",
+        "Status: seed. Deepen with the habit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_troubleshoot_a_dead_outlet",
+      "nodeId": "entity_circuits",
+      "title": "Job: Troubleshoot a dead outlet",
+      "label": "Job: Troubleshoot a dead outlet",
+      "blocks": [
+        "A checklist for a dead outlet.",
+        "Photo and measurements. Put the picture of the outlet and the panel here. Note which outlets are dead and which are live.",
+        "1. Test. Confirm the outlet is dead. Open Voltage test.",
+        "2. Breaker. Check the breaker. Open Breaker.",
+        "3. GFCI. Check the upstream GFCI. Open GFCI.",
+        "4. Wire. Check the connections in the box. Open Box check.",
+        "5. Off course. If the breaker trips again, stop. Find the short before you reset it.",
+        "Resources: a tester. The panel schedule. The upstream GFCI.",
+        "Status: seed. Deepen with the outlet and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electronics_job_job_read_a_schematic",
+      "nodeId": "entity_electronics",
+      "title": "Job: Read a schematic",
+      "label": "Job: Read a schematic",
+      "blocks": [
+        "A checklist for reading a schematic.",
+        "Photo and measurements. Put the picture of the schematic here. Note the title and the revision.",
+        "1. Power. Find the power and the ground. Open Power rails.",
+        "2. Blocks. Find the main blocks. Open Functional blocks.",
+        "3. Signal. Trace the signal from input to output. Open Signal path.",
+        "4. Values. Note the values that matter. Open Component values.",
+        "5. Off course. If the power and the ground are not clear, stop. Find them before you trace.",
+        "Resources: the schematic. The datasheets. The revision note.",
+        "Status: seed. Deepen with the schematic."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_power_electrical_job_job_size_a_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "Job: Size a generator",
+      "label": "Job: Size a generator",
+      "blocks": [
+        "A checklist for sizing a generator.",
+        "Photo and measurements. Put the picture of the loads and the panel here. Note the running watts and the starting watts.",
+        "1. Loads. List the loads that must run. Open Load list.",
+        "2. Start. Add the starting surge of the largest motor. Open Starting watts.",
+        "3. Size. Pick a generator that covers both. Open Generator size.",
+        "4. Fuel. Confirm the fuel and the run time. Open Fuel.",
+        "5. Off course. If the surge is larger than the generator, stop. Drop a load or upsize the generator.",
+        "Resources: the load nameplates. The generator sheet. The fuel type.",
+        "Status: seed. Deepen with the loads and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_home_diy_job_job_hang_a_shelf",
+      "nodeId": "entity_home_diy",
+      "title": "Job: Hang a shelf",
+      "label": "Job: Hang a shelf",
+      "blocks": [
+        "A checklist for hanging a shelf.",
+        "Photo and measurements. Put the picture of the wall and the shelf here. Note the weight and the stud spacing.",
+        "1. Studs. Find the studs. Open Stud finder.",
+        "2. Anchors. Pick the anchors for the weight. Open Anchors.",
+        "3. Level. Mark the line and drill. Open Level.",
+        "4. Mount. Hang the shelf and check the level. Open Mount.",
+        "5. Off course. If the shelf sags, stop. Move the anchors to the studs.",
+        "Resources: a stud finder. A level. The anchor rating.",
+        "Status: seed. Deepen with the wall and the shelf."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_automobiles_job_job_check_the_brakes",
+      "nodeId": "entity_automobiles",
+      "title": "Job: Check the brakes",
+      "label": "Job: Check the brakes",
+      "blocks": [
+        "A checklist for checking the brakes.",
+        "Photo and measurements. Put the picture of the pads and the rotors here. Note the pad thickness and the rotor condition.",
+        "1. Pedal. Feel the pedal. Open Pedal feel.",
+        "2. Pads. Measure the pad thickness. Open Pad thickness.",
+        "3. Rotors. Check the rotors for grooves. Open Rotors.",
+        "4. Fluid. Check the fluid level and color. Open Brake fluid.",
+        "5. Off course. If the pedal goes to the floor, stop. Do not drive. Check the fluid and the lines.",
+        "Resources: a pad gauge. The fluid type. A jack.",
+        "Status: seed. Deepen with the car."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_habits_job_job_plan_a_week",
+      "nodeId": "entity_habits",
+      "title": "Job: Plan a week",
+      "label": "Job: Plan a week",
+      "blocks": [
+        "A checklist for planning a week.",
+        "Photo and measurements. Put the note of the week here. Note the fixed events and the goals.",
+        "1. Fixed. Write the events that cannot move. Open Fixed events.",
+        "2. Goals. Write the three things that matter. Open Weekly goals.",
+        "3. Blocks. Put the goals in the open blocks. Open Time blocks.",
+        "4. Review. Check the week on Sunday. Open Weekly review.",
+        "5. Off course. If a goal has no block, stop. Give it a block or drop it.",
+        "Resources: a calendar. The fixed events. The three goals.",
+        "Status: seed. Deepen with the week."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_at_a_glance",
+      "nodeId": "entity_circuits",
+      "title": "Circuits at a glance",
+      "label": "Circuits at a glance",
+      "blocks": [
+        "The condensed page for Circuits. It covers what the other pages hold.",
+        "A circuit is a closed path for current. It needs a source, a path, a load, and a return.",
+        "The order is: load, breaker, wire, connect, check. The off-course stops are: wire too small, breaker that trips again, heat at a termination.",
+        "The pages under this node cover the load, the breaker, the wire, the box, the GFCI, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_electronics_at_a_glance",
+      "nodeId": "entity_electronics",
+      "title": "Electronics at a glance",
+      "label": "Electronics at a glance",
+      "blocks": [
+        "The condensed page for Electronics. It covers what the other pages hold.",
+        "Electronics is the use of components to control current. A board needs power, ground, a signal path, and a way to check it.",
+        "The order is: power, blocks, signal, values, check. The off-course stops are: wrong coil voltage, contacts that weld, a schematic with no clear power.",
+        "The pages under this node cover the parts, the jobs, the layout, and the debug. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_power_electrical_at_a_glance",
+      "nodeId": "entity_power_electrical",
+      "title": "Power and electrical at a glance",
+      "label": "Power and electrical at a glance",
+      "blocks": [
+        "The condensed page for Power & Electrical. It covers what the other pages hold.",
+        "Power is the source. Electrical is the path. A generator, a transfer switch, and a solar interconnect all follow the same rule: the source cannot back-feed the utility.",
+        "The order is: size, switch, wire, ground, check. The off-course stops are: back-feed, surge larger than the generator, a disconnect that does not isolate.",
+        "The pages under this node cover the generator, the switch, the solar, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
     }
   ]
 }

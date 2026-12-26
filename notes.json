@@ -2423,7 +2423,7 @@
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 1
     },
     {
       "id": "note_entity_power_electrical_the_order",
@@ -2441,7 +2441,7 @@
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
-      "order": 1
+      "order": 3
     },
     {
       "id": "note_entity_power_electrical_the_pieces",
@@ -9472,20 +9472,18 @@
       "title": "Job: Wire a generator",
       "label": "Job: Wire a generator",
       "blocks": [
-        "A job checklist for wiring a standby generator. The order is the path.",
-        "Photo and measurements. Put the picture of the generator, the transfer switch, and the panel here. Note the generator size and the loads it will carry.",
-        "1. Size. Confirm the generator covers the loads. Open Load calculation.",
-        "2. Transfer. Install the transfer switch so the generator cannot back-feed the utility. Open Transfer switch.",
-        "3. Wire. Run the conductors from the generator to the switch and from the switch to the panel. Open Wire sizing.",
-        "4. Ground. Bond the generator ground to the system ground. Open Grounding.",
-        "5. Check. The transfer works. The generator starts. The panel is fed only from the switch.",
-        "6. Off course. If the transfer can back-feed the utility, stop. Fix the interlock before you run it.",
-        "Resources: the generator manual. The transfer switch sheet. The local code.",
-        "Status: seed. Deepen with the generator and the panel."
+        "Wire a generator to a building.",
+        "Photo line: the generator, the transfer switch or interlock, the panel.",
+        "1. Confirm the generator size and the connection method.",
+        "2. Install the transfer switch or the interlock. Do not use a suicide cord.",
+        "3. Run the wire. Size it for the generator output.",
+        "4. Ground the generator. Test the transfer.",
+        "Off course: if there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
+        "Status: condensed. The concept pages cover the transfer switch and the grounding."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 20
     },
     {
       "id": "note_entity_power_electrical_job_transfer_switch",
@@ -9493,20 +9491,18 @@
       "title": "Job: Add a transfer switch",
       "label": "Job: Add a transfer switch",
       "blocks": [
-        "A job checklist for adding a transfer switch so a generator or backup source can feed the panel without back-feeding the utility.",
-        "Photo and measurements. Put the picture of the panel and the switch here. Note the panel size and the loads that will be on the switch.",
-        "1. Type. Pick a manual or automatic switch that covers the loads. Open Load calculation.",
-        "2. Place. Mount the switch next to the panel so the conductors stay short. Open Panel location.",
-        "3. Wire. Run the utility feed into the switch and the switch feed into the panel. Open Wire sizing.",
-        "4. Interlock. The switch must prevent the utility and the generator from meeting. Open Interlock.",
-        "5. Check. The panel is dead when the switch is off. The generator feeds only through the switch.",
-        "6. Off course. If the switch can leave both sources connected, stop. Fix the interlock before you use it.",
-        "Resources: the switch sheet. The panel schedule. The local code.",
-        "Status: seed. Deepen with the panel and the generator."
+        "Add a transfer switch for a generator.",
+        "Photo line: the panel, the switch location, the generator inlet.",
+        "1. Choose a switch rated for the load. Manual or automatic.",
+        "2. Install the switch. It must isolate the utility before the generator connects.",
+        "3. Run the wire from the switch to the inlet or the generator.",
+        "4. Test the transfer. Label the switch.",
+        "Off course: if the switch can connect both sources at once, stop. Do not use it.",
+        "Status: condensed. The concept pages cover the transfer switch."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1
+      "order": 21
     },
     {
       "id": "note_entity_personal_vehicles_job_job_check_a_used_car",
@@ -9655,20 +9651,18 @@
       "title": "Job: Add a solar interconnect",
       "label": "Job: Add a solar interconnect",
       "blocks": [
-        "A checklist for connecting a solar system to the panel.",
-        "Photo and measurements. Put the picture of the panels, the inverter, and the panel here. Note the system size and the utility rules.",
-        "1. Utility. Get the interconnection agreement. Open Interconnection.",
-        "2. Disconnect. Install the utility disconnect. Open Disconnect.",
-        "3. Wire. Run the conductors from the inverter to the panel. Open Wire sizing.",
-        "4. Ground. Bond the system ground. Open Grounding.",
-        "5. Check. The utility can isolate the system. The inverter shuts down when the grid is down.",
-        "6. Off course. If the system can back-feed the utility without the disconnect, stop. Fix the disconnect before you turn it on.",
-        "Resources: the utility sheet. The inverter manual. The local code.",
-        "Status: seed. Deepen with the utility and the inverter."
+        "Connect a solar system to the utility.",
+        "Photo line: the inverter, the disconnect, the panel.",
+        "1. Confirm the utility requirements. Get the permit.",
+        "2. Install the disconnect and the wiring. Size the wire for the inverter output.",
+        "3. The utility inspects and interconnects.",
+        "4. Label the disconnect and the panel.",
+        "Off course: if the utility has not approved, stop. Do not interconnect without approval.",
+        "Status: condensed. The concept pages cover the inverter and the disconnect."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 22
     },
     {
       "id": "note_entity_home_diy_job_job_replace_a_faucet",
@@ -9757,19 +9751,18 @@
       "title": "Job: Size a generator",
       "label": "Job: Size a generator",
       "blocks": [
-        "A checklist for sizing a generator.",
-        "Photo and measurements. Put the picture of the loads and the panel here. Note the running watts and the starting watts.",
-        "1. Loads. List the loads that must run. Open Load list.",
-        "2. Start. Add the starting surge of the largest motor. Open Starting watts.",
-        "3. Size. Pick a generator that covers both. Open Generator size.",
-        "4. Fuel. Confirm the fuel and the run time. Open Fuel.",
-        "5. Off course. If the surge is larger than the generator, stop. Drop a load or upsize the generator.",
-        "Resources: the load nameplates. The generator sheet. The fuel type.",
-        "Status: seed. Deepen with the loads and the generator."
+        "Size a generator for the loads it will run.",
+        "Photo line: the panel, the loads, the generator.",
+        "1. List the loads. Note the starting watts and the running watts.",
+        "2. Add the loads you will run at the same time. Include the largest motor starting wattage.",
+        "3. Choose a generator that covers that total.",
+        "4. Check the outlets and the connection method.",
+        "Off course: if the generator is smaller than the total, stop. Drop loads or choose a larger generator.",
+        "Status: condensed. The concept pages cover the load calculation."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 19
     },
     {
       "id": "note_entity_home_diy_job_job_hang_a_shelf",
@@ -9853,15 +9846,15 @@
       "title": "Power and electrical at a glance",
       "label": "Power and electrical at a glance",
       "blocks": [
-        "The condensed page for Power & Electrical. It covers what the other pages hold.",
-        "Power is the source. Electrical is the path. A generator, a transfer switch, and a solar interconnect all follow the same rule: the source cannot back-feed the utility.",
-        "The order is: size, switch, wire, ground, check. The off-course stops are: back-feed, surge larger than the generator, a disconnect that does not isolate.",
-        "The pages under this node cover the generator, the switch, the solar, and the jobs. Open the job for the checklist. Open the part page for the rule.",
-        "Status: seed. Deepen as the pages fill."
+        "The condensed page for Power and Electrical. It covers generators, solar, and the parts that connect them to a building.",
+        "A generator or a solar system must match the load, connect safely, and shut down when something is wrong.",
+        "The order is: size the source, choose the connection, protect the path, test the transfer. The off-course stop is a source that is too small or a connection that can back-feed the utility.",
+        "The pages under this node cover the generator, the transfer switch, the inverter, the solar panels, and the jobs.",
+        "Status: condensed. This is the door. The detail pages are behind it."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": 0
     },
     {
       "id": "note_entity_consumption_at_a_glance",
@@ -10129,7 +10122,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 8
     },
     {
       "id": "note_entity_power_electrical_transfer_switch",
@@ -10145,7 +10138,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 11
     },
     {
       "id": "note_entity_power_electrical_interlock",
@@ -10161,7 +10154,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 12
     },
     {
       "id": "note_entity_power_electrical_generator_size",
@@ -10177,7 +10170,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 7
     },
     {
       "id": "note_entity_power_electrical_fuel_and_runtime",
@@ -10193,7 +10186,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_grounding_a_generator",
@@ -10209,7 +10202,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_decoupling",
@@ -10273,7 +10266,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_manual_transfer",
@@ -10289,7 +10282,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_voltage_divider",
@@ -10353,7 +10346,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_load_shedding",
@@ -10369,7 +10362,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_crystal_oscillator",
@@ -10433,7 +10426,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_battery_bank",
@@ -10449,7 +10442,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_op-amp_basics",
@@ -10505,10 +10498,11 @@
       "title": "What a generator must do",
       "label": "What a generator must do",
       "blocks": [
-        "A generator must start, run under load, and stop without back-feeding the utility.",
-        "It must cover the running watts and the starting surge. It must transfer cleanly. It must shut down when the utility returns.",
-        "Off course: if it back-feeds, stop. Fix the transfer before you run it.",
-        "Status: seed. Deepen with the generator and the switch."
+        "A generator must carry the load and connect safely.",
+        "It must be sized for the loads it will run. It must have a transfer switch or an interlock so it cannot back-feed the utility. It must have protection on its outlets. It must be grounded.",
+        "If the generator is too small, stop. Drop loads or use a larger generator before you connect it.",
+        "If there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
+        "Status: condensed. The detail pages cover the sizing and the transfer switch."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10520,14 +10514,14 @@
       "title": "What a transfer switch must do",
       "label": "What a transfer switch must do",
       "blocks": [
-        "A transfer switch must keep the utility and the generator from meeting.",
-        "It must isolate one source before it connects the other. It must be rated for the load.",
-        "Off course: if both sources can be on, stop. Fix the interlock.",
-        "Status: seed. Deepen with the switch and the panel."
+        "A transfer switch must isolate the utility before the generator connects.",
+        "It must break the utility connection before it makes the generator connection. It must be rated for the load. It must be listed.",
+        "If the switch does not isolate the utility, stop. Do not use it. A switch that can connect both sources at once is a hazard.",
+        "Status: condensed. The detail pages cover the installation and the types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 5
+      "order": 10
     },
     {
       "id": "note_entity_electronics_what_a_board_must_do",
@@ -10565,14 +10559,14 @@
       "title": "What an inverter must do",
       "label": "What an inverter must do",
       "blocks": [
-        "An inverter must turn DC into AC that the load can use.",
-        "It must match the load. It must shut down if the input is too low. It must not back-feed the utility.",
-        "Off course: if it shuts down under load, the load is too large or the input is too low.",
-        "Status: seed. Deepen with the inverter and the load."
+        "An inverter must convert DC to AC and shut down when required.",
+        "It must match the voltage of the panels or the battery. It must be sized for the load. A grid-tie inverter must shut down when the utility is down. It must be listed.",
+        "If the inverter does not shut down when the utility is down, stop. Do not connect it. It can energize the lines.",
+        "Status: condensed. The detail pages cover the types and the connection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 5
+      "order": 14
     },
     {
       "id": "note_entity_power_electrical_the_order_for_a_generator",
@@ -10580,14 +10574,14 @@
       "title": "The order for a generator",
       "label": "The order for a generator",
       "blocks": [
-        "The order for wiring a generator.",
-        "1. Size the generator for the loads.",
-        "2. Install the transfer switch.",
-        "3. Run the wire.",
-        "4. Bond the ground.",
-        "5. Check the transfer and the back-feed.",
-        "Off course: if the transfer can back-feed, stop. Fix it before you run the generator.",
-        "Status: seed. Deepen with the generator and the switch."
+        "The order for connecting a generator.",
+        "1. Calculate the load. Note the starting and the running watts.",
+        "2. Size the generator. It must cover the loads you will run.",
+        "3. Choose the connection. A transfer switch or an interlock. Do not use a suicide cord.",
+        "4. Ground the generator. Follow the manufacturer and the code.",
+        "5. Test the transfer. The utility must be isolated before the generator connects.",
+        "Off course: if there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
+        "Status: condensed. The job pages cover the specific tasks."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10606,7 +10600,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 6
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_the_order_for_a_board",
@@ -10648,18 +10642,18 @@
       "title": "The order for solar",
       "label": "The order for solar",
       "blocks": [
-        "The order for connecting solar.",
-        "1. Get the utility agreement.",
-        "2. Install the disconnect.",
-        "3. Run the wire.",
-        "4. Bond the ground.",
-        "5. Check the isolation and the shutdown.",
-        "Off course: if the system can back-feed without the disconnect, stop. Fix the disconnect before you turn it on.",
-        "Status: seed. Deepen with the utility and the inverter."
+        "The order for connecting a solar system.",
+        "1. Confirm the utility requirements. Get the permit.",
+        "2. Size the panels and the inverter for the load and the location.",
+        "3. Install the panels, the inverter, and the disconnect.",
+        "4. The utility inspects and interconnects.",
+        "5. Label the disconnect and the panel.",
+        "Off course: if the utility has not approved, stop. Do not interconnect without approval.",
+        "Status: condensed. The job pages cover the specific tasks."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 6
+      "order": 18
     },
     {
       "id": "note_entity_power_electrical_what_this_is_generator",
@@ -10667,10 +10661,11 @@
       "title": "What this is: generator",
       "label": "What this is: generator",
       "blocks": [
-        "A generator is a machine that turns fuel into electricity.",
-        "It has an engine, an alternator, a control, and a fuel system. It needs a transfer switch to feed a panel safely.",
-        "It is used when the utility is down or when there is no utility.",
-        "Status: seed. Deepen with the generator manual."
+        "A generator makes electricity from a fuel source.",
+        "It has an engine, an alternator, a fuel system, and outlets or a connection point. It must be sized for the load. It must have a way to connect to the building without back-feeding the utility.",
+        "A generator that is too small will stall or damage the loads. A generator that is connected without a transfer switch can send power back to the utility lines.",
+        "It is a source of power when the utility is down.",
+        "Status: condensed. The detail pages cover the sizing and the connection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10697,14 +10692,15 @@
       "title": "What this is: inverter",
       "label": "What this is: inverter",
       "blocks": [
-        "An inverter turns DC into AC.",
-        "It takes power from a battery or solar and makes a voltage the load can use. A pure sine is cleaner. A modified sine is cheaper.",
-        "It is used in solar, backup, and mobile systems.",
-        "Status: seed. Deepen with the inverter sheet."
+        "An inverter turns DC power into AC power.",
+        "It is used with solar panels and batteries. It must match the voltage and the load. It must shut down when the utility is present if it is a grid-tie inverter.",
+        "An inverter that is too small will not carry the load. An inverter that does not shut down when the utility is present can back-feed the lines.",
+        "It is the connection between DC sources and the building.",
+        "Status: condensed. The detail pages cover the types and the connection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 13
     },
     {
       "id": "note_entity_electronics_what_this_is_sensor",
@@ -10742,14 +10738,15 @@
       "title": "What this is: transfer switch",
       "label": "What this is: transfer switch",
       "blocks": [
-        "A transfer switch is the part that lets a generator feed a panel without back-feeding the utility.",
-        "It has an interlock that keeps the two sources from meeting. It can be manual or automatic.",
-        "It is required when a generator feeds a building.",
-        "Status: seed. Deepen with the switch sheet."
+        "A transfer switch moves the building from utility power to generator power.",
+        "It can be manual or automatic. It prevents the generator from sending power back to the utility lines. It must be rated for the load.",
+        "A transfer switch that is too small will overheat. A missing transfer switch lets the generator back-feed the utility.",
+        "It is the safe connection between the generator and the building.",
+        "Status: condensed. The detail pages cover the types and the installation."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 9
     },
     {
       "id": "note_entity_electronics_what_this_is_capacitor",
@@ -10802,14 +10799,15 @@
       "title": "What this is: solar panel",
       "label": "What this is: solar panel",
       "blocks": [
-        "A solar panel turns light into DC.",
-        "It has a voltage, a current, and a power rating. It needs an inverter or a charge controller to be useful.",
+        "A solar panel turns sunlight into DC electricity.",
+        "It has a voltage and a watt rating. Panels are wired in series or parallel to match the inverter or the charge controller. They must be mounted securely and aimed for the location.",
+        "A panel that is shaded produces less. A panel that is not rated for the inverter voltage will not work or will damage the inverter.",
         "It is the source in a solar system.",
-        "Status: seed. Deepen with the panel sheet."
+        "Status: condensed. The detail pages cover the wiring and the mounting."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 15
     },
     {
       "id": "note_entity_electronics_what_this_is_transistor",
@@ -10847,14 +10845,15 @@
       "title": "What this is: charge controller",
       "label": "What this is: charge controller",
       "blocks": [
-        "A charge controller manages the power from solar to a battery.",
-        "It prevents overcharge. It prevents reverse current. It can be PWM or MPPT.",
-        "It is required when solar charges a battery.",
-        "Status: seed. Deepen with the controller sheet."
+        "A charge controller sits between the solar panels and the battery.",
+        "It regulates the voltage and the current so the battery is not overcharged. It must match the panel voltage and the battery voltage. It must be sized for the panel current.",
+        "A controller that is too small will overheat. A controller that is the wrong type will not charge the battery correctly.",
+        "It is the protection for the battery.",
+        "Status: condensed. The detail pages cover the types and the sizing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 16
     },
     {
       "id": "note_entity_electronics_what_this_is_crystal",
@@ -10877,14 +10876,15 @@
       "title": "What this is: utility disconnect",
       "label": "What this is: utility disconnect",
       "blocks": [
-        "A utility disconnect is the switch that isolates a system from the utility.",
-        "It is required for solar and for generators. It must be accessible to the utility.",
-        "It is the safety point for the utility.",
-        "Status: seed. Deepen with the utility sheet."
+        "A utility disconnect is a switch that isolates the solar system from the utility.",
+        "It is required so the utility can shut off the system. It must be accessible. It must be labeled. It must be rated for the inverter output.",
+        "A missing disconnect means the utility cannot isolate the system. A disconnect that is not accessible fails the inspection.",
+        "It is the safety switch for the utility.",
+        "Status: condensed. The detail pages cover the location and the labeling."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 17
     },
     {
       "id": "note_entity_electronics_what_this_is_inductor",
@@ -10929,7 +10929,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_connector",
@@ -10959,7 +10959,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_regulator",
@@ -11004,7 +11004,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_filter",
@@ -11034,7 +11034,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_standby_generator",
@@ -11049,7 +11049,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_portable_generator",
@@ -11064,7 +11064,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_adc",
@@ -11109,7 +11109,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_critical_load_panel",
@@ -11124,7 +11124,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_whole-house_generator",
@@ -11139,7 +11139,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_fuel_type",
@@ -11154,7 +11154,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_level_shifter",
@@ -11199,7 +11199,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_load_management",
@@ -11214,7 +11214,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_soft_start",
@@ -11229,7 +11229,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_pull-up_resistor",
@@ -11274,7 +11274,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_dual_fuel",
@@ -11289,7 +11289,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_paralleling",
@@ -11304,7 +11304,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_flyback_diode",
@@ -11349,7 +11349,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_voltage_drop",
@@ -11364,7 +11364,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_frequency",
@@ -11379,7 +11379,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_bypass_capacitor",
@@ -11424,7 +11424,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_standby_rating",
@@ -11439,7 +11439,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_prime_rating",
@@ -11454,7 +11454,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_ground_plane",
@@ -11499,7 +11499,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_governor",
@@ -11514,7 +11514,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_avr",
@@ -11529,7 +11529,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_trace",
@@ -11574,7 +11574,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_alternator",
@@ -11589,7 +11589,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_starter",
@@ -11604,7 +11604,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_footprint",
@@ -11649,7 +11649,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_block_heater",
@@ -11664,7 +11664,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_battery_heater",
@@ -11679,7 +11679,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_solder_mask",
@@ -11724,7 +11724,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_oil_sensor",
@@ -11739,7 +11739,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_temperature_sensor",
@@ -11754,7 +11754,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_test_point",
@@ -11799,7 +11799,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_low_oil_shutdown",
@@ -11814,7 +11814,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_high_temperature_shutdown",
@@ -11829,7 +11829,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_reference_designator",
@@ -11874,7 +11874,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_coolant",
@@ -11889,7 +11889,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_air_filter",
@@ -11904,7 +11904,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_schematic",
@@ -11949,7 +11949,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_oil_filter",
@@ -11964,7 +11964,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_fuel_filter",
@@ -11979,7 +11979,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_gerber",
@@ -12024,7 +12024,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_radiator",
@@ -12039,7 +12039,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_exhaust",
@@ -12054,7 +12054,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_drc",
@@ -12099,7 +12099,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_battery",
@@ -12114,7 +12114,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_inverter_generator",
@@ -12129,7 +12129,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_library",
@@ -12174,7 +12174,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_propane_tank",
@@ -12189,7 +12189,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_natural_gas_line",
@@ -12204,7 +12204,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_3d_model",
@@ -12249,7 +12249,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_fuel_shutoff",
@@ -12264,7 +12264,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_choke",
@@ -12279,7 +12279,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_keep-out",
@@ -12324,7 +12324,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_carburetor",
@@ -12339,7 +12339,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_fuel_pump",
@@ -12354,7 +12354,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_layer",
@@ -12399,7 +12399,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_throttle",
@@ -12414,7 +12414,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_recoil_starter",
@@ -12429,7 +12429,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_impedance",
@@ -12474,7 +12474,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_voltage_selector",
@@ -12489,7 +12489,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_circuit_breaker_on_generator",
@@ -12504,7 +12504,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_length_matching",
@@ -12549,7 +12549,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_idle_control",
@@ -12564,7 +12564,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_economy_mode",
@@ -12579,7 +12579,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_return_path",
@@ -12624,7 +12624,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_co_sensor",
@@ -12639,7 +12639,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_low_fuel_shutdown",
@@ -12654,7 +12654,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_crosstalk",
@@ -12699,7 +12699,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_wheel_kit",
@@ -12714,7 +12714,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_power_electrical_what_this_is_cover",
@@ -12729,7 +12729,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_electronics_what_this_is_termination",
@@ -12774,7 +12774,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 1000
     },
     {
       "id": "note_entity_circuits_at_a_glance",
@@ -14437,6 +14437,151 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 23
+    },
+    {
+      "id": "note_entity_circuits_what_wire_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What wire must do",
+      "label": "What wire must do",
+      "blocks": [
+        "Wire must carry the load without overheating.",
+        "It must be sized for the load and the length. It must have the right insulation for the location. It must be protected by a breaker that is at or below its ampacity.",
+        "If the wire is too small, stop. Upsize the wire before you land it.",
+        "If the insulation is wrong for the location, stop. Use the right insulation before you cover the work.",
+        "Status: condensed. The detail pages cover the sizing and the types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_an_outlet_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What an outlet must do",
+      "label": "What an outlet must do",
+      "blocks": [
+        "An outlet must match the circuit and the load.",
+        "It must be rated for the breaker and the wire. A 15 amp outlet can go on a 15 or 20 amp circuit. A 20 amp outlet goes on a 20 amp circuit. It must be GFCI protected where the code requires.",
+        "If the outlet is larger than the wire, stop. Use the right outlet before you land it.",
+        "If the location needs GFCI and the outlet is not protected, stop. Add the protection before you cover the work.",
+        "Status: condensed. The detail pages cover the types and the locations."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_a_gfci_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What a GFCI must do",
+      "label": "What a GFCI must do",
+      "blocks": [
+        "A GFCI must open when current leaves the intended path.",
+        "It must trip when the current out and the current back differ by a few milliamps. It must protect the outlets downstream of it when it is wired to do so. It must be tested.",
+        "If a GFCI will not reset with nothing plugged in, the fault is in the wiring or the device. Find the fault before you reset it.",
+        "If the location needs GFCI and none is present, stop. Add the protection before you cover the work.",
+        "Status: condensed. The detail pages cover the locations and the jobs."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_ground_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What ground must do",
+      "label": "What ground must do",
+      "blocks": [
+        "Ground must provide a path for fault current and keep metal parts safe.",
+        "It must be continuous. It must meet neutral at one point, at the main panel. It must connect to the earth through the grounding electrode. It must not carry current under normal conditions.",
+        "If the ground is open, stop. Fix the path before you energize the circuit.",
+        "If ground and neutral are bonded in a subpanel, stop. Separate them before you close the panel.",
+        "Status: condensed. The detail pages cover the electrode and the bonding."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_neutral_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What neutral must do",
+      "label": "What neutral must do",
+      "blocks": [
+        "Neutral must carry the return current from the loads.",
+        "It must be sized for the unbalanced load. It must meet ground at one point, at the main panel. It must be insulated. It must not be used as a ground.",
+        "If the neutral is open, stop. Fix the path before you energize the circuit. An open neutral can put full voltage on a device.",
+        "If the neutral is bonded to ground in a subpanel, stop. Separate them before you close the panel.",
+        "Status: condensed. The detail pages cover the bonding and the subpanel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_a_box_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What a box must do",
+      "label": "What a box must do",
+      "blocks": [
+        "A box must hold the connections and keep them accessible.",
+        "It must be large enough for the wires and the device. It must be supported. It must have a cover. It must not be buried.",
+        "If the box is too small, stop. Use a larger box before you land the device.",
+        "If the box is not accessible, stop. Move it or add an access panel before you cover the work.",
+        "Status: condensed. The detail pages cover the fill and the types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_circuits_what_conduit_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What conduit must do",
+      "label": "What conduit must do",
+      "blocks": [
+        "Conduit must protect the wire and allow it to be pulled.",
+        "It must be the right type for the location. It must not be filled beyond the limit. It must be supported. It must have a bushing where the wire enters a box.",
+        "If the conduit is too full, stop. Use a larger conduit or fewer wires before you pull.",
+        "If the conduit is the wrong type for the location, stop. Use the right type before you cover the work.",
+        "Status: condensed. The detail pages cover the fill and the types."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_entity_home_improvement_winter_vehicle",
+      "nodeId": "entity_home_improvement",
+      "title": "Winter vehicle care",
+      "label": "Winter vehicle care",
+      "blocks": [
+        "Cold weather makes a vehicle harder to start and can drain a battery overnight.",
+        "A battery that is weak in warm weather will fail in the cold. The chemical reaction inside the battery slows down. The engine oil is thicker. The starter has to work harder. A battery that is already low will not have the power to start the engine in the morning.",
+        "Keep the battery charged. If the vehicle sits for days, a trickle charger or a drive every few days helps. Check the terminals for corrosion. A clean connection carries more current.",
+        "Keep the gas tank above half. Water in the fuel can freeze in the lines. A fuller tank leaves less room for condensation. It also keeps the fuel pump covered and cooler.",
+        "Status: seed. This is a life tip. It may move to a vehicles node when one exists."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_home_improvement_frozen_pipes",
+      "nodeId": "entity_home_improvement",
+      "title": "Keeping pipes from freezing",
+      "label": "Keeping pipes from freezing",
+      "blocks": [
+        "Pipes freeze when the water inside them drops below 32\u00b0F and the pipe is not protected.",
+        "The risk is highest on exterior walls, in unheated spaces, and on pipes that are not used often. A frozen pipe can burst when it thaws.",
+        "Keep the heat on. Open cabinet doors under sinks on exterior walls so warm air reaches the pipes. Let a faucet drip when the temperature is very low. The moving water is harder to freeze.",
+        "Insulate exposed pipes in basements, crawl spaces, and attics. A heat tape on a pipe that is hard to insulate adds protection.",
+        "If a pipe freezes, open the faucet and warm the pipe slowly. Do not use an open flame. If the pipe has burst, shut off the water and call for repair.",
+        "Status: seed. This is a life tip from experience. It may move to a plumbing node when one exists."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
     }
   ]
 }

@@ -10024,6 +10024,27 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0
+    },
+    {
+      "id": "note_entity_power_electrical_job_transfer_switch",
+      "nodeId": "entity_power_electrical",
+      "title": "Job: Add a transfer switch",
+      "label": "Job: Add a transfer switch",
+      "blocks": [
+        "A job checklist for adding a transfer switch so a generator or backup source can feed the panel without back-feeding the utility.",
+        "Photo and measurements. Put the picture of the panel and the switch here. Note the panel size and the loads that will be on the switch.",
+        "1. Type. Pick a manual or automatic switch that covers the loads. Open Load calculation.",
+        "2. Place. Mount the switch next to the panel so the conductors stay short. Open Panel location.",
+        "3. Wire. Run the utility feed into the switch and the switch feed into the panel. Open Wire sizing.",
+        "4. Interlock. The switch must prevent the utility and the generator from meeting. Open Interlock.",
+        "5. Check. The panel is dead when the switch is off. The generator feeds only through the switch.",
+        "6. Off course. If the switch can leave both sources connected, stop. Fix the interlock before you use it.",
+        "Resources: the switch sheet. The panel schedule. The local code.",
+        "Status: seed. Deepen with the panel and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

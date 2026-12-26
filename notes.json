@@ -7409,14 +7409,11 @@
       "title": "Breaker sizing",
       "label": "Breaker sizing",
       "blocks": [
-        "A job page. The variables for picking a breaker.",
-        "Load. What the circuit powers. Lights are low. A heater or a hot tub is high.",
-        "Amps. 15 for lights and outlets. 20 for a kitchen or a garage. More for a dedicated load.",
-        "Type. Standard for a simple circuit. AFCI where the code requires arc fault. GFCI where the code requires ground fault. Dual where both are required.",
-        "Code. The local code decides the type. Open the code for the place.",
-        "Fix. When it trips, open the load, then the breaker, then the wire. Do not reset a breaker that trips again until the fault is found.",
-        "Open Circuits for the path. Open Current sensors for the measurement. Open Electronics for the control. This page is the checklist.",
-        "Status: seed. Deepen with local code and product examples."
+        "Breaker sizing starts with the load and ends with the wire.",
+        "The breaker must be large enough for the load. It must be small enough to protect the wire. For a continuous load, size at 125%. The breaker rating must be at or below the ampacity of the wire.",
+        "A breaker that is larger than the wire does not protect the wire. A breaker that is smaller than the load trips under normal use.",
+        "It is the first check on a circuit.",
+        "Status: condensed. The detail pages cover the charts and the calculation."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -7757,17 +7754,15 @@
       "title": "Job: Run a new circuit",
       "label": "Job: Run a new circuit",
       "blocks": [
-        "A job checklist. The order is the path. Each line points to where the answer lives.",
-        "Photo and measurements. Put the picture of the room, the panel, or the window here. Write the sizes. This is the input the rest of the steps use.",
-        "1. Load. What the circuit powers. Lights are low. A heater or hot tub is high. Open the load page for the device.",
-        "2. Amps. 15 for lights and outlets. 20 for a kitchen or garage. More for a dedicated load. Open Breaker sizing.",
-        "3. Type. Standard, AFCI, GFCI, or dual. The local code decides. Open the code for the place.",
-        "4. Path. From panel to the first device, then the rest. Draw it before you pull wire.",
-        "5. Wire. Size and type for the amps and the run length. Open Materials Science or the code table.",
-        "6. Check. Voltage, continuity, and the breaker trip before you close the wall. Open Current sensors for the meter.",
-        "7. Off course. If the breaker trips again, open the load, then the breaker, then the wire. Do not reset until the fault is found.",
-        "Resources: local code, manufacturer sheet for the load, breaker chart.",
-        "Status: seed. Deepen with local code and product examples."
+        "Run a new circuit from the panel to the load.",
+        "Photo line: the panel, the path, the box at the end.",
+        "1. Confirm the load. Note the amps and whether it is continuous.",
+        "2. Pick the breaker and the wire. The breaker must protect the wire. The wire must carry the load.",
+        "3. Run the wire. Support it. Protect it. Keep it in the path.",
+        "4. Land the connections. Torque them. Put them in a box.",
+        "5. Check the load and the heat. The breaker must not trip. The wire must not heat.",
+        "Off course: if the wire is too small, stop. Upsize the wire before you land it.",
+        "Status: condensed. The concept pages cover the sizing and the protection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8022,16 +8017,11 @@
       "title": "Product: Breakers",
       "label": "Product: Breakers",
       "blocks": [
-        "A product comparison. Same shape every time.",
-        "What it must do. Protect the circuit at the right amps. AFCI or GFCI where the code requires it.",
-        "Models. Standard thermal-magnetic. AFCI. GFCI. Dual AFCI/GFCI. Match the panel brand. Siemens, Square D, Eaton, GE are the common panel makers.",
-        "Reliability. Use the breaker the panel maker lists. A mismatched breaker is a claim until the panel sheet says it is allowed.",
-        "Install. Match the panel. Torque the wire to the sheet. Label the circuit.",
-        "Cost. Dual is higher. Standard is lower. Match the code and the budget.",
-        "Prior use. Note the panel brand and the breaker you have used.",
-        "Timeframe. A repair favors the matching breaker. A new panel favors the current code type.",
-        "Where to get it. The panel maker sheet. An electrical supplier. Do not use a breaker the sheet does not list.",
-        "Status: seed. Deepen with the panel model and the local code."
+        "Breakers protect the wire.",
+        "They come in standard, GFCI, AFCI, and dual-function. They come in different amps and different brands. The brand must match the panel. The type must match the location.",
+        "A breaker that is the wrong brand will not fit or will not be listed. A breaker that is the wrong type will not protect where it is required.",
+        "It is the protection device.",
+        "Status: condensed. The concept pages cover the types and the sizing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8064,12 +8054,11 @@
       "title": "Wire and sizing",
       "label": "Wire and sizing",
       "blocks": [
-        "Wire size is set by the load and the length. The breaker protects the wire. The wire must be large enough for the load and the distance.",
-        "Common sizes. 14 AWG for 15 A. 12 AWG for 20 A. 10 AWG for 30 A. These are the starting points. Check the local code and the length.",
-        "Voltage drop. Long runs need a larger wire. Open the code page for the limit.",
-        "Type. NM-B for dry indoor. UF for outdoor or wet. THHN in conduit. Match the location.",
-        "Color. Black or red for hot. White for neutral. Green or bare for ground. Do not swap them.",
-        "Status: seed. Deepen with local code and specific run lengths."
+        "Wire size is chosen for the load, the length, and the location.",
+        "The ampacity must be at or above the load. The voltage drop must stay within the limit. The insulation must match the location. The breaker must be at or below the ampacity.",
+        "A wire that is too small overheats. A wire with the wrong insulation fails in a wet or hot place.",
+        "It is the first check on a circuit.",
+        "Status: condensed. The detail pages cover the charts and the calculation."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8081,11 +8070,11 @@
       "title": "Outlets and boxes",
       "label": "Outlets and boxes",
       "blocks": [
-        "An outlet is the point where the load plugs in. The box holds it. Both must match the wire and the breaker.",
-        "Types. Standard duplex. GFCI where water is near. AFCI where the code requires it. USB or smart if the job asks.",
-        "Boxes. Plastic for NM. Metal for conduit or where the code requires it. The box must be large enough for the wires.",
-        "Placement. Height and spacing follow the code and the room use. Put the photo and the measurements on the job page.",
-        "Status: seed. Deepen with local code and the room type."
+        "An outlet is where the load connects. A box holds the connections.",
+        "The outlet must match the circuit. A 15 amp outlet can go on a 15 or 20 amp circuit. A 20 amp outlet goes on a 20 amp circuit. The box must be large enough for the wires and the device.",
+        "An outlet that is too large for the wire is a hazard. A box that is too small overheats.",
+        "It is the end of the circuit.",
+        "Status: condensed. The detail pages cover the types and the fill."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8097,11 +8086,11 @@
       "title": "Ground and bonding",
       "label": "Ground and bonding",
       "blocks": [
-        "Ground is the safety path. Bonding ties metal parts together so a fault trips the breaker.",
-        "Ground wire. Green or bare. Continuous from the outlet to the panel. Do not cut it.",
-        "Bonding. Metal boxes, pipes, and the panel must be bonded. Open the panel page for the bonding screw.",
-        "Check. Continuity from the ground pin to the panel. Open Electrical Test Equipment for the meter.",
-        "Status: seed. Deepen with the panel type and the local code."
+        "Ground is the safety path. Bonding is the connection that keeps metal parts at the same potential.",
+        "The equipment grounding conductor carries fault current back to the panel. The main bonding jumper connects neutral to ground at the service only. The grounding electrode connects the system to the earth.",
+        "A missing ground leaves a fault with no path. A bond in the wrong place puts neutral current on the ground.",
+        "It is the safety system.",
+        "Status: condensed. The detail pages cover the electrode and the jumper."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8129,11 +8118,11 @@
       "title": "Voltage drop",
       "label": "Voltage drop",
       "blocks": [
-        "Voltage drop is the loss of voltage over a long wire. The load sees less than the panel sends.",
-        "Rule of thumb. Keep the drop under 3 percent for a branch. Open the code page for the local limit.",
-        "What raises it. Longer run. Smaller wire. Higher load.",
-        "Fix. Larger wire. Shorter path. Split the load.",
-        "Status: seed. Deepen with the run length and the local code."
+        "Voltage drop is the loss of voltage over the length of a wire.",
+        "It increases with the length and the load. It decreases with a larger wire. The code recommends keeping it under 3% for a branch circuit and 5% for the feeder plus the branch.",
+        "A long run with a small wire delivers less voltage than the load expects. Motors run hot. Lights dim.",
+        "It is a check on long runs and on generators.",
+        "Status: condensed. The detail pages cover the calculation and the wire size."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8145,11 +8134,11 @@
       "title": "GFCI and AFCI placement",
       "label": "GFCI and AFCI placement",
       "blocks": [
-        "GFCI trips on a ground fault. AFCI trips on an arc. Both are required in specific places by code.",
-        "GFCI. Kitchen counters, bathrooms, outdoors, garage, laundry, basement. Anywhere water is near.",
-        "AFCI. Bedrooms, living areas, and other living spaces the code names. Check the local edition.",
-        "Dual. Some circuits need both. The breaker or the outlet can do the job. Match the code.",
-        "Status: seed. Deepen with the local code edition and the room list."
+        "GFCI is required where water and electricity can meet. AFCI is required in living areas.",
+        "GFCI protects people from ground faults. AFCI protects against arcs that can start a fire. A combination breaker does both.",
+        "A missing GFCI in a wet location is a shock hazard. A missing AFCI in a living area is a fire hazard.",
+        "It is a check on every circuit.",
+        "Status: condensed. The detail pages cover the locations and the devices."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8183,19 +8172,11 @@
       "title": "Dedicated circuits",
       "label": "Dedicated circuits",
       "blocks": [
-        "A dedicated circuit serves one load. The breaker and the wire match that load only.",
-        "Common ones. Range. Dryer. Water heater. HVAC. Hot tub. A large appliance the code names.",
-        "Size. The nameplate sets the amps. The wire matches the breaker. Open Wire and sizing.",
-        "Why. A shared circuit trips or overheats when the load runs with other things.",
-        "Status: seed. Deepen with the appliance nameplate and the local code.",
-        "",
-        "Common dedicated circuits and the starting sizes. Check the nameplate and the local code.",
-        "Range. 40 or 50 A. 8 or 6 AWG. Open Wire and sizing.",
-        "Dryer. 30 A. 10 AWG.",
-        "Water heater. 30 A. 10 AWG.",
-        "HVAC. The nameplate sets it. Often 30 or 40 A.",
-        "Hot tub. 50 or 60 A. GFCI required. Open Outdoor lighting.",
-        "Status: seed. Deepen with the appliance sheet and the local code."
+        "A dedicated circuit feeds one load and nothing else.",
+        "It is required for large appliances, for some equipment, and for loads that must not share. The breaker, the wire, and the outlet are sized for that one load.",
+        "A dedicated circuit that is shared will trip or overheat when the other load runs.",
+        "It is a check on appliances and on equipment.",
+        "Status: condensed. The detail pages cover the loads that require one."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8207,17 +8188,14 @@
       "title": "Job: Add or move a light",
       "label": "Job: Add or move a light",
       "blocks": [
-        "A job checklist for adding or moving a light on an existing circuit. The order is the path.",
-        "Photo and measurements. Put the picture of the room and the measurements here. Note the switch location and the ceiling box.",
-        "1. Power off. Confirm the circuit is dead.",
-        "2. Box. Set the ceiling box or the wall box. Match the wire type.",
-        "3. Wire. Run the cable. Hot, neutral, ground. Do not swap.",
-        "4. Switch. The switch breaks the hot. The neutral stays continuous.",
-        "5. Fixture. Match the box fill. Connect ground.",
-        "6. Check. Continuity on ground. The switch controls the light. No trip on load.",
-        "7. Off course. If the light stays on when the switch is off, the switch is on the neutral. Fix it.",
-        "Resources: the fixture sheet. Local code for the box and the wire.",
-        "Status: seed. Deepen with the fixture type and the local code."
+        "Add a light or move an existing light.",
+        "Photo line: the switch, the box, the fixture.",
+        "1. Turn off the breaker. Confirm it is off.",
+        "2. Run the wire from the switch to the new box. Support it.",
+        "3. Land the switch and the fixture. Torque the connections.",
+        "4. Check the light. It must turn on and off from the switch.",
+        "Off course: if the box is too small, stop. Use a larger box before you land the device.",
+        "Status: condensed. The concept pages cover the box fill and the switch."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8245,13 +8223,11 @@
       "title": "Troubleshooting lights",
       "label": "Troubleshooting lights",
       "blocks": [
-        "A light that does not work has a short list of checks. Run them in order.",
-        "1. Power. Confirm the breaker is on and the circuit is live.",
-        "2. Bulb. Swap the bulb. A dead bulb is the most common cause.",
-        "3. Switch. The switch must break the hot. If the light stays on when the switch is off, the switch is on the neutral. Open Job: Add or move a light.",
-        "4. Connections. Look for a loose wire in the box. Backstabs fail. Re-terminate on the screws.",
-        "5. Off course. If voltage is present at the fixture and the bulb is good, the fixture is the fault.",
-        "Status: seed. Deepen with the fixture type and the local code."
+        "A light that does not work has a path that is open or a device that has failed.",
+        "Check the breaker. Check the switch. Check the connections. Check the bulb or the fixture. Work from the panel toward the light.",
+        "If the breaker is off, start there. If the switch is open, check the travelers on a three-way. If the connections are loose, retighten them.",
+        "It is the order for finding a failed light.",
+        "Status: condensed. The detail pages cover the switches and the connections."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8279,11 +8255,11 @@
       "title": "Three-way and four-way switches",
       "label": "Three-way and four-way switches",
       "blocks": [
-        "A three-way lets two switches control one light. A four-way adds a third switch in the middle.",
-        "Three-way. Two traveler wires between the switches. The common on each switch is the hot or the switched hot. The neutral stays continuous.",
-        "Four-way. Sits between two three-ways. It swaps the travelers.",
-        "Check. Power off. Continuity on the travelers. The light responds to either switch.",
-        "Status: seed. Deepen with the wire colors and the local code."
+        "A three-way switch lets two switches control one light. A four-way lets three or more.",
+        "Two travelers run between the three-way switches. The common on one is the hot. The common on the other is the light. A four-way sits between them and crosses or uncrosses the travelers.",
+        "If the light only works from one switch, the travelers are swapped or the common is on the wrong terminal.",
+        "It is the wiring for a light with more than one switch.",
+        "Status: condensed. The detail pages cover the travelers and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8295,10 +8271,11 @@
       "title": "Box fill",
       "label": "Box fill",
       "blocks": [
-        "Box fill is the number of wires a box can hold. Too many wires is a code fail and a heat risk.",
-        "Count. Each hot and neutral counts as one. All grounds count as one. A device counts as two. A clamp counts as one.",
-        "Size. The box volume must match the count and the wire size. Open the box maker sheet.",
-        "Status: seed. Deepen with the box volume and the local code."
+        "Box fill is the limit on how many wires and devices a box can hold.",
+        "Each wire that enters the box counts. Each device counts as two wires. Each clamp counts as one. The box has a volume in cubic inches. The total volume of the wires and devices must stay under the box volume.",
+        "A box that is too full overheats the connections and makes them hard to land. The fix is a larger box or fewer wires.",
+        "It is a check on every box before the cover goes on.",
+        "Status: condensed. The detail pages cover the calculation and the box types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8310,11 +8287,11 @@
       "title": "Smoke and CO detectors",
       "label": "Smoke and CO detectors",
       "blocks": [
-        "Smoke and CO detectors are required in specific places. Interconnected ones trip together.",
-        "Placement. Smoke in every bedroom and outside sleeping areas. CO near sleeping areas and on each level. Check the local code.",
-        "Power. Hardwired with battery backup is the common rule. The circuit can be dedicated or shared. Open Dedicated circuits.",
-        "Interconnect. A third wire or a wireless link ties them. When one alarms, they all alarm.",
-        "Status: seed. Deepen with the local code and the detector sheet."
+        "Smoke detectors go in every bedroom and outside sleeping areas. CO detectors go near sleeping areas and on each floor.",
+        "Hardwired detectors must be interconnected so one alarm triggers the rest. They must have battery backup.",
+        "A detector that is not interconnected will not warn the rest of the house. A detector without backup fails during an outage.",
+        "It is a life-safety requirement.",
+        "Status: condensed. The detail pages cover the placement and the interconnect."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8326,11 +8303,11 @@
       "title": "Ground fault troubleshooting",
       "label": "Ground fault troubleshooting",
       "blocks": [
-        "A ground fault is current leaving the circuit through ground or a person. The GFCI or the breaker trips.",
-        "Signs. The GFCI trips when a load is plugged in. The breaker trips with no obvious overload.",
-        "Check. Unplug everything. Reset. Plug loads back one at a time. The one that trips is the fault.",
-        "Fix. Replace the bad device or the damaged cord. Check for a pinched wire in a box.",
-        "Status: seed. Deepen with the GFCI type and the local code."
+        "A ground fault is current leaving the intended path.",
+        "A GFCI trips when it sees the difference. The cause is a damaged wire, a wet device, or a miswired neutral. Unplug everything and reset. Plug in one at a time to find the cause.",
+        "If the GFCI will not reset with nothing plugged in, the fault is in the wiring or the device.",
+        "It is the order for finding a ground fault.",
+        "Status: condensed. The detail pages cover the GFCI and the wiring."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8342,11 +8319,11 @@
       "title": "Arc fault troubleshooting",
       "label": "Arc fault troubleshooting",
       "blocks": [
-        "An arc fault is a sparking connection. The AFCI trips. It is not the same as an overload.",
-        "Signs. The AFCI trips when a load starts. A loose wire or a damaged cord is the common cause.",
-        "Check. Look for loose terminals, backstabs, and damaged insulation. Tighten or re-terminate.",
-        "Fix. Replace the damaged device or the cord. Do not defeat the AFCI.",
-        "Status: seed. Deepen with the AFCI type and the local code."
+        "An arc fault is a sparking connection that can start a fire.",
+        "An AFCI trips when it sees the pattern. The cause is a damaged wire, a loose connection, or a device that arcs. Unplug everything and reset. Plug in one at a time. Check the connections at the device and at the panel.",
+        "If the AFCI will not reset with nothing plugged in, the fault is in the wiring.",
+        "It is the order for finding an arc fault.",
+        "Status: condensed. The detail pages cover the AFCI and the connections."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8390,11 +8367,11 @@
       "title": "EV charger circuit",
       "label": "EV charger circuit",
       "blocks": [
-        "An EV charger is a dedicated circuit. The nameplate sets the size.",
-        "Size. Level 2 is often 40 or 50 A. The wire matches the breaker. Open Wire and sizing.",
-        "Location. Garage or outdoor. GFCI if the code requires it. Open Outdoor lighting.",
-        "Check. The charger sheet. The local code for the continuous load rule.",
-        "Status: seed. Deepen with the charger model and the local code."
+        "An EV charger is a continuous load on a dedicated circuit.",
+        "Size the breaker and the wire at 125% of the charger rating. Use a dedicated circuit. Use a GFCI where the code requires. The location must be accessible.",
+        "A charger on a shared circuit will trip when other loads run. A circuit that is not sized at 125% will overheat.",
+        "It is a high-current continuous load.",
+        "Status: condensed. The detail pages cover the sizing and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8455,11 +8432,11 @@
       "title": "Low-voltage lighting",
       "label": "Low-voltage lighting",
       "blocks": [
-        "Low-voltage lighting runs at 12 or 24 V. A transformer steps the voltage down.",
-        "Transformer. Matches the total load. It is the source. The wire after it is low voltage.",
-        "Wire. Larger than line voltage for the same load because the current is higher. Open Wire and sizing.",
-        "Check. The transformer is listed. The connections are tight. The lights do not flicker.",
-        "Status: seed. Deepen with the transformer sheet and the local code."
+        "Low-voltage lighting runs at 12 or 24 volts from a transformer.",
+        "The transformer must be sized for the total load. The wire must be sized for the current and the length. The transformer must be accessible and listed.",
+        "A transformer that is too small overheats. A wire that is too small dims the lights.",
+        "It is a lighting system that is not line voltage.",
+        "Status: condensed. The detail pages cover the transformer and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8471,11 +8448,11 @@
       "title": "Smart switches",
       "label": "Smart switches",
       "blocks": [
-        "A smart switch needs a neutral in most cases. It replaces a standard switch.",
-        "Neutral. The switch needs a neutral to power itself. If the box has no neutral, use a no-neutral model or run a neutral.",
-        "Load. Match the switch rating to the load. A dimmer needs a dimmable load.",
-        "Check. The app sees the switch. The light responds. The neutral is not swapped.",
-        "Status: seed. Deepen with the switch model and the local code."
+        "A smart switch adds control to a circuit.",
+        "It may need a neutral. It may need a hub or a network. It must be rated for the load. It must fit in the box.",
+        "A smart switch that needs a neutral will not work in a box that has no neutral. A switch that is not rated for the load will fail.",
+        "It is a switch with extra function.",
+        "Status: condensed. The detail pages cover the neutral and the box fill."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8487,11 +8464,11 @@
       "title": "USB outlets",
       "label": "USB outlets",
       "blocks": [
-        "A USB outlet adds low-voltage ports to a standard receptacle. It still needs a proper box and a ground.",
-        "Type. USB-A, USB-C, or both. The port rating is on the device.",
-        "Box. The device is deeper. Check the box fill. Open Box fill.",
-        "Check. The ports charge. The receptacle still works. The ground is continuous.",
-        "Status: seed. Deepen with the device sheet and the local code."
+        "A USB outlet adds USB ports to a standard outlet.",
+        "It must be rated for the circuit. It must fit in the box. It may need more box volume than a standard outlet.",
+        "An outlet that is too large for the box will not fit. An outlet that is not rated for the circuit is a hazard.",
+        "It is an outlet with extra ports.",
+        "Status: condensed. The detail pages cover the box fill and the rating."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8519,11 +8496,11 @@
       "title": "Ceiling fans",
       "label": "Ceiling fans",
       "blocks": [
-        "A ceiling fan needs a listed box and a proper support. The switch can control the fan, the light, or both.",
-        "Box. A fan-rated box. The standard light box is not enough. Open Box fill.",
-        "Wiring. Hot for the fan. Separate hot for the light if it has one. Neutral and ground.",
-        "Check. The fan is secure. The light and the fan respond to their controls. No wobble.",
-        "Status: seed. Deepen with the fan model and the local code."
+        "A ceiling fan needs a box rated for the fan weight and a brace that holds it.",
+        "The box must be listed for the fan. The brace must span the joists. The wiring must match the fan. A fan with a light needs the light switch and the fan switch.",
+        "A fan on a regular box will pull free. A fan without a brace will sag.",
+        "It is a device that needs support.",
+        "Status: condensed. The detail pages cover the box and the brace."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8535,11 +8512,11 @@
       "title": "Under-cabinet lighting",
       "label": "Under-cabinet lighting",
       "blocks": [
-        "Under-cabinet lighting is a low-load circuit. It can be line voltage or low voltage.",
-        "Line voltage. Hardwired or plug-in. GFCI if the code requires it near a sink. Open GFCI and AFCI placement.",
-        "Low voltage. A transformer. Open Low-voltage lighting.",
-        "Check. The lights are even. The connections are tight. The GFCI holds if it is required.",
-        "Status: seed. Deepen with the fixture type and the local code."
+        "Under-cabinet lighting is low-voltage or line-voltage lighting under a cabinet.",
+        "Low-voltage needs a transformer. Line-voltage needs a box and a switch. The wire must be protected. The transformer must be accessible.",
+        "A transformer that is buried will overheat. A wire that is not protected will be damaged.",
+        "It is lighting in a tight space.",
+        "Status: condensed. The detail pages cover the transformer and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8551,11 +8528,11 @@
       "title": "Recessed lights",
       "label": "Recessed lights",
       "blocks": [
-        "A recessed light needs an IC-rated can if it touches insulation. The box fill and the wire type still apply.",
-        "Can. IC-rated for insulation contact. Non-IC if the insulation is kept clear. Open the fixture sheet.",
-        "Wiring. The can is the box. Match the wire type. Open Box fill.",
-        "Check. The trim sits flush. The light does not overheat. The insulation is clear if the can is non-IC.",
-        "Status: seed. Deepen with the can model and the local code."
+        "A recessed light sits in the ceiling.",
+        "It must be rated for the insulation contact if it is covered by insulation. It must have a box or a junction that is accessible. It must match the circuit.",
+        "A light that is not rated for insulation will overheat. A junction that is not accessible cannot be serviced.",
+        "It is a light in the ceiling.",
+        "Status: condensed. The detail pages cover the rating and the box."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8567,11 +8544,11 @@
       "title": "Outdoor lighting",
       "label": "Outdoor lighting",
       "blocks": [
-        "Outdoor lighting needs a wet-rated fixture and GFCI protection.",
-        "Fixture. Listed for wet or damp. The box is weatherproof. Open Outdoor lighting.",
-        "Control. A switch, a photocell, or a timer. The hot is switched. The neutral stays continuous.",
-        "Check. The fixture is sealed. The GFCI holds. The light responds to the control.",
-        "Status: seed. Deepen with the fixture type and the local code."
+        "Outdoor lighting must be wet-rated and GFCI protected.",
+        "The fixtures must be listed for wet locations. The boxes must be weatherproof. The circuit must have GFCI protection.",
+        "A fixture that is not wet-rated will fail. A circuit without GFCI is a shock hazard.",
+        "It is lighting exposed to weather.",
+        "Status: condensed. The detail pages cover the rating and the GFCI."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8599,11 +8576,11 @@
       "title": "Dimmers",
       "label": "Dimmers",
       "blocks": [
-        "A dimmer controls the brightness. It must match the load type.",
-        "Load. Incandescent, LED, or fluorescent. An LED needs a dimmer listed for LED. Open the dimmer sheet.",
-        "Neutral. Some dimmers need a neutral. Check the box. Open Smart switches for the smart case.",
-        "Check. The light dims smoothly. It does not flicker. The dimmer does not get hot.",
-        "Status: seed. Deepen with the dimmer model and the local code."
+        "A dimmer controls the brightness of a light.",
+        "It must be rated for the load. It must match the bulb type. It must fit in the box. A dimmer on a motor or on a non-dimmable LED will fail or buzz.",
+        "A dimmer that is not rated for the load overheats. A dimmer on the wrong bulb type does not work.",
+        "It is a switch with a range.",
+        "Status: condensed. The detail pages cover the rating and the bulb."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8615,11 +8592,11 @@
       "title": "Occupancy sensors",
       "label": "Occupancy sensors",
       "blocks": [
-        "An occupancy sensor turns the light on when someone is present. It can replace a switch.",
-        "Type. Wall or ceiling. Passive infrared or ultrasonic. Match the room.",
-        "Wiring. Most need a neutral. The load matches the sensor rating.",
-        "Check. The light turns on when you enter. It turns off after the timeout. The neutral is correct.",
-        "Status: seed. Deepen with the sensor model and the local code."
+        "An occupancy sensor turns a light on when it sees motion and off when it does not.",
+        "It must be rated for the load. It must be placed where it can see the room. It may need a neutral.",
+        "A sensor that cannot see the room will not turn on. A sensor that needs a neutral will not work without one.",
+        "It is a switch that watches.",
+        "Status: condensed. The detail pages cover the placement and the neutral."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -8631,11 +8608,11 @@
       "title": "Emergency lighting",
       "label": "Emergency lighting",
       "blocks": [
-        "Emergency lighting stays on when the power fails. It is required in specific places by code.",
-        "Type. Battery-backed fixtures or a central inverter. The battery is the source during an outage.",
-        "Placement. Exits, stairs, and the paths the code names. Check the local edition.",
-        "Check. The test button works. The battery holds for the required time. The fixture is listed.",
-        "Status: seed. Deepen with the fixture type and the local code."
+        "Emergency lighting turns on when the power fails.",
+        "It has a battery. It must be tested. It must light the path of egress. It must be maintained.",
+        "A light with a dead battery will not work in an outage. A light that is not tested will fail when needed.",
+        "It is lighting for an outage.",
+        "Status: condensed. The detail pages cover the battery and the test."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10172,16 +10149,14 @@
       "title": "Job: Wire a dedicated circuit",
       "label": "Job: Wire a dedicated circuit",
       "blocks": [
-        "A checklist for wiring a dedicated circuit for a single load.",
-        "Photo and measurements. Put the picture of the panel and the load here. Note the load amps and the wire length.",
-        "1. Load. Confirm the load needs its own circuit. Open Load calculation.",
-        "2. Breaker. Pick the breaker size. Open Breaker sizing.",
-        "3. Wire. Run the wire from the panel to the load. Open Wire sizing.",
-        "4. Connect. Land the wire on the breaker and the device. Open Terminations.",
-        "5. Check. The load runs. The breaker holds. No heat at the terminations.",
-        "6. Off course. If the wire is too small for the load, stop. Upsize the wire before you land it.",
-        "Resources: the load nameplate. The wire chart. The local code.",
-        "Status: seed. Deepen with the load and the panel."
+        "Wire a circuit that feeds one load only.",
+        "Photo line: the panel, the path, the outlet or the appliance.",
+        "1. Confirm the load. Note the amps and whether it is continuous.",
+        "2. Size the breaker and the wire for that one load. Do not share.",
+        "3. Run the wire. Land the connections. Label the breaker.",
+        "4. Check the load. The breaker must not trip under the load.",
+        "Off course: if another load is on the circuit, stop. Move it or run a separate circuit.",
+        "Status: condensed. The concept pages cover the dedicated circuit and the sizing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10296,15 +10271,14 @@
       "title": "Job: Troubleshoot a dead outlet",
       "label": "Job: Troubleshoot a dead outlet",
       "blocks": [
-        "A checklist for a dead outlet.",
-        "Photo and measurements. Put the picture of the outlet and the panel here. Note which outlets are dead and which are live.",
-        "1. Test. Confirm the outlet is dead. Open Voltage test.",
-        "2. Breaker. Check the breaker. Open Breaker.",
-        "3. GFCI. Check the upstream GFCI. Open GFCI.",
-        "4. Wire. Check the connections in the box. Open Box check.",
-        "5. Off course. If the breaker trips again, stop. Find the short before you reset it.",
-        "Resources: a tester. The panel schedule. The upstream GFCI.",
-        "Status: seed. Deepen with the outlet and the panel."
+        "Find why an outlet has no power.",
+        "Photo line: the outlet, the panel, the breaker.",
+        "1. Check the breaker. Reset it if it is off.",
+        "2. Check the GFCI. Reset it if it is tripped.",
+        "3. Check the connections at the outlet. Tighten them.",
+        "4. Check the wire back to the panel. Look for a break or a loose connection.",
+        "Off course: if the breaker will not reset, the fault is still present. Unplug everything and try again.",
+        "Status: condensed. The concept pages cover the GFCI and the connections."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10620,16 +10594,14 @@
       "title": "Job: Whole-house rewire",
       "label": "Job: Whole-house rewire",
       "blocks": [
-        "A checklist for rewiring every circuit in a house.",
-        "Photo and measurements. Put the picture of the panel and the rooms here. Note the panel size and the circuit count.",
-        "1. Plan. Map every circuit and every load. Open Circuit map.",
-        "2. Panel. Confirm the panel can hold the circuits. Open Panel.",
-        "3. Wire. Run the new wire room by room. Open Wire sizing.",
-        "4. Connect. Land each circuit and label it. Open Terminations.",
-        "5. Check. Every circuit works. The panel is labeled. No heat.",
-        "6. Off course. If a circuit trips, stop. Find the fault before you move to the next room.",
-        "Resources: the panel schedule. The wire chart. The local code.",
-        "Status: seed. Deepen with the house and the panel."
+        "Replace the wiring in a whole house.",
+        "Photo line: the panel, the paths, the boxes.",
+        "1. Plan the circuits. Note the loads and the paths.",
+        "2. Pull the old wire. Run the new wire. Support it.",
+        "3. Land the panel and the devices. Label everything.",
+        "4. Inspect. The rough-in must pass before the walls close. The final must pass before the permit closes.",
+        "Off course: if a circuit is not labeled, stop. Label it before you close the wall.",
+        "Status: condensed. The concept pages cover the panel and the inspection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10641,15 +10613,14 @@
       "title": "Job: Panel upgrade with utility",
       "label": "Job: Panel upgrade with utility",
       "blocks": [
-        "A checklist for upgrading a panel with the utility disconnect and the inspection.",
-        "Photo and measurements. Put the picture of the old panel and the meter here. Note the service size and the utility rules.",
-        "1. Utility. Schedule the disconnect. Open Utility disconnect.",
-        "2. Panel. Install the new panel. Open Panel.",
-        "3. Wire. Move the circuits to the new panel. Open Wire sizing.",
-        "4. Inspect. Pass the inspection. Open Inspection.",
-        "5. Off course. If the utility will not reconnect, stop. Fix the inspection item before you call them back.",
-        "Resources: the utility sheet. The panel schedule. The inspector.",
-        "Status: seed. Deepen with the utility and the panel."
+        "Upgrade the panel and coordinate with the utility.",
+        "Photo line: the old panel, the new panel, the meter.",
+        "1. Get the permit. Coordinate the disconnect with the utility.",
+        "2. Install the new panel. Move the circuits. Land the grounding.",
+        "3. The utility reconnects. The inspector checks.",
+        "4. Label the new panel. Close the permit.",
+        "Off course: if the utility is not scheduled, stop. Do not pull the meter yourself.",
+        "Status: condensed. The concept pages cover the service and the utility."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10661,15 +10632,14 @@
       "title": "Job: EV charger install",
       "label": "Job: EV charger install",
       "blocks": [
-        "A checklist for installing a Level 2 EV charger.",
-        "Photo and measurements. Put the picture of the panel and the charger location here. Note the charger amps and the wire length.",
-        "1. Load. Confirm the panel can hold the charger. Open Load calculation.",
-        "2. Circuit. Run the dedicated circuit. Open Dedicated circuit.",
-        "3. Charger. Mount the charger and land the wire. Open Charger.",
-        "4. Permit. Get the permit and the inspection. Open Permit.",
-        "5. Off course. If the panel cannot hold the load, stop. Upgrade the panel or drop a load before you install the charger.",
-        "Resources: the charger sheet. The panel schedule. The permit office.",
-        "Status: seed. Deepen with the charger and the panel."
+        "Install an EV charger on a dedicated circuit.",
+        "Photo line: the panel, the path, the charger location.",
+        "1. Confirm the charger rating. Size the breaker and the wire at 125%.",
+        "2. Run the dedicated circuit. Support the wire. Protect it.",
+        "3. Land the charger. Torque the connections. Add GFCI if required.",
+        "4. Check the load. The breaker must not trip under the charge.",
+        "Off course: if the circuit is shared, stop. Run a dedicated circuit.",
+        "Status: condensed. The concept pages cover the continuous load and the dedicated circuit."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10681,15 +10651,14 @@
       "title": "Job: Solar interconnection",
       "label": "Job: Solar interconnection",
       "blocks": [
-        "A checklist for connecting solar to the panel with the utility agreement.",
-        "Photo and measurements. Put the picture of the panels, the inverter, and the panel here. Note the system size and the utility rules.",
-        "1. Utility. Get the interconnection agreement. Open Interconnection.",
-        "2. Disconnect. Install the utility disconnect. Open Disconnect.",
-        "3. Wire. Run the conductors from the inverter to the panel. Open Wire sizing.",
-        "4. Check. The utility can isolate the system. The inverter shuts down when the grid is down.",
-        "5. Off course. If the system can back-feed without the disconnect, stop. Fix the disconnect before you turn it on.",
-        "Resources: the utility sheet. The inverter manual. The local code.",
-        "Status: seed. Deepen with the utility and the inverter."
+        "Connect a solar system to the service.",
+        "Photo line: the inverter, the disconnect, the panel.",
+        "1. Confirm the utility requirements. Get the permit.",
+        "2. Install the disconnect and the wiring. Size the wire for the inverter output.",
+        "3. The utility inspects and interconnects.",
+        "4. Label the disconnect and the panel.",
+        "Off course: if the utility has not approved, stop. Do not interconnect without approval.",
+        "Status: condensed. The concept pages cover the service and the utility."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10861,11 +10830,11 @@
       "title": "GFCI",
       "label": "GFCI",
       "blocks": [
-        "A GFCI protects people from a ground fault.",
-        "It trips when the current going out does not match the current coming back.",
-        "It is required in wet locations. It can protect downstream outlets.",
-        "Off course: if a GFCI trips and will not reset, find the fault before you replace it.",
-        "Status: seed. Deepen with the outlet and the location."
+        "A GFCI opens when current leaves the intended path.",
+        "It compares the current out to the current back. A difference of a few milliamps trips it. It protects people in wet locations. It can protect outlets downstream.",
+        "It does not replace an AFCI. An AFCI protects against arcs. A GFCI protects against ground faults.",
+        "It is required where water and electricity can meet.",
+        "Status: condensed. The detail pages cover the locations and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10877,11 +10846,11 @@
       "title": "AFCI",
       "label": "AFCI",
       "blocks": [
-        "An AFCI protects against arc faults.",
-        "It trips when it sees the signature of an arc that can start a fire.",
-        "It is required in living areas. It does not replace a GFCI.",
-        "Off course: if an AFCI trips, find the arc before you reset it.",
-        "Status: seed. Deepen with the circuit and the location."
+        "An AFCI opens when it detects the signature of an arc.",
+        "An arc can start a fire. The AFCI watches for the pattern and trips. It is required in living areas. It does not replace a GFCI.",
+        "A combination breaker can do both where both are required.",
+        "It is the protection against fire from damaged wire or loose connections.",
+        "Status: condensed. The detail pages cover the locations and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10925,11 +10894,11 @@
       "title": "Box fill",
       "label": "Box fill",
       "blocks": [
-        "How many wires a box can hold.",
-        "Each wire, each device, and each clamp counts. The box has a volume. The wires have a volume.",
-        "If the box is too small, the wires overheat and the connections loosen.",
-        "Off course: if the box is full, stop. Use a larger box or fewer wires.",
-        "Status: seed. Deepen with the box and the wire count."
+        "Box fill is the limit on how many wires and devices a box can hold.",
+        "Each wire that enters the box counts. Each device counts as two wires. Each clamp counts as one. The box has a volume in cubic inches. The total volume of the wires and devices must stay under the box volume.",
+        "A box that is too full overheats the connections and makes them hard to land. The fix is a larger box or fewer wires.",
+        "It is a check on every box before the cover goes on.",
+        "Status: condensed. The detail pages cover the calculation and the box types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -10941,11 +10910,11 @@
       "title": "Wire nuts and terminations",
       "label": "Wire nuts and terminations",
       "blocks": [
-        "How to terminate a wire.",
-        "The wire must be stripped to the right length. The connector must match the wire size and the count.",
-        "A loose termination heats. A tight termination holds.",
-        "Off course: if the connector is the wrong size, stop. Use the right connector before you bury it.",
-        "Status: seed. Deepen with the connector and the wire."
+        "A wire nut or a lever connector joins wires. A termination lands a wire on a device.",
+        "The connector must match the wire size and the count. The termination must be torqued. Both must be in a box.",
+        "A loose connection heats. A wrong connector fails.",
+        "It is the joint in a circuit.",
+        "Status: condensed. The detail pages cover the connectors and the torque."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11005,11 +10974,11 @@
       "title": "Neutral and ground",
       "label": "Neutral and ground",
       "blocks": [
-        "Neutral carries current. Ground does not, except during a fault.",
-        "They meet at one point, usually the main panel. They do not meet in a subpanel.",
-        "A neutral that is open can put full voltage on a device. A ground that is open leaves a fault with no path.",
-        "Off course: if neutral and ground are bonded in a subpanel, stop. Remove the bond.",
-        "Status: seed. Deepen with the panel and the subpanel."
+        "Neutral is the return. Ground is the safety path.",
+        "They meet at one point, at the main panel. They are separate everywhere else. Neutral carries current. Ground carries current only during a fault.",
+        "A bond in a subpanel puts neutral current on the ground. An open neutral can put full voltage on a device.",
+        "It is the pair that must stay separate except at the service.",
+        "Status: condensed. The detail pages cover the bonding and the subpanel."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11054,10 +11023,10 @@
       "label": "Three-way switch",
       "blocks": [
         "A three-way switch lets two switches control one light.",
-        "Two travelers run between the switches. The common on one switch is the hot. The common on the other is the light.",
-        "Either switch can turn the light on or off.",
-        "Off course: if the light only works from one switch, the travelers are swapped. Fix the travelers.",
-        "Status: seed. Deepen with the switches and the light."
+        "Two travelers run between the switches. The common on one is the hot. The common on the other is the light.",
+        "If the light only works from one switch, the travelers are swapped or the common is on the wrong terminal.",
+        "It is the wiring for a light with two switches.",
+        "Status: condensed. The detail pages cover the travelers and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11071,9 +11040,9 @@
       "blocks": [
         "A four-way switch lets three or more switches control one light.",
         "It sits between two three-way switches. It crosses or uncrosses the travelers.",
-        "Any switch can turn the light on or off.",
-        "Off course: if the light only works from some switches, the four-way is wired wrong. Check the travelers.",
-        "Status: seed. Deepen with the switches and the light."
+        "If the light does not work from one switch, the travelers are swapped at that switch.",
+        "It is the wiring for a light with three or more switches.",
+        "Status: condensed. The detail pages cover the travelers and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11133,11 +11102,11 @@
       "title": "Outlet types",
       "label": "Outlet types",
       "blocks": [
-        "Outlets come in types for different loads.",
-        "A 15 amp outlet is for general use. A 20 amp outlet is for heavier loads. A 240 volt outlet is for large appliances.",
-        "The outlet must match the breaker and the wire.",
-        "Off course: if the outlet is larger than the wire, stop. Match the outlet to the wire.",
-        "Status: seed. Deepen with the outlet and the load."
+        "Outlets come in types that match the voltage and the amps.",
+        "A 15 amp outlet has two parallel slots. A 20 amp outlet has one T-shaped slot. A 240 V outlet has a different shape for each amperage. The outlet must match the breaker and the wire.",
+        "An outlet that is larger than the wire is a hazard. An outlet that does not match the plug will not work.",
+        "It is the connection point for the load.",
+        "Status: condensed. The detail pages cover the ratings and the locations."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11181,11 +11150,11 @@
       "title": "Smoke and CO detectors",
       "label": "Smoke and CO detectors",
       "blocks": [
-        "How to place and wire smoke and CO detectors.",
         "Smoke detectors go in every bedroom and outside sleeping areas. CO detectors go near sleeping areas and on each floor.",
-        "Hardwired detectors must be interconnected so one alarm triggers the rest.",
-        "Off course: if a detector is not interconnected, it will not warn the rest of the house. Fix the interconnect.",
-        "Status: seed. Deepen with the detectors and the code."
+        "Hardwired detectors must be interconnected so one alarm triggers the rest. They must have battery backup.",
+        "A detector that is not interconnected will not warn the rest of the house. A detector without backup fails during an outage.",
+        "It is a life-safety requirement.",
+        "Status: condensed. The detail pages cover the placement and the interconnect."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11197,11 +11166,11 @@
       "title": "Outdoor wiring",
       "label": "Outdoor wiring",
       "blocks": [
-        "How to wire outdoors.",
-        "Outdoor wire must be rated for wet locations. Outdoor boxes must be weatherproof. Outdoor outlets must be GFCI.",
-        "Conduit protects the wire. The right connector keeps water out.",
-        "Off course: if the wire is not rated for wet, stop. Use the right wire before you bury it.",
-        "Status: seed. Deepen with the location and the wire."
+        "Outdoor wiring must be wet-rated and protected.",
+        "The wire must be rated for wet locations or be in conduit. The boxes must be weatherproof. The outlets must be GFCI protected. The covers must be in-use if a cord stays plugged in.",
+        "A wire that is not wet-rated will fail. An outlet without GFCI is a shock hazard.",
+        "It is wiring exposed to weather.",
+        "Status: condensed. The detail pages cover the conduit and the GFCI."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11261,11 +11230,11 @@
       "title": "Conduit fill",
       "label": "Conduit fill",
       "blocks": [
-        "How many wires a conduit can hold.",
-        "The conduit has a fill limit. The wires have a cross-section. The total must stay under the limit.",
-        "Too many wires heat and are hard to pull.",
-        "Off course: if the conduit is full, stop. Use a larger conduit or fewer wires.",
-        "Status: seed. Deepen with the conduit and the wire count."
+        "Conduit fill is the limit on how many wires a conduit can hold.",
+        "The fill percentage depends on the number of wires. More wires mean a lower percentage. The conduit size must be large enough for the wires and for the pull.",
+        "A conduit that is too full heats the wires and is hard to pull. The fix is a larger conduit or fewer wires.",
+        "It is a check on every conduit.",
+        "Status: condensed. The detail pages cover the tables and the conduit types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11309,11 +11278,11 @@
       "title": "Service entrance",
       "label": "Service entrance",
       "blocks": [
-        "The service entrance is where the utility meets the house.",
-        "It includes the meter, the main disconnect, and the grounding electrode.",
-        "The main disconnect must be able to isolate the whole service.",
-        "Off course: if the main cannot isolate the service, stop. Fix it before you work inside.",
-        "Status: seed. Deepen with the meter and the panel."
+        "The service entrance is where the utility meets the building.",
+        "It includes the meter, the main disconnect, and the grounding electrode. The main disconnect must isolate the whole service. The grounding electrode must connect the system to the earth.",
+        "Work on the line side requires the utility. Work on the load side is the customer.",
+        "It is the boundary of the electrical system.",
+        "Status: condensed. The detail pages cover the meter and the electrode."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11326,10 +11295,10 @@
       "label": "Subpanel",
       "blocks": [
         "A subpanel extends the main panel to another location.",
-        "It has its own breakers. The neutral and the ground are separate in the subpanel.",
-        "The feeder must be sized for the load the subpanel will carry.",
-        "Off course: if neutral and ground are bonded in the subpanel, stop. Remove the bond.",
-        "Status: seed. Deepen with the main panel and the subpanel."
+        "The neutral and the ground are separate in the subpanel. They meet only at the main panel. The feeder must be sized for the load. The subpanel must have its own grounding.",
+        "A subpanel that bonds neutral and ground creates a parallel path for neutral current.",
+        "It is a panel fed by another panel.",
+        "Status: condensed. The detail pages cover the feeder and the bonding."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11389,11 +11358,11 @@
       "title": "Arc fault vs ground fault",
       "label": "Arc fault vs ground fault",
       "blocks": [
-        "An arc fault and a ground fault are different.",
-        "A ground fault is current that leaves the path. A GFCI catches it. An arc fault is a spark that can start a fire. An AFCI catches it.",
-        "A combination breaker can do both.",
-        "Off course: if you only have one, you are missing the other. Check the location.",
-        "Status: seed. Deepen with the breaker and the location."
+        "An arc fault is a sparking connection. A ground fault is current leaving the intended path.",
+        "An AFCI protects against arcs that can start a fire. A GFCI protects against ground faults that can shock a person. They are different. A combination breaker does both.",
+        "Using one where the other is required leaves a hazard. Using neither where both are required leaves two hazards.",
+        "It is the difference between fire protection and shock protection.",
+        "Status: condensed. The detail pages cover the AFCI and the GFCI."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11497,10 +11466,11 @@
       "title": "What a breaker must do",
       "label": "What a breaker must do",
       "blocks": [
-        "A breaker must trip when the current is too high.",
-        "It must match the wire. It must reset after the fault is fixed. It must not trip under normal load.",
-        "Off course: if it trips under normal load, the load is too large or the breaker is too small.",
-        "Status: seed. Deepen with the breaker and the load."
+        "A breaker must open before the wire overheats.",
+        "It must be sized at or below the ampacity of the wire. It must be able to interrupt the available fault current. It must be the right type for the location.",
+        "A breaker that is too large does not protect the wire. A breaker that cannot interrupt the fault fails.",
+        "It is the protection for the wire.",
+        "Status: condensed. The detail pages cover the sizing and the types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11633,14 +11603,13 @@
       "title": "The order for a panel",
       "label": "The order for a panel",
       "blocks": [
-        "The order for wiring a panel.",
-        "1. Confirm the service size.",
-        "2. Install the main disconnect.",
-        "3. Land the circuits.",
-        "4. Label the panel.",
-        "5. Check the isolation and the heat.",
-        "Off course: if the main cannot isolate the service, stop. Fix it before you work inside.",
-        "Status: seed. Deepen with the panel and the service."
+        "The order for working in a panel.",
+        "1. Turn off the main. Confirm it is off.",
+        "2. Identify the circuit. Match it to the schedule.",
+        "3. Land or remove the wire. Torque the connection.",
+        "4. Update the schedule. Turn the main back on.",
+        "Off course: if the main cannot isolate the panel, stop. Fix it before you work inside.",
+        "Status: condensed. The job pages cover the specific tasks."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11763,10 +11732,11 @@
       "title": "What this is: GFCI",
       "label": "What this is: GFCI",
       "blocks": [
-        "A GFCI is a device that trips when current leaves the path.",
-        "It protects people in wet locations. It can protect downstream outlets. It does not replace an AFCI.",
-        "It is required where water and electricity meet.",
-        "Status: seed. Deepen with the outlet and the location."
+        "A GFCI is a device that opens when current leaves the intended path.",
+        "It compares the current going out to the current coming back. If they differ by a few milliamps, it trips. It protects people in wet locations. It can protect outlets downstream of it.",
+        "It does not replace an AFCI. An AFCI protects against arcs. A GFCI protects against ground faults.",
+        "It is required where water and electricity can meet.",
+        "Status: condensed. The detail pages cover the locations and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11855,9 +11825,10 @@
       "label": "What this is: outlet",
       "blocks": [
         "An outlet is the point where a load connects to a circuit.",
-        "It has a type, an amp rating, and a voltage. It must match the breaker and the wire.",
+        "It has a type, an amp rating, and a voltage. It must match the breaker and the wire. A 15 amp outlet goes on a 15 or 20 amp circuit. A 20 amp outlet goes on a 20 amp circuit.",
+        "An outlet that is larger than the wire is a hazard. An outlet in a wet location must be GFCI protected.",
         "It is where the user plugs in.",
-        "Status: seed. Deepen with the outlet and the load."
+        "Status: condensed. The detail pages cover the types and the locations."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11900,9 +11871,10 @@
       "label": "What this is: conduit",
       "blocks": [
         "Conduit is the pipe that protects wire.",
-        "It has a size and a type. It must be filled within the limit. It must be supported.",
+        "It has a size and a type. It must not be filled beyond the limit. It must be supported. It must be the right type for the location.",
+        "A conduit that is too full heats the wire and is hard to pull. A conduit that is the wrong type fails outdoors or in a wet location.",
         "It is used where wire needs protection.",
-        "Status: seed. Deepen with the conduit and the wire count."
+        "Status: condensed. The detail pages cover the fill and the types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11944,10 +11916,11 @@
       "title": "What this is: ground",
       "label": "What this is: ground",
       "blocks": [
-        "Ground is the reference and the safety path.",
-        "It carries current only during a fault. It meets neutral at one point. It is bonded to the earth.",
+        "Ground is the safety path and the reference.",
+        "It carries current only during a fault. It meets neutral at one point, at the main panel. It is bonded to the earth through the grounding electrode.",
+        "A ground that is open leaves a fault with no path. A ground that is used as a neutral carries current it should not.",
         "It is the safety path in a circuit.",
-        "Status: seed. Deepen with the panel and the electrode."
+        "Status: condensed. The detail pages cover the electrode and the bonding."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11960,9 +11933,10 @@
       "label": "What this is: neutral",
       "blocks": [
         "Neutral is the return path for current.",
-        "It carries the unbalanced current. It meets ground at one point. It is not a ground.",
+        "It carries the unbalanced current from the loads. It meets ground at one point, at the main panel. It is not a ground. It is insulated.",
+        "An open neutral can put full voltage on a device. A neutral that is bonded to ground in a subpanel creates a parallel path.",
         "It is the return in a circuit.",
-        "Status: seed. Deepen with the panel and the load."
+        "Status: condensed. The detail pages cover the bonding and the subpanel."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12004,10 +11978,11 @@
       "title": "What this is: junction box",
       "label": "What this is: junction box",
       "blocks": [
-        "A junction box is the box where wires meet.",
-        "It has a volume. It must hold the wires and the devices. It must be accessible.",
-        "It is where connections are made.",
-        "Status: seed. Deepen with the box and the wire count."
+        "A junction box holds the splices in a circuit.",
+        "It must be accessible. It must be large enough for the wires. It must have a cover. It must be supported.",
+        "A box that is buried cannot be serviced. A box that is too small overheats the connections.",
+        "It is the place where wires join.",
+        "Status: condensed. The detail pages cover the fill and the cover."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12064,10 +12039,11 @@
       "title": "What this is: switch",
       "label": "What this is: switch",
       "blocks": [
-        "A switch opens or closes a path.",
-        "It has a type, a rating, and a number of poles. It must match the load.",
+        "A switch opens and closes a circuit.",
+        "It must be rated for the load. It must fit in the box. A three-way or four-way switch controls a light from more than one place.",
+        "A switch that is not rated for the load will fail. A switch in a box that is too small will not fit.",
         "It is the control for a circuit.",
-        "Status: seed. Deepen with the switch and the load."
+        "Status: condensed. The detail pages cover the types and the box fill."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12079,10 +12055,11 @@
       "title": "What this is: fuse",
       "label": "What this is: fuse",
       "blocks": [
-        "A fuse is a part that opens when the current is too high.",
-        "It protects the wire. It must be replaced after it opens. It must match the wire.",
-        "It is a one-time protection.",
-        "Status: seed. Deepen with the fuse and the wire."
+        "A fuse opens when the current is too high and must be replaced.",
+        "It protects the wire. It has a rating. That rating must be at or below the ampacity of the wire. It is not resettable.",
+        "A fuse that is larger than the wire does not protect the wire. A fuse that blows under normal load is too small.",
+        "It is the protection for a circuit that uses a fuse.",
+        "Status: condensed. The detail pages cover the sizing and the types."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12124,10 +12101,11 @@
       "title": "What this is: grounding electrode",
       "label": "What this is: grounding electrode",
       "blocks": [
-        "A grounding electrode is the connection to the earth.",
-        "It can be a rod, a plate, or the building steel. It bonds the system ground to the earth.",
-        "It is the safety path to the earth.",
-        "Status: seed. Deepen with the electrode and the code."
+        "A grounding electrode connects the electrical system to the earth.",
+        "It can be a rod, a plate, or the building steel. It must be bonded to the system at the service. The conductor must be sized for the service.",
+        "A missing electrode leaves the system without a path to earth. A conductor that is too small will fail under a fault.",
+        "It is the connection to the earth.",
+        "Status: condensed. The detail pages cover the types and the conductor."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12184,10 +12162,11 @@
       "title": "What this is: bus bar",
       "label": "What this is: bus bar",
       "blocks": [
-        "A bus bar is a conductor that distributes power inside a panel.",
-        "It has a current rating. It connects the breakers to the main. It must be sized for the load.",
-        "It is the backbone of a panel.",
-        "Status: seed. Deepen with the panel and the bus."
+        "A bus bar is the metal bar in a panel that carries the power to the breakers.",
+        "It has a rating. The total load must stay under that rating. It is the distribution path inside the panel.",
+        "A bus that is overloaded overheats. A bus that is damaged will not carry the current.",
+        "It is the backbone of the panel.",
+        "Status: condensed. The detail pages cover the panel and the rating."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12199,10 +12178,11 @@
       "title": "What this is: lug",
       "label": "What this is: lug",
       "blocks": [
-        "A lug is the connector that lands a large wire.",
-        "It has a size and a torque. It must match the wire. It must be tight.",
-        "It is where the service or the feeder lands.",
-        "Status: seed. Deepen with the lug and the wire."
+        "A lug is the terminal that lands a large wire.",
+        "It has a size range and a torque value. The wire must fit. The torque must be correct.",
+        "A loose lug heats. A lug that is the wrong size will not hold the wire.",
+        "It is the connection for a large wire.",
+        "Status: condensed. The detail pages cover the torque and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12244,10 +12224,11 @@
       "title": "What this is: raceway",
       "label": "What this is: raceway",
       "blocks": [
-        "A raceway is a channel that holds wire.",
-        "It can be conduit, wiremold, or a tray. It protects the wire and keeps it organized.",
-        "It is used where wire must be accessible or protected.",
-        "Status: seed. Deepen with the raceway and the wire."
+        "A raceway is a channel that holds and protects wire.",
+        "It can be conduit, a wireway, or a cable tray. It must be supported. It must not be overfilled.",
+        "A raceway that is too full heats the wire. A raceway that is not supported sags.",
+        "It is the path that protects the wire.",
+        "Status: condensed. The detail pages cover the conduit and the fill."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12305,9 +12286,10 @@
       "label": "What this is: feeder",
       "blocks": [
         "A feeder is the wire that carries power from one panel to another.",
-        "It is sized for the load of the downstream panel. It has its own overcurrent protection.",
+        "It is sized for the load of the downstream panel. It has its own overcurrent protection at the source. It can be in conduit or be a cable.",
+        "A feeder that is too small overheats. A feeder without protection at the source is unprotected.",
         "It is the path between panels.",
-        "Status: seed. Deepen with the panels and the load."
+        "Status: condensed. The detail pages cover the sizing and the protection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12319,10 +12301,11 @@
       "title": "What this is: branch circuit",
       "label": "What this is: branch circuit",
       "blocks": [
-        "A branch circuit is the circuit that runs from the panel to the outlets or the devices.",
-        "It has a breaker, a wire, and the devices. It is the last leg of the system.",
-        "It is where the load connects.",
-        "Status: seed. Deepen with the breaker and the load."
+        "A branch circuit is the circuit from the panel to the outlets or the devices.",
+        "It has a breaker, a wire, and the devices. It must be sized for the load. It must be protected.",
+        "A branch circuit that is overloaded trips or overheats. A branch circuit without protection is a hazard.",
+        "It is the circuit that feeds the loads.",
+        "Status: condensed. The detail pages cover the sizing and the protection."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12380,9 +12363,10 @@
       "label": "What this is: load center",
       "blocks": [
         "A load center is another name for a panel.",
-        "It distributes power to the branch circuits. It has a main and breakers.",
-        "It is the center of the electrical system.",
-        "Status: seed. Deepen with the panel and the schedule."
+        "It distributes power to the branch circuits. It has a main and breakers. It must be labeled.",
+        "A load center that is not labeled cannot be serviced. A load center that is overloaded overheats.",
+        "It is the panel.",
+        "Status: condensed. The detail pages cover the panel and the schedule."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12440,9 +12424,10 @@
       "label": "What this is: meter",
       "blocks": [
         "A meter measures the power the utility delivers.",
-        "It is owned by the utility. It sits before the main disconnect. It is sealed.",
-        "It is the point where the utility and the customer meet.",
-        "Status: seed. Deepen with the utility and the meter."
+        "It is owned by the utility. It sits before the main disconnect. It is sealed. It is the point where the utility and the customer meet.",
+        "Work on the line side of the meter requires the utility. Work on the load side is the customer.",
+        "It is the boundary of the service.",
+        "Status: condensed. The detail pages cover the service and the utility."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12455,9 +12440,10 @@
       "label": "What this is: main bonding jumper",
       "blocks": [
         "The main bonding jumper connects the neutral to the ground at the service.",
-        "It is only at the main panel. It is not in a subpanel.",
-        "It is the one point where neutral and ground meet.",
-        "Status: seed. Deepen with the panel and the code."
+        "It is only at the main panel. It is not in a subpanel. It is the one point where neutral and ground meet.",
+        "A missing jumper leaves the system without a fault path. A jumper in a subpanel creates a parallel path.",
+        "It is the bond at the service.",
+        "Status: condensed. The detail pages cover the panel and the subpanel."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12545,9 +12531,10 @@
       "label": "What this is: bonding",
       "blocks": [
         "Bonding is the connection of metal parts so they stay at the same potential.",
-        "It includes the main bonding jumper, the equipment grounding, and the bonding of pipes and steel.",
-        "It is the safety path that keeps metal from becoming live.",
-        "Status: seed. Deepen with the panel and the code."
+        "It includes the main bonding jumper, the equipment grounding conductors, and the bonding of pipes and steel. It keeps metal from becoming live during a fault.",
+        "A missing bond leaves a metal part that can become live with no path for the fault current.",
+        "It is the safety path that ties the system together.",
+        "Status: condensed. The detail pages cover the jumper and the electrode."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12561,8 +12548,9 @@
       "blocks": [
         "The grounding electrode conductor is the wire that connects the system ground to the electrode.",
         "It is sized by the service. It must be continuous. It must be protected.",
+        "A conductor that is too small will fail under a fault. A conductor that is broken leaves the system without a path to earth.",
         "It is the path from the panel to the earth.",
-        "Status: seed. Deepen with the electrode and the code."
+        "Status: condensed. The detail pages cover the electrode and the size."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12620,9 +12608,10 @@
       "label": "What this is: arc-fault breaker",
       "blocks": [
         "An arc-fault breaker trips when it sees the signature of an arc.",
-        "It protects against fires from damaged wire or loose connections. It is required in living areas.",
-        "It is a breaker with extra detection.",
-        "Status: seed. Deepen with the breaker and the location."
+        "It protects against fires from damaged wire or loose connections. It is required in living areas. It is a breaker with extra detection.",
+        "A missing arc-fault breaker in a living area is a fire hazard. A breaker that is not the right type will not protect.",
+        "It is a breaker with arc protection.",
+        "Status: condensed. The detail pages cover the location and the type."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12665,9 +12654,10 @@
       "label": "What this is: equipment grounding conductor",
       "blocks": [
         "The equipment grounding conductor is the wire that bonds the metal parts of a circuit.",
-        "It carries fault current back to the panel. It is green or bare. It is not a neutral.",
+        "It carries fault current back to the panel. It is green or bare. It is not a neutral. It must be continuous.",
+        "A missing conductor leaves a metal part that can become live. A conductor that is used as a neutral carries current it should not.",
         "It is the safety path for a fault.",
-        "Status: seed. Deepen with the circuit and the panel."
+        "Status: condensed. The detail pages cover the circuit and the panel."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12680,9 +12670,10 @@
       "label": "What this is: isolated ground",
       "blocks": [
         "An isolated ground is a ground that runs separately from the equipment ground.",
-        "It is used for sensitive equipment. It still meets the system ground at one point.",
-        "It is not a floating ground.",
-        "Status: seed. Deepen with the outlet and the equipment."
+        "It is used for sensitive equipment. It still meets the system ground at one point. It is not a floating ground.",
+        "An isolated ground that is not bonded at the service leaves the equipment without a fault path.",
+        "It is a ground for sensitive equipment.",
+        "Status: condensed. The detail pages cover the outlet and the equipment."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12740,9 +12731,10 @@
       "label": "What this is: weatherproof cover",
       "blocks": [
         "A weatherproof cover keeps water out of an outdoor outlet or switch.",
-        "It can be in-use or not. An in-use cover lets a cord stay plugged in.",
-        "It is required outdoors.",
-        "Status: seed. Deepen with the location and the cover."
+        "It can be in-use or not. An in-use cover lets a cord stay plugged in. It is required outdoors.",
+        "A cover that is not weatherproof will let water in. A cover that is not in-use will not protect a plugged-in cord.",
+        "It is the protection for an outdoor device.",
+        "Status: condensed. The detail pages cover the location and the cover."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12785,9 +12777,10 @@
       "label": "What this is: torque",
       "blocks": [
         "Torque is the tightness of a connection.",
-        "A lug or a breaker has a torque value. Too loose heats. Too tight damages the wire.",
+        "A lug or a breaker terminal has a torque value. Too loose and the connection heats. Too tight and the wire or the terminal is damaged.",
+        "A connection that is not torqued to the value will fail over time.",
         "It is a check on every termination.",
-        "Status: seed. Deepen with the lug and the wire."
+        "Status: condensed. The detail pages cover the values and the tools."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12800,9 +12793,10 @@
       "label": "What this is: derating",
       "blocks": [
         "Derating is the reduction of a wire or a breaker rating for heat or for bundling.",
-        "More wires in a conduit, or higher ambient temperature, lowers the allowed current.",
+        "More wires in a conduit, or higher ambient temperature, lowers the allowed current. The adjusted ampacity must still be above the load.",
+        "A wire that is not derated in a hot or bundled location will overheat.",
         "It is a check on every circuit.",
-        "Status: seed. Deepen with the wire and the location."
+        "Status: condensed. The detail pages cover the tables and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12860,9 +12854,10 @@
       "label": "What this is: continuous load",
       "blocks": [
         "A continuous load is a load that runs for three hours or more.",
-        "It must be sized at 125% of the load. The breaker and the wire must both be larger.",
-        "It is a check on heaters, lights, and EV chargers.",
-        "Status: seed. Deepen with the load and the breaker."
+        "It must be sized at 125% of the load. The breaker and the wire must both be larger than the load.",
+        "A continuous load on a breaker that is not sized at 125% will trip or overheat.",
+        "It is a check on heaters, lighting, and EV chargers.",
+        "Status: condensed. The detail pages cover the calculation and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12904,10 +12899,11 @@
       "title": "What this is: ampacity",
       "label": "What this is: ampacity",
       "blocks": [
-        "Ampacity is the current a wire can carry safely.",
-        "It depends on the size, the insulation, the temperature, and the bundling. It is the limit for the wire.",
+        "Ampacity is the current a wire can carry without overheating.",
+        "It depends on the wire size, the insulation, the ambient temperature, and how many wires are bundled. It is the limit for the wire.",
+        "A load that exceeds the ampacity overheats the wire. The breaker must be at or below the ampacity.",
         "It is the check for every wire.",
-        "Status: seed. Deepen with the wire chart."
+        "Status: condensed. The detail pages cover the charts and the derating."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12920,9 +12916,10 @@
       "label": "What this is: overcurrent protection",
       "blocks": [
         "Overcurrent protection is the breaker or the fuse that opens when the current is too high.",
-        "It protects the wire. It must be sized at or below the ampacity of the wire.",
+        "It protects the wire. It must be sized at or below the ampacity of the wire. It must be able to interrupt the available fault current.",
+        "A protection device that is too large does not protect the wire. A device that cannot interrupt the fault current fails.",
         "It is the safety device for a circuit.",
-        "Status: seed. Deepen with the breaker and the wire."
+        "Status: condensed. The detail pages cover the breaker and the fuse."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12980,9 +12977,10 @@
       "label": "What this is: short circuit",
       "blocks": [
         "A short circuit is a path with almost no resistance.",
-        "It draws a large current. The breaker or the fuse must open before the wire melts.",
+        "It draws a large current. The breaker or the fuse must open before the wire melts. The available fault current must be less than the interrupting rating of the breaker.",
+        "A short that is not cleared melts the wire or starts a fire. A breaker that cannot interrupt the current fails.",
         "It is a fault that must be cleared.",
-        "Status: seed. Deepen with the breaker and the wire."
+        "Status: condensed. The detail pages cover the breaker and the fault current."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13025,9 +13023,10 @@
       "label": "What this is: fault current",
       "blocks": [
         "Fault current is the current that flows during a short.",
-        "It is large. The breaker must interrupt it. The wire must survive it.",
+        "It is large. The breaker must interrupt it. The wire must survive it. The available fault current is set by the utility and the service.",
+        "A breaker that cannot interrupt the fault current fails. A wire that cannot survive the fault melts.",
         "It is a check on the protection.",
-        "Status: seed. Deepen with the breaker and the available fault current."
+        "Status: condensed. The detail pages cover the breaker and the available fault current."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13040,9 +13039,10 @@
       "label": "What this is: available fault current",
       "blocks": [
         "Available fault current is the maximum current the utility can deliver to a short.",
-        "The breaker must be rated to interrupt it. A breaker that cannot will fail.",
+        "The breaker must be rated to interrupt it. A breaker that cannot will fail. The utility can provide the number.",
+        "A main breaker that is not rated for the available fault current is a hazard.",
         "It is a check on the main breaker.",
-        "Status: seed. Deepen with the utility and the breaker."
+        "Status: condensed. The detail pages cover the utility and the breaker."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13100,9 +13100,10 @@
       "label": "What this is: selective coordination",
       "blocks": [
         "Selective coordination is the arrangement of breakers so the one closest to the fault opens first.",
-        "It keeps the rest of the system on. It requires breakers that work together.",
+        "It keeps the rest of the system on. It requires breakers that work together. It is required in some systems.",
+        "Breakers that are not coordinated will open the upstream breaker and take out more of the system than necessary.",
         "It is a check on multi-level systems.",
-        "Status: seed. Deepen with the breakers and the fault."
+        "Status: condensed. The detail pages cover the breakers and the fault."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13145,9 +13146,10 @@
       "label": "What this is: load calculation",
       "blocks": [
         "A load calculation is the sum of the loads a service or a generator must carry.",
-        "It includes the general load, the fixed appliances, and the largest motor. It sets the size of the service or the generator.",
+        "It includes the general load, the fixed appliances, and the largest motor. It sets the size of the service or the generator. It uses demand factors where the code allows.",
+        "A calculation that misses a load undersizes the service. A calculation that does not apply the demand factors oversizes it.",
         "It is the first step for a panel or a generator.",
-        "Status: seed. Deepen with the loads and the code."
+        "Status: condensed. The detail pages cover the loads and the code."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13160,9 +13162,10 @@
       "label": "What this is: demand factor",
       "blocks": [
         "A demand factor is the reduction applied to a load because not every load runs at once.",
-        "It is used in a load calculation. It is set by the code. It is not a guess.",
+        "It is used in a load calculation. It is set by the code. It is not a guess. It applies to some loads and not to others.",
+        "A demand factor that is applied where it is not allowed undersizes the service. A demand factor that is not applied where it is allowed oversizes it.",
         "It is a part of the load calculation.",
-        "Status: seed. Deepen with the code and the loads."
+        "Status: condensed. The detail pages cover the code and the loads."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13220,9 +13223,10 @@
       "label": "What this is: service size",
       "blocks": [
         "The service size is the amperage of the main service.",
-        "It is set by the load calculation. It is 100 A, 200 A, or larger. It sets the main breaker and the wire.",
+        "It is set by the load calculation. It is 100 A, 200 A, or larger. It sets the main breaker and the wire. It must be approved by the utility.",
+        "A service that is too small for the load will trip or overheat. A service that is not approved by the utility cannot be connected.",
         "It is the capacity of the building.",
-        "Status: seed. Deepen with the load calculation and the utility."
+        "Status: condensed. The detail pages cover the load calculation and the utility."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13265,9 +13269,10 @@
       "label": "What this is: panel schedule",
       "blocks": [
         "A panel schedule is the list of what each breaker feeds.",
-        "It is on the panel door. It must be accurate. It is the map of the system.",
+        "It is on the panel door. It must be accurate. It is the map of the system. It must be updated when a circuit changes.",
+        "A schedule that is wrong makes troubleshooting and future work harder. A missing schedule leaves the panel unlabeled.",
         "It is required for service and for troubleshooting.",
-        "Status: seed. Deepen with the panel and the circuits."
+        "Status: condensed. The detail pages cover the panel and the circuits."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13280,9 +13285,10 @@
       "label": "What this is: circuit directory",
       "blocks": [
         "A circuit directory is another name for the panel schedule.",
-        "It lists the breaker, the load, and the location. It must match the actual wiring.",
+        "It lists the breaker, the load, and the location. It must match the actual wiring. It must be updated.",
+        "A directory that does not match the wiring is useless. A missing directory leaves the panel unlabeled.",
         "It is the map of the panel.",
-        "Status: seed. Deepen with the panel and the circuits."
+        "Status: condensed. The detail pages cover the panel and the circuits."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13340,9 +13346,10 @@
       "label": "What this is: breaker lockout",
       "blocks": [
         "A breaker lockout is a device that keeps a breaker off.",
-        "It is used for safety during work. It can be a lock or a tag. It prevents the breaker from being turned on.",
+        "It is used for safety during work. It can be a lock or a tag. It prevents the breaker from being turned on while the work is in progress.",
+        "A breaker that is not locked out can be turned on and energize the work. A lockout that is not used leaves the worker unprotected.",
         "It is a safety tool.",
-        "Status: seed. Deepen with the breaker and the work."
+        "Status: condensed. The detail pages cover the breaker and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13385,9 +13392,10 @@
       "label": "What this is: multi-wire branch circuit",
       "blocks": [
         "A multi-wire branch circuit is two circuits that share a neutral.",
-        "The breakers must be tied so they open together. The neutral must be sized for the unbalanced load.",
+        "The breakers must be tied so they open together. The neutral must be sized for the unbalanced load. The loads must be on opposite phases.",
+        "Breakers that are not tied can leave the neutral carrying full current from both circuits. A neutral that is too small overheats.",
         "It is a common way to save wire.",
-        "Status: seed. Deepen with the breakers and the neutral."
+        "Status: condensed. The detail pages cover the breakers and the neutral."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13400,9 +13408,10 @@
       "label": "What this is: handle tie",
       "blocks": [
         "A handle tie connects two breakers so they open together.",
-        "It is required on a multi-wire branch circuit. It is not a common trip.",
+        "It is required on a multi-wire branch circuit. It is not a common trip. It is a mechanical link.",
+        "Breakers without a handle tie can be turned off one at a time and leave the shared neutral energized.",
         "It is a safety part.",
-        "Status: seed. Deepen with the breakers and the circuit."
+        "Status: condensed. The detail pages cover the breakers and the circuit."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13460,9 +13469,10 @@
       "label": "What this is: common trip",
       "blocks": [
         "A common trip is a breaker that opens both poles when either pole sees a fault.",
-        "It is stronger than a handle tie. It is used on 240 V circuits.",
+        "It is stronger than a handle tie. It is used on 240 V circuits. It clears both legs.",
+        "A 240 V circuit without a common trip can leave one leg energized after a fault.",
         "It is a safety part.",
-        "Status: seed. Deepen with the breaker and the circuit."
+        "Status: condensed. The detail pages cover the breaker and the circuit."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13506,8 +13516,9 @@
       "blocks": [
         "A tandem breaker is two breakers in one slot.",
         "It saves space in a panel. It is not allowed in every panel. It must be listed for the panel.",
+        "A tandem breaker in a panel that does not allow it is not listed. A tandem breaker that is not listed will not protect.",
         "It is a way to add circuits.",
-        "Status: seed. Deepen with the panel and the breaker."
+        "Status: condensed. The detail pages cover the panel and the breaker."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13520,9 +13531,10 @@
       "label": "What this is: quad breaker",
       "blocks": [
         "A quad breaker is four poles in two slots.",
-        "It can be two 240 V circuits or a mix. It must be listed for the panel.",
+        "It can be two 240 V circuits or a mix. It must be listed for the panel. It saves space.",
+        "A quad breaker in a panel that does not allow it is not listed. A quad breaker that is not listed will not protect.",
         "It is a way to add 240 V circuits in a full panel.",
-        "Status: seed. Deepen with the panel and the breaker."
+        "Status: condensed. The detail pages cover the panel and the breaker."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13580,9 +13592,10 @@
       "label": "What this is: GFCI breaker",
       "blocks": [
         "A GFCI breaker is a breaker that also protects against ground faults.",
-        "It protects the whole circuit. It is used when the outlets are not GFCI.",
-        "It is a breaker with extra protection.",
-        "Status: seed. Deepen with the breaker and the location."
+        "It protects the whole circuit. It is used when the outlets are not GFCI. It is required where the code requires GFCI protection.",
+        "A circuit that needs GFCI and does not have it is a shock hazard. A GFCI breaker that is not the right type will not protect.",
+        "It is a breaker with ground-fault protection.",
+        "Status: condensed. The detail pages cover the breaker and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13625,9 +13638,10 @@
       "label": "What this is: AFCI breaker",
       "blocks": [
         "An AFCI breaker is a breaker that also protects against arc faults.",
-        "It protects the whole circuit. It is required in living areas.",
-        "It is a breaker with extra protection.",
-        "Status: seed. Deepen with the breaker and the location."
+        "It protects the whole circuit. It is required in living areas. It is a breaker with arc detection.",
+        "A circuit in a living area without AFCI is a fire hazard. A breaker that is not the right type will not protect.",
+        "It is a breaker with arc protection.",
+        "Status: condensed. The detail pages cover the breaker and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13640,9 +13654,10 @@
       "label": "What this is: dual-function breaker",
       "blocks": [
         "A dual-function breaker is a breaker that does both AFCI and GFCI.",
-        "It protects against arcs and ground faults. It is used where both are required.",
+        "It protects against arcs and ground faults. It is used where both are required. It is one breaker with two protections.",
+        "A location that needs both and has only one is missing a protection. A dual-function breaker that is not listed for the panel will not fit or will not protect.",
         "It is a breaker with two protections.",
-        "Status: seed. Deepen with the breaker and the location."
+        "Status: condensed. The detail pages cover the breaker and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13700,9 +13715,10 @@
       "label": "What this is: panel cover",
       "blocks": [
         "A panel cover is the door that covers the breakers.",
-        "It must be in place. It must be labeled. It keeps fingers out of the live parts.",
+        "It must be in place. It must be labeled. It keeps fingers out of the live parts. It holds the schedule.",
+        "A panel without a cover exposes the breakers. A cover without a schedule leaves the panel unlabeled.",
         "It is a safety part.",
-        "Status: seed. Deepen with the panel and the schedule."
+        "Status: condensed. The detail pages cover the panel and the schedule."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13745,9 +13761,10 @@
       "label": "What this is: dead front",
       "blocks": [
         "A dead front is the cover inside a panel that covers the live parts.",
-        "It leaves only the breaker handles exposed. It must be in place.",
+        "It leaves only the breaker handles exposed. It must be in place. It must not be removed while the panel is energized.",
+        "A panel without a dead front exposes live parts. A dead front that is damaged does not protect.",
         "It is a safety part.",
-        "Status: seed. Deepen with the panel and the cover."
+        "Status: condensed. The detail pages cover the panel and the cover."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13760,9 +13777,10 @@
       "label": "What this is: knockout",
       "blocks": [
         "A knockout is a removable piece in a panel or a box that makes a hole for a conduit or a cable.",
-        "It must be removed cleanly. The unused ones must stay in place.",
+        "It must be removed cleanly. The unused ones must stay in place. The hole must match the connector.",
+        "A knockout that is left open lets fingers or tools into the live parts. A knockout that is the wrong size will not hold the connector.",
         "It is the entry for the wire.",
-        "Status: seed. Deepen with the panel and the conduit."
+        "Status: condensed. The detail pages cover the panel and the conduit."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13820,9 +13838,10 @@
       "label": "What this is: bushing",
       "blocks": [
         "A bushing protects a wire where it enters a box or a panel.",
-        "It prevents the sharp edge from cutting the insulation. It is required.",
+        "It prevents the sharp edge from cutting the insulation. It is required. It must match the connector.",
+        "A missing bushing lets the edge cut the insulation. A cut insulation is a short waiting to happen.",
         "It is a safety part.",
-        "Status: seed. Deepen with the box and the wire."
+        "Status: condensed. The detail pages cover the box and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13865,9 +13884,10 @@
       "label": "What this is: connector",
       "blocks": [
         "A connector joins two wires or a wire to a device.",
-        "It has a type and a rating. It must match the wire and the load.",
+        "It has a type and a rating. It must match the wire and the load. It must be tight. It must be in a box.",
+        "A connector that is the wrong size fails. A connector that is loose heats.",
         "It is the joint in a circuit.",
-        "Status: seed. Deepen with the connector and the wire."
+        "Status: condensed. The detail pages cover the connector and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13880,9 +13900,10 @@
       "label": "What this is: splice",
       "blocks": [
         "A splice is a joint between two wires.",
-        "It must be in a box. It must be accessible. It must be rated for the wire.",
+        "It must be in a box. It must be accessible. It must be rated for the wire. It must be tight.",
+        "A splice that is buried cannot be serviced. A splice that is loose heats.",
         "It is a connection that must be done right.",
-        "Status: seed. Deepen with the splice and the box."
+        "Status: condensed. The detail pages cover the splice and the box."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13940,9 +13961,10 @@
       "label": "What this is: pigtail",
       "blocks": [
         "A pigtail is a short wire that joins several wires to a device.",
-        "It is used when more wires must land on a screw than the screw can hold. It must be in the box.",
+        "It is used when more wires must land on a screw than the screw can hold. It must be in the box. It must be the right size.",
+        "A pigtail that is too small overheats. A device that is landed with too many wires under one screw fails.",
         "It is a way to make a connection.",
-        "Status: seed. Deepen with the device and the box."
+        "Status: condensed. The detail pages cover the device and the box."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13985,9 +14007,10 @@
       "label": "What this is: wire nut",
       "blocks": [
         "A wire nut is a connector that joins wires by twisting.",
-        "It must match the wire size and the count. It must be tight. It must be in a box.",
+        "It must match the wire size and the count. It must be tight. It must be in a box. It must be the right color for the size.",
+        "A wire nut that is the wrong size will not hold. A wire nut that is loose heats.",
         "It is a common connector.",
-        "Status: seed. Deepen with the wire and the nut."
+        "Status: condensed. The detail pages cover the wire and the nut."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14000,9 +14023,10 @@
       "label": "What this is: lever connector",
       "blocks": [
         "A lever connector joins wires with a lever instead of a twist.",
-        "It is easier to use. It must still match the wire size and the count. It must be in a box.",
+        "It is easier to use. It must still match the wire size and the count. It must be in a box. It must be listed.",
+        "A lever connector that is the wrong size will not hold. A lever connector that is not listed is not allowed.",
         "It is a modern connector.",
-        "Status: seed. Deepen with the wire and the connector."
+        "Status: condensed. The detail pages cover the wire and the connector."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14060,9 +14084,10 @@
       "label": "What this is: crimp connector",
       "blocks": [
         "A crimp connector joins a wire to a terminal by crimping.",
-        "It needs the right tool and the right terminal. A bad crimp heats and fails.",
+        "It needs the right tool and the right terminal. A bad crimp heats and fails. It is used for stranded wire.",
+        "A crimp that is not done with the right tool fails. A crimp on solid wire is not reliable.",
         "It is a connector for stranded wire.",
-        "Status: seed. Deepen with the terminal and the tool."
+        "Status: condensed. The detail pages cover the terminal and the tool."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14105,9 +14130,10 @@
       "label": "What this is: strain relief",
       "blocks": [
         "A strain relief holds a cable so the connection is not pulled.",
-        "It is on a cord or a cable entry. It must match the cable. It must be tight.",
+        "It is on a cord or a cable entry. It must match the cable. It must be tight. It protects the connection.",
+        "A missing strain relief lets the connection be pulled apart. A strain relief that is too tight damages the cable.",
         "It is a safety part.",
-        "Status: seed. Deepen with the cable and the entry."
+        "Status: condensed. The detail pages cover the cable and the entry."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14120,9 +14146,10 @@
       "label": "What this is: cord grip",
       "blocks": [
         "A cord grip is another name for a strain relief.",
-        "It holds the cord. It seals the entry. It must match the cord.",
+        "It holds the cord. It seals the entry. It must match the cord. It must be tight.",
+        "A missing cord grip lets the cord be pulled out. A cord grip that does not seal lets water in.",
         "It is a safety part.",
-        "Status: seed. Deepen with the cord and the entry."
+        "Status: condensed. The detail pages cover the cord and the entry."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14181,8 +14208,9 @@
       "blocks": [
         "A cable tie holds wires together.",
         "It must not be too tight. It must be rated for the location. It is for organization, not for support.",
+        "A cable tie that is too tight damages the insulation. A cable tie that is used for support fails.",
         "It is a finishing part.",
-        "Status: seed. Deepen with the wires and the location."
+        "Status: condensed. The detail pages cover the wires and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14225,9 +14253,10 @@
       "label": "What this is: staple",
       "blocks": [
         "A staple holds a cable to a stud or a joist.",
-        "It must not crush the cable. It must be the right size. It is for support.",
+        "It must not crush the cable. It must be the right size. It is for support. It must be spaced correctly.",
+        "A staple that crushes the cable damages the insulation. A staple that is the wrong size does not hold.",
         "It is a support part.",
-        "Status: seed. Deepen with the cable and the staple."
+        "Status: condensed. The detail pages cover the cable and the staple."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14240,9 +14269,10 @@
       "label": "What this is: strap",
       "blocks": [
         "A strap holds a conduit or a cable.",
-        "It must be spaced correctly. It must match the conduit. It is for support.",
+        "It must be spaced correctly. It must match the conduit. It is for support. It must be listed.",
+        "A strap that is too far apart lets the conduit sag. A strap that does not match does not hold.",
         "It is a support part.",
-        "Status: seed. Deepen with the conduit and the strap."
+        "Status: condensed. The detail pages cover the conduit and the spacing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14300,9 +14330,10 @@
       "label": "What this is: support",
       "blocks": [
         "A support holds a wire or a conduit so it does not sag.",
-        "It must be spaced correctly. It must match the wire or the conduit.",
+        "It must be spaced correctly. It must match the wire or the conduit. It must be secure.",
+        "A missing support lets the wire or the conduit sag and pull on the connections.",
         "It is a support part.",
-        "Status: seed. Deepen with the wire and the support."
+        "Status: condensed. The detail pages cover the wire and the spacing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14345,9 +14376,10 @@
       "label": "What this is: clamp",
       "blocks": [
         "A clamp holds a cable or a conduit.",
-        "It must match the size. It must be tight enough to hold and not so tight that it damages.",
+        "It must match the size. It must be tight enough to hold and not so tight that it damages. It is for support.",
+        "A clamp that is too tight damages the insulation. A clamp that is too loose does not hold.",
         "It is a support part.",
-        "Status: seed. Deepen with the cable and the clamp."
+        "Status: condensed. The detail pages cover the cable and the clamp."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14360,9 +14392,10 @@
       "label": "What this is: hanger",
       "blocks": [
         "A hanger holds a conduit from a ceiling or a structure.",
-        "It must be spaced correctly. It must match the conduit.",
+        "It must be spaced correctly. It must match the conduit. It must be secure.",
+        "A hanger that is too far apart lets the conduit sag. A hanger that is not secure fails.",
         "It is a support part.",
-        "Status: seed. Deepen with the conduit and the hanger."
+        "Status: condensed. The detail pages cover the conduit and the hanger."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14420,9 +14453,10 @@
       "label": "What this is: anchor",
       "blocks": [
         "An anchor holds a box or a strap to a surface.",
-        "It must match the surface. It must hold the load.",
+        "It must match the surface. It must hold the load. It must be the right type for the material.",
+        "An anchor that does not match the surface pulls out. An anchor that is too small fails.",
         "It is a support part.",
-        "Status: seed. Deepen with the box and the surface."
+        "Status: condensed. The detail pages cover the box and the surface."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14465,9 +14499,10 @@
       "label": "What this is: box extender",
       "blocks": [
         "A box extender brings a box forward when the wall is thicker than the box.",
-        "It must match the box. It must be listed.",
+        "It must match the box. It must be listed. It must be flush with the wall.",
+        "A box that is too deep without an extender leaves the device recessed and the connections exposed.",
         "It is a fitting.",
-        "Status: seed. Deepen with the box and the wall."
+        "Status: condensed. The detail pages cover the box and the wall."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14480,9 +14515,10 @@
       "label": "What this is: mud ring",
       "blocks": [
         "A mud ring is the ring that finishes a box in drywall.",
-        "It must match the box and the device. It must be flush.",
+        "It must match the box and the device. It must be flush. It must be listed.",
+        "A mud ring that does not match leaves a gap. A mud ring that is not flush leaves the device proud or recessed.",
         "It is a finishing part.",
-        "Status: seed. Deepen with the box and the device."
+        "Status: condensed. The detail pages cover the box and the device."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14540,9 +14576,10 @@
       "label": "What this is: old work box",
       "blocks": [
         "An old work box is a box that can be installed in a finished wall.",
-        "It clamps to the drywall. It must be listed for the use.",
+        "It clamps to the drywall. It must be listed for the use. It is for retrofit.",
+        "An old work box that is not listed will not hold. An old work box in a location that needs a new work box is not allowed.",
         "It is a box for retrofit.",
-        "Status: seed. Deepen with the box and the wall."
+        "Status: condensed. The detail pages cover the box and the wall."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14585,9 +14622,10 @@
       "label": "What this is: new work box",
       "blocks": [
         "A new work box is a box that is nailed to a stud before the wall is closed.",
-        "It is stronger than an old work box. It is used in new construction.",
+        "It is stronger than an old work box. It is used in new construction. It must be listed.",
+        "A new work box that is not secured to the stud will move. A new work box in a finished wall is not the right box.",
         "It is a box for new work.",
-        "Status: seed. Deepen with the box and the stud."
+        "Status: condensed. The detail pages cover the box and the stud."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14600,9 +14638,10 @@
       "label": "What this is: adjustable box",
       "blocks": [
         "An adjustable box can be moved forward or back to match the wall thickness.",
-        "It is used when the wall thickness is not known. It must be listed.",
+        "It is used when the wall thickness is not known. It must be listed. It must be set flush.",
+        "An adjustable box that is not set flush leaves the device recessed or proud. An adjustable box that is not listed is not allowed.",
         "It is a box for uncertain walls.",
-        "Status: seed. Deepen with the box and the wall."
+        "Status: condensed. The detail pages cover the box and the wall."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14660,9 +14699,10 @@
       "label": "What this is: remodel box",
       "blocks": [
         "A remodel box is another name for an old work box.",
-        "It is installed in a finished wall. It clamps to the drywall.",
+        "It is installed in a finished wall. It clamps to the drywall. It must be listed.",
+        "A remodel box that is not listed will not hold. A remodel box in a location that needs a new work box is not allowed.",
         "It is a box for retrofit.",
-        "Status: seed. Deepen with the box and the wall."
+        "Status: condensed. The detail pages cover the box and the wall."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14705,9 +14745,10 @@
       "label": "What this is: fan box",
       "blocks": [
         "A fan box is a box rated to hold a ceiling fan.",
-        "It must be listed for the fan weight. A regular box is not enough.",
+        "It must be listed for the fan weight. A regular box is not enough. It must be braced.",
+        "A fan on a regular box will pull free. A fan box without a brace will sag.",
         "It is a box for a fan.",
-        "Status: seed. Deepen with the box and the fan."
+        "Status: condensed. The detail pages cover the box and the brace."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14720,9 +14761,10 @@
       "label": "What this is: brace",
       "blocks": [
         "A brace holds a fan box between joists.",
-        "It must be rated for the fan. It must be secure.",
+        "It must be rated for the fan. It must be secure. It must span the joists.",
+        "A brace that is not rated will fail. A brace that does not span the joists will not hold.",
         "It is the support for a fan box.",
-        "Status: seed. Deepen with the box and the joists."
+        "Status: condensed. The detail pages cover the box and the joists."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14780,9 +14822,10 @@
       "label": "What this is: listed",
       "blocks": [
         "Listed means a part has been tested and approved for the use.",
-        "A box, a breaker, and a connector must be listed. An unlisted part is not allowed.",
+        "A box, a breaker, and a connector must be listed. An unlisted part is not allowed. The listing is on the part or in the documentation.",
+        "An unlisted part will not pass inspection. An unlisted part may not perform as expected.",
         "It is a check on every part.",
-        "Status: seed. Deepen with the part and the listing."
+        "Status: condensed. The detail pages cover the part and the listing."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14825,9 +14868,10 @@
       "label": "What this is: approved",
       "blocks": [
         "Approved means the authority having jurisdiction has accepted the installation.",
-        "It is not the same as listed. Listed is the part. Approved is the work.",
+        "It is not the same as listed. Listed is the part. Approved is the work. It is the final check.",
+        "Work that is not approved cannot be covered or used. Work that is approved has passed the inspection.",
         "It is the final check.",
-        "Status: seed. Deepen with the inspection and the authority."
+        "Status: condensed. The detail pages cover the inspection and the authority."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14840,9 +14884,10 @@
       "label": "What this is: authority having jurisdiction",
       "blocks": [
         "The authority having jurisdiction is the inspector or the office that approves the work.",
-        "It can be the city, the county, or the utility. It has the final say.",
+        "It can be the city, the county, or the utility. It has the final say. It sets the local rules.",
+        "Work that is not accepted by the authority cannot be used. The authority can require changes.",
         "It is the gate for the work.",
-        "Status: seed. Deepen with the local office."
+        "Status: condensed. The detail pages cover the local office."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14901,8 +14946,9 @@
       "blocks": [
         "A permit is the permission to do the work.",
         "It is required for most electrical work. It is obtained before the work. It is closed by the inspection.",
+        "Work without a permit is not legal. A permit that is not closed leaves the work incomplete.",
         "It is the start of the legal work.",
-        "Status: seed. Deepen with the local office."
+        "Status: condensed. The detail pages cover the local office."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14945,9 +14991,10 @@
       "label": "What this is: inspection",
       "blocks": [
         "An inspection is the check by the authority that the work is correct.",
-        "It is required for permitted work. It must pass before the work is covered.",
+        "It is required for permitted work. It must pass before the work is covered. It can be a rough-in or a final.",
+        "Work that is covered before the inspection cannot be checked. Work that fails the inspection must be corrected.",
         "It is the final check.",
-        "Status: seed. Deepen with the inspector and the work."
+        "Status: condensed. The detail pages cover the inspector and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14960,9 +15007,10 @@
       "label": "What this is: rough-in",
       "blocks": [
         "A rough-in is the inspection before the walls are closed.",
-        "The wire, the boxes, and the supports are checked. It must pass before the drywall.",
+        "The wire, the boxes, and the supports are checked. It must pass before the drywall. It is the first inspection.",
+        "A rough-in that is not passed leaves the work unapproved. A wall that is closed before the rough-in cannot be checked.",
         "It is the first inspection.",
-        "Status: seed. Deepen with the inspector and the work."
+        "Status: condensed. The detail pages cover the inspector and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -15020,9 +15068,10 @@
       "label": "What this is: final inspection",
       "blocks": [
         "A final inspection is the check after the work is complete.",
-        "The devices, the covers, and the labels are checked. It must pass before the permit is closed.",
+        "The devices, the covers, and the labels are checked. It must pass before the permit is closed. It is the last inspection.",
+        "A final that is not passed leaves the permit open. A permit that is not closed leaves the work incomplete.",
         "It is the last inspection.",
-        "Status: seed. Deepen with the inspector and the work."
+        "Status: condensed. The detail pages cover the inspector and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",

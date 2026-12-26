@@ -18871,6 +18871,1590 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 282
+    },
+    {
+      "id": "note_electric_fields_josephson_effect",
+      "nodeId": "electric_fields",
+      "title": "Josephson effect",
+      "label": "Josephson effect",
+      "blocks": [
+        "The Josephson effect is a current that flows between two superconductors separated by a thin barrier. It is used in voltage standards and in sensors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 283
+    },
+    {
+      "id": "note_electric_fields_squid",
+      "nodeId": "electric_fields",
+      "title": "SQUID",
+      "label": "SQUID",
+      "blocks": [
+        "A SQUID is a superconducting quantum interference device. It measures tiny magnetic fields. It is used in medical imaging and in research.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 284
+    },
+    {
+      "id": "note_electric_fields_magnetic_levitation",
+      "nodeId": "electric_fields",
+      "title": "Magnetic levitation",
+      "label": "Magnetic levitation",
+      "blocks": [
+        "Magnetic levitation uses magnetic forces to suspend an object. It is used in trains and in bearings. It reduces friction.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 285
+    },
+    {
+      "id": "note_electric_fields_eddy_current_brake",
+      "nodeId": "electric_fields",
+      "title": "Eddy current brake",
+      "label": "Eddy current brake",
+      "blocks": [
+        "An eddy current brake uses induced currents to create a braking force. It has no contact. It is used in trains and in exercise equipment.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 286
+    },
+    {
+      "id": "note_electric_fields_induction_heating",
+      "nodeId": "electric_fields",
+      "title": "Induction heating",
+      "label": "Induction heating",
+      "blocks": [
+        "Induction heating uses eddy currents to heat a conductor. It is fast and controllable. It is used in manufacturing and in cooking.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 287
+    },
+    {
+      "id": "note_electric_fields_magnetic_stirring",
+      "nodeId": "electric_fields",
+      "title": "Magnetic stirring",
+      "label": "Magnetic stirring",
+      "blocks": [
+        "Magnetic stirring uses a rotating magnetic field to stir a liquid. It has no contact. It is used in laboratories.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 288
+    },
+    {
+      "id": "note_electric_fields_electromagnet",
+      "nodeId": "electric_fields",
+      "title": "Electromagnet",
+      "label": "Electromagnet",
+      "blocks": [
+        "An electromagnet is a magnet created by current in a coil. It can be turned on and off. It is used in motors, relays, and cranes.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 289
+    },
+    {
+      "id": "note_electric_fields_solenoid",
+      "nodeId": "electric_fields",
+      "title": "Solenoid",
+      "label": "Solenoid",
+      "blocks": [
+        "A solenoid is a coil of wire. It produces a magnetic field when current flows. It is used in valves and in actuators.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 290
+    },
+    {
+      "id": "note_electric_fields_toroid",
+      "nodeId": "electric_fields",
+      "title": "Toroid",
+      "label": "Toroid",
+      "blocks": [
+        "A toroid is a doughnut-shaped coil. It contains the magnetic field inside. It is used in transformers and in inductors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 291
+    },
+    {
+      "id": "note_electric_fields_helmholtz_coil",
+      "nodeId": "electric_fields",
+      "title": "Helmholtz coil",
+      "label": "Helmholtz coil",
+      "blocks": [
+        "A Helmholtz coil is a pair of coils that produces a uniform magnetic field. It is used in experiments and in calibration.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 292
+    },
+    {
+      "id": "note_electric_fields_biot-savart_law",
+      "nodeId": "electric_fields",
+      "title": "Biot-Savart law",
+      "label": "Biot-Savart law",
+      "blocks": [
+        "The Biot-Savart law gives the magnetic field from a current element. It is used to calculate fields from wires and coils.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 293
+    },
+    {
+      "id": "note_electric_fields_amperes_circuital_law",
+      "nodeId": "electric_fields",
+      "title": "Amperes circuital law",
+      "label": "Amperes circuital law",
+      "blocks": [
+        "Amperes circuital law relates the magnetic field around a loop to the current through it. It is one of Maxwells equations.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 294
+    },
+    {
+      "id": "note_electric_fields_magnetic_dipole",
+      "nodeId": "electric_fields",
+      "title": "Magnetic dipole",
+      "label": "Magnetic dipole",
+      "blocks": [
+        "A magnetic dipole is a pair of magnetic poles. It produces a magnetic field. It is the basic unit of magnetism.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 295
+    },
+    {
+      "id": "note_electric_fields_magnetic_moment",
+      "nodeId": "electric_fields",
+      "title": "Magnetic moment",
+      "label": "Magnetic moment",
+      "blocks": [
+        "Magnetic moment is the strength of a magnetic dipole. It is measured in ampere-square-meters. It determines the torque in a field.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 296
+    },
+    {
+      "id": "note_electric_fields_torque_on_a_dipole",
+      "nodeId": "electric_fields",
+      "title": "Torque on a dipole",
+      "label": "Torque on a dipole",
+      "blocks": [
+        "A magnetic dipole in a field experiences a torque. The torque aligns the dipole with the field. It is used in motors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 297
+    },
+    {
+      "id": "note_electric_fields_force_on_a_wire",
+      "nodeId": "electric_fields",
+      "title": "Force on a wire",
+      "label": "Force on a wire",
+      "blocks": [
+        "A current-carrying wire in a magnetic field experiences a force. The force is perpendicular to the current and the field. It is the basis of motors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 298
+    },
+    {
+      "id": "note_electric_fields_force_between_wires",
+      "nodeId": "electric_fields",
+      "title": "Force between wires",
+      "label": "Force between wires",
+      "blocks": [
+        "Two parallel wires with current attract or repel. Same direction attracts. Opposite direction repels. It is used to define the ampere.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 299
+    },
+    {
+      "id": "note_electric_fields_magnetic_pressure",
+      "nodeId": "electric_fields",
+      "title": "Magnetic pressure",
+      "label": "Magnetic pressure",
+      "blocks": [
+        "Magnetic pressure is the force per area from a magnetic field. It is used in plasma confinement and in magnetic forming.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 300
+    },
+    {
+      "id": "note_electric_fields_pinch_effect",
+      "nodeId": "electric_fields",
+      "title": "Pinch effect",
+      "label": "Pinch effect",
+      "blocks": [
+        "The pinch effect is the compression of a current by its own magnetic field. It is used in fusion research. It can be unstable.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 301
+    },
+    {
+      "id": "note_electric_fields_magnetic_mirror",
+      "nodeId": "electric_fields",
+      "title": "Magnetic mirror",
+      "label": "Magnetic mirror",
+      "blocks": [
+        "A magnetic mirror reflects charged particles. It is used in fusion research. It confines plasma.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 302
+    },
+    {
+      "id": "note_electric_fields_magnetic_bottle",
+      "nodeId": "electric_fields",
+      "title": "Magnetic bottle",
+      "label": "Magnetic bottle",
+      "blocks": [
+        "A magnetic bottle is a configuration that traps charged particles. It is used in fusion research. It uses magnetic mirrors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 303
+    },
+    {
+      "id": "note_electric_fields_cyclotron_motion",
+      "nodeId": "electric_fields",
+      "title": "Cyclotron motion",
+      "label": "Cyclotron motion",
+      "blocks": [
+        "Cyclotron motion is the circular motion of a charged particle in a magnetic field. The frequency depends on the field and the charge.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 304
+    },
+    {
+      "id": "note_electric_fields_cyclotron_frequency",
+      "nodeId": "electric_fields",
+      "title": "Cyclotron frequency",
+      "label": "Cyclotron frequency",
+      "blocks": [
+        "Cyclotron frequency is the frequency of circular motion in a magnetic field. It is used in cyclotrons and in plasma physics.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 305
+    },
+    {
+      "id": "note_electric_fields_larmor_radius",
+      "nodeId": "electric_fields",
+      "title": "Larmor radius",
+      "label": "Larmor radius",
+      "blocks": [
+        "Larmor radius is the radius of circular motion in a magnetic field. It depends on the speed and the field. It is used in plasma physics.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 306
+    },
+    {
+      "id": "note_electric_fields_drift_velocity",
+      "nodeId": "electric_fields",
+      "title": "Drift velocity",
+      "label": "Drift velocity",
+      "blocks": [
+        "Drift velocity is the average velocity of charge carriers in a field. It is much slower than the thermal velocity. It determines the current.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 307
+    },
+    {
+      "id": "note_electric_fields_mobility",
+      "nodeId": "electric_fields",
+      "title": "Mobility",
+      "label": "Mobility",
+      "blocks": [
+        "Mobility is how easily charge carriers move in a material. It is the drift velocity per unit field. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 308
+    },
+    {
+      "id": "note_electric_fields_conductivity",
+      "nodeId": "electric_fields",
+      "title": "Conductivity",
+      "label": "Conductivity",
+      "blocks": [
+        "Conductivity is how easily a material conducts current. It is the inverse of resistivity. It depends on carrier density and mobility.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 309
+    },
+    {
+      "id": "note_electric_fields_resistivity",
+      "nodeId": "electric_fields",
+      "title": "Resistivity",
+      "label": "Resistivity",
+      "blocks": [
+        "Resistivity is how strongly a material opposes current. It is the inverse of conductivity. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 310
+    },
+    {
+      "id": "note_electric_fields_temperature_coefficient",
+      "nodeId": "electric_fields",
+      "title": "Temperature coefficient",
+      "label": "Temperature coefficient",
+      "blocks": [
+        "Temperature coefficient is how resistance changes with temperature. Metals increase. Semiconductors decrease. It is used in sensors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 311
+    },
+    {
+      "id": "note_electric_fields_superconducting_transition",
+      "nodeId": "electric_fields",
+      "title": "Superconducting transition",
+      "label": "Superconducting transition",
+      "blocks": [
+        "Superconducting transition is the change from normal to superconducting state. It happens at the critical temperature. It is sharp.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 312
+    },
+    {
+      "id": "note_electric_fields_critical_current",
+      "nodeId": "electric_fields",
+      "title": "Critical current",
+      "label": "Critical current",
+      "blocks": [
+        "Critical current is the maximum current a superconductor can carry. Above it, superconductivity is lost. It is a material limit.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 313
+    },
+    {
+      "id": "note_electric_fields_critical_temperature",
+      "nodeId": "electric_fields",
+      "title": "Critical temperature",
+      "label": "Critical temperature",
+      "blocks": [
+        "Critical temperature is the temperature below which a material is superconducting. It is a material property. It varies widely.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 314
+    },
+    {
+      "id": "note_electric_fields_cooper_pair",
+      "nodeId": "electric_fields",
+      "title": "Cooper pair",
+      "label": "Cooper pair",
+      "blocks": [
+        "A Cooper pair is two electrons bound together in a superconductor. They move without resistance. They are the basis of superconductivity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 315
+    },
+    {
+      "id": "note_electric_fields_bcs_theory",
+      "nodeId": "electric_fields",
+      "title": "BCS theory",
+      "label": "BCS theory",
+      "blocks": [
+        "BCS theory explains superconductivity. It describes Cooper pairs and the energy gap. It is the standard theory.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 316
+    },
+    {
+      "id": "note_electric_fields_energy_gap",
+      "nodeId": "electric_fields",
+      "title": "Energy gap",
+      "label": "Energy gap",
+      "blocks": [
+        "The energy gap in a superconductor is the energy needed to break a Cooper pair. It determines the critical temperature. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 317
+    },
+    {
+      "id": "note_electric_fields_london_equations",
+      "nodeId": "electric_fields",
+      "title": "London equations",
+      "label": "London equations",
+      "blocks": [
+        "The London equations describe the electromagnetic behavior of superconductors. They explain the Meissner effect. They are phenomenological.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 318
+    },
+    {
+      "id": "note_electric_fields_plasma_frequency",
+      "nodeId": "electric_fields",
+      "title": "Plasma frequency",
+      "label": "Plasma frequency",
+      "blocks": [
+        "Plasma frequency is the natural frequency of oscillation of electrons in a plasma or a metal. It determines the optical properties. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 319
+    },
+    {
+      "id": "note_electric_fields_skin_depth_formula",
+      "nodeId": "electric_fields",
+      "title": "Skin depth formula",
+      "label": "Skin depth formula",
+      "blocks": [
+        "Skin depth is the depth at which current density falls to 1/e. It decreases with frequency and conductivity. It is used in high-frequency design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 320
+    },
+    {
+      "id": "note_electric_fields_proximity_effect",
+      "nodeId": "electric_fields",
+      "title": "Proximity effect",
+      "label": "Proximity effect",
+      "blocks": [
+        "Proximity effect is the redistribution of current due to nearby conductors. It increases resistance at high frequencies. It is a high-frequency effect.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 321
+    },
+    {
+      "id": "note_electric_fields_return_current",
+      "nodeId": "electric_fields",
+      "title": "Return current",
+      "label": "Return current",
+      "blocks": [
+        "Return current is the current that flows back to the source. It follows the path of least impedance. It is important in layout.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 322
+    },
+    {
+      "id": "note_electric_fields_ground_loop",
+      "nodeId": "electric_fields",
+      "title": "Ground loop",
+      "label": "Ground loop",
+      "blocks": [
+        "A ground loop is an unwanted current path through ground. It causes noise. It is avoided by single-point grounding.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 323
+    },
+    {
+      "id": "note_electric_fields_common_impedance",
+      "nodeId": "electric_fields",
+      "title": "Common impedance",
+      "label": "Common impedance",
+      "blocks": [
+        "Common impedance is a shared impedance that couples signals. It causes noise. It is avoided by separate returns.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 324
+    },
+    {
+      "id": "note_electric_fields_shielding",
+      "nodeId": "electric_fields",
+      "title": "Shielding",
+      "label": "Shielding",
+      "blocks": [
+        "Shielding blocks electromagnetic fields. It uses conductive or magnetic materials. It is used to reduce interference.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 325
+    },
+    {
+      "id": "note_electric_fields_faraday_cage",
+      "nodeId": "electric_fields",
+      "title": "Faraday cage",
+      "label": "Faraday cage",
+      "blocks": [
+        "A Faraday cage is a conductive enclosure that blocks electric fields. It is used for shielding. It does not block static magnetic fields.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 326
+    },
+    {
+      "id": "note_electric_fields_mu_metal",
+      "nodeId": "electric_fields",
+      "title": "Mu-metal",
+      "label": "Mu-metal",
+      "blocks": [
+        "Mu-metal is a high-permeability alloy used for magnetic shielding. It redirects magnetic fields. It is used in sensitive instruments.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 327
+    },
+    {
+      "id": "note_electric_fields_ground_plane",
+      "nodeId": "electric_fields",
+      "title": "Ground plane",
+      "label": "Ground plane",
+      "blocks": [
+        "A ground plane is a large area of copper used as a return path. It reduces impedance and noise. It is used in circuit boards.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 328
+    },
+    {
+      "id": "note_electric_fields_via",
+      "nodeId": "electric_fields",
+      "title": "Via",
+      "label": "Via",
+      "blocks": [
+        "A via is a plated hole that connects layers in a circuit board. It carries current between layers. It has inductance.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 329
+    },
+    {
+      "id": "note_electric_fields_trace",
+      "nodeId": "electric_fields",
+      "title": "Trace",
+      "label": "Trace",
+      "blocks": [
+        "A trace is a copper path on a circuit board. It carries current. Its width and thickness set its resistance and current capacity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 330
+    },
+    {
+      "id": "note_electric_fields_characteristic_impedance",
+      "nodeId": "electric_fields",
+      "title": "Characteristic impedance",
+      "label": "Characteristic impedance",
+      "blocks": [
+        "Characteristic impedance is the ratio of voltage to current in a transmission line. It must be matched to avoid reflections. It is a line property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 331
+    },
+    {
+      "id": "note_electric_fields_propagation_delay",
+      "nodeId": "electric_fields",
+      "title": "Propagation delay",
+      "label": "Propagation delay",
+      "blocks": [
+        "Propagation delay is the time for a signal to travel a distance. It depends on the medium. It is important in high-speed design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 332
+    },
+    {
+      "id": "note_electric_fields_velocity_factor",
+      "nodeId": "electric_fields",
+      "title": "Velocity factor",
+      "label": "Velocity factor",
+      "blocks": [
+        "Velocity factor is the speed of a signal in a medium relative to the speed of light. It is less than 1. It depends on the dielectric.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 333
+    },
+    {
+      "id": "note_electric_fields_dielectric_constant",
+      "nodeId": "electric_fields",
+      "title": "Dielectric constant",
+      "label": "Dielectric constant",
+      "blocks": [
+        "Dielectric constant is the permittivity of a material relative to free space. It affects capacitance and propagation speed. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 334
+    },
+    {
+      "id": "note_electric_fields_loss_tangent",
+      "nodeId": "electric_fields",
+      "title": "Loss tangent",
+      "label": "Loss tangent",
+      "blocks": [
+        "Loss tangent is a measure of dielectric loss. A higher value means more loss. It is important in high-frequency materials.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 335
+    },
+    {
+      "id": "note_electric_fields_dispersion_relation",
+      "nodeId": "electric_fields",
+      "title": "Dispersion relation",
+      "label": "Dispersion relation",
+      "blocks": [
+        "A dispersion relation relates frequency to wavelength in a medium. It determines how waves propagate. It is used in wave analysis.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 336
+    },
+    {
+      "id": "note_electric_fields_group_velocity",
+      "nodeId": "electric_fields",
+      "title": "Group velocity",
+      "label": "Group velocity",
+      "blocks": [
+        "Group velocity is the speed of a wave packet. It is the speed of energy transport. It can differ from phase velocity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 337
+    },
+    {
+      "id": "note_electric_fields_phase_velocity",
+      "nodeId": "electric_fields",
+      "title": "Phase velocity",
+      "label": "Phase velocity",
+      "blocks": [
+        "Phase velocity is the speed of a single frequency component. It can exceed the speed of light. It does not carry information.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 338
+    },
+    {
+      "id": "note_electric_fields_wave_impedance",
+      "nodeId": "electric_fields",
+      "title": "Wave impedance",
+      "label": "Wave impedance",
+      "blocks": [
+        "Wave impedance is the ratio of electric to magnetic field in a wave. It is a property of the medium. It is used in wave analysis.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 339
+    },
+    {
+      "id": "note_electric_fields_reflection_coefficient",
+      "nodeId": "electric_fields",
+      "title": "Reflection coefficient",
+      "label": "Reflection coefficient",
+      "blocks": [
+        "Reflection coefficient is the ratio of reflected to incident wave. It depends on impedance mismatch. It is used in transmission lines.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 340
+    },
+    {
+      "id": "note_electric_fields_transmission_coefficient",
+      "nodeId": "electric_fields",
+      "title": "Transmission coefficient",
+      "label": "Transmission coefficient",
+      "blocks": [
+        "Transmission coefficient is the ratio of transmitted to incident wave. It depends on the interface. It is used in wave analysis.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 341
+    },
+    {
+      "id": "note_electric_fields_standing_wave_ratio",
+      "nodeId": "electric_fields",
+      "title": "Standing wave ratio",
+      "label": "Standing wave ratio",
+      "blocks": [
+        "Standing wave ratio is the ratio of maximum to minimum voltage on a line. It measures mismatch. A value of 1 means perfect match.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 342
+    },
+    {
+      "id": "note_electric_fields_smith_chart",
+      "nodeId": "electric_fields",
+      "title": "Smith chart",
+      "label": "Smith chart",
+      "blocks": [
+        "A Smith chart is a graphical tool for transmission line calculations. It shows impedance, reflection, and matching. It is used in RF design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 343
+    },
+    {
+      "id": "note_electric_fields_stub_matching",
+      "nodeId": "electric_fields",
+      "title": "Stub matching",
+      "label": "Stub matching",
+      "blocks": [
+        "Stub matching uses a short transmission line to match impedance. It is used in RF design. It cancels reactance.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 344
+    },
+    {
+      "id": "note_electric_fields_quarter_wave_transformer",
+      "nodeId": "electric_fields",
+      "title": "Quarter-wave transformer",
+      "label": "Quarter-wave transformer",
+      "blocks": [
+        "A quarter-wave transformer matches two impedances. Its length is a quarter wavelength. It is used in RF design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 345
+    },
+    {
+      "id": "note_electric_fields_balun",
+      "nodeId": "electric_fields",
+      "title": "Balun",
+      "label": "Balun",
+      "blocks": [
+        "A balun converts between balanced and unbalanced signals. It is used in antennas and in RF. It prevents common-mode current.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 346
+    },
+    {
+      "id": "note_electric_fields_common_mode_current",
+      "nodeId": "electric_fields",
+      "title": "Common-mode current",
+      "label": "Common-mode current",
+      "blocks": [
+        "Common-mode current flows in the same direction on both conductors. It causes radiation and interference. It is unwanted.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 347
+    },
+    {
+      "id": "note_electric_fields_differential_mode",
+      "nodeId": "electric_fields",
+      "title": "Differential mode",
+      "label": "Differential mode",
+      "blocks": [
+        "Differential mode is current that flows in opposite directions on two conductors. It is the desired signal. It does not radiate.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 348
+    },
+    {
+      "id": "note_electric_fields_common_mode_choke",
+      "nodeId": "electric_fields",
+      "title": "Common-mode choke",
+      "label": "Common-mode choke",
+      "blocks": [
+        "A common-mode choke blocks common-mode current. It passes differential mode. It is used for EMI suppression.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 349
+    },
+    {
+      "id": "note_electric_fields_ferrite_bead",
+      "nodeId": "electric_fields",
+      "title": "Ferrite bead",
+      "label": "Ferrite bead",
+      "blocks": [
+        "A ferrite bead is a passive component that suppresses high-frequency noise. It acts as a resistor at high frequencies. It is used on cables.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 350
+    },
+    {
+      "id": "note_electric_fields_emi_filter",
+      "nodeId": "electric_fields",
+      "title": "EMI filter",
+      "label": "EMI filter",
+      "blocks": [
+        "An EMI filter blocks electromagnetic interference. It uses capacitors and inductors. It is used on power lines and on signals.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 351
+    },
+    {
+      "id": "note_electric_fields_conducted_emissions",
+      "nodeId": "electric_fields",
+      "title": "Conducted emissions",
+      "label": "Conducted emissions",
+      "blocks": [
+        "Conducted emissions are interference that travels on wires. They are measured for compliance. They are reduced by filters.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 352
+    },
+    {
+      "id": "note_electric_fields_radiated_emissions",
+      "nodeId": "electric_fields",
+      "title": "Radiated emissions",
+      "label": "Radiated emissions",
+      "blocks": [
+        "Radiated emissions are interference that travels through space. They are measured for compliance. They are reduced by shielding.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 353
+    },
+    {
+      "id": "note_electric_fields_immunity",
+      "nodeId": "electric_fields",
+      "title": "Immunity",
+      "label": "Immunity",
+      "blocks": [
+        "Immunity is the ability to resist interference. It is tested for compliance. It is improved by shielding and by filtering.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 354
+    },
+    {
+      "id": "note_electric_fields_near_field",
+      "nodeId": "electric_fields",
+      "title": "Near field",
+      "label": "Near field",
+      "blocks": [
+        "The near field is the region close to an antenna where the fields are reactive. It does not radiate. It is used for coupling.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 355
+    },
+    {
+      "id": "note_electric_fields_far_field",
+      "nodeId": "electric_fields",
+      "title": "Far field",
+      "label": "Far field",
+      "blocks": [
+        "The far field is the region far from an antenna where the fields are radiative. It carries energy. It is used for communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 356
+    },
+    {
+      "id": "note_electric_fields_radiation_pattern",
+      "nodeId": "electric_fields",
+      "title": "Radiation pattern",
+      "label": "Radiation pattern",
+      "blocks": [
+        "A radiation pattern shows how an antenna radiates in different directions. It is measured in the far field. It is a key antenna property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 357
+    },
+    {
+      "id": "note_electric_fields_directivity",
+      "nodeId": "electric_fields",
+      "title": "Directivity",
+      "label": "Directivity",
+      "blocks": [
+        "Directivity is how focused an antenna beam is. It is the ratio of maximum to average radiation. It is a measure of focus.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 358
+    },
+    {
+      "id": "note_electric_fields_gain",
+      "nodeId": "electric_fields",
+      "title": "Gain",
+      "label": "Gain",
+      "blocks": [
+        "Antenna gain is directivity times efficiency. It includes losses. It is a key antenna property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 359
+    },
+    {
+      "id": "note_electric_fields_beamwidth",
+      "nodeId": "electric_fields",
+      "title": "Beamwidth",
+      "label": "Beamwidth",
+      "blocks": [
+        "Beamwidth is the angular width of the main beam. It is measured at half-power points. It is a measure of focus.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 360
+    },
+    {
+      "id": "note_electric_fields_side_lobe",
+      "nodeId": "electric_fields",
+      "title": "Side lobe",
+      "label": "Side lobe",
+      "blocks": [
+        "A side lobe is a secondary peak in the radiation pattern. It is unwanted. It is reduced by design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 361
+    },
+    {
+      "id": "note_electric_fields_front_to_back_ratio",
+      "nodeId": "electric_fields",
+      "title": "Front-to-back ratio",
+      "label": "Front-to-back ratio",
+      "blocks": [
+        "Front-to-back ratio is the ratio of forward to backward radiation. It is a measure of directionality. It is used in directional antennas.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 362
+    },
+    {
+      "id": "note_electric_fields_polarization_mismatch",
+      "nodeId": "electric_fields",
+      "title": "Polarization mismatch",
+      "label": "Polarization mismatch",
+      "blocks": [
+        "Polarization mismatch is loss due to different polarizations. It reduces received power. It is avoided by matching.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 363
+    },
+    {
+      "id": "note_electric_fields_effective_aperture",
+      "nodeId": "electric_fields",
+      "title": "Effective aperture",
+      "label": "Effective aperture",
+      "blocks": [
+        "Effective aperture is the area that captures power from a wave. It is related to gain. It is used in link budgets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 364
+    },
+    {
+      "id": "note_electric_fields_friis_formula",
+      "nodeId": "electric_fields",
+      "title": "Friis formula",
+      "label": "Friis formula",
+      "blocks": [
+        "The Friis formula calculates received power in a link. It uses gain, distance, and wavelength. It is used in link budgets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 365
+    },
+    {
+      "id": "note_electric_fields_path_loss",
+      "nodeId": "electric_fields",
+      "title": "Path loss",
+      "label": "Path loss",
+      "blocks": [
+        "Path loss is the reduction in power as a wave travels. It increases with distance and frequency. It is used in link budgets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 366
+    },
+    {
+      "id": "note_electric_fields_link_budget",
+      "nodeId": "electric_fields",
+      "title": "Link budget",
+      "label": "Link budget",
+      "blocks": [
+        "A link budget calculates the received power in a communication link. It includes gains, losses, and margins. It is used in system design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 367
+    },
+    {
+      "id": "note_electric_fields_fade_margin",
+      "nodeId": "electric_fields",
+      "title": "Fade margin",
+      "label": "Fade margin",
+      "blocks": [
+        "Fade margin is extra power to overcome fading. It ensures reliability. It is part of a link budget.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 368
+    },
+    {
+      "id": "note_electric_fields_fading",
+      "nodeId": "electric_fields",
+      "title": "Fading",
+      "label": "Fading",
+      "blocks": [
+        "Fading is variation in received signal strength. It is caused by multipath and by obstacles. It is managed by diversity and by margin.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 369
+    },
+    {
+      "id": "note_electric_fields_multipath",
+      "nodeId": "electric_fields",
+      "title": "Multipath",
+      "label": "Multipath",
+      "blocks": [
+        "Multipath is when a signal arrives by multiple paths. It causes fading and delay spread. It is managed by equalization and by OFDM.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 370
+    },
+    {
+      "id": "note_electric_fields_delay_spread",
+      "nodeId": "electric_fields",
+      "title": "Delay spread",
+      "label": "Delay spread",
+      "blocks": [
+        "Delay spread is the time difference between multipath arrivals. It causes intersymbol interference. It limits data rate.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 371
+    },
+    {
+      "id": "note_electric_fields_coherence_bandwidth",
+      "nodeId": "electric_fields",
+      "title": "Coherence bandwidth",
+      "label": "Coherence bandwidth",
+      "blocks": [
+        "Coherence bandwidth is the bandwidth over which fading is correlated. It is the inverse of delay spread. It is used in design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 372
+    },
+    {
+      "id": "note_electric_fields_coherence_time",
+      "nodeId": "electric_fields",
+      "title": "Coherence time",
+      "label": "Coherence time",
+      "blocks": [
+        "Coherence time is the time over which fading is correlated. It is the inverse of Doppler spread. It is used in design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 373
+    },
+    {
+      "id": "note_electric_fields_doppler_spread",
+      "nodeId": "electric_fields",
+      "title": "Doppler spread",
+      "label": "Doppler spread",
+      "blocks": [
+        "Doppler spread is the range of frequency shifts due to motion. It causes time variation. It is used in mobile communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 374
+    },
+    {
+      "id": "note_electric_fields_diversity",
+      "nodeId": "electric_fields",
+      "title": "Diversity",
+      "label": "Diversity",
+      "blocks": [
+        "Diversity uses multiple paths to reduce fading. It can be space, frequency, or time. It improves reliability.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 375
+    },
+    {
+      "id": "note_electric_fields_mimo",
+      "nodeId": "electric_fields",
+      "title": "MIMO",
+      "label": "MIMO",
+      "blocks": [
+        "MIMO uses multiple antennas at both ends. It increases capacity and reliability. It is used in modern wireless.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 376
+    },
+    {
+      "id": "note_electric_fields_beamforming",
+      "nodeId": "electric_fields",
+      "title": "Beamforming",
+      "label": "Beamforming",
+      "blocks": [
+        "Beamforming focuses energy in a direction. It uses multiple antennas. It increases gain and reduces interference.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 377
+    },
+    {
+      "id": "note_electric_fields_massive_mimo",
+      "nodeId": "electric_fields",
+      "title": "Massive MIMO",
+      "label": "Massive MIMO",
+      "blocks": [
+        "Massive MIMO uses a large number of antennas. It serves many users at once. It is used in 5G.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 378
+    },
+    {
+      "id": "note_electric_fields_5g",
+      "nodeId": "electric_fields",
+      "title": "5G",
+      "label": "5G",
+      "blocks": [
+        "5G is the fifth generation of cellular technology. It uses massive MIMO and beamforming. It supports higher data rates and lower latency.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 379
+    },
+    {
+      "id": "note_electric_fields_millimeter_wave",
+      "nodeId": "electric_fields",
+      "title": "Millimeter wave",
+      "label": "Millimeter wave",
+      "blocks": [
+        "Millimeter wave is radio at 30-300 GHz. It has high bandwidth but short range. It is used in 5G and in radar.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 380
+    },
+    {
+      "id": "note_electric_fields_phased_array",
+      "nodeId": "electric_fields",
+      "title": "Phased array",
+      "label": "Phased array",
+      "blocks": [
+        "A phased array steers a beam by adjusting phase. It has no moving parts. It is used in radar and in 5G.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 381
+    },
+    {
+      "id": "note_electric_fields_radar",
+      "nodeId": "electric_fields",
+      "title": "Radar",
+      "label": "Radar",
+      "blocks": [
+        "Radar detects objects by reflecting radio waves. It measures distance and speed. It is used in navigation and in weather.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 382
+    },
+    {
+      "id": "note_electric_fields_lidar",
+      "nodeId": "electric_fields",
+      "title": "Lidar",
+      "label": "Lidar",
+      "blocks": [
+        "Lidar uses light instead of radio. It measures distance with high precision. It is used in autonomous vehicles.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 383
+    },
+    {
+      "id": "note_electric_fields_sonar",
+      "nodeId": "electric_fields",
+      "title": "Sonar",
+      "label": "Sonar",
+      "blocks": [
+        "Sonar uses sound waves. It is used underwater. It measures distance and detects objects.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 384
+    },
+    {
+      "id": "note_electric_fields_gps",
+      "nodeId": "electric_fields",
+      "title": "GPS",
+      "label": "GPS",
+      "blocks": [
+        "GPS uses satellite signals for positioning. It requires line of sight. It is used for navigation.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 385
+    },
+    {
+      "id": "note_electric_fields_gnss",
+      "nodeId": "electric_fields",
+      "title": "GNSS",
+      "label": "GNSS",
+      "blocks": [
+        "GNSS is the general term for satellite navigation systems. It includes GPS, GLONASS, and Galileo. It is used for positioning.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 386
+    },
+    {
+      "id": "note_electric_fields_ionosphere",
+      "nodeId": "electric_fields",
+      "title": "Ionosphere",
+      "label": "Ionosphere",
+      "blocks": [
+        "The ionosphere is a layer of the atmosphere that reflects radio waves. It enables long-distance radio. It varies with time.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 387
+    },
+    {
+      "id": "note_electric_fields_troposphere",
+      "nodeId": "electric_fields",
+      "title": "Troposphere",
+      "label": "Troposphere",
+      "blocks": [
+        "The troposphere is the lowest layer of the atmosphere. It affects radio propagation. It causes refraction.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 388
+    },
+    {
+      "id": "note_electric_fields_ducting",
+      "nodeId": "electric_fields",
+      "title": "Ducting",
+      "label": "Ducting",
+      "blocks": [
+        "Ducting is when radio waves are trapped in a layer of the atmosphere. It extends range. It is unpredictable.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 389
+    },
+    {
+      "id": "note_electric_fields_skip",
+      "nodeId": "electric_fields",
+      "title": "Skip",
+      "label": "Skip",
+      "blocks": [
+        "Skip is radio propagation by reflection from the ionosphere. It enables long-distance communication. It varies with frequency and time.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 390
+    },
+    {
+      "id": "note_electric_fields_antenna_types",
+      "nodeId": "electric_fields",
+      "title": "Antenna types",
+      "label": "Antenna types",
+      "blocks": [
+        "Antenna types include dipole, monopole, loop, patch, horn, and parabolic. Each has a different pattern and use. The choice depends on the application.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 391
+    },
+    {
+      "id": "note_electric_fields_dipole_antenna",
+      "nodeId": "electric_fields",
+      "title": "Dipole antenna",
+      "label": "Dipole antenna",
+      "blocks": [
+        "A dipole antenna is two conductors fed at the center. It is the basic antenna. It has a figure-eight pattern.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 392
+    },
+    {
+      "id": "note_electric_fields_monopole_antenna",
+      "nodeId": "electric_fields",
+      "title": "Monopole antenna",
+      "label": "Monopole antenna",
+      "blocks": [
+        "A monopole antenna is a single conductor over a ground plane. It is half a dipole. It is used in mobile devices.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 393
+    },
+    {
+      "id": "note_electric_fields_loop_antenna",
+      "nodeId": "electric_fields",
+      "title": "Loop antenna",
+      "label": "Loop antenna",
+      "blocks": [
+        "A loop antenna is a coil of wire. Small loops are used for receiving. Large loops are used for transmitting.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 394
+    },
+    {
+      "id": "note_electric_fields_patch_antenna",
+      "nodeId": "electric_fields",
+      "title": "Patch antenna",
+      "label": "Patch antenna",
+      "blocks": [
+        "A patch antenna is a flat conductor over a ground plane. It is low profile. It is used in phones and in GPS.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 395
+    },
+    {
+      "id": "note_electric_fields_horn_antenna",
+      "nodeId": "electric_fields",
+      "title": "Horn antenna",
+      "label": "Horn antenna",
+      "blocks": [
+        "A horn antenna flares from a waveguide. It has high gain. It is used in microwave links.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 396
+    },
+    {
+      "id": "note_electric_fields_parabolic_antenna",
+      "nodeId": "electric_fields",
+      "title": "Parabolic antenna",
+      "label": "Parabolic antenna",
+      "blocks": [
+        "A parabolic antenna uses a dish to focus waves. It has very high gain. It is used in satellite communication.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 397
+    },
+    {
+      "id": "note_electric_fields_yagi_antenna",
+      "nodeId": "electric_fields",
+      "title": "Yagi antenna",
+      "label": "Yagi antenna",
+      "blocks": [
+        "A Yagi antenna has a driven element and parasitic elements. It is directional. It is used for TV and for amateur radio.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 398
+    },
+    {
+      "id": "note_electric_fields_log-periodic_antenna",
+      "nodeId": "electric_fields",
+      "title": "Log-periodic antenna",
+      "label": "Log-periodic antenna",
+      "blocks": [
+        "A log-periodic antenna has elements of varying length. It has wide bandwidth. It is used for wideband reception.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 399
+    },
+    {
+      "id": "note_electric_fields_helical_antenna",
+      "nodeId": "electric_fields",
+      "title": "Helical antenna",
+      "label": "Helical antenna",
+      "blocks": [
+        "A helical antenna is a coil. It produces circular polarization. It is used in satellite communication.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 400
+    },
+    {
+      "id": "note_electric_fields_slot_antenna",
+      "nodeId": "electric_fields",
+      "title": "Slot antenna",
+      "label": "Slot antenna",
+      "blocks": [
+        "A slot antenna is a slot in a conducting surface. It is the complement of a dipole. It is used in aircraft and in phones.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 401
+    },
+    {
+      "id": "note_electric_fields_array_antenna",
+      "nodeId": "electric_fields",
+      "title": "Array antenna",
+      "label": "Array antenna",
+      "blocks": [
+        "An array antenna is multiple elements working together. It can steer the beam. It is used in radar and in 5G.",
+        "Source: standard reference. Last checked: 2026-12-26.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 402
     }
   ]
 }

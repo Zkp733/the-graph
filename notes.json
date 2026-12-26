@@ -15015,6 +15015,550 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 100
+    },
+    {
+      "id": "note_electric_fields_electric_field",
+      "nodeId": "electric_fields",
+      "title": "What an electric field is",
+      "label": "What an electric field is",
+      "blocks": [
+        "An electric field is the region around a charge where another charge feels a force.",
+        "The field points away from a positive charge and toward a negative charge. The strength of the field depends on the charge and the distance.",
+        "A potential difference is the result of an electric field. The field does the work that moves charge. That work per charge is the voltage.",
+        "This is the physics behind voltage. It connects to Circuits, Electronics, and Power & Electrical.",
+        "Status: condensed. This is the field that creates voltage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 7
+    },
+    {
+      "id": "note_electric_fields_magnetic_field",
+      "nodeId": "electric_fields",
+      "title": "What a magnetic field is",
+      "label": "What a magnetic field is",
+      "blocks": [
+        "A magnetic field is the region around a magnet or a current where another magnet or a current feels a force.",
+        "A current in a wire creates a magnetic field around the wire. A changing magnetic field induces a voltage in a conductor.",
+        "This is the physics behind motors, generators, transformers, and inductors. It connects to Power & Electrical and Electronics.",
+        "Status: condensed. This is the field that motors and generators use."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 8
+    },
+    {
+      "id": "note_electric_fields_electromagnetic_induction",
+      "nodeId": "electric_fields",
+      "title": "Electromagnetic induction",
+      "label": "Electromagnetic induction",
+      "blocks": [
+        "Electromagnetic induction is the creation of a voltage by a changing magnetic field.",
+        "Faraday's law says the induced voltage is proportional to the rate of change of the magnetic field. Lenz's law says the induced current opposes the change.",
+        "This is how generators work. A coil moves through a magnetic field, or a magnetic field moves past a coil. The change induces a voltage.",
+        "It connects to Power & Electrical. It is the reason a generator produces power.",
+        "Status: condensed. This is the physics of generators."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 9
+    },
+    {
+      "id": "note_electric_fields_lorentz_force",
+      "nodeId": "electric_fields",
+      "title": "The force on a current in a magnetic field",
+      "label": "The force on a current in a magnetic field",
+      "blocks": [
+        "A current in a magnetic field feels a force. The force is perpendicular to both the current and the field.",
+        "This is the Lorentz force. It is how a motor works. The current in the coil interacts with the magnetic field and produces torque.",
+        "The force depends on the current, the field strength, and the length of the wire in the field. A higher current or a stronger field produces more force.",
+        "It connects to Electronics and Power & Electrical. It is the reason a motor turns.",
+        "Status: condensed. This is the physics of motors."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_electric_fields_maxwell",
+      "nodeId": "electric_fields",
+      "title": "Maxwell's equations",
+      "label": "Maxwell's equations",
+      "blocks": [
+        "Maxwell's equations describe how electric and magnetic fields interact.",
+        "They say a changing electric field creates a magnetic field, and a changing magnetic field creates an electric field. They also say the fields are produced by charges and currents.",
+        "These equations are the foundation of electromagnetism. They explain light, radio, generators, and motors.",
+        "They connect to everything under Electric Fields. They are the laws that the other pages obey.",
+        "Status: condensed. This is the foundation."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
+    },
+    {
+      "id": "note_electric_fields_electromagnetic_waves",
+      "nodeId": "electric_fields",
+      "title": "Electromagnetic waves",
+      "label": "Electromagnetic waves",
+      "blocks": [
+        "An electromagnetic wave is a changing electric field and a changing magnetic field that travel together.",
+        "Light, radio, and X-rays are electromagnetic waves. They travel at the speed of light. They do not need a medium.",
+        "This is how energy travels without a wire. It connects to communication, solar panels, and the electromagnetic spectrum.",
+        "Status: condensed. This is how fields carry energy."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 12
+    },
+    {
+      "id": "note_electric_fields_transformers",
+      "nodeId": "electric_fields",
+      "title": "Transformers",
+      "label": "Transformers",
+      "blocks": [
+        "A transformer changes voltage using electromagnetic induction.",
+        "It has two coils on a shared magnetic core. A changing current in one coil induces a voltage in the other. The ratio of the turns sets the voltage change.",
+        "This is how power is stepped up for transmission and stepped down for use. It connects to Power & Electrical.",
+        "Status: condensed. This is the physics of voltage conversion."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 13
+    },
+    {
+      "id": "note_electric_fields_inductance",
+      "nodeId": "electric_fields",
+      "title": "Inductance",
+      "label": "Inductance",
+      "blocks": [
+        "Inductance is the property of a coil that opposes changes in current.",
+        "A changing current creates a changing magnetic field. That field induces a voltage that opposes the change. The strength of the opposition is the inductance.",
+        "This is why an inductor smooths current and why a motor has back-EMF. It connects to Electronics and Power & Electrical.",
+        "Status: condensed. This is the physics of inductors and motors."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 14
+    },
+    {
+      "id": "note_electric_fields_capacitance",
+      "nodeId": "electric_fields",
+      "title": "Capacitance",
+      "label": "Capacitance",
+      "blocks": [
+        "Capacitance is the ability to store charge.",
+        "A capacitor stores charge on two plates separated by an insulator. The amount of charge it can store for a given voltage is the capacitance.",
+        "This is the physics behind capacitors in Electronics. It connects to filters, decoupling, and energy storage.",
+        "Status: condensed. This is the physics of capacitors."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 15
+    },
+    {
+      "id": "note_electric_fields_dielectric",
+      "nodeId": "electric_fields",
+      "title": "Dielectrics",
+      "label": "Dielectrics",
+      "blocks": [
+        "A dielectric is an insulator that can be polarized by an electric field.",
+        "It increases the capacitance of a capacitor. It also sets the voltage a capacitor can handle before it breaks down.",
+        "This is the physics behind capacitor ratings and insulation. It connects to Electronics and to wire insulation in Circuits.",
+        "Status: condensed. This is the physics of insulation and capacitors."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 16
+    },
+    {
+      "id": "note_electric_fields_skin_effect",
+      "nodeId": "electric_fields",
+      "title": "Skin effect",
+      "label": "Skin effect",
+      "blocks": [
+        "Skin effect is the tendency of high-frequency current to flow near the surface of a conductor.",
+        "At high frequencies, the current does not use the whole cross-section of the wire. The effective resistance increases.",
+        "This is why high-frequency circuits use special wire or traces. It connects to Electronics and to radio.",
+        "Status: condensed. This is a high-frequency effect."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 17
+    },
+    {
+      "id": "note_electric_fields_eddy_currents",
+      "nodeId": "electric_fields",
+      "title": "Eddy currents",
+      "label": "Eddy currents",
+      "blocks": [
+        "Eddy currents are currents induced in a conductor by a changing magnetic field.",
+        "They create heat and oppose the change. They are useful in induction heating and braking. They are a loss in transformers and motors.",
+        "This is the physics behind induction heating and transformer losses. It connects to Power & Electrical.",
+        "Status: condensed. This is a magnetic effect."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 18
+    },
+    {
+      "id": "note_electric_fields_coulombs_law",
+      "nodeId": "electric_fields",
+      "title": "Coulomb's law",
+      "label": "Coulomb's law",
+      "blocks": [
+        "Coulomb's law describes the force between two charges.",
+        "The force is proportional to the product of the charges and inversely proportional to the square of the distance. Like charges repel. Opposite charges attract.",
+        "This is the foundation of the electric field. It connects to everything under Electric Fields.",
+        "Status: condensed. This is the basic force law."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 19
+    },
+    {
+      "id": "note_electric_fields_gauss_law",
+      "nodeId": "electric_fields",
+      "title": "Gauss's law",
+      "label": "Gauss's law",
+      "blocks": [
+        "Gauss's law relates the electric field to the charge enclosed.",
+        "The total electric flux through a closed surface is proportional to the charge inside. It is useful for finding the field of symmetric charges.",
+        "This is one of Maxwell's equations. It connects to the electric field and to capacitors.",
+        "Status: condensed. This is a tool for finding fields."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 20
+    },
+    {
+      "id": "note_electric_fields_amperes_law",
+      "nodeId": "electric_fields",
+      "title": "Amp\u00e8re's law",
+      "label": "Amp\u00e8re's law",
+      "blocks": [
+        "Amp\u00e8re's law relates the magnetic field to the current.",
+        "The magnetic field around a closed loop is proportional to the current through the loop. It is useful for finding the field of symmetric currents.",
+        "This is one of Maxwell's equations. It connects to the magnetic field and to motors.",
+        "Status: condensed. This is a tool for finding magnetic fields."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 21
+    },
+    {
+      "id": "note_electric_fields_faradays_law",
+      "nodeId": "electric_fields",
+      "title": "Faraday's law",
+      "label": "Faraday's law",
+      "blocks": [
+        "Faraday's law says a changing magnetic field induces a voltage.",
+        "The induced voltage is proportional to the rate of change of the magnetic flux. Lenz's law says the induced current opposes the change.",
+        "This is the physics of generators and transformers. It connects to Power & Electrical.",
+        "Status: condensed. This is the law behind generators."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 22
+    },
+    {
+      "id": "note_electric_fields_lenz_law",
+      "nodeId": "electric_fields",
+      "title": "Lenz's law",
+      "label": "Lenz's law",
+      "blocks": [
+        "Lenz's law says the induced current opposes the change that created it.",
+        "If a magnetic field is increasing, the induced current creates a field that opposes the increase. If the field is decreasing, the induced current creates a field that opposes the decrease.",
+        "This is why a generator is harder to turn when it is producing power. The induced current opposes the motion. It connects to Power & Electrical.",
+        "Status: condensed. This is the direction of the induced current."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 23
+    },
+    {
+      "id": "note_electric_fields_right_hand_rule",
+      "nodeId": "electric_fields",
+      "title": "Right-hand rule",
+      "label": "Right-hand rule",
+      "blocks": [
+        "The right-hand rule gives the direction of the magnetic field around a current.",
+        "Point your thumb in the direction of the current. Your fingers curl in the direction of the magnetic field. It also gives the direction of the force on a current in a magnetic field.",
+        "This is a tool for finding directions. It connects to motors, generators, and the magnetic field.",
+        "Status: condensed. This is a direction tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 24
+    },
+    {
+      "id": "note_electric_fields_magnetic_materials",
+      "nodeId": "electric_fields",
+      "title": "Magnetic materials",
+      "label": "Magnetic materials",
+      "blocks": [
+        "Magnetic materials respond to a magnetic field.",
+        "Ferromagnetic materials (iron, nickel, cobalt) are strongly attracted. Paramagnetic materials are weakly attracted. Diamagnetic materials are weakly repelled.",
+        "Ferromagnetic materials are used in transformers, motors, and permanent magnets. They connect to Power & Electrical and Electronics.",
+        "Status: condensed. This is the physics of magnetic cores."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 25
+    },
+    {
+      "id": "note_electric_fields_hysteresis",
+      "nodeId": "electric_fields",
+      "title": "Magnetic hysteresis",
+      "label": "Magnetic hysteresis",
+      "blocks": [
+        "Magnetic hysteresis is the lag between the magnetic field and the magnetization of a material.",
+        "When the field is removed, some magnetization remains. This is remanence. It is useful in permanent magnets. It is a loss in transformers.",
+        "This is the physics behind permanent magnets and transformer losses. It connects to Power & Electrical.",
+        "Status: condensed. This is a property of magnetic materials."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 26
+    },
+    {
+      "id": "note_electric_fields_electromagnetic_spectrum",
+      "nodeId": "electric_fields",
+      "title": "The electromagnetic spectrum",
+      "label": "The electromagnetic spectrum",
+      "blocks": [
+        "The electromagnetic spectrum is the range of electromagnetic waves by frequency.",
+        "It includes radio, microwave, infrared, visible light, ultraviolet, X-rays, and gamma rays. They all travel at the speed of light. They differ in frequency and energy.",
+        "This connects to communication, solar panels, and the physics of light. It is the full range of electromagnetic waves.",
+        "Status: condensed. This is the range of electromagnetic waves."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 27
+    },
+    {
+      "id": "note_electric_fields_polarization",
+      "nodeId": "electric_fields",
+      "title": "Polarization",
+      "label": "Polarization",
+      "blocks": [
+        "Polarization is the direction of the electric field in an electromagnetic wave.",
+        "A wave can be linearly polarized, circularly polarized, or unpolarized. Polarizing filters block waves that are not aligned with the filter.",
+        "This connects to optics, sunglasses, and antennas. It is a property of electromagnetic waves.",
+        "Status: condensed. This is a property of waves."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 28
+    },
+    {
+      "id": "note_electric_fields_reflection_refraction",
+      "nodeId": "electric_fields",
+      "title": "Reflection and refraction",
+      "label": "Reflection and refraction",
+      "blocks": [
+        "Reflection is a wave bouncing off a surface. Refraction is a wave bending as it enters a different material.",
+        "The angle of reflection equals the angle of incidence. The angle of refraction depends on the materials. This is Snell's law.",
+        "This connects to optics, lenses, and fiber optics. It is how light behaves at a boundary.",
+        "Status: condensed. This is how waves behave at a boundary."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 29
+    },
+    {
+      "id": "note_electric_fields_interference",
+      "nodeId": "electric_fields",
+      "title": "Interference",
+      "label": "Interference",
+      "blocks": [
+        "Interference is the combination of two or more waves.",
+        "Constructive interference makes a larger wave. Destructive interference makes a smaller wave. It depends on the phase difference.",
+        "This connects to optics, antennas, and noise cancellation. It is a wave property.",
+        "Status: condensed. This is a wave property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 30
+    },
+    {
+      "id": "note_electric_fields_diffraction",
+      "nodeId": "electric_fields",
+      "title": "Diffraction",
+      "label": "Diffraction",
+      "blocks": [
+        "Diffraction is the bending of a wave around an obstacle or through an opening.",
+        "It is more pronounced when the opening is close to the wavelength. It limits the resolution of optical systems.",
+        "This connects to optics and antennas. It is a wave property.",
+        "Status: condensed. This is a wave property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 31
+    },
+    {
+      "id": "note_electric_fields_doppler",
+      "nodeId": "electric_fields",
+      "title": "Doppler effect",
+      "label": "Doppler effect",
+      "blocks": [
+        "The Doppler effect is the change in frequency of a wave when the source or the observer is moving.",
+        "A source moving toward the observer has a higher frequency. A source moving away has a lower frequency.",
+        "This connects to radar, astronomy, and sound. It is a wave property.",
+        "Status: condensed. This is a wave property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 32
+    },
+    {
+      "id": "note_electric_fields_standing_waves",
+      "nodeId": "electric_fields",
+      "title": "Standing waves",
+      "label": "Standing waves",
+      "blocks": [
+        "A standing wave is a wave that does not travel. It is the result of two waves of the same frequency traveling in opposite directions.",
+        "It has nodes where the amplitude is zero and antinodes where the amplitude is maximum. It is used in antennas and musical instruments.",
+        "This connects to antennas and resonance. It is a wave property.",
+        "Status: condensed. This is a wave property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 33
+    },
+    {
+      "id": "note_electric_fields_resonance",
+      "nodeId": "electric_fields",
+      "title": "Resonance",
+      "label": "Resonance",
+      "blocks": [
+        "Resonance is the tendency of a system to oscillate at a greater amplitude at certain frequencies.",
+        "It occurs when the driving frequency matches the natural frequency. It is used in antennas, filters, and musical instruments. It can also cause damage if not controlled.",
+        "This connects to antennas, filters, and circuits. It is a system property.",
+        "Status: condensed. This is a system property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 34
+    },
+    {
+      "id": "note_electric_fields_antenna",
+      "nodeId": "electric_fields",
+      "title": "Antennas",
+      "label": "Antennas",
+      "blocks": [
+        "An antenna converts between electromagnetic waves and electrical signals.",
+        "A transmitting antenna radiates waves. A receiving antenna captures waves. The size and shape set the frequency it works best at.",
+        "This connects to communication, radio, and Electronics. It is how signals travel without a wire.",
+        "Status: condensed. This is the interface between wires and waves."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 35
+    },
+    {
+      "id": "note_electric_fields_waveguide",
+      "nodeId": "electric_fields",
+      "title": "Waveguides",
+      "label": "Waveguides",
+      "blocks": [
+        "A waveguide is a structure that guides electromagnetic waves.",
+        "It can be a hollow metal tube or a dielectric. It is used at high frequencies where wires have too much loss.",
+        "This connects to microwave and radar. It is a high-frequency transmission line.",
+        "Status: condensed. This is a high-frequency path."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 36
+    },
+    {
+      "id": "note_electric_fields_transmission_line",
+      "nodeId": "electric_fields",
+      "title": "Transmission lines",
+      "label": "Transmission lines",
+      "blocks": [
+        "A transmission line carries electromagnetic energy from one point to another.",
+        "It has a characteristic impedance. It must be matched to avoid reflections. It is used for radio, power, and data.",
+        "This connects to Power & Electrical, Electronics, and communication. It is a path for energy.",
+        "Status: condensed. This is a path for energy."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 37
+    },
+    {
+      "id": "note_electric_fields_poynting",
+      "nodeId": "electric_fields",
+      "title": "Poynting vector",
+      "label": "Poynting vector",
+      "blocks": [
+        "The Poynting vector describes the direction and magnitude of electromagnetic energy flow.",
+        "It is the cross product of the electric field and the magnetic field. It points in the direction the energy is traveling.",
+        "This connects to electromagnetic waves and to power flow. It is how energy moves through fields.",
+        "Status: condensed. This is the direction of energy flow."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 38
+    },
+    {
+      "id": "note_electric_fields_impedance_matching",
+      "nodeId": "electric_fields",
+      "title": "Impedance matching",
+      "label": "Impedance matching",
+      "blocks": [
+        "Impedance matching makes the source impedance equal the load impedance.",
+        "It prevents reflections and maximizes power transfer. It is done with transformers, resistors, or matching networks.",
+        "This connects to transmission lines, antennas, and audio. It is a requirement for efficient energy transfer.",
+        "Status: condensed. This is a requirement for efficient transfer."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 39
+    },
+    {
+      "id": "note_electric_fields_skin_depth",
+      "nodeId": "electric_fields",
+      "title": "Skin depth",
+      "label": "Skin depth",
+      "blocks": [
+        "Skin depth is the depth at which the current density falls to 1/e of its surface value.",
+        "It decreases with frequency. At high frequencies, the current flows in a thin layer near the surface.",
+        "This connects to skin effect and to high-frequency design. It is why high-frequency conductors are often hollow or plated.",
+        "Status: condensed. This is a high-frequency effect."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 40
+    },
+    {
+      "id": "note_electric_fields_displacement_current",
+      "nodeId": "electric_fields",
+      "title": "Displacement current",
+      "label": "Displacement current",
+      "blocks": [
+        "Displacement current is the term Maxwell added to Amp\u00e8re's law.",
+        "It is the changing electric field that produces a magnetic field, even without a conduction current. It makes Maxwell's equations consistent.",
+        "This connects to capacitors and to electromagnetic waves. It is why a changing electric field creates a magnetic field.",
+        "Status: condensed. This is a term in Maxwell's equations."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 41
+    },
+    {
+      "id": "note_electric_fields_electromagnetic_energy",
+      "nodeId": "electric_fields",
+      "title": "Electromagnetic energy",
+      "label": "Electromagnetic energy",
+      "blocks": [
+        "Electromagnetic energy is the energy stored in electric and magnetic fields.",
+        "The energy density depends on the field strength. It flows in the direction of the Poynting vector. It is how energy travels through space.",
+        "This connects to electromagnetic waves, capacitors, and inductors. It is the energy in the fields.",
+        "Status: condensed. This is the energy in the fields."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 42
     }
   ]
 }

@@ -10694,6 +10694,326 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0
+    },
+    {
+      "id": "note_entity_mechanics_at_a_glance",
+      "nodeId": "entity_mechanics",
+      "title": "Mechanics at a glance",
+      "label": "Mechanics at a glance",
+      "blocks": [
+        "The condensed page for Mechanics. It covers what the other pages hold.",
+        "Mechanics is the motion of bodies under forces. The rule is: force changes motion.",
+        "The order is: time, displacement, velocity, acceleration, force, energy. The off-course stop is: a force with no change in motion.",
+        "The pages under this node cover the motion, the forces, the energy, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_ml_at_a_glance",
+      "nodeId": "entity_ml",
+      "title": "Machine learning at a glance",
+      "label": "Machine learning at a glance",
+      "blocks": [
+        "The condensed page for Machine Learning. It covers what the other pages hold.",
+        "Machine learning is a model that improves from data. The rule is: the model is only as good as the data and the test.",
+        "The order is: data, model, train, test, deploy. The off-course stop is: a model that fits the training data and fails the test.",
+        "The pages under this node cover the data, the models, the training, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_electrical_service_at_a_glance",
+      "nodeId": "entity_electrical_service",
+      "title": "Electrical service at a glance",
+      "label": "Electrical service at a glance",
+      "blocks": [
+        "The condensed page for Electrical Service. It covers what the other pages hold.",
+        "Electrical service is the path from the utility to the panel. The rule is: the panel must be able to isolate the service.",
+        "The order is: utility, meter, panel, circuits, check. The off-course stop is: a panel that cannot isolate the service.",
+        "The pages under this node cover the panel, the meter, the service, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_components_at_a_glance",
+      "nodeId": "entity_components",
+      "title": "Components at a glance",
+      "label": "Components at a glance",
+      "blocks": [
+        "The condensed page for Components. It covers what the other pages hold.",
+        "A component is a part that does one job in a circuit. The rule is: the part must match the voltage, the current, and the polarity.",
+        "The order is: value, rating, polarity, place, check. The off-course stop is: a part that is over its rating or reversed.",
+        "The pages under this node cover the resistors, the capacitors, the diodes, the transistors, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_construction_at_a_glance",
+      "nodeId": "entity_construction",
+      "title": "Construction at a glance",
+      "label": "Construction at a glance",
+      "blocks": [
+        "The condensed page for Construction. It covers what the other pages hold.",
+        "Construction is the building of a structure. The rule is: the structure must carry the load and meet the code.",
+        "The order is: plan, foundation, frame, enclose, finish. The off-course stop is: a frame that does not carry the load.",
+        "The pages under this node cover the frame, the door, the roof, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_thermodynamics_2_at_a_glance",
+      "nodeId": "entity_thermodynamics_2",
+      "title": "Thermodynamics at a glance",
+      "label": "Thermodynamics at a glance",
+      "blocks": [
+        "The condensed page for Thermodynamics. It covers what the other pages hold.",
+        "Thermodynamics is the movement of heat and the limits on work. The rule is: energy is conserved, and heat moves from hot to cold.",
+        "The order is: system, heat, work, entropy, check. The off-course stop is: a claim of work with no heat source.",
+        "The pages under this node cover the heat, the work, the entropy, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_power_electrical_load_calculation",
+      "nodeId": "entity_power_electrical",
+      "title": "Load calculation",
+      "label": "Load calculation",
+      "blocks": [
+        "How to calculate the load a generator or a panel must carry.",
+        "List every load that must run. Note the running watts and the starting watts of the largest motor.",
+        "Add the running watts. Add the starting surge of the largest motor. That is the minimum size.",
+        "Off course: if the surge is larger than the source, drop a load or upsize the source.",
+        "Status: seed. Deepen with the loads."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_transfer_switch",
+      "nodeId": "entity_power_electrical",
+      "title": "Transfer switch",
+      "label": "Transfer switch",
+      "blocks": [
+        "A transfer switch lets a generator feed the panel without back-feeding the utility.",
+        "The switch must prevent both sources from meeting. A manual switch needs a person. An automatic switch switches on its own.",
+        "The utility feed goes into the switch. The switch feed goes into the panel. The generator feeds only through the switch.",
+        "Off course: if the switch can leave both sources connected, stop. Fix the interlock.",
+        "Status: seed. Deepen with the switch and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_interlock",
+      "nodeId": "entity_power_electrical",
+      "title": "Interlock",
+      "label": "Interlock",
+      "blocks": [
+        "An interlock is the part that keeps the utility and the generator from meeting.",
+        "It can be a mechanical bar on the breakers or a function inside the transfer switch.",
+        "The interlock must make it impossible for both sources to be on at the same time.",
+        "Off course: if both sources can be on, the interlock is wrong. Fix it before you use the generator.",
+        "Status: seed. Deepen with the switch and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_generator_size",
+      "nodeId": "entity_power_electrical",
+      "title": "Generator size",
+      "label": "Generator size",
+      "blocks": [
+        "How to pick the generator size.",
+        "The generator must cover the running watts and the starting surge of the largest motor.",
+        "A generator that is too small will stall. A generator that is too large wastes fuel.",
+        "Off course: if the surge is larger than the generator, drop a load or pick a larger generator.",
+        "Status: seed. Deepen with the loads and the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_gfci",
+      "nodeId": "entity_circuits",
+      "title": "GFCI",
+      "label": "GFCI",
+      "blocks": [
+        "A GFCI protects people from a ground fault.",
+        "It trips when the current going out does not match the current coming back.",
+        "It is required in wet locations. It can protect downstream outlets.",
+        "Off course: if a GFCI trips and will not reset, find the fault before you replace it.",
+        "Status: seed. Deepen with the outlet and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_afci",
+      "nodeId": "entity_circuits",
+      "title": "AFCI",
+      "label": "AFCI",
+      "blocks": [
+        "An AFCI protects against arc faults.",
+        "It trips when it sees the signature of an arc that can start a fire.",
+        "It is required in living areas. It does not replace a GFCI.",
+        "Off course: if an AFCI trips, find the arc before you reset it.",
+        "Status: seed. Deepen with the circuit and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_fuel_and_runtime",
+      "nodeId": "entity_power_electrical",
+      "title": "Fuel and runtime",
+      "label": "Fuel and runtime",
+      "blocks": [
+        "How long a generator runs on a tank.",
+        "Note the fuel type, the tank size, and the load. A larger load uses more fuel.",
+        "The runtime is the tank size divided by the consumption at the load.",
+        "Off course: if the runtime is shorter than the outage you expect, add fuel or drop a load.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_grounding_a_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "Grounding a generator",
+      "label": "Grounding a generator",
+      "blocks": [
+        "How to bond a generator to the system ground.",
+        "The generator frame and the system ground must meet at one point.",
+        "A bonded neutral and a floating neutral are not the same. Follow the transfer switch sheet.",
+        "Off course: if the generator and the panel both bond the neutral, stop. One bond only.",
+        "Status: seed. Deepen with the switch and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_box_fill",
+      "nodeId": "entity_circuits",
+      "title": "Box fill",
+      "label": "Box fill",
+      "blocks": [
+        "How many wires a box can hold.",
+        "Each wire, each device, and each clamp counts. The box has a volume. The wires have a volume.",
+        "If the box is too small, the wires overheat and the connections loosen.",
+        "Off course: if the box is full, stop. Use a larger box or fewer wires.",
+        "Status: seed. Deepen with the box and the wire count."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_wire_nuts_and_terminations",
+      "nodeId": "entity_circuits",
+      "title": "Wire nuts and terminations",
+      "label": "Wire nuts and terminations",
+      "blocks": [
+        "How to terminate a wire.",
+        "The wire must be stripped to the right length. The connector must match the wire size and the count.",
+        "A loose termination heats. A tight termination holds.",
+        "Off course: if the connector is the wrong size, stop. Use the right connector before you bury it.",
+        "Status: seed. Deepen with the connector and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_decoupling",
+      "nodeId": "entity_electronics",
+      "title": "Decoupling",
+      "label": "Decoupling",
+      "blocks": [
+        "How to keep a chip stable.",
+        "A capacitor near the power pin of a chip absorbs the sudden current the chip draws.",
+        "Without it, the chip can reset or oscillate.",
+        "Off course: if the chip resets when it switches, add a capacitor close to the pin.",
+        "Status: seed. Deepen with the chip and the capacitor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_pull-up_and_pull-down",
+      "nodeId": "entity_electronics",
+      "title": "Pull-up and pull-down",
+      "label": "Pull-up and pull-down",
+      "blocks": [
+        "How to keep an input from floating.",
+        "A pull-up holds an input high when nothing drives it. A pull-down holds it low.",
+        "A floating input can read either value and cause random behavior.",
+        "Off course: if an input reads random values, add a pull-up or a pull-down.",
+        "Status: seed. Deepen with the input and the resistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_current_limiting",
+      "nodeId": "entity_electronics",
+      "title": "Current limiting",
+      "label": "Current limiting",
+      "blocks": [
+        "How to keep a part from drawing too much current.",
+        "A resistor in series with an LED or a transistor base limits the current.",
+        "Without it, the part can burn.",
+        "Off course: if a part gets hot, check the current. Add or increase the resistor.",
+        "Status: seed. Deepen with the part and the resistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_neutral_and_ground",
+      "nodeId": "entity_circuits",
+      "title": "Neutral and ground",
+      "label": "Neutral and ground",
+      "blocks": [
+        "Neutral carries current. Ground does not, except during a fault.",
+        "They meet at one point, usually the main panel. They do not meet in a subpanel.",
+        "A neutral that is open can put full voltage on a device. A ground that is open leaves a fault with no path.",
+        "Off course: if neutral and ground are bonded in a subpanel, stop. Remove the bond.",
+        "Status: seed. Deepen with the panel and the subpanel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
     }
   ]
 }

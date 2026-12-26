@@ -11014,6 +11014,650 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_automatic_transfer",
+      "nodeId": "entity_power_electrical",
+      "title": "Automatic transfer",
+      "label": "Automatic transfer",
+      "blocks": [
+        "An automatic transfer switch switches to the generator when the utility fails.",
+        "It senses the utility. It starts the generator. It transfers the load. It transfers back when the utility returns.",
+        "It must still prevent both sources from meeting.",
+        "Off course: if the switch transfers before the generator is stable, stop. Adjust the delay.",
+        "Status: seed. Deepen with the switch sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_manual_transfer",
+      "nodeId": "entity_power_electrical",
+      "title": "Manual transfer",
+      "label": "Manual transfer",
+      "blocks": [
+        "A manual transfer switch needs a person to switch it.",
+        "The person starts the generator. The person throws the switch. The person throws it back.",
+        "It is simpler and cheaper. It is not automatic.",
+        "Off course: if the switch can be thrown while the utility is still on, stop. Check the interlock.",
+        "Status: seed. Deepen with the switch sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_three-way_switch",
+      "nodeId": "entity_circuits",
+      "title": "Three-way switch",
+      "label": "Three-way switch",
+      "blocks": [
+        "A three-way switch lets two switches control one light.",
+        "Two travelers run between the switches. The common on one switch is the hot. The common on the other is the light.",
+        "Either switch can turn the light on or off.",
+        "Off course: if the light only works from one switch, the travelers are swapped. Fix the travelers.",
+        "Status: seed. Deepen with the switches and the light."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_four-way_switch",
+      "nodeId": "entity_circuits",
+      "title": "Four-way switch",
+      "label": "Four-way switch",
+      "blocks": [
+        "A four-way switch lets three or more switches control one light.",
+        "It sits between two three-way switches. It crosses or uncrosses the travelers.",
+        "Any switch can turn the light on or off.",
+        "Off course: if the light only works from some switches, the four-way is wired wrong. Check the travelers.",
+        "Status: seed. Deepen with the switches and the light."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_voltage_divider",
+      "nodeId": "entity_electronics",
+      "title": "Voltage divider",
+      "label": "Voltage divider",
+      "blocks": [
+        "A voltage divider makes a lower voltage from a higher one.",
+        "Two resistors in series. The output is the ratio of the bottom resistor to the total.",
+        "It is for signals, not for power. A load on the output changes the ratio.",
+        "Off course: if the output sags when the load connects, the divider is too weak. Use a regulator.",
+        "Status: seed. Deepen with the resistors and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_transistor_as_a_switch",
+      "nodeId": "entity_electronics",
+      "title": "Transistor as a switch",
+      "label": "Transistor as a switch",
+      "blocks": [
+        "A transistor can switch a load on and off.",
+        "A small current into the base lets a larger current flow from collector to emitter.",
+        "It must be fully on or fully off. In between it heats.",
+        "Off course: if the transistor gets hot, it is not fully on. Increase the base current or use a MOSFET.",
+        "Status: seed. Deepen with the transistor and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_mosfet_as_a_switch",
+      "nodeId": "entity_electronics",
+      "title": "MOSFET as a switch",
+      "label": "MOSFET as a switch",
+      "blocks": [
+        "A MOSFET switches a load with voltage, not current.",
+        "A voltage on the gate lets current flow from drain to source.",
+        "It must be fully on or fully off. In between it heats.",
+        "Off course: if the MOSFET gets hot, the gate voltage is too low. Drive the gate fully.",
+        "Status: seed. Deepen with the MOSFET and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_outlet_types",
+      "nodeId": "entity_circuits",
+      "title": "Outlet types",
+      "label": "Outlet types",
+      "blocks": [
+        "Outlets come in types for different loads.",
+        "A 15 amp outlet is for general use. A 20 amp outlet is for heavier loads. A 240 volt outlet is for large appliances.",
+        "The outlet must match the breaker and the wire.",
+        "Off course: if the outlet is larger than the wire, stop. Match the outlet to the wire.",
+        "Status: seed. Deepen with the outlet and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_generator_maintenance",
+      "nodeId": "entity_power_electrical",
+      "title": "Generator maintenance",
+      "label": "Generator maintenance",
+      "blocks": [
+        "How to keep a generator ready.",
+        "Change the oil. Check the spark plug. Run it under load once a month. Keep the fuel fresh.",
+        "A generator that sits will not start when you need it.",
+        "Off course: if it will not start, check the fuel, the plug, and the oil before you call for service.",
+        "Status: seed. Deepen with the generator manual."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_load_shedding",
+      "nodeId": "entity_power_electrical",
+      "title": "Load shedding",
+      "label": "Load shedding",
+      "blocks": [
+        "How to drop loads so a generator can keep running.",
+        "List the loads that must stay on. List the loads that can wait. Drop the ones that can wait.",
+        "A generator that is overloaded stalls.",
+        "Off course: if the generator stalls, drop a load before you restart it.",
+        "Status: seed. Deepen with the load list and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_smoke_and_co_detectors",
+      "nodeId": "entity_circuits",
+      "title": "Smoke and CO detectors",
+      "label": "Smoke and CO detectors",
+      "blocks": [
+        "How to place and wire smoke and CO detectors.",
+        "Smoke detectors go in every bedroom and outside sleeping areas. CO detectors go near sleeping areas and on each floor.",
+        "Hardwired detectors must be interconnected so one alarm triggers the rest.",
+        "Off course: if a detector is not interconnected, it will not warn the rest of the house. Fix the interconnect.",
+        "Status: seed. Deepen with the detectors and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_outdoor_wiring",
+      "nodeId": "entity_circuits",
+      "title": "Outdoor wiring",
+      "label": "Outdoor wiring",
+      "blocks": [
+        "How to wire outdoors.",
+        "Outdoor wire must be rated for wet locations. Outdoor boxes must be weatherproof. Outdoor outlets must be GFCI.",
+        "Conduit protects the wire. The right connector keeps water out.",
+        "Off course: if the wire is not rated for wet, stop. Use the right wire before you bury it.",
+        "Status: seed. Deepen with the location and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_crystal_oscillator",
+      "nodeId": "entity_electronics",
+      "title": "Crystal oscillator",
+      "label": "Crystal oscillator",
+      "blocks": [
+        "How a crystal sets a clock.",
+        "A crystal vibrates at a precise frequency. The circuit around it keeps it vibrating.",
+        "The load capacitors must match the crystal. The wrong capacitors shift the frequency.",
+        "Off course: if the clock is off, check the load capacitors before you replace the crystal.",
+        "Status: seed. Deepen with the crystal and the datasheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_reset_circuit",
+      "nodeId": "entity_electronics",
+      "title": "Reset circuit",
+      "label": "Reset circuit",
+      "blocks": [
+        "How to keep a chip from starting in a bad state.",
+        "A reset circuit holds the chip in reset until the power is stable.",
+        "Without it, the chip can start with random memory and fail.",
+        "Off course: if the chip starts randomly, add a reset or a delay on the reset pin.",
+        "Status: seed. Deepen with the chip and the reset pin."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_esd_protection",
+      "nodeId": "entity_electronics",
+      "title": "ESD protection",
+      "label": "ESD protection",
+      "blocks": [
+        "How to protect a pin from a static shock.",
+        "A diode or a TVS on a pin clamps a high voltage before it reaches the chip.",
+        "Without it, a static shock can kill the chip.",
+        "Off course: if a pin fails after handling, add protection before you replace the chip.",
+        "Status: seed. Deepen with the pin and the protection part."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_conduit_fill",
+      "nodeId": "entity_circuits",
+      "title": "Conduit fill",
+      "label": "Conduit fill",
+      "blocks": [
+        "How many wires a conduit can hold.",
+        "The conduit has a fill limit. The wires have a cross-section. The total must stay under the limit.",
+        "Too many wires heat and are hard to pull.",
+        "Off course: if the conduit is full, stop. Use a larger conduit or fewer wires.",
+        "Status: seed. Deepen with the conduit and the wire count."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_inverter_basics",
+      "nodeId": "entity_power_electrical",
+      "title": "Inverter basics",
+      "label": "Inverter basics",
+      "blocks": [
+        "How an inverter turns DC into AC.",
+        "It switches DC rapidly and filters the output into a sine wave. A pure sine is cleaner. A modified sine is cheaper.",
+        "The inverter must match the load and the battery or the solar input.",
+        "Off course: if the inverter shuts down under load, the load is too large or the input is too low.",
+        "Status: seed. Deepen with the inverter sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_battery_bank",
+      "nodeId": "entity_power_electrical",
+      "title": "Battery bank",
+      "label": "Battery bank",
+      "blocks": [
+        "How a battery bank stores power for a generator or solar.",
+        "The bank must cover the load for the time you need. The voltage must match the inverter.",
+        "A larger bank runs longer. A smaller bank charges faster.",
+        "Off course: if the bank dies before the load is done, add capacity or drop a load.",
+        "Status: seed. Deepen with the batteries and the inverter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_service_entrance",
+      "nodeId": "entity_circuits",
+      "title": "Service entrance",
+      "label": "Service entrance",
+      "blocks": [
+        "The service entrance is where the utility meets the house.",
+        "It includes the meter, the main disconnect, and the grounding electrode.",
+        "The main disconnect must be able to isolate the whole service.",
+        "Off course: if the main cannot isolate the service, stop. Fix it before you work inside.",
+        "Status: seed. Deepen with the meter and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_subpanel",
+      "nodeId": "entity_circuits",
+      "title": "Subpanel",
+      "label": "Subpanel",
+      "blocks": [
+        "A subpanel extends the main panel to another location.",
+        "It has its own breakers. The neutral and the ground are separate in the subpanel.",
+        "The feeder must be sized for the load the subpanel will carry.",
+        "Off course: if neutral and ground are bonded in the subpanel, stop. Remove the bond.",
+        "Status: seed. Deepen with the main panel and the subpanel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_op-amp_basics",
+      "nodeId": "entity_electronics",
+      "title": "Op-amp basics",
+      "label": "Op-amp basics",
+      "blocks": [
+        "An op-amp amplifies the difference between two inputs.",
+        "It needs power. It needs feedback to set the gain. Without feedback it saturates.",
+        "It is used for amplification, filtering, and comparison.",
+        "Off course: if the output is stuck at a rail, check the feedback and the inputs.",
+        "Status: seed. Deepen with the op-amp and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_comparator",
+      "nodeId": "entity_electronics",
+      "title": "Comparator",
+      "label": "Comparator",
+      "blocks": [
+        "A comparator compares two voltages and switches its output.",
+        "It has no feedback. The output is high or low, not in between.",
+        "It is used for thresholds, zero-crossing, and window detection.",
+        "Off course: if the output chatters, add hysteresis.",
+        "Status: seed. Deepen with the comparator and the threshold."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_electronics_hysteresis",
+      "nodeId": "entity_electronics",
+      "title": "Hysteresis",
+      "label": "Hysteresis",
+      "blocks": [
+        "Hysteresis keeps a comparator from chattering.",
+        "It adds a small feedback so the threshold changes after the output switches.",
+        "Without it, noise near the threshold makes the output flip back and forth.",
+        "Off course: if the output chatters, add hysteresis before you filter the input.",
+        "Status: seed. Deepen with the comparator and the feedback."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_circuits_arc_fault_vs_ground_fault",
+      "nodeId": "entity_circuits",
+      "title": "Arc fault vs ground fault",
+      "label": "Arc fault vs ground fault",
+      "blocks": [
+        "An arc fault and a ground fault are different.",
+        "A ground fault is current that leaves the path. A GFCI catches it. An arc fault is a spark that can start a fire. An AFCI catches it.",
+        "A combination breaker can do both.",
+        "Off course: if you only have one, you are missing the other. Check the location.",
+        "Status: seed. Deepen with the breaker and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 10
+    },
+    {
+      "id": "note_entity_power_electrical_what_a_generator_must_do",
+      "nodeId": "entity_power_electrical",
+      "title": "What a generator must do",
+      "label": "What a generator must do",
+      "blocks": [
+        "A generator must start, run under load, and stop without back-feeding the utility.",
+        "It must cover the running watts and the starting surge. It must transfer cleanly. It must shut down when the utility returns.",
+        "Off course: if it back-feeds, stop. Fix the transfer before you run it.",
+        "Status: seed. Deepen with the generator and the switch."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_power_electrical_what_a_transfer_switch_must_do",
+      "nodeId": "entity_power_electrical",
+      "title": "What a transfer switch must do",
+      "label": "What a transfer switch must do",
+      "blocks": [
+        "A transfer switch must keep the utility and the generator from meeting.",
+        "It must isolate one source before it connects the other. It must be rated for the load.",
+        "Off course: if both sources can be on, stop. Fix the interlock.",
+        "Status: seed. Deepen with the switch and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_circuits_what_a_panel_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What a panel must do",
+      "label": "What a panel must do",
+      "blocks": [
+        "A panel must distribute power and protect the circuits.",
+        "It must have a main disconnect. It must have breakers sized for the wire. It must be labeled.",
+        "Off course: if a breaker is larger than the wire, stop. Match the breaker to the wire.",
+        "Status: seed. Deepen with the panel and the schedule."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_circuits_what_a_circuit_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What a circuit must do",
+      "label": "What a circuit must do",
+      "blocks": [
+        "A circuit must carry the load and trip before the wire overheats.",
+        "It must have the right breaker, the right wire, and the right outlet. It must be protected where the code requires.",
+        "Off course: if the wire is too small, stop. Upsize the wire or drop the load.",
+        "Status: seed. Deepen with the load and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_electronics_what_a_board_must_do",
+      "nodeId": "entity_electronics",
+      "title": "What a board must do",
+      "label": "What a board must do",
+      "blocks": [
+        "A board must power the parts, route the signals, and stay stable.",
+        "It must have power, ground, decoupling, and a way to check it. It must not overheat.",
+        "Off course: if a part resets or gets hot, check the power and the decoupling before you replace the part.",
+        "Status: seed. Deepen with the board and the parts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_electronics_what_a_sensor_must_do",
+      "nodeId": "entity_electronics",
+      "title": "What a sensor must do",
+      "label": "What a sensor must do",
+      "blocks": [
+        "A sensor must report the thing it measures.",
+        "It must be powered. It must be in range. It must be read by the controller.",
+        "Off course: if the reading is wrong, check the power, the range, and the wiring before you replace the sensor.",
+        "Status: seed. Deepen with the sensor and the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_circuits_what_a_breaker_must_do",
+      "nodeId": "entity_circuits",
+      "title": "What a breaker must do",
+      "label": "What a breaker must do",
+      "blocks": [
+        "A breaker must trip when the current is too high.",
+        "It must match the wire. It must reset after the fault is fixed. It must not trip under normal load.",
+        "Off course: if it trips under normal load, the load is too large or the breaker is too small.",
+        "Status: seed. Deepen with the breaker and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_power_electrical_what_an_inverter_must_do",
+      "nodeId": "entity_power_electrical",
+      "title": "What an inverter must do",
+      "label": "What an inverter must do",
+      "blocks": [
+        "An inverter must turn DC into AC that the load can use.",
+        "It must match the load. It must shut down if the input is too low. It must not back-feed the utility.",
+        "Off course: if it shuts down under load, the load is too large or the input is too low.",
+        "Status: seed. Deepen with the inverter and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_power_electrical_the_order_for_a_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "The order for a generator",
+      "label": "The order for a generator",
+      "blocks": [
+        "The order for wiring a generator.",
+        "1. Size the generator for the loads.",
+        "2. Install the transfer switch.",
+        "3. Run the wire.",
+        "4. Bond the ground.",
+        "5. Check the transfer and the back-feed.",
+        "Off course: if the transfer can back-feed, stop. Fix it before you run the generator.",
+        "Status: seed. Deepen with the generator and the switch."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_power_electrical_the_pieces_of_a_generator_setup",
+      "nodeId": "entity_power_electrical",
+      "title": "The pieces of a generator setup",
+      "label": "The pieces of a generator setup",
+      "blocks": [
+        "The pieces of a generator setup.",
+        "The generator. The transfer switch. The conductors. The ground. The fuel. The maintenance.",
+        "Each piece has a page. Open the piece for the rule.",
+        "Status: seed. Deepen as the pieces fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_circuits_the_order_for_a_circuit",
+      "nodeId": "entity_circuits",
+      "title": "The order for a circuit",
+      "label": "The order for a circuit",
+      "blocks": [
+        "The order for wiring a circuit.",
+        "1. Confirm the load.",
+        "2. Pick the breaker.",
+        "3. Run the wire.",
+        "4. Land the connections.",
+        "5. Check the load and the heat.",
+        "Off course: if the wire is too small, stop. Upsize the wire before you land it.",
+        "Status: seed. Deepen with the load and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_circuits_the_pieces_of_a_circuit",
+      "nodeId": "entity_circuits",
+      "title": "The pieces of a circuit",
+      "label": "The pieces of a circuit",
+      "blocks": [
+        "The pieces of a circuit.",
+        "The breaker. The wire. The box. The outlet or the device. The protection (GFCI or AFCI).",
+        "Each piece has a page. Open the piece for the rule.",
+        "Status: seed. Deepen as the pieces fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_electronics_the_order_for_a_board",
+      "nodeId": "entity_electronics",
+      "title": "The order for a board",
+      "label": "The order for a board",
+      "blocks": [
+        "The order for building a board.",
+        "1. Confirm the power and the ground.",
+        "2. Place the parts.",
+        "3. Add the decoupling and the protection.",
+        "4. Route the signals.",
+        "5. Check the power, the signals, and the heat.",
+        "Off course: if a part resets, check the power and the decoupling before you replace the part.",
+        "Status: seed. Deepen with the board and the parts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_electronics_the_pieces_of_a_board",
+      "nodeId": "entity_electronics",
+      "title": "The pieces of a board",
+      "label": "The pieces of a board",
+      "blocks": [
+        "The pieces of a board.",
+        "The power. The ground. The parts. The decoupling. The protection. The signals. The connectors.",
+        "Each piece has a page. Open the piece for the rule.",
+        "Status: seed. Deepen as the pieces fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_circuits_the_order_for_a_panel",
+      "nodeId": "entity_circuits",
+      "title": "The order for a panel",
+      "label": "The order for a panel",
+      "blocks": [
+        "The order for wiring a panel.",
+        "1. Confirm the service size.",
+        "2. Install the main disconnect.",
+        "3. Land the circuits.",
+        "4. Label the panel.",
+        "5. Check the isolation and the heat.",
+        "Off course: if the main cannot isolate the service, stop. Fix it before you work inside.",
+        "Status: seed. Deepen with the panel and the service."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
+    },
+    {
+      "id": "note_entity_power_electrical_the_order_for_solar",
+      "nodeId": "entity_power_electrical",
+      "title": "The order for solar",
+      "label": "The order for solar",
+      "blocks": [
+        "The order for connecting solar.",
+        "1. Get the utility agreement.",
+        "2. Install the disconnect.",
+        "3. Run the wire.",
+        "4. Bond the ground.",
+        "5. Check the isolation and the shutdown.",
+        "Off course: if the system can back-feed without the disconnect, stop. Fix the disconnect before you turn it on.",
+        "Status: seed. Deepen with the utility and the inverter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 6
     }
   ]
 }

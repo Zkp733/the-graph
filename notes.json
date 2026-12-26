@@ -11658,6 +11658,1326 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 6
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: generator",
+      "label": "What this is: generator",
+      "blocks": [
+        "A generator is a machine that turns fuel into electricity.",
+        "It has an engine, an alternator, a control, and a fuel system. It needs a transfer switch to feed a panel safely.",
+        "It is used when the utility is down or when there is no utility.",
+        "Status: seed. Deepen with the generator manual."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_panel",
+      "nodeId": "entity_circuits",
+      "title": "What this is: panel",
+      "label": "What this is: panel",
+      "blocks": [
+        "A panel is the box that distributes power to the circuits.",
+        "It has a main disconnect, breakers, a neutral bar, and a ground bar. It is labeled so each circuit can be found.",
+        "It is the center of the electrical system in a building.",
+        "Status: seed. Deepen with the panel and the schedule."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_microcontroller",
+      "nodeId": "entity_electronics",
+      "title": "What this is: microcontroller",
+      "label": "What this is: microcontroller",
+      "blocks": [
+        "A microcontroller is a small computer on a chip.",
+        "It has a processor, memory, and pins that can read sensors and drive outputs. It runs a program.",
+        "It is used to control a device, read a sensor, or run a sequence.",
+        "Status: seed. Deepen with the chip and the program."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_inverter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: inverter",
+      "label": "What this is: inverter",
+      "blocks": [
+        "An inverter turns DC into AC.",
+        "It takes power from a battery or solar and makes a voltage the load can use. A pure sine is cleaner. A modified sine is cheaper.",
+        "It is used in solar, backup, and mobile systems.",
+        "Status: seed. Deepen with the inverter sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: breaker",
+      "label": "What this is: breaker",
+      "blocks": [
+        "A breaker is a switch that trips when the current is too high.",
+        "It protects the wire. It can be reset after the fault is fixed. It must match the wire size.",
+        "It is the protection for a circuit.",
+        "Status: seed. Deepen with the breaker and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_sensor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: sensor",
+      "label": "What this is: sensor",
+      "blocks": [
+        "A sensor is a part that reports a physical thing as a signal.",
+        "It can report temperature, distance, light, current, or position. It needs power and a way to be read.",
+        "It is used to know what is happening so a controller can act.",
+        "Status: seed. Deepen with the sensor and the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_gfci",
+      "nodeId": "entity_circuits",
+      "title": "What this is: GFCI",
+      "label": "What this is: GFCI",
+      "blocks": [
+        "A GFCI is a device that trips when current leaves the path.",
+        "It protects people in wet locations. It can protect downstream outlets. It does not replace an AFCI.",
+        "It is required where water and electricity meet.",
+        "Status: seed. Deepen with the outlet and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_relay",
+      "nodeId": "entity_electronics",
+      "title": "What this is: relay",
+      "label": "What this is: relay",
+      "blocks": [
+        "A relay is a switch controlled by a coil.",
+        "A small current in the coil closes or opens contacts that can carry a larger load. It isolates the control from the load.",
+        "It is used when a small signal must switch a large load.",
+        "Status: seed. Deepen with the relay datasheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_transfer_switch",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: transfer switch",
+      "label": "What this is: transfer switch",
+      "blocks": [
+        "A transfer switch is the part that lets a generator feed a panel without back-feeding the utility.",
+        "It has an interlock that keeps the two sources from meeting. It can be manual or automatic.",
+        "It is required when a generator feeds a building.",
+        "Status: seed. Deepen with the switch sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_wire",
+      "nodeId": "entity_circuits",
+      "title": "What this is: wire",
+      "label": "What this is: wire",
+      "blocks": [
+        "Wire is the conductor that carries current.",
+        "It has a size, an insulation, and a rating. The size must match the load and the length. The insulation must match the location.",
+        "It is the path in a circuit.",
+        "Status: seed. Deepen with the wire chart."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_capacitor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: capacitor",
+      "label": "What this is: capacitor",
+      "blocks": [
+        "A capacitor stores charge and releases it.",
+        "It has a value, a voltage rating, and a type. It is used for decoupling, filtering, and timing.",
+        "It is a basic part on a board.",
+        "Status: seed. Deepen with the capacitor and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_resistor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: resistor",
+      "label": "What this is: resistor",
+      "blocks": [
+        "A resistor limits current and drops voltage.",
+        "It has a value and a power rating. It is used for current limiting, pull-ups, and dividers.",
+        "It is a basic part on a board.",
+        "Status: seed. Deepen with the resistor and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_outlet",
+      "nodeId": "entity_circuits",
+      "title": "What this is: outlet",
+      "label": "What this is: outlet",
+      "blocks": [
+        "An outlet is the point where a load connects to a circuit.",
+        "It has a type, an amp rating, and a voltage. It must match the breaker and the wire.",
+        "It is where the user plugs in.",
+        "Status: seed. Deepen with the outlet and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_diode",
+      "nodeId": "entity_electronics",
+      "title": "What this is: diode",
+      "label": "What this is: diode",
+      "blocks": [
+        "A diode lets current flow one way.",
+        "It has a forward voltage and a reverse rating. It is used for protection, rectification, and flyback.",
+        "It is a basic part on a board.",
+        "Status: seed. Deepen with the diode and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_solar_panel",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: solar panel",
+      "label": "What this is: solar panel",
+      "blocks": [
+        "A solar panel turns light into DC.",
+        "It has a voltage, a current, and a power rating. It needs an inverter or a charge controller to be useful.",
+        "It is the source in a solar system.",
+        "Status: seed. Deepen with the panel sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_conduit",
+      "nodeId": "entity_circuits",
+      "title": "What this is: conduit",
+      "label": "What this is: conduit",
+      "blocks": [
+        "Conduit is the pipe that protects wire.",
+        "It has a size and a type. It must be filled within the limit. It must be supported.",
+        "It is used where wire needs protection.",
+        "Status: seed. Deepen with the conduit and the wire count."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_transistor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: transistor",
+      "label": "What this is: transistor",
+      "blocks": [
+        "A transistor is a part that controls current with a smaller current or voltage.",
+        "It has a base, a collector, and an emitter, or a gate, a drain, and a source. It is used as a switch or an amplifier.",
+        "It is a basic part on a board.",
+        "Status: seed. Deepen with the transistor and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_mosfet",
+      "nodeId": "entity_electronics",
+      "title": "What this is: MOSFET",
+      "label": "What this is: MOSFET",
+      "blocks": [
+        "A MOSFET is a transistor controlled by voltage.",
+        "It has a gate, a drain, and a source. It switches a load with almost no current into the gate.",
+        "It is used when a small signal must switch a large load efficiently.",
+        "Status: seed. Deepen with the MOSFET and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_ground",
+      "nodeId": "entity_circuits",
+      "title": "What this is: ground",
+      "label": "What this is: ground",
+      "blocks": [
+        "Ground is the reference and the safety path.",
+        "It carries current only during a fault. It meets neutral at one point. It is bonded to the earth.",
+        "It is the safety path in a circuit.",
+        "Status: seed. Deepen with the panel and the electrode."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_neutral",
+      "nodeId": "entity_circuits",
+      "title": "What this is: neutral",
+      "label": "What this is: neutral",
+      "blocks": [
+        "Neutral is the return path for current.",
+        "It carries the unbalanced current. It meets ground at one point. It is not a ground.",
+        "It is the return in a circuit.",
+        "Status: seed. Deepen with the panel and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_charge_controller",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: charge controller",
+      "label": "What this is: charge controller",
+      "blocks": [
+        "A charge controller manages the power from solar to a battery.",
+        "It prevents overcharge. It prevents reverse current. It can be PWM or MPPT.",
+        "It is required when solar charges a battery.",
+        "Status: seed. Deepen with the controller sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_crystal",
+      "nodeId": "entity_electronics",
+      "title": "What this is: crystal",
+      "label": "What this is: crystal",
+      "blocks": [
+        "A crystal is a part that vibrates at a precise frequency.",
+        "It sets the clock for a chip. The load capacitors must match it.",
+        "It is used when timing must be accurate.",
+        "Status: seed. Deepen with the crystal and the datasheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_junction_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: junction box",
+      "label": "What this is: junction box",
+      "blocks": [
+        "A junction box is the box where wires meet.",
+        "It has a volume. It must hold the wires and the devices. It must be accessible.",
+        "It is where connections are made.",
+        "Status: seed. Deepen with the box and the wire count."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_utility_disconnect",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: utility disconnect",
+      "label": "What this is: utility disconnect",
+      "blocks": [
+        "A utility disconnect is the switch that isolates a system from the utility.",
+        "It is required for solar and for generators. It must be accessible to the utility.",
+        "It is the safety point for the utility.",
+        "Status: seed. Deepen with the utility sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_inductor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: inductor",
+      "label": "What this is: inductor",
+      "blocks": [
+        "An inductor stores energy in a magnetic field.",
+        "It resists changes in current. It is used in filters, converters, and motors.",
+        "It is a basic part on a board.",
+        "Status: seed. Deepen with the inductor and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_led",
+      "nodeId": "entity_electronics",
+      "title": "What this is: LED",
+      "label": "What this is: LED",
+      "blocks": [
+        "An LED is a diode that emits light.",
+        "It has a forward voltage and a current limit. It needs a resistor or a driver.",
+        "It is used for indication and lighting.",
+        "Status: seed. Deepen with the LED and the resistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_switch",
+      "nodeId": "entity_circuits",
+      "title": "What this is: switch",
+      "label": "What this is: switch",
+      "blocks": [
+        "A switch opens or closes a path.",
+        "It has a type, a rating, and a number of poles. It must match the load.",
+        "It is the control for a circuit.",
+        "Status: seed. Deepen with the switch and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_fuse",
+      "nodeId": "entity_circuits",
+      "title": "What this is: fuse",
+      "label": "What this is: fuse",
+      "blocks": [
+        "A fuse is a part that opens when the current is too high.",
+        "It protects the wire. It must be replaced after it opens. It must match the wire.",
+        "It is a one-time protection.",
+        "Status: seed. Deepen with the fuse and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_ats",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: ATS",
+      "label": "What this is: ATS",
+      "blocks": [
+        "An ATS is an automatic transfer switch.",
+        "It senses the utility. It starts the generator. It transfers the load. It transfers back.",
+        "It is used when the transfer must happen without a person.",
+        "Status: seed. Deepen with the ATS sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_connector",
+      "nodeId": "entity_electronics",
+      "title": "What this is: connector",
+      "label": "What this is: connector",
+      "blocks": [
+        "A connector joins two parts so they can be separated.",
+        "It has a pin count, a current rating, and a type. It must match the wire and the load.",
+        "It is used where parts must be removable.",
+        "Status: seed. Deepen with the connector and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_grounding_electrode",
+      "nodeId": "entity_circuits",
+      "title": "What this is: grounding electrode",
+      "label": "What this is: grounding electrode",
+      "blocks": [
+        "A grounding electrode is the connection to the earth.",
+        "It can be a rod, a plate, or the building steel. It bonds the system ground to the earth.",
+        "It is the safety path to the earth.",
+        "Status: seed. Deepen with the electrode and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_mppt",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: MPPT",
+      "label": "What this is: MPPT",
+      "blocks": [
+        "MPPT is a charge controller that tracks the best power point of a solar panel.",
+        "It converts the panel voltage to the battery voltage efficiently. It gets more power than PWM.",
+        "It is used in larger solar systems.",
+        "Status: seed. Deepen with the MPPT sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_regulator",
+      "nodeId": "entity_electronics",
+      "title": "What this is: regulator",
+      "label": "What this is: regulator",
+      "blocks": [
+        "A regulator holds a steady voltage.",
+        "It takes a higher voltage and outputs a lower, stable one. It can be linear or switching.",
+        "It is used when a part needs a fixed voltage.",
+        "Status: seed. Deepen with the regulator and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_oscillator",
+      "nodeId": "entity_electronics",
+      "title": "What this is: oscillator",
+      "label": "What this is: oscillator",
+      "blocks": [
+        "An oscillator makes a repeating signal.",
+        "It can be a crystal, an RC circuit, or a chip. It sets the timing for a system.",
+        "It is used when a clock or a tone is needed.",
+        "Status: seed. Deepen with the oscillator and the circuit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_bus_bar",
+      "nodeId": "entity_circuits",
+      "title": "What this is: bus bar",
+      "label": "What this is: bus bar",
+      "blocks": [
+        "A bus bar is a conductor that distributes power inside a panel.",
+        "It has a current rating. It connects the breakers to the main. It must be sized for the load.",
+        "It is the backbone of a panel.",
+        "Status: seed. Deepen with the panel and the bus."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_lug",
+      "nodeId": "entity_circuits",
+      "title": "What this is: lug",
+      "label": "What this is: lug",
+      "blocks": [
+        "A lug is the connector that lands a large wire.",
+        "It has a size and a torque. It must match the wire. It must be tight.",
+        "It is where the service or the feeder lands.",
+        "Status: seed. Deepen with the lug and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_pwm",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: PWM",
+      "label": "What this is: PWM",
+      "blocks": [
+        "PWM is a charge controller that switches the solar panel to the battery.",
+        "It is simpler and cheaper than MPPT. It gets less power.",
+        "It is used in small solar systems.",
+        "Status: seed. Deepen with the PWM sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_filter",
+      "nodeId": "entity_electronics",
+      "title": "What this is: filter",
+      "label": "What this is: filter",
+      "blocks": [
+        "A filter passes some frequencies and blocks others.",
+        "It can be low-pass, high-pass, or band-pass. It is made of resistors, capacitors, and inductors.",
+        "It is used to clean a signal or a power rail.",
+        "Status: seed. Deepen with the filter and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_raceway",
+      "nodeId": "entity_circuits",
+      "title": "What this is: raceway",
+      "label": "What this is: raceway",
+      "blocks": [
+        "A raceway is a channel that holds wire.",
+        "It can be conduit, wiremold, or a tray. It protects the wire and keeps it organized.",
+        "It is used where wire must be accessible or protected.",
+        "Status: seed. Deepen with the raceway and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_generator_interlock",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: generator interlock",
+      "label": "What this is: generator interlock",
+      "blocks": [
+        "A generator interlock is the mechanical part that keeps the utility and the generator breakers from both being on.",
+        "It is a bar or a kit on the panel. It is cheaper than a transfer switch. It requires a person.",
+        "It is used for a simple backup.",
+        "Status: seed. Deepen with the interlock kit and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_standby_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: standby generator",
+      "label": "What this is: standby generator",
+      "blocks": [
+        "A standby generator is a generator that starts on its own when the utility fails.",
+        "It has an automatic transfer switch. It is permanently installed. It is sized for the critical loads or the whole house.",
+        "It is used when the outage must not interrupt the loads.",
+        "Status: seed. Deepen with the generator and the ATS."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_portable_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: portable generator",
+      "label": "What this is: portable generator",
+      "blocks": [
+        "A portable generator is a generator that is moved to the job.",
+        "It has a cord or an inlet. It needs a transfer or an interlock. It is not automatic.",
+        "It is used for temporary power or a simple backup.",
+        "Status: seed. Deepen with the generator and the inlet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_feeder",
+      "nodeId": "entity_circuits",
+      "title": "What this is: feeder",
+      "label": "What this is: feeder",
+      "blocks": [
+        "A feeder is the wire that carries power from one panel to another.",
+        "It is sized for the load of the downstream panel. It has its own overcurrent protection.",
+        "It is the path between panels.",
+        "Status: seed. Deepen with the panels and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_branch_circuit",
+      "nodeId": "entity_circuits",
+      "title": "What this is: branch circuit",
+      "label": "What this is: branch circuit",
+      "blocks": [
+        "A branch circuit is the circuit that runs from the panel to the outlets or the devices.",
+        "It has a breaker, a wire, and the devices. It is the last leg of the system.",
+        "It is where the load connects.",
+        "Status: seed. Deepen with the breaker and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_adc",
+      "nodeId": "entity_electronics",
+      "title": "What this is: ADC",
+      "label": "What this is: ADC",
+      "blocks": [
+        "An ADC turns an analog voltage into a number.",
+        "It has a resolution and a sample rate. It is used to read a sensor.",
+        "It is the bridge from the physical world to the digital world.",
+        "Status: seed. Deepen with the ADC and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_dac",
+      "nodeId": "entity_electronics",
+      "title": "What this is: DAC",
+      "label": "What this is: DAC",
+      "blocks": [
+        "A DAC turns a number into an analog voltage.",
+        "It has a resolution and a speed. It is used to drive an analog output.",
+        "It is the bridge from the digital world to the physical world.",
+        "Status: seed. Deepen with the DAC and the output."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_inlet",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: inlet",
+      "label": "What this is: inlet",
+      "blocks": [
+        "An inlet is the socket that a portable generator plugs into.",
+        "It is wired to a transfer switch or an interlock. It must match the generator cord.",
+        "It is the connection point for a portable generator.",
+        "Status: seed. Deepen with the inlet and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_load_center",
+      "nodeId": "entity_circuits",
+      "title": "What this is: load center",
+      "label": "What this is: load center",
+      "blocks": [
+        "A load center is another name for a panel.",
+        "It distributes power to the branch circuits. It has a main and breakers.",
+        "It is the center of the electrical system.",
+        "Status: seed. Deepen with the panel and the schedule."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_critical_load_panel",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: critical load panel",
+      "label": "What this is: critical load panel",
+      "blocks": [
+        "A critical load panel is a subpanel that holds only the loads a generator must run.",
+        "It is fed by the transfer switch. It keeps the generator from being overloaded.",
+        "It is used when the generator cannot run the whole house.",
+        "Status: seed. Deepen with the panel and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_whole-house_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: whole-house generator",
+      "label": "What this is: whole-house generator",
+      "blocks": [
+        "A whole-house generator is sized to run every load in the building.",
+        "It needs a large transfer switch and a large fuel supply. It is expensive.",
+        "It is used when every load must stay on.",
+        "Status: seed. Deepen with the generator and the load calculation."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_fuel_type",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: fuel type",
+      "label": "What this is: fuel type",
+      "blocks": [
+        "A generator can run on gasoline, diesel, natural gas, or propane.",
+        "Gasoline is common and portable. Natural gas and propane are piped. Diesel is efficient for large units.",
+        "The fuel type changes the runtime, the storage, and the maintenance.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_meter",
+      "nodeId": "entity_circuits",
+      "title": "What this is: meter",
+      "label": "What this is: meter",
+      "blocks": [
+        "A meter measures the power the utility delivers.",
+        "It is owned by the utility. It sits before the main disconnect. It is sealed.",
+        "It is the point where the utility and the customer meet.",
+        "Status: seed. Deepen with the utility and the meter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_main_bonding_jumper",
+      "nodeId": "entity_circuits",
+      "title": "What this is: main bonding jumper",
+      "label": "What this is: main bonding jumper",
+      "blocks": [
+        "The main bonding jumper connects the neutral to the ground at the service.",
+        "It is only at the main panel. It is not in a subpanel.",
+        "It is the one point where neutral and ground meet.",
+        "Status: seed. Deepen with the panel and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_level_shifter",
+      "nodeId": "entity_electronics",
+      "title": "What this is: level shifter",
+      "label": "What this is: level shifter",
+      "blocks": [
+        "A level shifter changes a signal from one voltage to another.",
+        "It lets a 3.3 V part talk to a 5 V part. It can be a simple transistor or a dedicated chip.",
+        "It is used when parts run at different voltages.",
+        "Status: seed. Deepen with the parts and the voltages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_buffer",
+      "nodeId": "entity_electronics",
+      "title": "What this is: buffer",
+      "label": "What this is: buffer",
+      "blocks": [
+        "A buffer strengthens a signal without changing it.",
+        "It isolates a weak source from a heavy load. It can be a gate or an op-amp.",
+        "It is used when a signal must drive more than it can.",
+        "Status: seed. Deepen with the signal and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_exercise_cycle",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: exercise cycle",
+      "label": "What this is: exercise cycle",
+      "blocks": [
+        "An exercise cycle is the scheduled run of a standby generator.",
+        "It starts the generator under no load or light load to keep it ready. It is usually weekly.",
+        "It is required for a standby generator to start when needed.",
+        "Status: seed. Deepen with the generator controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_load_management",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: load management",
+      "label": "What this is: load management",
+      "blocks": [
+        "Load management is the control of which loads run when power is limited.",
+        "It can shed loads automatically or by a priority list. It keeps a generator or a solar system from being overloaded.",
+        "It is used when the source cannot run every load at once.",
+        "Status: seed. Deepen with the loads and the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_soft_start",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: soft start",
+      "label": "What this is: soft start",
+      "blocks": [
+        "A soft start reduces the starting surge of a motor.",
+        "It ramps the motor up instead of starting it at full power. It lets a smaller generator run a larger motor.",
+        "It is used on air conditioners and pumps.",
+        "Status: seed. Deepen with the motor and the soft start."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_bonding",
+      "nodeId": "entity_circuits",
+      "title": "What this is: bonding",
+      "label": "What this is: bonding",
+      "blocks": [
+        "Bonding is the connection of metal parts so they stay at the same potential.",
+        "It includes the main bonding jumper, the equipment grounding, and the bonding of pipes and steel.",
+        "It is the safety path that keeps metal from becoming live.",
+        "Status: seed. Deepen with the panel and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_grounding_electrode_conductor",
+      "nodeId": "entity_circuits",
+      "title": "What this is: grounding electrode conductor",
+      "label": "What this is: grounding electrode conductor",
+      "blocks": [
+        "The grounding electrode conductor is the wire that connects the system ground to the electrode.",
+        "It is sized by the service. It must be continuous. It must be protected.",
+        "It is the path from the panel to the earth.",
+        "Status: seed. Deepen with the electrode and the code."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_pull-up_resistor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: pull-up resistor",
+      "label": "What this is: pull-up resistor",
+      "blocks": [
+        "A pull-up resistor holds an input high when nothing drives it.",
+        "It is connected from the input to the positive supply. It prevents a floating input.",
+        "It is used on switches, open-collector outputs, and I2C.",
+        "Status: seed. Deepen with the input and the resistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_decoupling_capacitor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: decoupling capacitor",
+      "label": "What this is: decoupling capacitor",
+      "blocks": [
+        "A decoupling capacitor sits near a chip and absorbs sudden current.",
+        "It keeps the power pin stable. It is usually 0.1 \u00b5F ceramic.",
+        "It is required on digital chips.",
+        "Status: seed. Deepen with the chip and the capacitor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_generator_inlet_box",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: generator inlet box",
+      "label": "What this is: generator inlet box",
+      "blocks": [
+        "A generator inlet box is the weatherproof box that holds the inlet.",
+        "It is mounted outside. It connects to the transfer switch or the interlock. It must match the generator cord.",
+        "It is the outdoor connection for a portable generator.",
+        "Status: seed. Deepen with the inlet and the cord."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_arc-fault_breaker",
+      "nodeId": "entity_circuits",
+      "title": "What this is: arc-fault breaker",
+      "label": "What this is: arc-fault breaker",
+      "blocks": [
+        "An arc-fault breaker trips when it sees the signature of an arc.",
+        "It protects against fires from damaged wire or loose connections. It is required in living areas.",
+        "It is a breaker with extra detection.",
+        "Status: seed. Deepen with the breaker and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_dual_fuel",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: dual fuel",
+      "label": "What this is: dual fuel",
+      "blocks": [
+        "A dual-fuel generator can run on two fuels.",
+        "It usually runs on gasoline and propane, or natural gas and propane. It switches between them.",
+        "It is used when one fuel may not be available.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_paralleling",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: paralleling",
+      "label": "What this is: paralleling",
+      "blocks": [
+        "Paralleling is connecting two generators so they share a load.",
+        "The generators must match in voltage and frequency. They need a paralleling kit or a controller.",
+        "It is used when one generator is not enough.",
+        "Status: seed. Deepen with the generators and the kit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_equipment_grounding_conductor",
+      "nodeId": "entity_circuits",
+      "title": "What this is: equipment grounding conductor",
+      "label": "What this is: equipment grounding conductor",
+      "blocks": [
+        "The equipment grounding conductor is the wire that bonds the metal parts of a circuit.",
+        "It carries fault current back to the panel. It is green or bare. It is not a neutral.",
+        "It is the safety path for a fault.",
+        "Status: seed. Deepen with the circuit and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_isolated_ground",
+      "nodeId": "entity_circuits",
+      "title": "What this is: isolated ground",
+      "label": "What this is: isolated ground",
+      "blocks": [
+        "An isolated ground is a ground that runs separately from the equipment ground.",
+        "It is used for sensitive equipment. It still meets the system ground at one point.",
+        "It is not a floating ground.",
+        "Status: seed. Deepen with the outlet and the equipment."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_flyback_diode",
+      "nodeId": "entity_electronics",
+      "title": "What this is: flyback diode",
+      "label": "What this is: flyback diode",
+      "blocks": [
+        "A flyback diode protects a transistor from the voltage spike of a coil.",
+        "It is placed across the coil, reverse-biased. It gives the current a path when the transistor turns off.",
+        "It is required on relays and motors.",
+        "Status: seed. Deepen with the coil and the transistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_snubber",
+      "nodeId": "entity_electronics",
+      "title": "What this is: snubber",
+      "label": "What this is: snubber",
+      "blocks": [
+        "A snubber absorbs a voltage spike.",
+        "It is usually a resistor and a capacitor across a switch or a coil. It protects the switch.",
+        "It is used where a flyback diode is not enough.",
+        "Status: seed. Deepen with the switch and the spike."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_generator_controller",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: generator controller",
+      "label": "What this is: generator controller",
+      "blocks": [
+        "A generator controller starts, stops, and monitors a generator.",
+        "It can be manual or automatic. It watches oil, temperature, and frequency. It can exercise the generator.",
+        "It is the brain of a standby generator.",
+        "Status: seed. Deepen with the controller sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_weatherproof_cover",
+      "nodeId": "entity_circuits",
+      "title": "What this is: weatherproof cover",
+      "label": "What this is: weatherproof cover",
+      "blocks": [
+        "A weatherproof cover keeps water out of an outdoor outlet or switch.",
+        "It can be in-use or not. An in-use cover lets a cord stay plugged in.",
+        "It is required outdoors.",
+        "Status: seed. Deepen with the location and the cover."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_voltage_drop",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: voltage drop",
+      "label": "What this is: voltage drop",
+      "blocks": [
+        "Voltage drop is the loss of voltage over a long wire.",
+        "It increases with length and load. It decreases with larger wire. It must stay within the limit.",
+        "It is checked on long runs and on generators.",
+        "Status: seed. Deepen with the wire and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_frequency",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: frequency",
+      "label": "What this is: frequency",
+      "blocks": [
+        "Frequency is the cycles per second of the AC a generator makes.",
+        "It is 60 Hz in the US. A generator must hold it under load. A wrong frequency can damage motors.",
+        "It is a check on a generator.",
+        "Status: seed. Deepen with the generator and the load."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_torque",
+      "nodeId": "entity_circuits",
+      "title": "What this is: torque",
+      "label": "What this is: torque",
+      "blocks": [
+        "Torque is the tightness of a connection.",
+        "A lug or a breaker has a torque value. Too loose heats. Too tight damages the wire.",
+        "It is a check on every termination.",
+        "Status: seed. Deepen with the lug and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_derating",
+      "nodeId": "entity_circuits",
+      "title": "What this is: derating",
+      "label": "What this is: derating",
+      "blocks": [
+        "Derating is the reduction of a wire or a breaker rating for heat or for bundling.",
+        "More wires in a conduit, or higher ambient temperature, lowers the allowed current.",
+        "It is a check on every circuit.",
+        "Status: seed. Deepen with the wire and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_bypass_capacitor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: bypass capacitor",
+      "label": "What this is: bypass capacitor",
+      "blocks": [
+        "A bypass capacitor is another name for a decoupling capacitor.",
+        "It bypasses high-frequency noise to ground. It sits near the chip.",
+        "It is required on digital chips.",
+        "Status: seed. Deepen with the chip and the capacitor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_ferrite_bead",
+      "nodeId": "entity_electronics",
+      "title": "What this is: ferrite bead",
+      "label": "What this is: ferrite bead",
+      "blocks": [
+        "A ferrite bead blocks high-frequency noise.",
+        "It is placed on a power or a signal line. It passes DC and low frequency. It blocks high frequency.",
+        "It is used to clean a line.",
+        "Status: seed. Deepen with the line and the bead."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_thd",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: THD",
+      "label": "What this is: THD",
+      "blocks": [
+        "THD is the total harmonic distortion of the AC a generator or an inverter makes.",
+        "A lower THD is cleaner. Sensitive electronics need low THD. A modified sine has high THD.",
+        "It is a check on the quality of the power.",
+        "Status: seed. Deepen with the generator or the inverter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_continuous_load",
+      "nodeId": "entity_circuits",
+      "title": "What this is: continuous load",
+      "label": "What this is: continuous load",
+      "blocks": [
+        "A continuous load is a load that runs for three hours or more.",
+        "It must be sized at 125% of the load. The breaker and the wire must both be larger.",
+        "It is a check on heaters, lights, and EV chargers.",
+        "Status: seed. Deepen with the load and the breaker."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_standby_rating",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: standby rating",
+      "label": "What this is: standby rating",
+      "blocks": [
+        "The standby rating is the power a generator can deliver for the duration of an outage.",
+        "It is higher than the prime rating. It assumes the generator does not run continuously.",
+        "It is the number to use for backup.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_prime_rating",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: prime rating",
+      "label": "What this is: prime rating",
+      "blocks": [
+        "The prime rating is the power a generator can deliver continuously.",
+        "It is lower than the standby rating. It assumes the generator runs for long periods.",
+        "It is the number to use for primary power.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_ampacity",
+      "nodeId": "entity_circuits",
+      "title": "What this is: ampacity",
+      "label": "What this is: ampacity",
+      "blocks": [
+        "Ampacity is the current a wire can carry safely.",
+        "It depends on the size, the insulation, the temperature, and the bundling. It is the limit for the wire.",
+        "It is the check for every wire.",
+        "Status: seed. Deepen with the wire chart."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_overcurrent_protection",
+      "nodeId": "entity_circuits",
+      "title": "What this is: overcurrent protection",
+      "label": "What this is: overcurrent protection",
+      "blocks": [
+        "Overcurrent protection is the breaker or the fuse that opens when the current is too high.",
+        "It protects the wire. It must be sized at or below the ampacity of the wire.",
+        "It is the safety device for a circuit.",
+        "Status: seed. Deepen with the breaker and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_ground_plane",
+      "nodeId": "entity_electronics",
+      "title": "What this is: ground plane",
+      "label": "What this is: ground plane",
+      "blocks": [
+        "A ground plane is a continuous layer of copper that is the ground.",
+        "It gives a low-impedance return. It reduces noise. It is on most boards.",
+        "It is the foundation of a board layout.",
+        "Status: seed. Deepen with the board and the layout."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_via",
+      "nodeId": "entity_electronics",
+      "title": "What this is: via",
+      "label": "What this is: via",
+      "blocks": [
+        "A via is a plated hole that connects layers on a board.",
+        "It carries a signal or a power from one layer to another. It has a size and a current limit.",
+        "It is used on multi-layer boards.",
+        "Status: seed. Deepen with the board and the layers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_cold_start",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: cold start",
+      "label": "What this is: cold start",
+      "blocks": [
+        "A cold start is the ability of a generator to start in low temperature.",
+        "It needs a battery heater, a block heater, or a larger battery. It is a check for standby generators.",
+        "It is required in cold climates.",
+        "Status: seed. Deepen with the generator and the climate."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_short_circuit",
+      "nodeId": "entity_circuits",
+      "title": "What this is: short circuit",
+      "label": "What this is: short circuit",
+      "blocks": [
+        "A short circuit is a path with almost no resistance.",
+        "It draws a large current. The breaker or the fuse must open before the wire melts.",
+        "It is a fault that must be cleared.",
+        "Status: seed. Deepen with the breaker and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
     }
   ]
 }

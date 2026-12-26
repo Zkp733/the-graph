@@ -12911,22 +12911,6 @@
       "order": 8
     },
     {
-      "id": "note_entity_circuits_what_this_is_load_center",
-      "nodeId": "entity_circuits",
-      "title": "What this is: load center",
-      "label": "What this is: load center",
-      "blocks": [
-        "A load center is another name for a panel.",
-        "It distributes power to the branch circuits. It has a main and breakers. It must be labeled.",
-        "A load center that is not labeled cannot be serviced. A load center that is overloaded overheats.",
-        "It is the panel.",
-        "Status: condensed. The detail pages cover the panel and the schedule."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 9
-    },
-    {
       "id": "note_entity_circuits_what_this_is_meter",
       "nodeId": "entity_circuits",
       "title": "What this is: meter",
@@ -13162,22 +13146,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 27
-    },
-    {
-      "id": "note_entity_circuits_box_fill",
-      "nodeId": "entity_circuits",
-      "title": "Box fill",
-      "label": "Box fill",
-      "blocks": [
-        "Box fill is the limit on how many wires and devices a box can hold.",
-        "Each wire that enters the box counts. Each device counts as two wires. Each clamp counts as one. The box has a volume in cubic inches. The total volume of the wires and devices must stay under the box volume.",
-        "A box that is too full overheats the connections and makes them hard to land. The fix is a larger box or fewer wires.",
-        "It is a check on every box before the cover goes on.",
-        "Status: condensed. The detail pages cover the calculation and the box types."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 29
     },
     {
       "id": "note_entity_circuits_box_fill",
@@ -13825,54 +13793,6 @@
       "order": 69
     },
     {
-      "id": "note_entity_circuits_three-way_switch",
-      "nodeId": "entity_circuits",
-      "title": "Three-way switch",
-      "label": "Three-way switch",
-      "blocks": [
-        "A three-way switch lets two switches control one light.",
-        "Two travelers run between the switches. The common on one is the hot. The common on the other is the light.",
-        "If the light only works from one switch, the travelers are swapped or the common is on the wrong terminal.",
-        "It is the wiring for a light with two switches.",
-        "Status: condensed. The detail pages cover the travelers and the jobs."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 70
-    },
-    {
-      "id": "note_entity_circuits_four-way_switch",
-      "nodeId": "entity_circuits",
-      "title": "Four-way switch",
-      "label": "Four-way switch",
-      "blocks": [
-        "A four-way switch lets three or more switches control one light.",
-        "It sits between two three-way switches. It crosses or uncrosses the travelers.",
-        "If the light does not work from one switch, the travelers are swapped at that switch.",
-        "It is the wiring for a light with three or more switches.",
-        "Status: condensed. The detail pages cover the travelers and the jobs."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 71
-    },
-    {
-      "id": "note_entity_circuits_smoke_and_co_detectors",
-      "nodeId": "entity_circuits",
-      "title": "Smoke and CO detectors",
-      "label": "Smoke and CO detectors",
-      "blocks": [
-        "Smoke detectors go in every bedroom and outside sleeping areas. CO detectors go near sleeping areas and on each floor.",
-        "Hardwired detectors must be interconnected so one alarm triggers the rest. They must have battery backup.",
-        "A detector that is not interconnected will not warn the rest of the house. A detector without backup fails during an outage.",
-        "It is a life-safety requirement.",
-        "Status: condensed. The detail pages cover the placement and the interconnect."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 72
-    },
-    {
       "id": "note_entity_circuits_smoke_and_co_detectors",
       "nodeId": "entity_circuits",
       "title": "Smoke and CO detectors",
@@ -14125,7 +14045,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 87
+      "order": 59
     },
     {
       "id": "note_entity_circuits_what_this_is_short_circuit",
@@ -14319,23 +14239,6 @@
       "order": 99
     },
     {
-      "id": "note_entity_circuits_jobs_to_add_later",
-      "nodeId": "entity_circuits",
-      "title": "Jobs to add later",
-      "label": "Jobs to add later",
-      "blocks": [
-        "Jobs that came up while filling this field. Add them when the field is ready.",
-        "Whole-house rewire. A job that covers every circuit in a house.",
-        "Panel upgrade with utility. A job that includes the utility disconnect and the inspection.",
-        "EV charger install. A job for a Level 2 charger with the dedicated circuit and the permit.",
-        "Solar interconnection. A job that covers the backfeed, the disconnect, and the utility agreement.",
-        "Status: list. Add the pages when the parts are in place."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1000
-    },
-    {
       "id": "note_entity_circuits_wire_nuts_and_terminations",
       "nodeId": "entity_circuits",
       "title": "Wire nuts and terminations",
@@ -14349,7 +14252,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 28
     },
     {
       "id": "note_entity_circuits_service_entrance",
@@ -14397,7 +14300,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 51
     },
     {
       "id": "note_entity_circuits_what_this_is_fuse",
@@ -14413,7 +14316,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 34
     },
     {
       "id": "note_entity_circuits_what_this_is_bushing",
@@ -14429,7 +14332,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 58
     },
     {
       "id": "note_entity_circuits_what_this_is_connector",
@@ -14445,7 +14348,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 28
     },
     {
       "id": "note_entity_circuits_what_this_is_strain_relief",
@@ -14461,7 +14364,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 55
     },
     {
       "id": "note_entity_circuits_what_this_is_cord_grip",
@@ -14477,7 +14380,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 56
     },
     {
       "id": "note_entity_circuits_what_this_is_cable_tie",
@@ -14493,7 +14396,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 57
     },
     {
       "id": "note_entity_circuits_what_this_is_brace",
@@ -14509,7 +14412,31 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000
+      "order": 54
+    },
+    {
+      "id": "note_entity_circuits_wire_size_table",
+      "nodeId": "entity_circuits",
+      "title": "Wire size table",
+      "label": "Wire size table",
+      "blocks": [
+        "Common wire sizes and the breakers they match. These are the usual pairings for copper wire in residential work. Always check the local code and the insulation rating.",
+        "14 AWG \u2014 15 A breaker",
+        "12 AWG \u2014 20 A breaker",
+        "10 AWG \u2014 30 A breaker",
+        "8 AWG \u2014 40 A breaker",
+        "6 AWG \u2014 55 A breaker",
+        "4 AWG \u2014 70 A breaker",
+        "2 AWG \u2014 95 A breaker",
+        "1/0 AWG \u2014 125 A breaker",
+        "2/0 AWG \u2014 145 A breaker",
+        "4/0 AWG \u2014 195 A breaker",
+        "These are starting points. Continuous loads need 125% sizing. Long runs may need a larger wire for voltage drop. The exact ampacity depends on the insulation and the location.",
+        "Status: seed. This table should be checked against the current NEC table before it is treated as final."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 23
     }
   ]
 }

@@ -1,0 +1,27 @@
+name: Validate graph
+on: [push]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check notes and graph
+        run: |
+          python3 - << 'PY'
+          import json, sys
+          from pathlib import Path
+          notes = json.loads(Path('notes.json').read_text())
+          graph = json.loads(Path('example_graph.json').read_text())
+          pages = notes.get('notes') or []
+          ids = [p.get('id') for p in pages]
+          dups = [i for i in set(ids) if ids.count(i) > 1]
+          if dups:
+              print('Duplicate page IDs:', dups)
+              sys.exit(1)
+          node_ids = {n['id'] for n in graph.get('nodes') or []}
+          for e in graph.get('edges') or []:
+              if e.get('source') not in node_ids or e.get('target') not in node_ids:
+                  print('Edge to missing node:', e)
+                  sys.exit(1)
+          print('OK')
+          PY

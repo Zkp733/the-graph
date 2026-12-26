@@ -42915,6 +42915,14 @@
       "icon": "",
       "color": "",
       "tags": []
+    },
+    {
+      "id": "entity_building_circuits",
+      "label": "Building Circuits",
+      "parents": [
+        "entity_electrical_service"
+      ],
+      "primary_parent": "entity_electrical_service"
     }
   ],
   "edges": [
@@ -54826,6 +54834,11 @@
     {
       "source": "entity_chemistry",
       "target": "entity_computational_chemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_electrical_service",
+      "target": "entity_building_circuits",
       "relation_type": "contains"
     }
   ]

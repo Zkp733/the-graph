@@ -4127,7 +4127,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           n.node_type !== "region" && n.node_type !== "draft" && n.id !== "draft_center" && (!n.primary_parent || !fullData.nodes.find(p => p.id === n.primary_parent))
         );
         let html = `<div class="nb-row" data-guide="1"><span class="mark">?</span><span>How to use this</span></div>`;
-        html += `<div class="nb-section"><span id="regions-about-toggle" style="cursor:pointer; color:#fff;">Regions</span> <button id="regions-toggle" title="Show or hide the list" style="background:transparent; color:#8a8a8a; padding:0 4px;">−</button></div>`;
+        html += `<div class="nb-section" id="regions-header" style="display:none;"><span id="regions-about-toggle" style="cursor:pointer; color:#fff;">Regions</span> <button id="regions-toggle" title="Show or hide the list" style="background:transparent; color:#8a8a8a; padding:0 4px;">−</button></div>`;
         html += `<div class="nb-about collapsed" id="regions-about"><p>Six regions. Each one is a place to start, not a pile. A thing has one primary parent. What relates across regions is a link, not a second home. Physical World is where. A place, the sky, the planet. Living Systems is life. An organism, a body, the web around it. Matter & Energy is what things are and how they move. Information & Computation is how a signal is stored, moved, and worked on. Human Activity is what people do. Work, daily life, institutions, culture, the tools they build. Methods & Tools is how. The method and the instrument. Depth lives on the pages of a node, not in more nodes. A product hangs on the thing it is. Another name is a page, not a node.</p></div>`;
         html += `<div id="regions-list">`;
         html += regions.map(r => nodeRow(r)).join("");
@@ -4248,7 +4248,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         html += items.map(n => {
           const st = n.props?.status || "";
           const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
-          return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div></div>`;
+          return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div>`;
         }).join("");
         html += `</div>`;
       }

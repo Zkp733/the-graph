@@ -10003,6 +10003,27 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 90
+    },
+    {
+      "id": "note_entity_power_electrical_job_wire_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "Job: Wire a generator",
+      "label": "Job: Wire a generator",
+      "blocks": [
+        "A job checklist for wiring a standby generator. The order is the path.",
+        "Photo and measurements. Put the picture of the generator, the transfer switch, and the panel here. Note the generator size and the loads it will carry.",
+        "1. Size. Confirm the generator covers the loads. Open Load calculation.",
+        "2. Transfer. Install the transfer switch so the generator cannot back-feed the utility. Open Transfer switch.",
+        "3. Wire. Run the conductors from the generator to the switch and from the switch to the panel. Open Wire sizing.",
+        "4. Ground. Bond the generator ground to the system ground. Open Grounding.",
+        "5. Check. The transfer works. The generator starts. The panel is fed only from the switch.",
+        "6. Off course. If the transfer can back-feed the utility, stop. Fix the interlock before you run it.",
+        "Resources: the generator manual. The transfer switch sheet. The local code.",
+        "Status: seed. Deepen with the generator and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
     }
   ]
 }

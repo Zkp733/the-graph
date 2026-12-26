@@ -42934,6 +42934,30 @@
         "entity_electromagnetism"
       ],
       "primary_parent": "entity_electromagnetism"
+    },
+    {
+      "id": "entity_signal_processing",
+      "label": "Signal Processing",
+      "parents": [
+        "region_info_comp"
+      ],
+      "primary_parent": "region_info_comp"
+    },
+    {
+      "id": "entity_security",
+      "label": "Security",
+      "parents": [
+        "region_info_comp"
+      ],
+      "primary_parent": "region_info_comp"
+    },
+    {
+      "id": "entity_operating_systems",
+      "label": "Operating Systems",
+      "parents": [
+        "region_info_comp"
+      ],
+      "primary_parent": "region_info_comp"
     }
   ],
   "edges": [
@@ -54855,6 +54879,21 @@
     {
       "source": "entity_electromagnetism",
       "target": "entity_nikola_tesla",
+      "relation_type": "contains"
+    },
+    {
+      "source": "region_info_comp",
+      "target": "entity_signal_processing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "region_info_comp",
+      "target": "entity_security",
+      "relation_type": "contains"
+    },
+    {
+      "source": "region_info_comp",
+      "target": "entity_operating_systems",
       "relation_type": "contains"
     }
   ]

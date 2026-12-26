@@ -15652,7 +15652,7 @@
     },
     {
       "id": "note_electric_fields_attenuation",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Attenuation",
       "label": "Attenuation",
       "blocks": [
@@ -15667,7 +15667,7 @@
     },
     {
       "id": "note_electric_fields_bandwidth",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Bandwidth",
       "label": "Bandwidth",
       "blocks": [
@@ -15682,7 +15682,7 @@
     },
     {
       "id": "note_electric_fields_noise",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Noise",
       "label": "Noise",
       "blocks": [
@@ -15697,7 +15697,7 @@
     },
     {
       "id": "note_electric_fields_signal_to_noise",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Signal-to-noise ratio",
       "label": "Signal-to-noise ratio",
       "blocks": [
@@ -15712,7 +15712,7 @@
     },
     {
       "id": "note_electric_fields_modulation",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Modulation",
       "label": "Modulation",
       "blocks": [
@@ -15727,7 +15727,7 @@
     },
     {
       "id": "note_electric_fields_demodulation",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Demodulation",
       "label": "Demodulation",
       "blocks": [
@@ -15742,7 +15742,7 @@
     },
     {
       "id": "note_electric_fields_fourier",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Fourier analysis",
       "label": "Fourier analysis",
       "blocks": [
@@ -15757,7 +15757,7 @@
     },
     {
       "id": "note_electric_fields_sampling",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Sampling",
       "label": "Sampling",
       "blocks": [
@@ -15772,7 +15772,7 @@
     },
     {
       "id": "note_electric_fields_aliasing",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Aliasing",
       "label": "Aliasing",
       "blocks": [
@@ -15787,7 +15787,7 @@
     },
     {
       "id": "note_electric_fields_quantization",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Quantization",
       "label": "Quantization",
       "blocks": [
@@ -15802,7 +15802,7 @@
     },
     {
       "id": "note_electric_fields_filter_design",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Filter design",
       "label": "Filter design",
       "blocks": [
@@ -15817,7 +15817,7 @@
     },
     {
       "id": "note_electric_fields_transfer_function",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Transfer function",
       "label": "Transfer function",
       "blocks": [
@@ -15832,7 +15832,7 @@
     },
     {
       "id": "note_electric_fields_bode_plot",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_control_systems",
       "title": "Bode plot",
       "label": "Bode plot",
       "blocks": [
@@ -15847,7 +15847,7 @@
     },
     {
       "id": "note_electric_fields_stability",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_control_systems",
       "title": "Stability",
       "label": "Stability",
       "blocks": [
@@ -15862,7 +15862,7 @@
     },
     {
       "id": "note_electric_fields_feedback",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_control_systems",
       "title": "Feedback",
       "label": "Feedback",
       "blocks": [
@@ -15877,7 +15877,7 @@
     },
     {
       "id": "note_electric_fields_gain",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Gain",
       "label": "Gain",
       "blocks": [
@@ -15892,7 +15892,7 @@
     },
     {
       "id": "note_electric_fields_bandwidth_gain",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Gain-bandwidth product",
       "label": "Gain-bandwidth product",
       "blocks": [
@@ -15907,7 +15907,7 @@
     },
     {
       "id": "note_electric_fields_slew_rate",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_signal_processing",
       "title": "Slew rate",
       "label": "Slew rate",
       "blocks": [
@@ -15967,7 +15967,7 @@
     },
     {
       "id": "note_electric_fields_buffer_amplifier",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_operating_systems",
       "title": "Buffer amplifier",
       "label": "Buffer amplifier",
       "blocks": [
@@ -15979,6 +15979,2898 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 70
+    },
+    {
+      "id": "note_electric_fields_power_supply_rejection",
+      "nodeId": "electric_fields",
+      "title": "Power supply rejection",
+      "label": "Power supply rejection",
+      "blocks": [
+        "Power supply rejection is how well a circuit rejects noise from the power supply.",
+        "It is measured in decibels. A higher value means less noise from the supply reaches the output.",
+        "This connects to regulators, decoupling, and noise. It is a measure of noise rejection.",
+        "Status: condensed. This is a measure of noise rejection."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 71
+    },
+    {
+      "id": "note_electric_fields_common_mode_rejection",
+      "nodeId": "electric_fields",
+      "title": "Common-mode rejection",
+      "label": "Common-mode rejection",
+      "blocks": [
+        "Common-mode rejection is how well a differential amplifier rejects signals that are the same on both inputs.",
+        "It is measured in decibels. A higher value means better rejection of noise that appears on both inputs.",
+        "This connects to differential amplifiers and to noise. It is a measure of noise rejection.",
+        "Status: condensed. This is a measure of noise rejection."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 72
+    },
+    {
+      "id": "note_electric_fields_offset",
+      "nodeId": "electric_fields",
+      "title": "Offset",
+      "label": "Offset",
+      "blocks": [
+        "Offset is a small error in the output of an amplifier when the input is zero.",
+        "It can be voltage offset or current offset. It must be small for precision circuits. It can be trimmed or compensated.",
+        "This connects to amplifiers and to precision. It is an error to manage.",
+        "Status: condensed. This is an error to manage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 73
+    },
+    {
+      "id": "note_electric_fields_drift",
+      "nodeId": "electric_fields",
+      "title": "Drift",
+      "label": "Drift",
+      "blocks": [
+        "Drift is a slow change in a parameter over time or temperature.",
+        "It can be offset drift or gain drift. It must be small for precision circuits. It is managed by design and by compensation.",
+        "This connects to offset, amplifiers, and precision. It is a change to manage.",
+        "Status: condensed. This is a change to manage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 74
+    },
+    {
+      "id": "note_electric_fields_linearity",
+      "nodeId": "entity_signal_processing",
+      "title": "Linearity",
+      "label": "Linearity",
+      "blocks": [
+        "Linearity is how well the output of a system is proportional to the input.",
+        "A linear system does not distort the signal. A non-linear system adds harmonics. It is a requirement for many amplifiers.",
+        "This connects to amplifiers and to distortion. It is a measure of fidelity.",
+        "Status: condensed. This is a measure of fidelity."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 75
+    },
+    {
+      "id": "note_electric_fields_distortion",
+      "nodeId": "entity_signal_processing",
+      "title": "Distortion",
+      "label": "Distortion",
+      "blocks": [
+        "Distortion is unwanted change in a signal.",
+        "It can be harmonic distortion, intermodulation, or clipping. It is measured as a percentage or in decibels. It must be low for audio and precision.",
+        "This connects to amplifiers and to linearity. It is an error to minimize.",
+        "Status: condensed. This is an error to minimize."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 76
+    },
+    {
+      "id": "note_electric_fields_harmonics",
+      "nodeId": "entity_signal_processing",
+      "title": "Harmonics",
+      "label": "Harmonics",
+      "blocks": [
+        "Harmonics are frequencies that are integer multiples of a fundamental frequency.",
+        "They are produced by non-linear systems. They can be useful or unwanted. They are part of distortion.",
+        "This connects to distortion and to Fourier analysis. They are frequency components.",
+        "Status: condensed. These are frequency components."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 77
+    },
+    {
+      "id": "note_electric_fields_clipping",
+      "nodeId": "entity_signal_processing",
+      "title": "Clipping",
+      "label": "Clipping",
+      "blocks": [
+        "Clipping is when a signal is cut off because it exceeds the range of the system.",
+        "It produces harmonics and distortion. It is avoided by keeping the signal within the range.",
+        "This connects to distortion and to amplifiers. It is a limit on signal size.",
+        "Status: condensed. This is a limit on signal size."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 78
+    },
+    {
+      "id": "note_electric_fields_phase_margin",
+      "nodeId": "electric_fields",
+      "title": "Phase margin",
+      "label": "Phase margin",
+      "blocks": [
+        "Phase margin is how much phase shift a feedback system can tolerate before it becomes unstable.",
+        "It is measured in degrees. A higher phase margin means a more stable system. It is read from a Bode plot.",
+        "This connects to stability, feedback, and Bode plots. It is a measure of stability.",
+        "Status: condensed. This is a measure of stability."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 79
+    },
+    {
+      "id": "note_electric_fields_gain_margin",
+      "nodeId": "entity_signal_processing",
+      "title": "Gain margin",
+      "label": "Gain margin",
+      "blocks": [
+        "Gain margin is how much the gain can increase before a feedback system becomes unstable.",
+        "It is measured in decibels. A higher gain margin means a more stable system. It is read from a Bode plot.",
+        "This connects to stability, feedback, and Bode plots. It is a measure of stability.",
+        "Status: condensed. This is a measure of stability."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 80
+    },
+    {
+      "id": "note_electric_fields_poles_zeros",
+      "nodeId": "entity_control_systems",
+      "title": "Poles and zeros",
+      "label": "Poles and zeros",
+      "blocks": [
+        "Poles and zeros are the frequencies where a transfer function goes to infinity or to zero.",
+        "Poles affect stability. Zeros affect the response. They are used to analyze and design systems.",
+        "This connects to transfer functions, stability, and filter design. They are tools for analysis.",
+        "Status: condensed. These are tools for analysis."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 81
+    },
+    {
+      "id": "note_electric_fields_root_locus",
+      "nodeId": "electric_fields",
+      "title": "Root locus",
+      "label": "Root locus",
+      "blocks": [
+        "Root locus is a plot of how the poles of a system move as a parameter changes.",
+        "It is used to analyze stability and to design controllers. It shows how the system responds to changes.",
+        "This connects to poles, stability, and control systems. It is a design tool.",
+        "Status: condensed. This is a design tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 82
+    },
+    {
+      "id": "note_electric_fields_pid_control",
+      "nodeId": "entity_control_systems",
+      "title": "PID control",
+      "label": "PID control",
+      "blocks": [
+        "PID control is a method that uses proportional, integral, and derivative terms to drive a system toward a target.",
+        "It must be tuned. A PID that is not tuned will oscillate or respond slowly. It is used in temperature control, motor control, and process control.",
+        "This connects to feedback, stability, and control systems. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 83
+    },
+    {
+      "id": "note_electric_fields_lead_lag",
+      "nodeId": "electric_fields",
+      "title": "Lead and lag compensation",
+      "label": "Lead and lag compensation",
+      "blocks": [
+        "Lead and lag compensation are ways to shape the frequency response of a control system.",
+        "Lead compensation improves stability. Lag compensation improves steady-state error. They are used in controller design.",
+        "This connects to PID, stability, and control systems. They are design tools.",
+        "Status: condensed. These are design tools."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 84
+    },
+    {
+      "id": "note_electric_fields_state_space",
+      "nodeId": "electric_fields",
+      "title": "State space",
+      "label": "State space",
+      "blocks": [
+        "State space is a way to represent a system using state variables.",
+        "It is used for multi-input, multi-output systems. It is an alternative to transfer functions. It is used in modern control.",
+        "This connects to control systems and to transfer functions. It is a representation.",
+        "Status: condensed. This is a representation."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 85
+    },
+    {
+      "id": "note_electric_fields_observer",
+      "nodeId": "entity_control_systems",
+      "title": "Observer",
+      "label": "Observer",
+      "blocks": [
+        "An observer estimates the state of a system from the output.",
+        "It is used when the state cannot be measured directly. It is part of modern control.",
+        "This connects to state space and to control systems. It is an estimation tool.",
+        "Status: condensed. This is an estimation tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 86
+    },
+    {
+      "id": "note_electric_fields_kalman_filter",
+      "nodeId": "entity_control_systems",
+      "title": "Kalman filter",
+      "label": "Kalman filter",
+      "blocks": [
+        "A Kalman filter estimates the state of a system from noisy measurements.",
+        "It is optimal for linear systems with Gaussian noise. It is used in navigation, tracking, and sensor fusion.",
+        "This connects to observers, state space, and sensors. It is an estimation tool.",
+        "Status: condensed. This is an estimation tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 87
+    },
+    {
+      "id": "note_electric_fields_digital_control",
+      "nodeId": "entity_control_systems",
+      "title": "Digital control",
+      "label": "Digital control",
+      "blocks": [
+        "Digital control is control implemented in a computer or a microcontroller.",
+        "It samples the output, computes the control, and updates the actuator. It must account for sampling and computation delay.",
+        "This connects to PID, sampling, and Electronics. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 88
+    },
+    {
+      "id": "note_electric_fields_z_transform",
+      "nodeId": "electric_fields",
+      "title": "Z-transform",
+      "label": "Z-transform",
+      "blocks": [
+        "The Z-transform is the discrete-time equivalent of the Laplace transform.",
+        "It is used to analyze digital control systems and digital filters. It converts a difference equation to an algebraic equation.",
+        "This connects to digital control and to sampling. It is a tool for discrete systems.",
+        "Status: condensed. This is a tool for discrete systems."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 89
+    },
+    {
+      "id": "note_electric_fields_laplace_transform",
+      "nodeId": "electric_fields",
+      "title": "Laplace transform",
+      "label": "Laplace transform",
+      "blocks": [
+        "The Laplace transform converts a differential equation to an algebraic equation.",
+        "It is used to analyze continuous-time systems. It is the basis for transfer functions.",
+        "This connects to transfer functions and to control systems. It is a tool for continuous systems.",
+        "Status: condensed. This is a tool for continuous systems."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 90
+    },
+    {
+      "id": "note_electric_fields_nyquist_stability",
+      "nodeId": "entity_control_systems",
+      "title": "Nyquist stability criterion",
+      "label": "Nyquist stability criterion",
+      "blocks": [
+        "The Nyquist stability criterion determines stability from the open-loop frequency response.",
+        "It counts encirclements of the critical point. It is used for systems with delay or with right-half-plane poles.",
+        "This connects to stability, Bode plots, and feedback. It is a stability test.",
+        "Status: condensed. This is a stability test."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 91
+    },
+    {
+      "id": "note_electric_fields_nichols_chart",
+      "nodeId": "electric_fields",
+      "title": "Nichols chart",
+      "label": "Nichols chart",
+      "blocks": [
+        "A Nichols chart plots gain versus phase for a transfer function.",
+        "It is used to design controllers and to read stability margins. It is an alternative to Bode plots.",
+        "This connects to Bode plots, stability, and control design. It is a design tool.",
+        "Status: condensed. This is a design tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 92
+    },
+    {
+      "id": "note_electric_fields_sensitivity",
+      "nodeId": "electric_fields",
+      "title": "Sensitivity",
+      "label": "Sensitivity",
+      "blocks": [
+        "Sensitivity is how much a system's response changes when a parameter changes.",
+        "Low sensitivity means the system is robust to variations. It is a design goal.",
+        "This connects to feedback, stability, and control design. It is a measure of robustness.",
+        "Status: condensed. This is a measure of robustness."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 93
+    },
+    {
+      "id": "note_electric_fields_robustness",
+      "nodeId": "electric_fields",
+      "title": "Robustness",
+      "label": "Robustness",
+      "blocks": [
+        "Robustness is how well a system performs when parameters vary or when there is uncertainty.",
+        "A robust system maintains stability and performance. It is a design goal.",
+        "This connects to sensitivity, stability, and control design. It is a design goal.",
+        "Status: condensed. This is a design goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 94
+    },
+    {
+      "id": "note_electric_fields_adaptive_control",
+      "nodeId": "entity_control_systems",
+      "title": "Adaptive control",
+      "label": "Adaptive control",
+      "blocks": [
+        "Adaptive control adjusts the controller parameters as the system changes.",
+        "It is used when the system parameters are unknown or change over time. It maintains performance despite variations.",
+        "This connects to robustness, PID, and control systems. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 95
+    },
+    {
+      "id": "note_electric_fields_model_predictive",
+      "nodeId": "entity_control_systems",
+      "title": "Model predictive control",
+      "label": "Model predictive control",
+      "blocks": [
+        "Model predictive control uses a model of the system to predict future behavior and optimize the control.",
+        "It handles constraints. It is used in process control and in robotics.",
+        "This connects to state space, control systems, and optimization. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 96
+    },
+    {
+      "id": "note_electric_fields_fuzzy_control",
+      "nodeId": "entity_control_systems",
+      "title": "Fuzzy control",
+      "label": "Fuzzy control",
+      "blocks": [
+        "Fuzzy control uses fuzzy logic to handle uncertainty and imprecise inputs.",
+        "It is useful when a precise model is not available. It is used in appliances, automotive, and industrial control.",
+        "This connects to control systems and to robustness. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 97
+    },
+    {
+      "id": "note_electric_fields_neural_control",
+      "nodeId": "entity_control_systems",
+      "title": "Neural control",
+      "label": "Neural control",
+      "blocks": [
+        "Neural control uses a neural network as the controller or as part of the controller.",
+        "It can learn from data. It is used when the system is complex or non-linear.",
+        "This connects to control systems, machine learning, and adaptive control. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 98
+    },
+    {
+      "id": "note_electric_fields_optimal_control",
+      "nodeId": "entity_control_systems",
+      "title": "Optimal control",
+      "label": "Optimal control",
+      "blocks": [
+        "Optimal control finds the control that minimizes a cost function.",
+        "It is used when there is a clear goal and constraints. It is the basis for model predictive control.",
+        "This connects to model predictive control and to control systems. It is a design method.",
+        "Status: condensed. This is a design method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 99
+    },
+    {
+      "id": "note_electric_fields_lqr",
+      "nodeId": "electric_fields",
+      "title": "Linear quadratic regulator",
+      "label": "Linear quadratic regulator",
+      "blocks": [
+        "A linear quadratic regulator is an optimal controller for a linear system with a quadratic cost.",
+        "It balances state error and control effort. It is computed from the system matrices.",
+        "This connects to optimal control and to state space. It is a controller.",
+        "Status: condensed. This is a controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 100
+    },
+    {
+      "id": "note_electric_fields_lqg",
+      "nodeId": "electric_fields",
+      "title": "Linear quadratic Gaussian",
+      "label": "Linear quadratic Gaussian",
+      "blocks": [
+        "Linear quadratic Gaussian control combines an LQR with a Kalman filter.",
+        "It handles noise in the measurements and in the system. It is optimal for linear systems with Gaussian noise.",
+        "This connects to LQR, Kalman filter, and optimal control. It is a controller.",
+        "Status: condensed. This is a controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 101
+    },
+    {
+      "id": "note_electric_fields_h_infinity",
+      "nodeId": "entity_control_systems",
+      "title": "H-infinity control",
+      "label": "H-infinity control",
+      "blocks": [
+        "H-infinity control designs a controller that minimizes the worst-case gain from disturbance to error.",
+        "It is used for robust control. It handles uncertainty and disturbances.",
+        "This connects to robustness and to optimal control. It is a robust controller.",
+        "Status: condensed. This is a robust controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 102
+    },
+    {
+      "id": "note_electric_fields_sliding_mode",
+      "nodeId": "entity_control_systems",
+      "title": "Sliding mode control",
+      "label": "Sliding mode control",
+      "blocks": [
+        "Sliding mode control drives the system to a sliding surface and keeps it there.",
+        "It is robust to disturbances and parameter variations. It can cause chattering if not designed carefully.",
+        "This connects to robustness and to control systems. It is a robust control method.",
+        "Status: condensed. This is a robust control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 103
+    },
+    {
+      "id": "note_electric_fields_backstepping",
+      "nodeId": "entity_control_systems",
+      "title": "Backstepping",
+      "label": "Backstepping",
+      "blocks": [
+        "Backstepping is a recursive design method for non-linear systems.",
+        "It stabilizes the system step by step. It is used for systems that can be written in a strict-feedback form.",
+        "This connects to non-linear control and to stability. It is a design method.",
+        "Status: condensed. This is a design method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 104
+    },
+    {
+      "id": "note_electric_fields_passivity",
+      "nodeId": "entity_control_systems",
+      "title": "Passivity",
+      "label": "Passivity",
+      "blocks": [
+        "Passivity is a property of a system that does not generate energy.",
+        "A passive system is stable when connected to another passive system. It is used in control design.",
+        "This connects to stability and to control systems. It is a system property.",
+        "Status: condensed. This is a system property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 105
+    },
+    {
+      "id": "note_electric_fields_dissipativity",
+      "nodeId": "entity_control_systems",
+      "title": "Dissipativity",
+      "label": "Dissipativity",
+      "blocks": [
+        "Dissipativity is a generalization of passivity.",
+        "A dissipative system dissipates energy according to a supply rate. It is used in control design and in stability analysis.",
+        "This connects to passivity and to stability. It is a system property.",
+        "Status: condensed. This is a system property."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 106
+    },
+    {
+      "id": "note_electric_fields_lyapunov",
+      "nodeId": "entity_control_systems",
+      "title": "Lyapunov stability",
+      "label": "Lyapunov stability",
+      "blocks": [
+        "Lyapunov stability is a method to prove stability without solving the system equations.",
+        "It uses a Lyapunov function that decreases along the system trajectories. If such a function exists, the system is stable.",
+        "This connects to stability and to non-linear systems. It is a stability test.",
+        "Status: condensed. This is a stability test."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 107
+    },
+    {
+      "id": "note_electric_fields_invariant_set",
+      "nodeId": "entity_control_systems",
+      "title": "Invariant set",
+      "label": "Invariant set",
+      "blocks": [
+        "An invariant set is a set that the system stays in once it enters.",
+        "It is used in stability analysis and in control design. LaSalle's theorem uses invariant sets.",
+        "This connects to Lyapunov stability and to control systems. It is a concept in stability.",
+        "Status: condensed. This is a concept in stability."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 108
+    },
+    {
+      "id": "note_electric_fields_hybrid_systems",
+      "nodeId": "entity_control_systems",
+      "title": "Hybrid systems",
+      "label": "Hybrid systems",
+      "blocks": [
+        "A hybrid system has both continuous and discrete dynamics.",
+        "It switches between modes. It is used in power electronics, robotics, and embedded systems.",
+        "This connects to control systems and to Electronics. It is a system type.",
+        "Status: condensed. This is a system type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 109
+    },
+    {
+      "id": "note_electric_fields_switched_systems",
+      "nodeId": "entity_control_systems",
+      "title": "Switched systems",
+      "label": "Switched systems",
+      "blocks": [
+        "A switched system is a hybrid system that switches between continuous subsystems.",
+        "Stability depends on the switching. It is used in power converters and in control.",
+        "This connects to hybrid systems and to stability. It is a system type.",
+        "Status: condensed. This is a system type."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 110
+    },
+    {
+      "id": "note_electric_fields_event_triggered",
+      "nodeId": "entity_control_systems",
+      "title": "Event-triggered control",
+      "label": "Event-triggered control",
+      "blocks": [
+        "Event-triggered control updates the control only when a condition is met.",
+        "It reduces communication and computation. It is used in networked control and in embedded systems.",
+        "This connects to digital control and to hybrid systems. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 111
+    },
+    {
+      "id": "note_electric_fields_self_triggered",
+      "nodeId": "entity_control_systems",
+      "title": "Self-triggered control",
+      "label": "Self-triggered control",
+      "blocks": [
+        "Self-triggered control computes the next update time in advance.",
+        "It does not need continuous monitoring. It is used in embedded systems and in networked control.",
+        "This connects to event-triggered control and to digital control. It is a control method.",
+        "Status: condensed. This is a control method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 112
+    },
+    {
+      "id": "note_electric_fields_networked_control",
+      "nodeId": "entity_control_systems",
+      "title": "Networked control",
+      "label": "Networked control",
+      "blocks": [
+        "Networked control is control over a communication network.",
+        "It must handle delays, packet loss, and limited bandwidth. It is used in distributed systems and in the Internet of Things.",
+        "This connects to digital control, event-triggered control, and communication. It is a control architecture.",
+        "Status: condensed. This is a control architecture."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 113
+    },
+    {
+      "id": "note_electric_fields_multi_agent",
+      "nodeId": "entity_control_systems",
+      "title": "Multi-agent systems",
+      "label": "Multi-agent systems",
+      "blocks": [
+        "A multi-agent system is a system of multiple controllers that cooperate.",
+        "It is used in robotics, in power systems, and in distributed control. Consensus and formation control are common goals.",
+        "This connects to networked control and to control systems. It is a system architecture.",
+        "Status: condensed. This is a system architecture."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 114
+    },
+    {
+      "id": "note_electric_fields_consensus",
+      "nodeId": "entity_control_systems",
+      "title": "Consensus",
+      "label": "Consensus",
+      "blocks": [
+        "Consensus is when multiple agents agree on a value.",
+        "It is a goal in multi-agent systems. It is used in distributed control and in blockchain.",
+        "This connects to multi-agent systems and to networked control. It is a coordination goal.",
+        "Status: condensed. This is a coordination goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 115
+    },
+    {
+      "id": "note_electric_fields_formation_control",
+      "nodeId": "entity_control_systems",
+      "title": "Formation control",
+      "label": "Formation control",
+      "blocks": [
+        "Formation control is when multiple agents maintain a geometric pattern.",
+        "It is used in robotics, in drones, and in satellite constellations. It requires communication and coordination.",
+        "This connects to multi-agent systems and to consensus. It is a coordination goal.",
+        "Status: condensed. This is a coordination goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 116
+    },
+    {
+      "id": "note_electric_fields_flocking",
+      "nodeId": "entity_control_systems",
+      "title": "Flocking",
+      "label": "Flocking",
+      "blocks": [
+        "Flocking is when agents move together like a flock of birds.",
+        "It uses local rules for alignment, cohesion, and separation. It is used in robotics and in swarm systems.",
+        "This connects to multi-agent systems and to formation control. It is a coordination behavior.",
+        "Status: condensed. This is a coordination behavior."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 117
+    },
+    {
+      "id": "note_electric_fields_swarm",
+      "nodeId": "entity_control_systems",
+      "title": "Swarm systems",
+      "label": "Swarm systems",
+      "blocks": [
+        "A swarm system is a large number of simple agents that cooperate.",
+        "It is robust and scalable. It is used in robotics, in optimization, and in distributed sensing.",
+        "This connects to multi-agent systems and to flocking. It is a system architecture.",
+        "Status: condensed. This is a system architecture."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 118
+    },
+    {
+      "id": "note_electric_fields_distributed_optimization",
+      "nodeId": "electric_fields",
+      "title": "Distributed optimization",
+      "label": "Distributed optimization",
+      "blocks": [
+        "Distributed optimization is when multiple agents solve an optimization problem together.",
+        "Each agent has local information. They communicate to reach a solution. It is used in power systems and in sensor networks.",
+        "This connects to multi-agent systems and to optimization. It is a computation method.",
+        "Status: condensed. This is a computation method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 119
+    },
+    {
+      "id": "note_electric_fields_game_theory_control",
+      "nodeId": "entity_control_systems",
+      "title": "Game-theoretic control",
+      "label": "Game-theoretic control",
+      "blocks": [
+        "Game-theoretic control models agents as players in a game.",
+        "Each agent optimizes its own objective. It is used in economics, in power systems, and in multi-agent systems.",
+        "This connects to multi-agent systems and to optimization. It is a modeling approach.",
+        "Status: condensed. This is a modeling approach."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 120
+    },
+    {
+      "id": "note_electric_fields_mean_field",
+      "nodeId": "entity_control_systems",
+      "title": "Mean-field control",
+      "label": "Mean-field control",
+      "blocks": [
+        "Mean-field control is control of a large number of agents where each agent interacts with the average of the others.",
+        "It simplifies the analysis of large systems. It is used in economics and in large-scale systems.",
+        "This connects to multi-agent systems and to game theory. It is an approximation method.",
+        "Status: condensed. This is an approximation method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 121
+    },
+    {
+      "id": "note_electric_fields_reinforcement_learning_control",
+      "nodeId": "entity_control_systems",
+      "title": "Reinforcement learning control",
+      "label": "Reinforcement learning control",
+      "blocks": [
+        "Reinforcement learning control learns a control policy from interaction with the system.",
+        "It does not need a model. It is used when the system is complex or unknown.",
+        "This connects to neural control, adaptive control, and machine learning. It is a learning method.",
+        "Status: condensed. This is a learning method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 122
+    },
+    {
+      "id": "note_electric_fields_imitation_learning",
+      "nodeId": "electric_fields",
+      "title": "Imitation learning",
+      "label": "Imitation learning",
+      "blocks": [
+        "Imitation learning learns a control policy by observing an expert.",
+        "It does not need a reward function. It is used in robotics and in autonomous systems.",
+        "This connects to reinforcement learning and to control systems. It is a learning method.",
+        "Status: condensed. This is a learning method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 123
+    },
+    {
+      "id": "note_electric_fields_transfer_learning",
+      "nodeId": "electric_fields",
+      "title": "Transfer learning",
+      "label": "Transfer learning",
+      "blocks": [
+        "Transfer learning uses knowledge from one task to improve learning on another.",
+        "It reduces the data needed for a new task. It is used in machine learning and in control.",
+        "This connects to reinforcement learning and to neural control. It is a learning method.",
+        "Status: condensed. This is a learning method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 124
+    },
+    {
+      "id": "note_electric_fields_meta_learning",
+      "nodeId": "electric_fields",
+      "title": "Meta-learning",
+      "label": "Meta-learning",
+      "blocks": [
+        "Meta-learning learns how to learn.",
+        "It adapts quickly to new tasks. It is used in machine learning and in adaptive control.",
+        "This connects to transfer learning and to adaptive control. It is a learning method.",
+        "Status: condensed. This is a learning method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 125
+    },
+    {
+      "id": "note_electric_fields_safe_learning",
+      "nodeId": "electric_fields",
+      "title": "Safe learning",
+      "label": "Safe learning",
+      "blocks": [
+        "Safe learning ensures that a learning system does not violate constraints during learning.",
+        "It is used when safety is critical. It combines learning with guarantees.",
+        "This connects to reinforcement learning and to control systems. It is a learning constraint.",
+        "Status: condensed. This is a learning constraint."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 126
+    },
+    {
+      "id": "note_electric_fields_explainable_control",
+      "nodeId": "entity_control_systems",
+      "title": "Explainable control",
+      "label": "Explainable control",
+      "blocks": [
+        "Explainable control is control that can be understood by a human.",
+        "It is important for safety-critical systems. It combines learning with interpretability.",
+        "This connects to safe learning and to control systems. It is a design goal.",
+        "Status: condensed. This is a design goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 127
+    },
+    {
+      "id": "note_electric_fields_verifiable_control",
+      "nodeId": "entity_control_systems",
+      "title": "Verifiable control",
+      "label": "Verifiable control",
+      "blocks": [
+        "Verifiable control is control that can be proven to meet requirements.",
+        "It uses formal methods. It is used in safety-critical systems.",
+        "This connects to safe learning and to control systems. It is a design goal.",
+        "Status: condensed. This is a design goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 128
+    },
+    {
+      "id": "note_electric_fields_formal_methods",
+      "nodeId": "electric_fields",
+      "title": "Formal methods",
+      "label": "Formal methods",
+      "blocks": [
+        "Formal methods use mathematics to prove that a system meets its requirements.",
+        "They are used in safety-critical systems. They can verify controllers and software.",
+        "This connects to verifiable control and to safety. They are verification tools.",
+        "Status: condensed. These are verification tools."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 129
+    },
+    {
+      "id": "note_electric_fields_model_checking",
+      "nodeId": "electric_fields",
+      "title": "Model checking",
+      "label": "Model checking",
+      "blocks": [
+        "Model checking is a formal method that checks if a model satisfies a property.",
+        "It explores all possible states. It is used to verify controllers and protocols.",
+        "This connects to formal methods and to verifiable control. It is a verification tool.",
+        "Status: condensed. This is a verification tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 130
+    },
+    {
+      "id": "note_electric_fields_theorem_proving",
+      "nodeId": "electric_fields",
+      "title": "Theorem proving",
+      "label": "Theorem proving",
+      "blocks": [
+        "Theorem proving is a formal method that proves properties using logic.",
+        "It is used to verify software and controllers. It requires a formal specification.",
+        "This connects to formal methods and to verifiable control. It is a verification tool.",
+        "Status: condensed. This is a verification tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 131
+    },
+    {
+      "id": "note_electric_fields_runtime_verification",
+      "nodeId": "electric_fields",
+      "title": "Runtime verification",
+      "label": "Runtime verification",
+      "blocks": [
+        "Runtime verification checks properties while the system is running.",
+        "It can detect violations and trigger recovery. It is used in safety-critical systems.",
+        "This connects to formal methods and to safe learning. It is a verification method.",
+        "Status: condensed. This is a verification method."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 132
+    },
+    {
+      "id": "note_electric_fields_fault_tolerance",
+      "nodeId": "electric_fields",
+      "title": "Fault tolerance",
+      "label": "Fault tolerance",
+      "blocks": [
+        "Fault tolerance is the ability of a system to continue operating despite faults.",
+        "It uses redundancy, detection, and recovery. It is required in safety-critical systems.",
+        "This connects to reliability and to control systems. It is a design goal.",
+        "Status: condensed. This is a design goal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 133
+    },
+    {
+      "id": "note_electric_fields_redundancy",
+      "nodeId": "electric_fields",
+      "title": "Redundancy",
+      "label": "Redundancy",
+      "blocks": [
+        "Redundancy is having backup components or systems.",
+        "It improves reliability and fault tolerance. It is used in safety-critical systems.",
+        "This connects to fault tolerance and to reliability. It is a design technique.",
+        "Status: condensed. This is a design technique."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 134
+    },
+    {
+      "id": "note_electric_fields_fail_safe",
+      "nodeId": "electric_fields",
+      "title": "Fail-safe",
+      "label": "Fail-safe",
+      "blocks": [
+        "Fail-safe is a design that fails to a safe state.",
+        "If a component fails, the system goes to a state that does not cause harm. It is required in safety-critical systems.",
+        "This connects to fault tolerance and to safety. It is a design principle.",
+        "Status: condensed. This is a design principle."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 135
+    },
+    {
+      "id": "note_electric_fields_fail_operational",
+      "nodeId": "electric_fields",
+      "title": "Fail-operational",
+      "label": "Fail-operational",
+      "blocks": [
+        "Fail-operational is a design that continues to operate after a failure.",
+        "It requires redundancy. It is used in systems where stopping is not acceptable.",
+        "This connects to redundancy and to fault tolerance. It is a design principle.",
+        "Status: condensed. This is a design principle."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 136
+    },
+    {
+      "id": "note_electric_fields_graceful_degradation",
+      "nodeId": "electric_fields",
+      "title": "Graceful degradation",
+      "label": "Graceful degradation",
+      "blocks": [
+        "Graceful degradation is a design that reduces functionality when a failure occurs.",
+        "It maintains partial operation. It is used in systems where full failure is not acceptable.",
+        "This connects to fault tolerance and to reliability. It is a design principle.",
+        "Status: condensed. This is a design principle."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 137
+    },
+    {
+      "id": "note_electric_fields_watchdog",
+      "nodeId": "electric_fields",
+      "title": "Watchdog",
+      "label": "Watchdog",
+      "blocks": [
+        "A watchdog is a timer that resets the system if it is not refreshed.",
+        "It detects hangs and crashes. It is used in embedded systems and in safety-critical systems.",
+        "This connects to fault tolerance and to Electronics. It is a safety mechanism.",
+        "Status: condensed. This is a safety mechanism."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 138
+    },
+    {
+      "id": "note_electric_fields_watchdog_timer",
+      "nodeId": "electric_fields",
+      "title": "Watchdog timer",
+      "label": "Watchdog timer",
+      "blocks": [
+        "A watchdog timer resets the system if it is not refreshed within a time limit. It detects hangs. It is used in embedded systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 139
+    },
+    {
+      "id": "note_electric_fields_brownout_detection",
+      "nodeId": "electric_fields",
+      "title": "Brownout detection",
+      "label": "Brownout detection",
+      "blocks": [
+        "Brownout detection resets the system when the voltage drops below a threshold. It prevents corrupted operation. It is used in microcontrollers.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 140
+    },
+    {
+      "id": "note_electric_fields_power_on_reset",
+      "nodeId": "electric_fields",
+      "title": "Power-on reset",
+      "label": "Power-on reset",
+      "blocks": [
+        "Power-on reset holds the system in reset until the power is stable. It ensures a clean start. It is used in every microcontroller.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 141
+    },
+    {
+      "id": "note_electric_fields_clock_failure_detection",
+      "nodeId": "entity_operating_systems",
+      "title": "Clock failure detection",
+      "label": "Clock failure detection",
+      "blocks": [
+        "Clock failure detection resets the system if the clock stops. It prevents a hung processor. It is used in safety-critical systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 142
+    },
+    {
+      "id": "note_electric_fields_memory_protection",
+      "nodeId": "electric_fields",
+      "title": "Memory protection",
+      "label": "Memory protection",
+      "blocks": [
+        "Memory protection prevents a program from accessing memory it should not. It is used in operating systems and in safety-critical systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 143
+    },
+    {
+      "id": "note_electric_fields_stack_overflow_protection",
+      "nodeId": "electric_fields",
+      "title": "Stack overflow protection",
+      "label": "Stack overflow protection",
+      "blocks": [
+        "Stack overflow protection detects when the stack grows too large. It prevents corruption. It is used in embedded systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 144
+    },
+    {
+      "id": "note_electric_fields_error_correcting_code",
+      "nodeId": "electric_fields",
+      "title": "Error-correcting code",
+      "label": "Error-correcting code",
+      "blocks": [
+        "Error-correcting code detects and corrects memory errors. It is used in servers and in safety-critical systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 145
+    },
+    {
+      "id": "note_electric_fields_parity",
+      "nodeId": "electric_fields",
+      "title": "Parity",
+      "label": "Parity",
+      "blocks": [
+        "Parity is a simple error-detection method. It adds a bit so the total number of 1s is even or odd. It detects single-bit errors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 146
+    },
+    {
+      "id": "note_electric_fields_crc",
+      "nodeId": "electric_fields",
+      "title": "CRC",
+      "label": "CRC",
+      "blocks": [
+        "CRC is a checksum that detects errors in data. It is used in communication and in storage. It is stronger than parity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 147
+    },
+    {
+      "id": "note_electric_fields_checksum",
+      "nodeId": "electric_fields",
+      "title": "Checksum",
+      "label": "Checksum",
+      "blocks": [
+        "A checksum is a value computed from data to detect errors. It is used in communication and in files. It is simpler than CRC.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 148
+    },
+    {
+      "id": "note_electric_fields_heartbeat",
+      "nodeId": "electric_fields",
+      "title": "Heartbeat",
+      "label": "Heartbeat",
+      "blocks": [
+        "A heartbeat is a periodic signal that shows a system is alive. If it stops, the system is assumed failed. It is used in distributed systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 149
+    },
+    {
+      "id": "note_electric_fields_timeout",
+      "nodeId": "electric_fields",
+      "title": "Timeout",
+      "label": "Timeout",
+      "blocks": [
+        "A timeout is a limit on how long an operation can take. If it is exceeded, the operation fails. It is used in communication and in control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 150
+    },
+    {
+      "id": "note_electric_fields_retry",
+      "nodeId": "electric_fields",
+      "title": "Retry",
+      "label": "Retry",
+      "blocks": [
+        "A retry is attempting an operation again after a failure. It is used in communication and in control. It must have a limit.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 151
+    },
+    {
+      "id": "note_electric_fields_backoff",
+      "nodeId": "electric_fields",
+      "title": "Backoff",
+      "label": "Backoff",
+      "blocks": [
+        "Backoff is waiting longer between retries. It prevents overload. It is used in communication and in distributed systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 152
+    },
+    {
+      "id": "note_electric_fields_circuit_breaker",
+      "nodeId": "electric_fields",
+      "title": "Circuit breaker",
+      "label": "Circuit breaker",
+      "blocks": [
+        "A circuit breaker stops calling a failing service. It prevents cascading failures. It is used in distributed systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 153
+    },
+    {
+      "id": "note_electric_fields_rate_limiting",
+      "nodeId": "electric_fields",
+      "title": "Rate limiting",
+      "label": "Rate limiting",
+      "blocks": [
+        "Rate limiting restricts how often an operation can be called. It prevents overload. It is used in APIs and in control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 154
+    },
+    {
+      "id": "note_electric_fields_debouncing",
+      "nodeId": "electric_fields",
+      "title": "Debouncing",
+      "label": "Debouncing",
+      "blocks": [
+        "Debouncing ignores rapid repeated signals. It is used for buttons and for noisy inputs. It prevents false triggers.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 155
+    },
+    {
+      "id": "note_electric_fields_throttling",
+      "nodeId": "electric_fields",
+      "title": "Throttling",
+      "label": "Throttling",
+      "blocks": [
+        "Throttling limits the rate of an operation. It is similar to rate limiting. It is used in control and in communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 156
+    },
+    {
+      "id": "note_electric_fields_priority",
+      "nodeId": "electric_fields",
+      "title": "Priority",
+      "label": "Priority",
+      "blocks": [
+        "Priority is the order in which tasks are handled. Higher priority tasks run first. It is used in operating systems and in control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 157
+    },
+    {
+      "id": "note_electric_fields_scheduling",
+      "nodeId": "entity_operating_systems",
+      "title": "Scheduling",
+      "label": "Scheduling",
+      "blocks": [
+        "Scheduling is deciding which task runs when. It is used in operating systems and in control systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 158
+    },
+    {
+      "id": "note_electric_fields_preemption",
+      "nodeId": "electric_fields",
+      "title": "Preemption",
+      "label": "Preemption",
+      "blocks": [
+        "Preemption is interrupting a running task to run a higher-priority task. It is used in real-time systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 159
+    },
+    {
+      "id": "note_electric_fields_deadline",
+      "nodeId": "electric_fields",
+      "title": "Deadline",
+      "label": "Deadline",
+      "blocks": [
+        "A deadline is the time by which a task must complete. Missing a deadline is a failure in real-time systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 160
+    },
+    {
+      "id": "note_electric_fields_jitter",
+      "nodeId": "electric_fields",
+      "title": "Jitter",
+      "label": "Jitter",
+      "blocks": [
+        "Jitter is variation in timing. It is unwanted in real-time systems. It is managed by scheduling and by buffering.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 161
+    },
+    {
+      "id": "note_electric_fields_latency",
+      "nodeId": "electric_fields",
+      "title": "Latency",
+      "label": "Latency",
+      "blocks": [
+        "Latency is the delay between a request and a response. It is a performance measure. It is managed by design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 162
+    },
+    {
+      "id": "note_electric_fields_throughput",
+      "nodeId": "electric_fields",
+      "title": "Throughput",
+      "label": "Throughput",
+      "blocks": [
+        "Throughput is the amount of work done per unit time. It is a performance measure. It is limited by bottlenecks.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 163
+    },
+    {
+      "id": "note_electric_fields_bottleneck",
+      "nodeId": "electric_fields",
+      "title": "Bottleneck",
+      "label": "Bottleneck",
+      "blocks": [
+        "A bottleneck is the part of a system that limits throughput. Improving it improves the system. It is found by measurement.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 164
+    },
+    {
+      "id": "note_electric_fields_queuing",
+      "nodeId": "electric_fields",
+      "title": "Queuing",
+      "label": "Queuing",
+      "blocks": [
+        "Queuing is waiting for a resource. It happens when demand exceeds capacity. It is managed by scheduling and by capacity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 165
+    },
+    {
+      "id": "note_electric_fields_buffering",
+      "nodeId": "entity_operating_systems",
+      "title": "Buffering",
+      "label": "Buffering",
+      "blocks": [
+        "Buffering is storing data temporarily. It smooths variations in rate. It is used in communication and in control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 166
+    },
+    {
+      "id": "note_electric_fields_caching",
+      "nodeId": "electric_fields",
+      "title": "Caching",
+      "label": "Caching",
+      "blocks": [
+        "Caching is storing frequently used data for fast access. It improves performance. It must be invalidated when data changes.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 167
+    },
+    {
+      "id": "note_electric_fields_prefetching",
+      "nodeId": "electric_fields",
+      "title": "Prefetching",
+      "label": "Prefetching",
+      "blocks": [
+        "Prefetching is loading data before it is needed. It reduces latency. It is used in processors and in systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 168
+    },
+    {
+      "id": "note_electric_fields_pipelining",
+      "nodeId": "electric_fields",
+      "title": "Pipelining",
+      "label": "Pipelining",
+      "blocks": [
+        "Pipelining is overlapping stages of a process. It increases throughput. It is used in processors and in control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 169
+    },
+    {
+      "id": "note_electric_fields_parallelism",
+      "nodeId": "entity_operating_systems",
+      "title": "Parallelism",
+      "label": "Parallelism",
+      "blocks": [
+        "Parallelism is doing multiple things at once. It increases throughput. It requires coordination.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 170
+    },
+    {
+      "id": "note_electric_fields_concurrency",
+      "nodeId": "entity_operating_systems",
+      "title": "Concurrency",
+      "label": "Concurrency",
+      "blocks": [
+        "Concurrency is managing multiple tasks that overlap in time. It is not the same as parallelism. It is used in operating systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 171
+    },
+    {
+      "id": "note_electric_fields_synchronization",
+      "nodeId": "entity_operating_systems",
+      "title": "Synchronization",
+      "label": "Synchronization",
+      "blocks": [
+        "Synchronization is coordinating tasks so they do not conflict. It uses locks, semaphores, and barriers. It is required for concurrency.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 172
+    },
+    {
+      "id": "note_electric_fields_lock",
+      "nodeId": "entity_operating_systems",
+      "title": "Lock",
+      "label": "Lock",
+      "blocks": [
+        "A lock prevents concurrent access to a resource. It is used for synchronization. It can cause deadlock if not managed.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 173
+    },
+    {
+      "id": "note_electric_fields_deadlock",
+      "nodeId": "entity_operating_systems",
+      "title": "Deadlock",
+      "label": "Deadlock",
+      "blocks": [
+        "Deadlock is when tasks wait for each other and none can proceed. It is prevented by ordering locks or by timeout.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 174
+    },
+    {
+      "id": "note_electric_fields_livelock",
+      "nodeId": "entity_operating_systems",
+      "title": "Livelock",
+      "label": "Livelock",
+      "blocks": [
+        "Livelock is when tasks keep changing state but make no progress. It is similar to deadlock but the tasks are active. It is prevented by backoff.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 175
+    },
+    {
+      "id": "note_electric_fields_starvation",
+      "nodeId": "entity_operating_systems",
+      "title": "Starvation",
+      "label": "Starvation",
+      "blocks": [
+        "Starvation is when a task never gets the resource it needs. It happens when higher-priority tasks always run. It is prevented by aging or by fair scheduling.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 176
+    },
+    {
+      "id": "note_electric_fields_fairness",
+      "nodeId": "electric_fields",
+      "title": "Fairness",
+      "label": "Fairness",
+      "blocks": [
+        "Fairness is giving each task a fair share of resources. It prevents starvation. It is a scheduling goal.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 177
+    },
+    {
+      "id": "note_electric_fields_aging",
+      "nodeId": "electric_fields",
+      "title": "Aging",
+      "label": "Aging",
+      "blocks": [
+        "Aging is increasing the priority of a waiting task over time. It prevents starvation. It is used in scheduling.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 178
+    },
+    {
+      "id": "note_electric_fields_mutex",
+      "nodeId": "entity_operating_systems",
+      "title": "Mutex",
+      "label": "Mutex",
+      "blocks": [
+        "A mutex is a lock that allows only one task to access a resource. It is used for synchronization. It is simpler than a semaphore.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 179
+    },
+    {
+      "id": "note_electric_fields_semaphore",
+      "nodeId": "entity_operating_systems",
+      "title": "Semaphore",
+      "label": "Semaphore",
+      "blocks": [
+        "A semaphore is a counter that controls access to a resource. It can allow multiple tasks. It is used for synchronization.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 180
+    },
+    {
+      "id": "note_electric_fields_barrier",
+      "nodeId": "entity_operating_systems",
+      "title": "Barrier",
+      "label": "Barrier",
+      "blocks": [
+        "A barrier is a point where tasks wait until all have arrived. It is used for synchronization in parallel systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 181
+    },
+    {
+      "id": "note_electric_fields_condition_variable",
+      "nodeId": "electric_fields",
+      "title": "Condition variable",
+      "label": "Condition variable",
+      "blocks": [
+        "A condition variable lets a task wait for a condition. It is used with a lock. It is used for synchronization.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 182
+    },
+    {
+      "id": "note_electric_fields_atomic_operation",
+      "nodeId": "electric_fields",
+      "title": "Atomic operation",
+      "label": "Atomic operation",
+      "blocks": [
+        "An atomic operation completes without interruption. It is used for synchronization without locks. It is faster than a lock for simple operations.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 183
+    },
+    {
+      "id": "note_electric_fields_memory_barrier",
+      "nodeId": "entity_operating_systems",
+      "title": "Memory barrier",
+      "label": "Memory barrier",
+      "blocks": [
+        "A memory barrier ensures that memory operations complete in order. It is used in multi-core systems. It prevents reordering.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 184
+    },
+    {
+      "id": "note_electric_fields_race_condition",
+      "nodeId": "electric_fields",
+      "title": "Race condition",
+      "label": "Race condition",
+      "blocks": [
+        "A race condition is when the result depends on the timing of tasks. It is a bug. It is prevented by synchronization.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 185
+    },
+    {
+      "id": "note_electric_fields_critical_section",
+      "nodeId": "electric_fields",
+      "title": "Critical section",
+      "label": "Critical section",
+      "blocks": [
+        "A critical section is code that accesses a shared resource. It must be protected by a lock. It is part of synchronization.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 186
+    },
+    {
+      "id": "note_electric_fields_thread",
+      "nodeId": "entity_operating_systems",
+      "title": "Thread",
+      "label": "Thread",
+      "blocks": [
+        "A thread is a sequence of instructions that can run concurrently. It shares memory with other threads in the same process. It is lighter than a process.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 187
+    },
+    {
+      "id": "note_electric_fields_process",
+      "nodeId": "entity_operating_systems",
+      "title": "Process",
+      "label": "Process",
+      "blocks": [
+        "A process is a running program with its own memory. It is heavier than a thread. It is isolated from other processes.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 188
+    },
+    {
+      "id": "note_electric_fields_context_switch",
+      "nodeId": "entity_operating_systems",
+      "title": "Context switch",
+      "label": "Context switch",
+      "blocks": [
+        "A context switch is saving the state of one task and loading another. It has a cost. It is done by the scheduler.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 189
+    },
+    {
+      "id": "note_electric_fields_interrupt",
+      "nodeId": "entity_operating_systems",
+      "title": "Interrupt",
+      "label": "Interrupt",
+      "blocks": [
+        "An interrupt is a signal that pauses the current task to handle an event. It is used for I/O and for timers. It must be short.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 190
+    },
+    {
+      "id": "note_electric_fields_interrupt_handler",
+      "nodeId": "entity_operating_systems",
+      "title": "Interrupt handler",
+      "label": "Interrupt handler",
+      "blocks": [
+        "An interrupt handler is the code that runs when an interrupt occurs. It must be fast. It is used in embedded systems and in operating systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 191
+    },
+    {
+      "id": "note_electric_fields_polling",
+      "nodeId": "entity_operating_systems",
+      "title": "Polling",
+      "label": "Polling",
+      "blocks": [
+        "Polling is checking a condition repeatedly. It uses CPU time. It is simpler than interrupts but less efficient.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 192
+    },
+    {
+      "id": "note_electric_fields_event-driven",
+      "nodeId": "electric_fields",
+      "title": "Event-driven",
+      "label": "Event-driven",
+      "blocks": [
+        "Event-driven is a design where the system reacts to events. It is used in user interfaces and in embedded systems. It is efficient.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 193
+    },
+    {
+      "id": "note_electric_fields_callback",
+      "nodeId": "electric_fields",
+      "title": "Callback",
+      "label": "Callback",
+      "blocks": [
+        "A callback is a function that is called when an event occurs. It is used in event-driven systems. It must not block.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 194
+    },
+    {
+      "id": "note_electric_fields_state_machine",
+      "nodeId": "electric_fields",
+      "title": "State machine",
+      "label": "State machine",
+      "blocks": [
+        "A state machine is a model of a system with states and transitions. It is used in control and in protocols. It is predictable.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 195
+    },
+    {
+      "id": "note_electric_fields_finite_state_machine",
+      "nodeId": "electric_fields",
+      "title": "Finite state machine",
+      "label": "Finite state machine",
+      "blocks": [
+        "A finite state machine has a finite number of states. It is used in digital logic and in protocols. It is a type of state machine.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 196
+    },
+    {
+      "id": "note_electric_fields_hierarchical_state_machine",
+      "nodeId": "electric_fields",
+      "title": "Hierarchical state machine",
+      "label": "Hierarchical state machine",
+      "blocks": [
+        "A hierarchical state machine has states that contain other states. It reduces complexity. It is used in complex control.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 197
+    },
+    {
+      "id": "note_electric_fields_petri_net",
+      "nodeId": "electric_fields",
+      "title": "Petri net",
+      "label": "Petri net",
+      "blocks": [
+        "A Petri net is a model of concurrent systems. It has places, transitions, and tokens. It is used for analysis of concurrent systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 198
+    },
+    {
+      "id": "note_electric_fields_protocol",
+      "nodeId": "electric_fields",
+      "title": "Protocol",
+      "label": "Protocol",
+      "blocks": [
+        "A protocol is a set of rules for communication. It defines the format and the sequence of messages. It is used in networks and in systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 199
+    },
+    {
+      "id": "note_electric_fields_handshake",
+      "nodeId": "electric_fields",
+      "title": "Handshake",
+      "label": "Handshake",
+      "blocks": [
+        "A handshake is an exchange of messages to establish a connection. It is used in protocols. It confirms both sides are ready.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 200
+    },
+    {
+      "id": "note_electric_fields_acknowledgment",
+      "nodeId": "electric_fields",
+      "title": "Acknowledgment",
+      "label": "Acknowledgment",
+      "blocks": [
+        "An acknowledgment is a message that confirms receipt. It is used in reliable communication. It can be positive or negative.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 201
+    },
+    {
+      "id": "note_electric_fields_sequence_number",
+      "nodeId": "electric_fields",
+      "title": "Sequence number",
+      "label": "Sequence number",
+      "blocks": [
+        "A sequence number identifies the order of messages. It is used to detect lost or duplicate messages. It is part of reliable protocols.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 202
+    },
+    {
+      "id": "note_electric_fields_window",
+      "nodeId": "electric_fields",
+      "title": "Window",
+      "label": "Window",
+      "blocks": [
+        "A window is the number of messages that can be sent before an acknowledgment is required. It controls flow. It is used in protocols.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 203
+    },
+    {
+      "id": "note_electric_fields_flow_control",
+      "nodeId": "entity_control_systems",
+      "title": "Flow control",
+      "label": "Flow control",
+      "blocks": [
+        "Flow control prevents a sender from overwhelming a receiver. It uses windows or credits. It is part of reliable communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 204
+    },
+    {
+      "id": "note_electric_fields_congestion_control",
+      "nodeId": "entity_control_systems",
+      "title": "Congestion control",
+      "label": "Congestion control",
+      "blocks": [
+        "Congestion control prevents a network from being overloaded. It reduces the sending rate when congestion is detected. It is used in networks.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 205
+    },
+    {
+      "id": "note_electric_fields_error_detection",
+      "nodeId": "electric_fields",
+      "title": "Error detection",
+      "label": "Error detection",
+      "blocks": [
+        "Error detection finds errors in data. It uses parity, checksums, or CRC. It does not correct errors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 206
+    },
+    {
+      "id": "note_electric_fields_error_correction",
+      "nodeId": "electric_fields",
+      "title": "Error correction",
+      "label": "Error correction",
+      "blocks": [
+        "Error correction finds and fixes errors in data. It uses codes like Hamming or Reed-Solomon. It is stronger than detection.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 207
+    },
+    {
+      "id": "note_electric_fields_forward_error_correction",
+      "nodeId": "electric_fields",
+      "title": "Forward error correction",
+      "label": "Forward error correction",
+      "blocks": [
+        "Forward error correction adds redundancy so the receiver can correct errors without retransmission. It is used in noisy channels.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 208
+    },
+    {
+      "id": "note_electric_fields_automatic_repeat_request",
+      "nodeId": "electric_fields",
+      "title": "Automatic repeat request",
+      "label": "Automatic repeat request",
+      "blocks": [
+        "Automatic repeat request retransmits data when an error is detected. It requires acknowledgments. It is used in reliable protocols.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 209
+    },
+    {
+      "id": "note_electric_fields_hybrid_arq",
+      "nodeId": "entity_control_systems",
+      "title": "Hybrid ARQ",
+      "label": "Hybrid ARQ",
+      "blocks": [
+        "Hybrid ARQ combines forward error correction with retransmission. It is more efficient than either alone. It is used in modern communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 210
+    },
+    {
+      "id": "note_electric_fields_multiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Multiplexing",
+      "label": "Multiplexing",
+      "blocks": [
+        "Multiplexing combines multiple signals into one channel. It is used in communication. It can be time, frequency, or code division.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 211
+    },
+    {
+      "id": "note_electric_fields_demultiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Demultiplexing",
+      "label": "Demultiplexing",
+      "blocks": [
+        "Demultiplexing separates a combined signal into its parts. It reverses multiplexing. It is used at the receiver.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 212
+    },
+    {
+      "id": "note_electric_fields_time_division_multiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Time-division multiplexing",
+      "label": "Time-division multiplexing",
+      "blocks": [
+        "Time-division multiplexing gives each signal a time slot. It is used in digital communication. It requires synchronization.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 213
+    },
+    {
+      "id": "note_electric_fields_frequency_division_multiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Frequency-division multiplexing",
+      "label": "Frequency-division multiplexing",
+      "blocks": [
+        "Frequency-division multiplexing gives each signal a frequency band. It is used in radio and in cable. It requires filters.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 214
+    },
+    {
+      "id": "note_electric_fields_code_division_multiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Code-division multiplexing",
+      "label": "Code-division multiplexing",
+      "blocks": [
+        "Code-division multiplexing gives each signal a code. It is used in cellular systems. It allows signals to overlap.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 215
+    },
+    {
+      "id": "note_electric_fields_orthogonal_frequency_division_multiplexing",
+      "nodeId": "entity_signal_processing",
+      "title": "Orthogonal frequency-division multiplexing",
+      "label": "Orthogonal frequency-division multiplexing",
+      "blocks": [
+        "OFDM splits a channel into many narrow subcarriers. It is robust to multipath. It is used in Wi-Fi and in cellular.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 216
+    },
+    {
+      "id": "note_electric_fields_spread_spectrum",
+      "nodeId": "electric_fields",
+      "title": "Spread spectrum",
+      "label": "Spread spectrum",
+      "blocks": [
+        "Spread spectrum spreads a signal over a wide bandwidth. It is resistant to interference. It is used in GPS and in CDMA.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 217
+    },
+    {
+      "id": "note_electric_fields_direct_sequence",
+      "nodeId": "electric_fields",
+      "title": "Direct sequence",
+      "label": "Direct sequence",
+      "blocks": [
+        "Direct sequence multiplies the signal by a code. It is a type of spread spectrum. It is used in CDMA and in GPS.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 218
+    },
+    {
+      "id": "note_electric_fields_frequency_hopping",
+      "nodeId": "electric_fields",
+      "title": "Frequency hopping",
+      "label": "Frequency hopping",
+      "blocks": [
+        "Frequency hopping changes the carrier frequency rapidly. It is a type of spread spectrum. It is resistant to jamming.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 219
+    },
+    {
+      "id": "note_electric_fields_multiple_access",
+      "nodeId": "electric_fields",
+      "title": "Multiple access",
+      "label": "Multiple access",
+      "blocks": [
+        "Multiple access allows multiple users to share a channel. It uses time, frequency, or code division. It is used in cellular and in Wi-Fi.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 220
+    },
+    {
+      "id": "note_electric_fields_carrier_sense",
+      "nodeId": "electric_fields",
+      "title": "Carrier sense",
+      "label": "Carrier sense",
+      "blocks": [
+        "Carrier sense checks if a channel is busy before transmitting. It is used in Ethernet and in Wi-Fi. It reduces collisions.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 221
+    },
+    {
+      "id": "note_electric_fields_collision_detection",
+      "nodeId": "electric_fields",
+      "title": "Collision detection",
+      "label": "Collision detection",
+      "blocks": [
+        "Collision detection detects when two transmissions overlap. It is used in Ethernet. It stops transmission and retries.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 222
+    },
+    {
+      "id": "note_electric_fields_collision_avoidance",
+      "nodeId": "electric_fields",
+      "title": "Collision avoidance",
+      "label": "Collision avoidance",
+      "blocks": [
+        "Collision avoidance prevents collisions by coordinating access. It is used in Wi-Fi. It is more efficient than detection in some cases.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 223
+    },
+    {
+      "id": "note_electric_fields_hidden_terminal",
+      "nodeId": "electric_fields",
+      "title": "Hidden terminal",
+      "label": "Hidden terminal",
+      "blocks": [
+        "A hidden terminal is a node that cannot hear another node but can interfere with it. It causes collisions. It is managed by RTS/CTS.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 224
+    },
+    {
+      "id": "note_electric_fields_exposed_terminal",
+      "nodeId": "electric_fields",
+      "title": "Exposed terminal",
+      "label": "Exposed terminal",
+      "blocks": [
+        "An exposed terminal is a node that hears another node but could transmit without interfering. It reduces efficiency. It is a protocol issue.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 225
+    },
+    {
+      "id": "note_electric_fields_rts_cts",
+      "nodeId": "electric_fields",
+      "title": "RTS/CTS",
+      "label": "RTS/CTS",
+      "blocks": [
+        "RTS/CTS is a handshake that reserves a channel. It reduces hidden terminal collisions. It is used in Wi-Fi.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 226
+    },
+    {
+      "id": "note_electric_fields_beacon",
+      "nodeId": "electric_fields",
+      "title": "Beacon",
+      "label": "Beacon",
+      "blocks": [
+        "A beacon is a periodic signal that announces a network. It is used in Wi-Fi and in cellular. It carries timing and network information.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 227
+    },
+    {
+      "id": "note_electric_fields_association",
+      "nodeId": "electric_fields",
+      "title": "Association",
+      "label": "Association",
+      "blocks": [
+        "Association is joining a network. It is used in Wi-Fi. It establishes a connection between a device and an access point.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 228
+    },
+    {
+      "id": "note_electric_fields_authentication",
+      "nodeId": "entity_security",
+      "title": "Authentication",
+      "label": "Authentication",
+      "blocks": [
+        "Authentication verifies identity. It is used in networks and in systems. It prevents unauthorized access.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 229
+    },
+    {
+      "id": "note_electric_fields_encryption",
+      "nodeId": "entity_security",
+      "title": "Encryption",
+      "label": "Encryption",
+      "blocks": [
+        "Encryption hides data so only authorized parties can read it. It is used in communication and in storage. It requires keys.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 230
+    },
+    {
+      "id": "note_electric_fields_key_exchange",
+      "nodeId": "entity_security",
+      "title": "Key exchange",
+      "label": "Key exchange",
+      "blocks": [
+        "Key exchange establishes a shared secret between parties. It is used in encryption. It must be secure.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 231
+    },
+    {
+      "id": "note_electric_fields_public_key",
+      "nodeId": "entity_security",
+      "title": "Public key",
+      "label": "Public key",
+      "blocks": [
+        "A public key is a key that can be shared openly. It is used with a private key. It is used in encryption and in signatures.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 232
+    },
+    {
+      "id": "note_electric_fields_private_key",
+      "nodeId": "entity_security",
+      "title": "Private key",
+      "label": "Private key",
+      "blocks": [
+        "A private key is a key that must be kept secret. It is used with a public key. It is used in decryption and in signatures.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 233
+    },
+    {
+      "id": "note_electric_fields_digital_signature",
+      "nodeId": "electric_fields",
+      "title": "Digital signature",
+      "label": "Digital signature",
+      "blocks": [
+        "A digital signature proves the origin and integrity of a message. It uses a private key. It is verified with a public key.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 234
+    },
+    {
+      "id": "note_electric_fields_certificate",
+      "nodeId": "entity_security",
+      "title": "Certificate",
+      "label": "Certificate",
+      "blocks": [
+        "A certificate binds a public key to an identity. It is signed by a trusted authority. It is used in secure communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 235
+    },
+    {
+      "id": "note_electric_fields_certificate_authority",
+      "nodeId": "entity_security",
+      "title": "Certificate authority",
+      "label": "Certificate authority",
+      "blocks": [
+        "A certificate authority issues and signs certificates. It is trusted by others. It is part of public key infrastructure.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 236
+    },
+    {
+      "id": "note_electric_fields_public_key_infrastructure",
+      "nodeId": "entity_security",
+      "title": "Public key infrastructure",
+      "label": "Public key infrastructure",
+      "blocks": [
+        "Public key infrastructure is the system of certificates, authorities, and keys. It enables secure communication. It is used on the web.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 237
+    },
+    {
+      "id": "note_electric_fields_tls",
+      "nodeId": "entity_security",
+      "title": "TLS",
+      "label": "TLS",
+      "blocks": [
+        "TLS is a protocol that secures communication. It uses certificates and encryption. It is used on the web.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 238
+    },
+    {
+      "id": "note_electric_fields_ssl",
+      "nodeId": "entity_security",
+      "title": "SSL",
+      "label": "SSL",
+      "blocks": [
+        "SSL is the predecessor of TLS. It is deprecated. It was used to secure web communication.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 239
+    },
+    {
+      "id": "note_electric_fields_vpn",
+      "nodeId": "entity_security",
+      "title": "VPN",
+      "label": "VPN",
+      "blocks": [
+        "A VPN creates a secure tunnel over a public network. It encrypts traffic. It is used for privacy and for remote access.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 240
+    },
+    {
+      "id": "note_electric_fields_firewall",
+      "nodeId": "entity_security",
+      "title": "Firewall",
+      "label": "Firewall",
+      "blocks": [
+        "A firewall filters network traffic. It blocks unauthorized access. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 241
+    },
+    {
+      "id": "note_electric_fields_intrusion_detection",
+      "nodeId": "entity_security",
+      "title": "Intrusion detection",
+      "label": "Intrusion detection",
+      "blocks": [
+        "Intrusion detection monitors for attacks. It alerts when suspicious activity is found. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 242
+    },
+    {
+      "id": "note_electric_fields_intrusion_prevention",
+      "nodeId": "entity_security",
+      "title": "Intrusion prevention",
+      "label": "Intrusion prevention",
+      "blocks": [
+        "Intrusion prevention blocks attacks. It is active, not just monitoring. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 243
+    },
+    {
+      "id": "note_electric_fields_access_control",
+      "nodeId": "entity_control_systems",
+      "title": "Access control",
+      "label": "Access control",
+      "blocks": [
+        "Access control restricts who can do what. It uses authentication and authorization. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 244
+    },
+    {
+      "id": "note_electric_fields_authorization",
+      "nodeId": "entity_security",
+      "title": "Authorization",
+      "label": "Authorization",
+      "blocks": [
+        "Authorization decides what an authenticated user can do. It is separate from authentication. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 245
+    },
+    {
+      "id": "note_electric_fields_audit_log",
+      "nodeId": "entity_security",
+      "title": "Audit log",
+      "label": "Audit log",
+      "blocks": [
+        "An audit log records actions for later review. It is used for security and for compliance. It must be protected.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 246
+    },
+    {
+      "id": "note_electric_fields_hash",
+      "nodeId": "entity_security",
+      "title": "Hash",
+      "label": "Hash",
+      "blocks": [
+        "A hash is a fixed-size value computed from data. It is used for integrity and for indexing. A small change in data changes the hash.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 247
+    },
+    {
+      "id": "note_electric_fields_salt",
+      "nodeId": "entity_security",
+      "title": "Salt",
+      "label": "Salt",
+      "blocks": [
+        "A salt is random data added before hashing. It prevents rainbow table attacks. It is used in password storage.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 248
+    },
+    {
+      "id": "note_electric_fields_rainbow_table",
+      "nodeId": "electric_fields",
+      "title": "Rainbow table",
+      "label": "Rainbow table",
+      "blocks": [
+        "A rainbow table is a precomputed table of hashes. It speeds up password cracking. It is defeated by salts.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 249
+    },
+    {
+      "id": "note_electric_fields_brute_force",
+      "nodeId": "electric_fields",
+      "title": "Brute force",
+      "label": "Brute force",
+      "blocks": [
+        "Brute force tries all possible values. It is used in password cracking and in optimization. It is slow for large spaces.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 250
+    },
+    {
+      "id": "note_electric_fields_dictionary_attack",
+      "nodeId": "entity_security",
+      "title": "Dictionary attack",
+      "label": "Dictionary attack",
+      "blocks": [
+        "A dictionary attack tries common words as passwords. It is faster than brute force for weak passwords. It is defeated by strong passwords.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 251
+    },
+    {
+      "id": "note_electric_fields_two_factor_authentication",
+      "nodeId": "entity_security",
+      "title": "Two-factor authentication",
+      "label": "Two-factor authentication",
+      "blocks": [
+        "Two-factor authentication requires two forms of proof. It is stronger than a password alone. It is used for security.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 252
+    },
+    {
+      "id": "note_electric_fields_biometric",
+      "nodeId": "entity_security",
+      "title": "Biometric",
+      "label": "Biometric",
+      "blocks": [
+        "A biometric uses a physical trait for authentication. It is convenient but cannot be changed if compromised. It is used for access.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 253
+    },
+    {
+      "id": "note_electric_fields_token",
+      "nodeId": "entity_security",
+      "title": "Token",
+      "label": "Token",
+      "blocks": [
+        "A token is a physical or digital object used for authentication. It is something you have. It is used with something you know.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 254
+    },
+    {
+      "id": "note_electric_fields_session",
+      "nodeId": "entity_security",
+      "title": "Session",
+      "label": "Session",
+      "blocks": [
+        "A session is a period of authenticated access. It has a start and an end. It is used in web and in systems.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 255
+    },
+    {
+      "id": "note_electric_fields_session_hijacking",
+      "nodeId": "entity_security",
+      "title": "Session hijacking",
+      "label": "Session hijacking",
+      "blocks": [
+        "Session hijacking takes over an active session. It is an attack. It is prevented by secure tokens and by HTTPS.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 256
+    },
+    {
+      "id": "note_electric_fields_cross_site_scripting",
+      "nodeId": "electric_fields",
+      "title": "Cross-site scripting",
+      "label": "Cross-site scripting",
+      "blocks": [
+        "Cross-site scripting injects script into a web page. It is an attack. It is prevented by input validation.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 257
+    },
+    {
+      "id": "note_electric_fields_sql_injection",
+      "nodeId": "entity_security",
+      "title": "SQL injection",
+      "label": "SQL injection",
+      "blocks": [
+        "SQL injection injects SQL into a query. It is an attack. It is prevented by parameterized queries.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 258
+    },
+    {
+      "id": "note_electric_fields_magnetic_flux",
+      "nodeId": "electric_fields",
+      "title": "Magnetic flux",
+      "label": "Magnetic flux",
+      "blocks": [
+        "Magnetic flux is the amount of magnetic field passing through a surface. It is measured in webers. A changing flux induces a voltage.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 259
+    },
+    {
+      "id": "note_electric_fields_magnetic_flux_density",
+      "nodeId": "electric_fields",
+      "title": "Magnetic flux density",
+      "label": "Magnetic flux density",
+      "blocks": [
+        "Magnetic flux density is the magnetic field strength per unit area. It is measured in teslas. It is also called B-field.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 260
+    },
+    {
+      "id": "note_electric_fields_magnetic_field_strength",
+      "nodeId": "electric_fields",
+      "title": "Magnetic field strength",
+      "label": "Magnetic field strength",
+      "blocks": [
+        "Magnetic field strength is the magnetizing force. It is measured in amperes per meter. It is also called H-field.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 261
+    },
+    {
+      "id": "note_electric_fields_permeability",
+      "nodeId": "electric_fields",
+      "title": "Permeability",
+      "label": "Permeability",
+      "blocks": [
+        "Permeability is how easily a material supports a magnetic field. Free space has a constant permeability. Ferromagnetic materials have high permeability.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 262
+    },
+    {
+      "id": "note_electric_fields_permittivity",
+      "nodeId": "electric_fields",
+      "title": "Permittivity",
+      "label": "Permittivity",
+      "blocks": [
+        "Permittivity is how easily a material supports an electric field. Free space has a constant permittivity. Dielectrics have higher permittivity.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 263
+    },
+    {
+      "id": "note_electric_fields_reluctance",
+      "nodeId": "electric_fields",
+      "title": "Reluctance",
+      "label": "Reluctance",
+      "blocks": [
+        "Reluctance is the opposition to magnetic flux. It is analogous to resistance. It is used in magnetic circuit analysis.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 264
+    },
+    {
+      "id": "note_electric_fields_magnetomotive_force",
+      "nodeId": "electric_fields",
+      "title": "Magnetomotive force",
+      "label": "Magnetomotive force",
+      "blocks": [
+        "Magnetomotive force is the force that drives magnetic flux. It is measured in ampere-turns. It is analogous to voltage.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 265
+    },
+    {
+      "id": "note_electric_fields_magnetic_circuit",
+      "nodeId": "electric_fields",
+      "title": "Magnetic circuit",
+      "label": "Magnetic circuit",
+      "blocks": [
+        "A magnetic circuit is a path for magnetic flux. It is analyzed like an electric circuit. It is used in transformers and motors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 266
+    },
+    {
+      "id": "note_electric_fields_air_gap",
+      "nodeId": "electric_fields",
+      "title": "Air gap",
+      "label": "Air gap",
+      "blocks": [
+        "An air gap is a break in a magnetic core. It increases reluctance. It is used to prevent saturation in inductors.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 267
+    },
+    {
+      "id": "note_electric_fields_saturation",
+      "nodeId": "electric_fields",
+      "title": "Saturation",
+      "label": "Saturation",
+      "blocks": [
+        "Saturation is when a magnetic material cannot support more flux. It limits the performance of transformers and inductors. It is avoided by design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 268
+    },
+    {
+      "id": "note_electric_fields_remanence",
+      "nodeId": "electric_fields",
+      "title": "Remanence",
+      "label": "Remanence",
+      "blocks": [
+        "Remanence is the magnetization left after the field is removed. It is a property of ferromagnetic materials. It is used in permanent magnets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 269
+    },
+    {
+      "id": "note_electric_fields_coercivity",
+      "nodeId": "electric_fields",
+      "title": "Coercivity",
+      "label": "Coercivity",
+      "blocks": [
+        "Coercivity is the field needed to demagnetize a material. High coercivity means a strong permanent magnet. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 270
+    },
+    {
+      "id": "note_electric_fields_curie_temperature",
+      "nodeId": "electric_fields",
+      "title": "Curie temperature",
+      "label": "Curie temperature",
+      "blocks": [
+        "Curie temperature is the temperature above which a ferromagnetic material becomes paramagnetic. It is a material limit. It is used in design.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 271
+    },
+    {
+      "id": "note_electric_fields_magnetostriction",
+      "nodeId": "electric_fields",
+      "title": "Magnetostriction",
+      "label": "Magnetostriction",
+      "blocks": [
+        "Magnetostriction is the change in shape of a material in a magnetic field. It is used in sensors and actuators. It can cause noise in transformers.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 272
+    },
+    {
+      "id": "note_electric_fields_hall_effect",
+      "nodeId": "electric_fields",
+      "title": "Hall effect",
+      "label": "Hall effect",
+      "blocks": [
+        "The Hall effect is a voltage produced across a conductor in a magnetic field. It is used in sensors. It measures magnetic field or current.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 273
+    },
+    {
+      "id": "note_electric_fields_hall_sensor",
+      "nodeId": "electric_fields",
+      "title": "Hall sensor",
+      "label": "Hall sensor",
+      "blocks": [
+        "A Hall sensor uses the Hall effect to measure magnetic field. It is used for position, current, and speed sensing. It is a solid-state sensor.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 274
+    },
+    {
+      "id": "note_electric_fields_magnetoresistance",
+      "nodeId": "electric_fields",
+      "title": "Magnetoresistance",
+      "label": "Magnetoresistance",
+      "blocks": [
+        "Magnetoresistance is the change in resistance in a magnetic field. It is used in hard drive heads and in sensors. It is a material property.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 275
+    },
+    {
+      "id": "note_electric_fields_giant_magnetoresistance",
+      "nodeId": "electric_fields",
+      "title": "Giant magnetoresistance",
+      "label": "Giant magnetoresistance",
+      "blocks": [
+        "Giant magnetoresistance is a large change in resistance in thin magnetic layers. It is used in hard drive heads. It enabled high-density storage.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 276
+    },
+    {
+      "id": "note_electric_fields_superconductivity",
+      "nodeId": "electric_fields",
+      "title": "Superconductivity",
+      "label": "Superconductivity",
+      "blocks": [
+        "Superconductivity is zero resistance below a critical temperature. It is used in magnets and in sensors. It requires cooling.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 277
+    },
+    {
+      "id": "note_electric_fields_meissner_effect",
+      "nodeId": "electric_fields",
+      "title": "Meissner effect",
+      "label": "Meissner effect",
+      "blocks": [
+        "The Meissner effect is the expulsion of magnetic field from a superconductor. It is a defining property of superconductivity. It causes levitation.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 278
+    },
+    {
+      "id": "note_electric_fields_critical_field",
+      "nodeId": "electric_fields",
+      "title": "Critical field",
+      "label": "Critical field",
+      "blocks": [
+        "Critical field is the magnetic field that destroys superconductivity. It is a material limit. It is used in design of superconducting magnets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 279
+    },
+    {
+      "id": "note_electric_fields_type_i_superconductor",
+      "nodeId": "electric_fields",
+      "title": "Type I superconductor",
+      "label": "Type I superconductor",
+      "blocks": [
+        "A type I superconductor has a sharp transition to the normal state. It is used in some applications. It has a low critical field.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 280
+    },
+    {
+      "id": "note_electric_fields_type_ii_superconductor",
+      "nodeId": "electric_fields",
+      "title": "Type II superconductor",
+      "label": "Type II superconductor",
+      "blocks": [
+        "A type II superconductor has a mixed state. It can carry current in a magnetic field. It is used in high-field magnets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 281
+    },
+    {
+      "id": "note_electric_fields_flux_pinning",
+      "nodeId": "electric_fields",
+      "title": "Flux pinning",
+      "label": "Flux pinning",
+      "blocks": [
+        "Flux pinning holds magnetic flux in a type II superconductor. It enables high current. It is used in superconducting magnets.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 282
     }
   ]
 }

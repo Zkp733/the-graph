@@ -10457,6 +10457,243 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": -1
+    },
+    {
+      "id": "note_entity_consumption_at_a_glance",
+      "nodeId": "entity_consumption",
+      "title": "Money at a glance",
+      "label": "Money at a glance",
+      "blocks": [
+        "The condensed page for personal finance. It covers what the other pages hold.",
+        "Money is what comes in, what goes out, and what is left. The rule is: fixed costs must be less than income.",
+        "The order is: income, fixed, variable, save. The off-course stop is: fixed costs larger than income.",
+        "The pages under this node cover the budget, the debt, the savings, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_personal_vehicles_at_a_glance",
+      "nodeId": "entity_personal_vehicles",
+      "title": "Vehicles at a glance",
+      "label": "Vehicles at a glance",
+      "blocks": [
+        "The condensed page for personal vehicles. It covers what the other pages hold.",
+        "A vehicle is a machine that moves you. The rule is: the title must match the seller, and the brakes must stop the car.",
+        "The order is: history, body, engine, brakes, test. The off-course stops are: title mismatch, pedal to the floor, oil light on.",
+        "The pages under this node cover the car, the oil, the brakes, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_home_maintenance_at_a_glance",
+      "nodeId": "entity_home_maintenance",
+      "title": "Home at a glance",
+      "label": "Home at a glance",
+      "blocks": [
+        "The condensed page for home ownership. It covers what the other pages hold.",
+        "A house is a system that keeps water out, air in, and power on. The rule is: fix the leak before the next rain.",
+        "The order is: roof, gutters, HVAC, water, check. The off-course stops are: a leak, a sagging shelf, a supply that leaks.",
+        "The pages under this node cover the season check, the faucet, the shelf, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_friendships_at_a_glance",
+      "nodeId": "entity_friendships",
+      "title": "People at a glance",
+      "label": "People at a glance",
+      "blocks": [
+        "The condensed page for friendships and social life. It covers what the other pages hold.",
+        "A friendship is a repeated meeting with follow-through. The rule is: do the next thing you said you would.",
+        "The order is: meet, talk, follow, repeat. The off-course stop is: no reply. Leave the door open.",
+        "The pages under this node cover the start, the conversation, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_habits_at_a_glance",
+      "nodeId": "entity_habits",
+      "title": "Habits at a glance",
+      "label": "Habits at a glance",
+      "blocks": [
+        "The condensed page for habits. It covers what the other pages hold.",
+        "A habit is a cue, an action, and a reward. The rule is: if you miss two days, do the small version the next day.",
+        "The order is: cue, action, reward, track. The off-course stops are: two misses, a goal with no block.",
+        "The pages under this node cover the daily habit, the weekly plan, the break, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_small_business_at_a_glance",
+      "nodeId": "entity_small_business",
+      "title": "Business at a glance",
+      "label": "Business at a glance",
+      "blocks": [
+        "The condensed page for a small business. It covers what the other pages hold.",
+        "A business is an offer that covers its cost. The rule is: the price must be more than the cost.",
+        "The order is: offer, cost, legal, first sale. The off-course stop is: cost larger than price.",
+        "The pages under this node cover the open, the cost, the license, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: seed. Deepen as the pages fill."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": -1
+    },
+    {
+      "id": "note_entity_electronics_job_job_cnc_motion",
+      "nodeId": "entity_electronics",
+      "title": "Job: CNC motion",
+      "label": "Job: CNC motion",
+      "blocks": [
+        "A checklist for CNC motion with motors, encoders, and endstops.",
+        "Photo and measurements. Put the picture of the axis and the controller here. Note the motor size and the travel.",
+        "1. Motor. Confirm the motor can move the load. Open Stepper motor.",
+        "2. Encoder. Confirm the encoder reports position. Open Encoder.",
+        "3. Endstop. Confirm the endstop stops the axis. Open Limit switches.",
+        "4. Home. Home the axis and check the travel. Open Homing.",
+        "5. Off course. If the axis runs past the endstop, stop. Fix the endstop before you run it again.",
+        "Resources: the motor datasheet. The encoder sheet. The controller manual.",
+        "Status: seed. Deepen with the axis and the controller."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electronics_job_job_3d_printer_axis",
+      "nodeId": "entity_electronics",
+      "title": "Job: 3D printer axis",
+      "label": "Job: 3D printer axis",
+      "blocks": [
+        "A checklist for one axis on a 3D printer.",
+        "Photo and measurements. Put the picture of the axis here. Note the stepper, the endstop, and the travel.",
+        "1. Stepper. Confirm the stepper moves the axis. Open Stepper motor.",
+        "2. Endstop. Confirm the endstop triggers. Open Limit switches.",
+        "3. Steps. Set the steps per mm. Open Steps per mm.",
+        "4. Home. Home the axis and check the travel. Open Homing.",
+        "5. Off course. If the axis skips steps, stop. Check the current and the belt before you print.",
+        "Resources: the stepper datasheet. The endstop sheet. The firmware config.",
+        "Status: seed. Deepen with the printer and the axis."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_electronics_job_job_temperature_control",
+      "nodeId": "entity_electronics",
+      "title": "Job: Temperature control",
+      "label": "Job: Temperature control",
+      "blocks": [
+        "A checklist for holding a temperature with a sensor and a heater.",
+        "Photo and measurements. Put the picture of the sensor and the heater here. Note the target temperature and the sensor type.",
+        "1. Sensor. Confirm the sensor reads the temperature. Open Temperature sensor.",
+        "2. Heater. Confirm the heater can reach the target. Open Heater.",
+        "3. Control. Set the control so the heater holds the target. Open PID.",
+        "4. Check. The temperature holds. The heater cycles. No runaway.",
+        "5. Off course. If the temperature runs away, stop. Cut the heater before you fix the control.",
+        "Resources: the sensor datasheet. The heater rating. The control sheet.",
+        "Status: seed. Deepen with the sensor and the heater."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_whole-house_rewire",
+      "nodeId": "entity_circuits",
+      "title": "Job: Whole-house rewire",
+      "label": "Job: Whole-house rewire",
+      "blocks": [
+        "A checklist for rewiring every circuit in a house.",
+        "Photo and measurements. Put the picture of the panel and the rooms here. Note the panel size and the circuit count.",
+        "1. Plan. Map every circuit and every load. Open Circuit map.",
+        "2. Panel. Confirm the panel can hold the circuits. Open Panel.",
+        "3. Wire. Run the new wire room by room. Open Wire sizing.",
+        "4. Connect. Land each circuit and label it. Open Terminations.",
+        "5. Check. Every circuit works. The panel is labeled. No heat.",
+        "6. Off course. If a circuit trips, stop. Find the fault before you move to the next room.",
+        "Resources: the panel schedule. The wire chart. The local code.",
+        "Status: seed. Deepen with the house and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_panel_upgrade_with_utility",
+      "nodeId": "entity_circuits",
+      "title": "Job: Panel upgrade with utility",
+      "label": "Job: Panel upgrade with utility",
+      "blocks": [
+        "A checklist for upgrading a panel with the utility disconnect and the inspection.",
+        "Photo and measurements. Put the picture of the old panel and the meter here. Note the service size and the utility rules.",
+        "1. Utility. Schedule the disconnect. Open Utility disconnect.",
+        "2. Panel. Install the new panel. Open Panel.",
+        "3. Wire. Move the circuits to the new panel. Open Wire sizing.",
+        "4. Inspect. Pass the inspection. Open Inspection.",
+        "5. Off course. If the utility will not reconnect, stop. Fix the inspection item before you call them back.",
+        "Resources: the utility sheet. The panel schedule. The inspector.",
+        "Status: seed. Deepen with the utility and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_ev_charger_install",
+      "nodeId": "entity_circuits",
+      "title": "Job: EV charger install",
+      "label": "Job: EV charger install",
+      "blocks": [
+        "A checklist for installing a Level 2 EV charger.",
+        "Photo and measurements. Put the picture of the panel and the charger location here. Note the charger amps and the wire length.",
+        "1. Load. Confirm the panel can hold the charger. Open Load calculation.",
+        "2. Circuit. Run the dedicated circuit. Open Dedicated circuit.",
+        "3. Charger. Mount the charger and land the wire. Open Charger.",
+        "4. Permit. Get the permit and the inspection. Open Permit.",
+        "5. Off course. If the panel cannot hold the load, stop. Upgrade the panel or drop a load before you install the charger.",
+        "Resources: the charger sheet. The panel schedule. The permit office.",
+        "Status: seed. Deepen with the charger and the panel."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
+    },
+    {
+      "id": "note_entity_circuits_job_job_solar_interconnection",
+      "nodeId": "entity_circuits",
+      "title": "Job: Solar interconnection",
+      "label": "Job: Solar interconnection",
+      "blocks": [
+        "A checklist for connecting solar to the panel with the utility agreement.",
+        "Photo and measurements. Put the picture of the panels, the inverter, and the panel here. Note the system size and the utility rules.",
+        "1. Utility. Get the interconnection agreement. Open Interconnection.",
+        "2. Disconnect. Install the utility disconnect. Open Disconnect.",
+        "3. Wire. Run the conductors from the inverter to the panel. Open Wire sizing.",
+        "4. Check. The utility can isolate the system. The inverter shuts down when the grid is down.",
+        "5. Off course. If the system can back-feed without the disconnect, stop. Fix the disconnect before you turn it on.",
+        "Resources: the utility sheet. The inverter manual. The local code.",
+        "Status: seed. Deepen with the utility and the inverter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 0
     }
   ]
 }

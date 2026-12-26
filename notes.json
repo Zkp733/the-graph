@@ -10417,10 +10417,10 @@
       "label": "Circuits at a glance",
       "blocks": [
         "The condensed page for Circuits. It covers what the other pages hold.",
-        "A circuit is a closed path for current. It needs a source, a path, a load, and a return.",
-        "The order is: load, breaker, wire, connect, check. The off-course stops are: wire too small, breaker that trips again, heat at a termination.",
-        "The pages under this node cover the load, the breaker, the wire, the box, the GFCI, and the jobs. Open the job for the checklist. Open the part page for the rule.",
-        "Status: seed. Deepen as the pages fill."
+        "A circuit is the path from the panel to the load. The rule is: the breaker must protect the wire, and the wire must carry the load.",
+        "The order is: load, breaker, wire, connections, check. The off-course stop is: a wire that is too small or a protection that is missing.",
+        "The pages under this node cover the panel, the breaker, the wire, the protection, and the jobs. Open the job for the checklist. Open the part page for the rule.",
+        "Status: condensed. This is the door. The detail pages are behind it."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11435,10 +11435,11 @@
       "title": "What a panel must do",
       "label": "What a panel must do",
       "blocks": [
-        "A panel must distribute power and protect the circuits.",
-        "It must have a main disconnect. It must have breakers sized for the wire. It must be labeled.",
-        "Off course: if a breaker is larger than the wire, stop. Match the breaker to the wire.",
-        "Status: seed. Deepen with the panel and the schedule."
+        "A panel must distribute power and protect every circuit.",
+        "It must have a main disconnect that can isolate the service. It must have breakers sized for the wire they protect. It must be labeled so each circuit can be found. It must not overheat.",
+        "If a breaker is larger than the wire, stop. Match the breaker to the wire before you energize.",
+        "If the main cannot isolate the service, stop. Fix it before you work inside.",
+        "Status: condensed. The order and the pieces pages cover the steps and the parts."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11450,10 +11451,11 @@
       "title": "What a circuit must do",
       "label": "What a circuit must do",
       "blocks": [
-        "A circuit must carry the load and trip before the wire overheats.",
-        "It must have the right breaker, the right wire, and the right outlet. It must be protected where the code requires.",
-        "Off course: if the wire is too small, stop. Upsize the wire or drop the load.",
-        "Status: seed. Deepen with the load and the wire."
+        "A circuit must carry the load and open before the wire overheats.",
+        "It must have the right breaker, the right wire, and the right outlet or device. It must be protected by a GFCI or an AFCI where the code requires. It must be labeled.",
+        "If the wire is too small, stop. Upsize the wire or drop the load before you land it.",
+        "If the protection is missing, stop. Add the GFCI or the AFCI before you cover the work.",
+        "Status: condensed. The order and the pieces pages cover the steps and the parts."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11560,13 +11562,13 @@
       "label": "The order for a circuit",
       "blocks": [
         "The order for wiring a circuit.",
-        "1. Confirm the load.",
-        "2. Pick the breaker.",
-        "3. Run the wire.",
-        "4. Land the connections.",
-        "5. Check the load and the heat.",
+        "1. Confirm the load. Note the amps and whether it is continuous.",
+        "2. Pick the breaker. It must match the wire and the load.",
+        "3. Run the wire. It must be the right size and the right insulation.",
+        "4. Land the connections. They must be tight and in a box.",
+        "5. Check the load and the heat. The breaker must not trip. The wire must not heat.",
         "Off course: if the wire is too small, stop. Upsize the wire before you land it.",
-        "Status: seed. Deepen with the load and the panel."
+        "Status: condensed. The job pages cover the specific tasks."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11579,9 +11581,13 @@
       "label": "The pieces of a circuit",
       "blocks": [
         "The pieces of a circuit.",
-        "The breaker. The wire. The box. The outlet or the device. The protection (GFCI or AFCI).",
+        "The breaker. It protects the wire.",
+        "The wire. It carries the current.",
+        "The box. It holds the connections.",
+        "The outlet or the device. It is where the load connects.",
+        "The protection. It is the GFCI or the AFCI where required.",
         "Each piece has a page. Open the piece for the rule.",
-        "Status: seed. Deepen as the pieces fill."
+        "Status: condensed. The detail pages cover each piece."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11680,10 +11686,11 @@
       "title": "What this is: panel",
       "label": "What this is: panel",
       "blocks": [
-        "A panel is the box that distributes power to the circuits.",
-        "It has a main disconnect, breakers, a neutral bar, and a ground bar. It is labeled so each circuit can be found.",
-        "It is the center of the electrical system in a building.",
-        "Status: seed. Deepen with the panel and the schedule."
+        "A panel is the box that distributes power to the circuits in a building.",
+        "It has a main disconnect that can isolate the whole service. It has breakers that protect each circuit. It has a neutral bar and a ground bar. It has a schedule on the door that says what each breaker feeds.",
+        "The main disconnect must be able to turn off every circuit. The breakers must match the wire they protect. The schedule must be accurate.",
+        "It is the center of the electrical system. Every circuit starts here.",
+        "Status: condensed. The detail pages cover the breaker, the wire, the schedule, and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11725,10 +11732,11 @@
       "title": "What this is: breaker",
       "label": "What this is: breaker",
       "blocks": [
-        "A breaker is a switch that trips when the current is too high.",
-        "It protects the wire. It can be reset after the fault is fixed. It must match the wire size.",
+        "A breaker is a switch that opens when the current is too high.",
+        "It protects the wire. It can be reset after the fault is fixed. It has a rating in amps. That rating must be at or below the ampacity of the wire.",
+        "A breaker that is larger than the wire will not protect the wire. A breaker that trips under normal load is too small or the load is too large.",
         "It is the protection for a circuit.",
-        "Status: seed. Deepen with the breaker and the wire."
+        "Status: condensed. The detail pages cover the sizing, the types, and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -11800,10 +11808,11 @@
       "title": "What this is: wire",
       "label": "What this is: wire",
       "blocks": [
-        "Wire is the conductor that carries current.",
-        "It has a size, an insulation, and a rating. The size must match the load and the length. The insulation must match the location.",
+        "Wire is the conductor that carries current from the panel to the load.",
+        "It has a size, an insulation, and a rating. The size must carry the load for the length of the run. The insulation must match the location. The rating is the ampacity.",
+        "A wire that is too small overheats. A wire with the wrong insulation fails in a wet or hot location.",
         "It is the path in a circuit.",
-        "Status: seed. Deepen with the wire chart."
+        "Status: condensed. The detail pages cover the sizing, the types, and the jobs."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13814,6 +13823,1206 @@
         "It prevents the sharp edge from cutting the insulation. It is required.",
         "It is a safety part.",
         "Status: seed. Deepen with the box and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_radiator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: radiator",
+      "label": "What this is: radiator",
+      "blocks": [
+        "A radiator cools the coolant in a liquid-cooled generator.",
+        "It must be clean. A blocked radiator overheats the engine.",
+        "It is part of the cooling system.",
+        "Status: seed. Deepen with the generator and the radiator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_exhaust",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: exhaust",
+      "label": "What this is: exhaust",
+      "blocks": [
+        "The exhaust carries the burned fuel away from a generator.",
+        "It must be clear. It must be routed so the fumes do not enter a building.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the generator and the routing."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_connector",
+      "nodeId": "entity_circuits",
+      "title": "What this is: connector",
+      "label": "What this is: connector",
+      "blocks": [
+        "A connector joins two wires or a wire to a device.",
+        "It has a type and a rating. It must match the wire and the load.",
+        "It is the joint in a circuit.",
+        "Status: seed. Deepen with the connector and the wire."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_splice",
+      "nodeId": "entity_circuits",
+      "title": "What this is: splice",
+      "label": "What this is: splice",
+      "blocks": [
+        "A splice is a joint between two wires.",
+        "It must be in a box. It must be accessible. It must be rated for the wire.",
+        "It is a connection that must be done right.",
+        "Status: seed. Deepen with the splice and the box."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_drc",
+      "nodeId": "entity_electronics",
+      "title": "What this is: DRC",
+      "label": "What this is: DRC",
+      "blocks": [
+        "DRC is the design rule check on a board.",
+        "It checks the spacing, the width, and the clearance. It must pass before the board is made.",
+        "It is the check before manufacturing.",
+        "Status: seed. Deepen with the board and the rules."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_erc",
+      "nodeId": "entity_electronics",
+      "title": "What this is: ERC",
+      "label": "What this is: ERC",
+      "blocks": [
+        "ERC is the electrical rule check on a schematic.",
+        "It checks for unconnected pins, conflicting outputs, and missing power. It must pass before the layout.",
+        "It is the check before the layout.",
+        "Status: seed. Deepen with the schematic and the rules."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_muffler",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: muffler",
+      "label": "What this is: muffler",
+      "blocks": [
+        "A muffler reduces the noise of a generator exhaust.",
+        "It must be clear. A blocked muffler reduces power and can overheat the engine.",
+        "It is part of the exhaust.",
+        "Status: seed. Deepen with the generator and the muffler."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_pigtail",
+      "nodeId": "entity_circuits",
+      "title": "What this is: pigtail",
+      "label": "What this is: pigtail",
+      "blocks": [
+        "A pigtail is a short wire that joins several wires to a device.",
+        "It is used when more wires must land on a screw than the screw can hold. It must be in the box.",
+        "It is a way to make a connection.",
+        "Status: seed. Deepen with the device and the box."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_battery",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: battery",
+      "label": "What this is: battery",
+      "blocks": [
+        "A battery starts a generator and can power an inverter.",
+        "It has a voltage and a capacity. It must be charged. A dead battery will not start the generator.",
+        "It is the stored power.",
+        "Status: seed. Deepen with the generator and the battery."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_inverter_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: inverter generator",
+      "label": "What this is: inverter generator",
+      "blocks": [
+        "An inverter generator makes clean AC with low THD.",
+        "It is quieter and more efficient than a conventional generator. It is used for sensitive electronics.",
+        "It is a generator with an inverter.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_wire_nut",
+      "nodeId": "entity_circuits",
+      "title": "What this is: wire nut",
+      "label": "What this is: wire nut",
+      "blocks": [
+        "A wire nut is a connector that joins wires by twisting.",
+        "It must match the wire size and the count. It must be tight. It must be in a box.",
+        "It is a common connector.",
+        "Status: seed. Deepen with the wire and the nut."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_lever_connector",
+      "nodeId": "entity_circuits",
+      "title": "What this is: lever connector",
+      "label": "What this is: lever connector",
+      "blocks": [
+        "A lever connector joins wires with a lever instead of a twist.",
+        "It is easier to use. It must still match the wire size and the count. It must be in a box.",
+        "It is a modern connector.",
+        "Status: seed. Deepen with the wire and the connector."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_library",
+      "nodeId": "entity_electronics",
+      "title": "What this is: library",
+      "label": "What this is: library",
+      "blocks": [
+        "A library is the set of parts a design tool knows.",
+        "It has the symbol, the footprint, and the 3D model. A missing part must be made.",
+        "It is the source of the parts.",
+        "Status: seed. Deepen with the tool and the parts."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_symbol",
+      "nodeId": "entity_electronics",
+      "title": "What this is: symbol",
+      "label": "What this is: symbol",
+      "blocks": [
+        "A symbol is the drawing of a part in a schematic.",
+        "It has the pins and the name. It must match the footprint.",
+        "It is the part in the schematic.",
+        "Status: seed. Deepen with the schematic and the part."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_conventional_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: conventional generator",
+      "label": "What this is: conventional generator",
+      "blocks": [
+        "A conventional generator makes AC directly from the alternator.",
+        "It is louder and has higher THD than an inverter generator. It is cheaper for large loads.",
+        "It is a generator without an inverter.",
+        "Status: seed. Deepen with the generator sheet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_crimp_connector",
+      "nodeId": "entity_circuits",
+      "title": "What this is: crimp connector",
+      "label": "What this is: crimp connector",
+      "blocks": [
+        "A crimp connector joins a wire to a terminal by crimping.",
+        "It needs the right tool and the right terminal. A bad crimp heats and fails.",
+        "It is a connector for stranded wire.",
+        "Status: seed. Deepen with the terminal and the tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_propane_tank",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: propane tank",
+      "label": "What this is: propane tank",
+      "blocks": [
+        "A propane tank stores the fuel for a propane generator.",
+        "It has a size and a pressure. It must be outside. It must be full enough for the runtime.",
+        "It is the fuel storage for propane.",
+        "Status: seed. Deepen with the tank and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_natural_gas_line",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: natural gas line",
+      "label": "What this is: natural gas line",
+      "blocks": [
+        "A natural gas line feeds a natural gas generator.",
+        "It must be sized for the generator. It must have a shutoff. It is piped by the utility or a plumber.",
+        "It is the fuel path for natural gas.",
+        "Status: seed. Deepen with the line and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_strain_relief",
+      "nodeId": "entity_circuits",
+      "title": "What this is: strain relief",
+      "label": "What this is: strain relief",
+      "blocks": [
+        "A strain relief holds a cable so the connection is not pulled.",
+        "It is on a cord or a cable entry. It must match the cable. It must be tight.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the cable and the entry."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_cord_grip",
+      "nodeId": "entity_circuits",
+      "title": "What this is: cord grip",
+      "label": "What this is: cord grip",
+      "blocks": [
+        "A cord grip is another name for a strain relief.",
+        "It holds the cord. It seals the entry. It must match the cord.",
+        "It is a safety part.",
+        "Status: seed. Deepen with the cord and the entry."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_3d_model",
+      "nodeId": "entity_electronics",
+      "title": "What this is: 3D model",
+      "label": "What this is: 3D model",
+      "blocks": [
+        "A 3D model is the shape of a part for checking the fit.",
+        "It is used to see if parts collide. It is not required for the electrical function.",
+        "It is a check on the mechanical fit.",
+        "Status: seed. Deepen with the part and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_courtyard",
+      "nodeId": "entity_electronics",
+      "title": "What this is: courtyard",
+      "label": "What this is: courtyard",
+      "blocks": [
+        "A courtyard is the keep-out area around a part on a board.",
+        "It keeps parts from being too close. It is in the footprint.",
+        "It is a spacing rule.",
+        "Status: seed. Deepen with the footprint and the board."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_diesel_tank",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: diesel tank",
+      "label": "What this is: diesel tank",
+      "blocks": [
+        "A diesel tank stores the fuel for a diesel generator.",
+        "It has a size. It must be vented. It must be full enough for the runtime.",
+        "It is the fuel storage for diesel.",
+        "Status: seed. Deepen with the tank and the generator."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_cable_tie",
+      "nodeId": "entity_circuits",
+      "title": "What this is: cable tie",
+      "label": "What this is: cable tie",
+      "blocks": [
+        "A cable tie holds wires together.",
+        "It must not be too tight. It must be rated for the location. It is for organization, not for support.",
+        "It is a finishing part.",
+        "Status: seed. Deepen with the wires and the location."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_fuel_shutoff",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: fuel shutoff",
+      "label": "What this is: fuel shutoff",
+      "blocks": [
+        "A fuel shutoff stops the fuel to a generator.",
+        "It can be manual or electric. It is a safety part. It must work.",
+        "It is the way to stop the fuel.",
+        "Status: seed. Deepen with the generator and the shutoff."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_choke",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: choke",
+      "label": "What this is: choke",
+      "blocks": [
+        "A choke richens the fuel mix for a cold start.",
+        "It is on small gasoline generators. It must be open after the engine warms.",
+        "It is part of the starting.",
+        "Status: seed. Deepen with the generator and the choke."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_staple",
+      "nodeId": "entity_circuits",
+      "title": "What this is: staple",
+      "label": "What this is: staple",
+      "blocks": [
+        "A staple holds a cable to a stud or a joist.",
+        "It must not crush the cable. It must be the right size. It is for support.",
+        "It is a support part.",
+        "Status: seed. Deepen with the cable and the staple."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_strap",
+      "nodeId": "entity_circuits",
+      "title": "What this is: strap",
+      "label": "What this is: strap",
+      "blocks": [
+        "A strap holds a conduit or a cable.",
+        "It must be spaced correctly. It must match the conduit. It is for support.",
+        "It is a support part.",
+        "Status: seed. Deepen with the conduit and the strap."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_keep-out",
+      "nodeId": "entity_electronics",
+      "title": "What this is: keep-out",
+      "label": "What this is: keep-out",
+      "blocks": [
+        "A keep-out is an area on a board where no copper or no parts are allowed.",
+        "It is for mounting holes, antennas, or connectors. It is in the layout.",
+        "It is a spacing rule.",
+        "Status: seed. Deepen with the board and the rule."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_mounting_hole",
+      "nodeId": "entity_electronics",
+      "title": "What this is: mounting hole",
+      "label": "What this is: mounting hole",
+      "blocks": [
+        "A mounting hole is a hole in a board for a screw or a standoff.",
+        "It has a size and a keep-out. It must match the enclosure.",
+        "It is the way the board is held.",
+        "Status: seed. Deepen with the board and the enclosure."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_primer",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: primer",
+      "label": "What this is: primer",
+      "blocks": [
+        "A primer pumps fuel into the carburetor for a start.",
+        "It is on small gasoline generators. It must not be over-used.",
+        "It is part of the starting.",
+        "Status: seed. Deepen with the generator and the primer."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_support",
+      "nodeId": "entity_circuits",
+      "title": "What this is: support",
+      "label": "What this is: support",
+      "blocks": [
+        "A support holds a wire or a conduit so it does not sag.",
+        "It must be spaced correctly. It must match the wire or the conduit.",
+        "It is a support part.",
+        "Status: seed. Deepen with the wire and the support."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_carburetor",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: carburetor",
+      "label": "What this is: carburetor",
+      "blocks": [
+        "A carburetor mixes fuel and air for a small generator engine.",
+        "It must be clean. A dirty carburetor makes the engine hard to start or run rough.",
+        "It is part of the fuel system.",
+        "Status: seed. Deepen with the generator and the carburetor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_fuel_pump",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: fuel pump",
+      "label": "What this is: fuel pump",
+      "blocks": [
+        "A fuel pump moves fuel from the tank to the engine.",
+        "It can be mechanical or electric. It must deliver the right pressure.",
+        "It is part of the fuel system.",
+        "Status: seed. Deepen with the generator and the pump."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_clamp",
+      "nodeId": "entity_circuits",
+      "title": "What this is: clamp",
+      "label": "What this is: clamp",
+      "blocks": [
+        "A clamp holds a cable or a conduit.",
+        "It must match the size. It must be tight enough to hold and not so tight that it damages.",
+        "It is a support part.",
+        "Status: seed. Deepen with the cable and the clamp."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_hanger",
+      "nodeId": "entity_circuits",
+      "title": "What this is: hanger",
+      "label": "What this is: hanger",
+      "blocks": [
+        "A hanger holds a conduit from a ceiling or a structure.",
+        "It must be spaced correctly. It must match the conduit.",
+        "It is a support part.",
+        "Status: seed. Deepen with the conduit and the hanger."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_layer",
+      "nodeId": "entity_electronics",
+      "title": "What this is: layer",
+      "label": "What this is: layer",
+      "blocks": [
+        "A layer is one sheet of copper or one sheet of insulation on a board.",
+        "A board can have two, four, or more layers. More layers give more routing and better grounding.",
+        "It is a choice in the layout.",
+        "Status: seed. Deepen with the board and the layers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_stackup",
+      "nodeId": "entity_electronics",
+      "title": "What this is: stackup",
+      "label": "What this is: stackup",
+      "blocks": [
+        "A stackup is the order of the layers on a board.",
+        "It sets the impedance and the shielding. It is a choice before the layout.",
+        "It is the structure of the board.",
+        "Status: seed. Deepen with the board and the layers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_governor_linkage",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: governor linkage",
+      "label": "What this is: governor linkage",
+      "blocks": [
+        "A governor linkage connects the governor to the throttle.",
+        "It must move freely. A stuck linkage makes the frequency unstable.",
+        "It is part of the speed control.",
+        "Status: seed. Deepen with the generator and the governor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_anchor",
+      "nodeId": "entity_circuits",
+      "title": "What this is: anchor",
+      "label": "What this is: anchor",
+      "blocks": [
+        "An anchor holds a box or a strap to a surface.",
+        "It must match the surface. It must hold the load.",
+        "It is a support part.",
+        "Status: seed. Deepen with the box and the surface."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_throttle",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: throttle",
+      "label": "What this is: throttle",
+      "blocks": [
+        "A throttle controls the air and fuel to a generator engine.",
+        "It is moved by the governor. It must move freely.",
+        "It is part of the speed control.",
+        "Status: seed. Deepen with the generator and the governor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_recoil_starter",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: recoil starter",
+      "label": "What this is: recoil starter",
+      "blocks": [
+        "A recoil starter is the pull cord that starts a small generator.",
+        "It must pull smoothly. A stuck cord will not start the engine.",
+        "It is the manual start.",
+        "Status: seed. Deepen with the generator and the cord."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_box_extender",
+      "nodeId": "entity_circuits",
+      "title": "What this is: box extender",
+      "label": "What this is: box extender",
+      "blocks": [
+        "A box extender brings a box forward when the wall is thicker than the box.",
+        "It must match the box. It must be listed.",
+        "It is a fitting.",
+        "Status: seed. Deepen with the box and the wall."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_mud_ring",
+      "nodeId": "entity_circuits",
+      "title": "What this is: mud ring",
+      "label": "What this is: mud ring",
+      "blocks": [
+        "A mud ring is the ring that finishes a box in drywall.",
+        "It must match the box and the device. It must be flush.",
+        "It is a finishing part.",
+        "Status: seed. Deepen with the box and the device."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_impedance",
+      "nodeId": "entity_electronics",
+      "title": "What this is: impedance",
+      "label": "What this is: impedance",
+      "blocks": [
+        "Impedance is the opposition to current at a frequency.",
+        "It matters for high-speed signals and for RF. It is set by the trace and the stackup.",
+        "It is a check on high-speed boards.",
+        "Status: seed. Deepen with the trace and the stackup."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_differential_pair",
+      "nodeId": "entity_electronics",
+      "title": "What this is: differential pair",
+      "label": "What this is: differential pair",
+      "blocks": [
+        "A differential pair is two traces that carry a signal and its inverse.",
+        "They must be matched in length and spacing. They reject noise.",
+        "It is used for high-speed signals.",
+        "Status: seed. Deepen with the traces and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_electric_start",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: electric start",
+      "label": "What this is: electric start",
+      "blocks": [
+        "An electric start uses a starter motor and a battery to start a generator.",
+        "It needs a charged battery. It is easier than a recoil. It is on larger generators.",
+        "It is the powered start.",
+        "Status: seed. Deepen with the generator and the battery."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_old_work_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: old work box",
+      "label": "What this is: old work box",
+      "blocks": [
+        "An old work box is a box that can be installed in a finished wall.",
+        "It clamps to the drywall. It must be listed for the use.",
+        "It is a box for retrofit.",
+        "Status: seed. Deepen with the box and the wall."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_voltage_selector",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: voltage selector",
+      "label": "What this is: voltage selector",
+      "blocks": [
+        "A voltage selector sets the output voltage of a generator.",
+        "It can be 120 V or 240 V. It must be set before the generator is loaded.",
+        "It is a switch on some generators.",
+        "Status: seed. Deepen with the generator and the selector."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_circuit_breaker_on_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: circuit breaker on generator",
+      "label": "What this is: circuit breaker on generator",
+      "blocks": [
+        "A generator has its own breakers.",
+        "They protect the generator and the cords. They must match the outlets.",
+        "They are the protection on the generator.",
+        "Status: seed. Deepen with the generator and the breakers."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_new_work_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: new work box",
+      "label": "What this is: new work box",
+      "blocks": [
+        "A new work box is a box that is nailed to a stud before the wall is closed.",
+        "It is stronger than an old work box. It is used in new construction.",
+        "It is a box for new work.",
+        "Status: seed. Deepen with the box and the stud."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_adjustable_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: adjustable box",
+      "label": "What this is: adjustable box",
+      "blocks": [
+        "An adjustable box can be moved forward or back to match the wall thickness.",
+        "It is used when the wall thickness is not known. It must be listed.",
+        "It is a box for uncertain walls.",
+        "Status: seed. Deepen with the box and the wall."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_length_matching",
+      "nodeId": "entity_electronics",
+      "title": "What this is: length matching",
+      "label": "What this is: length matching",
+      "blocks": [
+        "Length matching is making two traces the same length.",
+        "It is required for differential pairs and for buses. It keeps the signals in time.",
+        "It is a rule for high-speed boards.",
+        "Status: seed. Deepen with the traces and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_via_stitching",
+      "nodeId": "entity_electronics",
+      "title": "What this is: via stitching",
+      "label": "What this is: via stitching",
+      "blocks": [
+        "Via stitching is placing vias along a ground or a power trace.",
+        "It lowers the impedance. It is used on ground planes and on shields.",
+        "It is a technique for noise.",
+        "Status: seed. Deepen with the plane and the vias."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_outlet_on_generator",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: outlet on generator",
+      "label": "What this is: outlet on generator",
+      "blocks": [
+        "A generator has outlets for cords.",
+        "They have a type and a rating. They must match the cord and the load.",
+        "They are the connection points on a portable generator.",
+        "Status: seed. Deepen with the generator and the outlets."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_remodel_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: remodel box",
+      "label": "What this is: remodel box",
+      "blocks": [
+        "A remodel box is another name for an old work box.",
+        "It is installed in a finished wall. It clamps to the drywall.",
+        "It is a box for retrofit.",
+        "Status: seed. Deepen with the box and the wall."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_idle_control",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: idle control",
+      "label": "What this is: idle control",
+      "blocks": [
+        "An idle control slows a generator when the load is light.",
+        "It saves fuel and reduces noise. It speeds up when the load returns.",
+        "It is on some inverter generators.",
+        "Status: seed. Deepen with the generator and the control."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_economy_mode",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: economy mode",
+      "label": "What this is: economy mode",
+      "blocks": [
+        "Economy mode is another name for idle control.",
+        "It reduces the engine speed under light load. It is a fuel-saving feature.",
+        "It is on some generators.",
+        "Status: seed. Deepen with the generator and the mode."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_fan_box",
+      "nodeId": "entity_circuits",
+      "title": "What this is: fan box",
+      "label": "What this is: fan box",
+      "blocks": [
+        "A fan box is a box rated to hold a ceiling fan.",
+        "It must be listed for the fan weight. A regular box is not enough.",
+        "It is a box for a fan.",
+        "Status: seed. Deepen with the box and the fan."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_brace",
+      "nodeId": "entity_circuits",
+      "title": "What this is: brace",
+      "label": "What this is: brace",
+      "blocks": [
+        "A brace holds a fan box between joists.",
+        "It must be rated for the fan. It must be secure.",
+        "It is the support for a fan box.",
+        "Status: seed. Deepen with the box and the joists."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_return_path",
+      "nodeId": "entity_electronics",
+      "title": "What this is: return path",
+      "label": "What this is: return path",
+      "blocks": [
+        "A return path is the path the current takes back to the source.",
+        "It must be short and wide for high-speed signals. It is usually the ground plane.",
+        "It is a check on the layout.",
+        "Status: seed. Deepen with the plane and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_reference_plane",
+      "nodeId": "entity_electronics",
+      "title": "What this is: reference plane",
+      "label": "What this is: reference plane",
+      "blocks": [
+        "A reference plane is the plane a signal uses as its return.",
+        "It is usually ground. It must be continuous under the signal.",
+        "It is a check on high-speed boards.",
+        "Status: seed. Deepen with the plane and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_parallel_kit",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: parallel kit",
+      "label": "What this is: parallel kit",
+      "blocks": [
+        "A parallel kit lets two generators share a load.",
+        "It matches the voltage and the frequency. It is required for paralleling.",
+        "It is the connection between generators.",
+        "Status: seed. Deepen with the generators and the kit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_listed",
+      "nodeId": "entity_circuits",
+      "title": "What this is: listed",
+      "label": "What this is: listed",
+      "blocks": [
+        "Listed means a part has been tested and approved for the use.",
+        "A box, a breaker, and a connector must be listed. An unlisted part is not allowed.",
+        "It is a check on every part.",
+        "Status: seed. Deepen with the part and the listing."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_co_sensor",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: CO sensor",
+      "label": "What this is: CO sensor",
+      "blocks": [
+        "A CO sensor shuts a generator down when carbon monoxide is detected.",
+        "It is on some portable generators. It is a safety shutdown.",
+        "It is part of the generator protection.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_low_fuel_shutdown",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: low fuel shutdown",
+      "label": "What this is: low fuel shutdown",
+      "blocks": [
+        "A low fuel shutdown stops a generator when the fuel is low.",
+        "It prevents the engine from running dry. It is a convenience and a protection.",
+        "It is on some generators.",
+        "Status: seed. Deepen with the generator and the sensor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_approved",
+      "nodeId": "entity_circuits",
+      "title": "What this is: approved",
+      "label": "What this is: approved",
+      "blocks": [
+        "Approved means the authority having jurisdiction has accepted the installation.",
+        "It is not the same as listed. Listed is the part. Approved is the work.",
+        "It is the final check.",
+        "Status: seed. Deepen with the inspection and the authority."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_authority_having_jurisdiction",
+      "nodeId": "entity_circuits",
+      "title": "What this is: authority having jurisdiction",
+      "label": "What this is: authority having jurisdiction",
+      "blocks": [
+        "The authority having jurisdiction is the inspector or the office that approves the work.",
+        "It can be the city, the county, or the utility. It has the final say.",
+        "It is the gate for the work.",
+        "Status: seed. Deepen with the local office."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_crosstalk",
+      "nodeId": "entity_electronics",
+      "title": "What this is: crosstalk",
+      "label": "What this is: crosstalk",
+      "blocks": [
+        "Crosstalk is a signal leaking into a neighboring trace.",
+        "It increases with length and with close spacing. It is reduced by spacing and by a ground between the traces.",
+        "It is a check on high-speed boards.",
+        "Status: seed. Deepen with the traces and the spacing."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_reflection",
+      "nodeId": "entity_electronics",
+      "title": "What this is: reflection",
+      "label": "What this is: reflection",
+      "blocks": [
+        "A reflection is a signal bouncing back from a mismatch.",
+        "It happens when the impedance changes. It is reduced by matching and by termination.",
+        "It is a check on high-speed boards.",
+        "Status: seed. Deepen with the trace and the termination."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_hour_meter_reset",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: hour meter reset",
+      "label": "What this is: hour meter reset",
+      "blocks": [
+        "Some hour meters can be reset. Most cannot.",
+        "A resettable meter is used for maintenance intervals. A non-resettable meter is the total hours.",
+        "It is a check on the meter.",
+        "Status: seed. Deepen with the generator and the meter."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_permit",
+      "nodeId": "entity_circuits",
+      "title": "What this is: permit",
+      "label": "What this is: permit",
+      "blocks": [
+        "A permit is the permission to do the work.",
+        "It is required for most electrical work. It is obtained before the work. It is closed by the inspection.",
+        "It is the start of the legal work.",
+        "Status: seed. Deepen with the local office."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_wheel_kit",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: wheel kit",
+      "label": "What this is: wheel kit",
+      "blocks": [
+        "A wheel kit lets a portable generator be moved.",
+        "It has wheels and a handle. It must be rated for the weight.",
+        "It is an accessory.",
+        "Status: seed. Deepen with the generator and the kit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_cover",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: cover",
+      "label": "What this is: cover",
+      "blocks": [
+        "A cover protects a generator from weather.",
+        "It must be removed or vented when the generator runs. A cover on a running generator can overheat it.",
+        "It is an accessory.",
+        "Status: seed. Deepen with the generator and the cover."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_inspection",
+      "nodeId": "entity_circuits",
+      "title": "What this is: inspection",
+      "label": "What this is: inspection",
+      "blocks": [
+        "An inspection is the check by the authority that the work is correct.",
+        "It is required for permitted work. It must pass before the work is covered.",
+        "It is the final check.",
+        "Status: seed. Deepen with the inspector and the work."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_rough-in",
+      "nodeId": "entity_circuits",
+      "title": "What this is: rough-in",
+      "label": "What this is: rough-in",
+      "blocks": [
+        "A rough-in is the inspection before the walls are closed.",
+        "The wire, the boxes, and the supports are checked. It must pass before the drywall.",
+        "It is the first inspection.",
+        "Status: seed. Deepen with the inspector and the work."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_termination",
+      "nodeId": "entity_electronics",
+      "title": "What this is: termination",
+      "label": "What this is: termination",
+      "blocks": [
+        "A termination is the resistor or the network that matches a trace.",
+        "It absorbs the reflection. It is required on some high-speed signals.",
+        "It is a check on high-speed boards.",
+        "Status: seed. Deepen with the trace and the signal."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_electronics_what_this_is_series_resistor",
+      "nodeId": "entity_electronics",
+      "title": "What this is: series resistor",
+      "label": "What this is: series resistor",
+      "blocks": [
+        "A series resistor in a signal line slows the edge and reduces reflection.",
+        "It is a simple termination. It is used on many digital signals.",
+        "It is a check on the signal.",
+        "Status: seed. Deepen with the signal and the resistor."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_power_electrical_what_this_is_lift_kit",
+      "nodeId": "entity_power_electrical",
+      "title": "What this is: lift kit",
+      "label": "What this is: lift kit",
+      "blocks": [
+        "A lift kit raises a generator so it can be moved or serviced.",
+        "It must be rated for the weight. It is an accessory.",
+        "It is for larger generators.",
+        "Status: seed. Deepen with the generator and the kit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_what_this_is_final_inspection",
+      "nodeId": "entity_circuits",
+      "title": "What this is: final inspection",
+      "label": "What this is: final inspection",
+      "blocks": [
+        "A final inspection is the check after the work is complete.",
+        "The devices, the covers, and the labels are checked. It must pass before the permit is closed.",
+        "It is the last inspection.",
+        "Status: seed. Deepen with the inspector and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",

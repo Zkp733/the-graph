@@ -11973,22 +11973,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_junction_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: junction box",
-      "label": "What this is: junction box",
-      "blocks": [
-        "A junction box holds the splices in a circuit.",
-        "It must be accessible. It must be large enough for the wires. It must have a cover. It must be supported.",
-        "A box that is buried cannot be serviced. A box that is too small overheats the connections.",
-        "It is the place where wires join.",
-        "Status: condensed. The detail pages cover the fill and the cover."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_utility_disconnect",
       "nodeId": "entity_power_electrical",
       "title": "What this is: utility disconnect",
@@ -12096,22 +12080,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_grounding_electrode",
-      "nodeId": "entity_circuits",
-      "title": "What this is: grounding electrode",
-      "label": "What this is: grounding electrode",
-      "blocks": [
-        "A grounding electrode connects the electrical system to the earth.",
-        "It can be a rod, a plate, or the building steel. It must be bonded to the system at the service. The conductor must be sized for the service.",
-        "A missing electrode leaves the system without a path to earth. A conductor that is too small will fail under a fault.",
-        "It is the connection to the earth.",
-        "Status: condensed. The detail pages cover the types and the conductor."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_mppt",
       "nodeId": "entity_power_electrical",
       "title": "What this is: MPPT",
@@ -12151,38 +12119,6 @@
         "It can be a crystal, an RC circuit, or a chip. It sets the timing for a system.",
         "It is used when a clock or a tone is needed.",
         "Status: seed. Deepen with the oscillator and the circuit."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_bus_bar",
-      "nodeId": "entity_circuits",
-      "title": "What this is: bus bar",
-      "label": "What this is: bus bar",
-      "blocks": [
-        "A bus bar is the metal bar in a panel that carries the power to the breakers.",
-        "It has a rating. The total load must stay under that rating. It is the distribution path inside the panel.",
-        "A bus that is overloaded overheats. A bus that is damaged will not carry the current.",
-        "It is the backbone of the panel.",
-        "Status: condensed. The detail pages cover the panel and the rating."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_lug",
-      "nodeId": "entity_circuits",
-      "title": "What this is: lug",
-      "label": "What this is: lug",
-      "blocks": [
-        "A lug is the terminal that lands a large wire.",
-        "It has a size range and a torque value. The wire must fit. The torque must be correct.",
-        "A loose lug heats. A lug that is the wrong size will not hold the wire.",
-        "It is the connection for a large wire.",
-        "Status: condensed. The detail pages cover the torque and the wire."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -12434,22 +12370,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_main_bonding_jumper",
-      "nodeId": "entity_circuits",
-      "title": "What this is: main bonding jumper",
-      "label": "What this is: main bonding jumper",
-      "blocks": [
-        "The main bonding jumper connects the neutral to the ground at the service.",
-        "It is only at the main panel. It is not in a subpanel. It is the one point where neutral and ground meet.",
-        "A missing jumper leaves the system without a fault path. A jumper in a subpanel creates a parallel path.",
-        "It is the bond at the service.",
-        "Status: condensed. The detail pages cover the panel and the subpanel."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_electronics_what_this_is_level_shifter",
       "nodeId": "entity_electronics",
       "title": "What this is: level shifter",
@@ -12541,22 +12461,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_grounding_electrode_conductor",
-      "nodeId": "entity_circuits",
-      "title": "What this is: grounding electrode conductor",
-      "label": "What this is: grounding electrode conductor",
-      "blocks": [
-        "The grounding electrode conductor is the wire that connects the system ground to the electrode.",
-        "It is sized by the service. It must be continuous. It must be protected.",
-        "A conductor that is too small will fail under a fault. A conductor that is broken leaves the system without a path to earth.",
-        "It is the path from the panel to the earth.",
-        "Status: condensed. The detail pages cover the electrode and the size."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_electronics_what_this_is_pull-up_resistor",
       "nodeId": "entity_electronics",
       "title": "What this is: pull-up resistor",
@@ -12602,22 +12506,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_arc-fault_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: arc-fault breaker",
-      "label": "What this is: arc-fault breaker",
-      "blocks": [
-        "An arc-fault breaker trips when it sees the signature of an arc.",
-        "It protects against fires from damaged wire or loose connections. It is required in living areas. It is a breaker with extra detection.",
-        "A missing arc-fault breaker in a living area is a fire hazard. A breaker that is not the right type will not protect.",
-        "It is a breaker with arc protection.",
-        "Status: condensed. The detail pages cover the location and the type."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_dual_fuel",
       "nodeId": "entity_power_electrical",
       "title": "What this is: dual fuel",
@@ -12642,38 +12530,6 @@
         "The generators must match in voltage and frequency. They need a paralleling kit or a controller.",
         "It is used when one generator is not enough.",
         "Status: seed. Deepen with the generators and the kit."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_equipment_grounding_conductor",
-      "nodeId": "entity_circuits",
-      "title": "What this is: equipment grounding conductor",
-      "label": "What this is: equipment grounding conductor",
-      "blocks": [
-        "The equipment grounding conductor is the wire that bonds the metal parts of a circuit.",
-        "It carries fault current back to the panel. It is green or bare. It is not a neutral. It must be continuous.",
-        "A missing conductor leaves a metal part that can become live. A conductor that is used as a neutral carries current it should not.",
-        "It is the safety path for a fault.",
-        "Status: condensed. The detail pages cover the circuit and the panel."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_isolated_ground",
-      "nodeId": "entity_circuits",
-      "title": "What this is: isolated ground",
-      "label": "What this is: isolated ground",
-      "blocks": [
-        "An isolated ground is a ground that runs separately from the equipment ground.",
-        "It is used for sensitive equipment. It still meets the system ground at one point. It is not a floating ground.",
-        "An isolated ground that is not bonded at the service leaves the equipment without a fault path.",
-        "It is a ground for sensitive equipment.",
-        "Status: condensed. The detail pages cover the outlet and the equipment."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13263,38 +13119,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_panel_schedule",
-      "nodeId": "entity_circuits",
-      "title": "What this is: panel schedule",
-      "label": "What this is: panel schedule",
-      "blocks": [
-        "A panel schedule is the list of what each breaker feeds.",
-        "It is on the panel door. It must be accurate. It is the map of the system. It must be updated when a circuit changes.",
-        "A schedule that is wrong makes troubleshooting and future work harder. A missing schedule leaves the panel unlabeled.",
-        "It is required for service and for troubleshooting.",
-        "Status: condensed. The detail pages cover the panel and the circuits."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_circuit_directory",
-      "nodeId": "entity_circuits",
-      "title": "What this is: circuit directory",
-      "label": "What this is: circuit directory",
-      "blocks": [
-        "A circuit directory is another name for the panel schedule.",
-        "It lists the breaker, the load, and the location. It must match the actual wiring. It must be updated.",
-        "A directory that does not match the wiring is useless. A missing directory leaves the panel unlabeled.",
-        "It is the map of the panel.",
-        "Status: condensed. The detail pages cover the panel and the circuits."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_electronics_what_this_is_solder_mask",
       "nodeId": "entity_electronics",
       "title": "What this is: solder mask",
@@ -13586,22 +13410,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_gfci_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: GFCI breaker",
-      "label": "What this is: GFCI breaker",
-      "blocks": [
-        "A GFCI breaker is a breaker that also protects against ground faults.",
-        "It protects the whole circuit. It is used when the outlets are not GFCI. It is required where the code requires GFCI protection.",
-        "A circuit that needs GFCI and does not have it is a shock hazard. A GFCI breaker that is not the right type will not protect.",
-        "It is a breaker with ground-fault protection.",
-        "Status: condensed. The detail pages cover the breaker and the location."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_coolant",
       "nodeId": "entity_power_electrical",
       "title": "What this is: coolant",
@@ -13626,38 +13434,6 @@
         "It must be clean. A dirty filter reduces power and can stall the engine.",
         "It is part of the maintenance.",
         "Status: seed. Deepen with the generator and the filter."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_afci_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: AFCI breaker",
-      "label": "What this is: AFCI breaker",
-      "blocks": [
-        "An AFCI breaker is a breaker that also protects against arc faults.",
-        "It protects the whole circuit. It is required in living areas. It is a breaker with arc detection.",
-        "A circuit in a living area without AFCI is a fire hazard. A breaker that is not the right type will not protect.",
-        "It is a breaker with arc protection.",
-        "Status: condensed. The detail pages cover the breaker and the location."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_dual-function_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: dual-function breaker",
-      "label": "What this is: dual-function breaker",
-      "blocks": [
-        "A dual-function breaker is a breaker that does both AFCI and GFCI.",
-        "It protects against arcs and ground faults. It is used where both are required. It is one breaker with two protections.",
-        "A location that needs both and has only one is missing a protection. A dual-function breaker that is not listed for the panel will not fit or will not protect.",
-        "It is a breaker with two protections.",
-        "Status: condensed. The detail pages cover the breaker and the location."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13709,22 +13485,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_panel_cover",
-      "nodeId": "entity_circuits",
-      "title": "What this is: panel cover",
-      "label": "What this is: panel cover",
-      "blocks": [
-        "A panel cover is the door that covers the breakers.",
-        "It must be in place. It must be labeled. It keeps fingers out of the live parts. It holds the schedule.",
-        "A panel without a cover exposes the breakers. A cover without a schedule leaves the panel unlabeled.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the panel and the schedule."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_oil_filter",
       "nodeId": "entity_power_electrical",
       "title": "What this is: oil filter",
@@ -13749,38 +13509,6 @@
         "It must be clean. A dirty filter can stall the engine or prevent a start.",
         "It is part of the maintenance.",
         "Status: seed. Deepen with the generator and the filter."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_dead_front",
-      "nodeId": "entity_circuits",
-      "title": "What this is: dead front",
-      "label": "What this is: dead front",
-      "blocks": [
-        "A dead front is the cover inside a panel that covers the live parts.",
-        "It leaves only the breaker handles exposed. It must be in place. It must not be removed while the panel is energized.",
-        "A panel without a dead front exposes live parts. A dead front that is damaged does not protect.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the panel and the cover."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_knockout",
-      "nodeId": "entity_circuits",
-      "title": "What this is: knockout",
-      "label": "What this is: knockout",
-      "blocks": [
-        "A knockout is a removable piece in a panel or a box that makes a hole for a conduit or a cable.",
-        "It must be removed cleanly. The unused ones must stay in place. The hole must match the connector.",
-        "A knockout that is left open lets fingers or tools into the live parts. A knockout that is the wrong size will not hold the connector.",
-        "It is the entry for the wire.",
-        "Status: condensed. The detail pages cover the panel and the conduit."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13894,22 +13622,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_splice",
-      "nodeId": "entity_circuits",
-      "title": "What this is: splice",
-      "label": "What this is: splice",
-      "blocks": [
-        "A splice is a joint between two wires.",
-        "It must be in a box. It must be accessible. It must be rated for the wire. It must be tight.",
-        "A splice that is buried cannot be serviced. A splice that is loose heats.",
-        "It is a connection that must be done right.",
-        "Status: condensed. The detail pages cover the splice and the box."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_electronics_what_this_is_drc",
       "nodeId": "entity_electronics",
       "title": "What this is: DRC",
@@ -13955,22 +13667,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_pigtail",
-      "nodeId": "entity_circuits",
-      "title": "What this is: pigtail",
-      "label": "What this is: pigtail",
-      "blocks": [
-        "A pigtail is a short wire that joins several wires to a device.",
-        "It is used when more wires must land on a screw than the screw can hold. It must be in the box. It must be the right size.",
-        "A pigtail that is too small overheats. A device that is landed with too many wires under one screw fails.",
-        "It is a way to make a connection.",
-        "Status: condensed. The detail pages cover the device and the box."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_battery",
       "nodeId": "entity_power_electrical",
       "title": "What this is: battery",
@@ -13995,38 +13691,6 @@
         "It is quieter and more efficient than a conventional generator. It is used for sensitive electronics.",
         "It is a generator with an inverter.",
         "Status: seed. Deepen with the generator sheet."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_wire_nut",
-      "nodeId": "entity_circuits",
-      "title": "What this is: wire nut",
-      "label": "What this is: wire nut",
-      "blocks": [
-        "A wire nut is a connector that joins wires by twisting.",
-        "It must match the wire size and the count. It must be tight. It must be in a box. It must be the right color for the size.",
-        "A wire nut that is the wrong size will not hold. A wire nut that is loose heats.",
-        "It is a common connector.",
-        "Status: condensed. The detail pages cover the wire and the nut."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_lever_connector",
-      "nodeId": "entity_circuits",
-      "title": "What this is: lever connector",
-      "label": "What this is: lever connector",
-      "blocks": [
-        "A lever connector joins wires with a lever instead of a twist.",
-        "It is easier to use. It must still match the wire size and the count. It must be in a box. It must be listed.",
-        "A lever connector that is the wrong size will not hold. A lever connector that is not listed is not allowed.",
-        "It is a modern connector.",
-        "Status: condensed. The detail pages cover the wire and the connector."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14072,22 +13736,6 @@
         "It is louder and has higher THD than an inverter generator. It is cheaper for large loads.",
         "It is a generator without an inverter.",
         "Status: seed. Deepen with the generator sheet."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_crimp_connector",
-      "nodeId": "entity_circuits",
-      "title": "What this is: crimp connector",
-      "label": "What this is: crimp connector",
-      "blocks": [
-        "A crimp connector joins a wire to a terminal by crimping.",
-        "It needs the right tool and the right terminal. A bad crimp heats and fails. It is used for stranded wire.",
-        "A crimp that is not done with the right tool fails. A crimp on solid wire is not reliable.",
-        "It is a connector for stranded wire.",
-        "Status: condensed. The detail pages cover the terminal and the tool."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14247,38 +13895,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_staple",
-      "nodeId": "entity_circuits",
-      "title": "What this is: staple",
-      "label": "What this is: staple",
-      "blocks": [
-        "A staple holds a cable to a stud or a joist.",
-        "It must not crush the cable. It must be the right size. It is for support. It must be spaced correctly.",
-        "A staple that crushes the cable damages the insulation. A staple that is the wrong size does not hold.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the cable and the staple."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_strap",
-      "nodeId": "entity_circuits",
-      "title": "What this is: strap",
-      "label": "What this is: strap",
-      "blocks": [
-        "A strap holds a conduit or a cable.",
-        "It must be spaced correctly. It must match the conduit. It is for support. It must be listed.",
-        "A strap that is too far apart lets the conduit sag. A strap that does not match does not hold.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the conduit and the spacing."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_electronics_what_this_is_keep-out",
       "nodeId": "entity_electronics",
       "title": "What this is: keep-out",
@@ -14324,22 +13940,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_support",
-      "nodeId": "entity_circuits",
-      "title": "What this is: support",
-      "label": "What this is: support",
-      "blocks": [
-        "A support holds a wire or a conduit so it does not sag.",
-        "It must be spaced correctly. It must match the wire or the conduit. It must be secure.",
-        "A missing support lets the wire or the conduit sag and pull on the connections.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the wire and the spacing."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_carburetor",
       "nodeId": "entity_power_electrical",
       "title": "What this is: carburetor",
@@ -14364,38 +13964,6 @@
         "It can be mechanical or electric. It must deliver the right pressure.",
         "It is part of the fuel system.",
         "Status: seed. Deepen with the generator and the pump."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_clamp",
-      "nodeId": "entity_circuits",
-      "title": "What this is: clamp",
-      "label": "What this is: clamp",
-      "blocks": [
-        "A clamp holds a cable or a conduit.",
-        "It must match the size. It must be tight enough to hold and not so tight that it damages. It is for support.",
-        "A clamp that is too tight damages the insulation. A clamp that is too loose does not hold.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the cable and the clamp."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_hanger",
-      "nodeId": "entity_circuits",
-      "title": "What this is: hanger",
-      "label": "What this is: hanger",
-      "blocks": [
-        "A hanger holds a conduit from a ceiling or a structure.",
-        "It must be spaced correctly. It must match the conduit. It must be secure.",
-        "A hanger that is too far apart lets the conduit sag. A hanger that is not secure fails.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the conduit and the hanger."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14447,22 +14015,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_anchor",
-      "nodeId": "entity_circuits",
-      "title": "What this is: anchor",
-      "label": "What this is: anchor",
-      "blocks": [
-        "An anchor holds a box or a strap to a surface.",
-        "It must match the surface. It must hold the load. It must be the right type for the material.",
-        "An anchor that does not match the surface pulls out. An anchor that is too small fails.",
-        "It is a support part.",
-        "Status: condensed. The detail pages cover the box and the surface."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_throttle",
       "nodeId": "entity_power_electrical",
       "title": "What this is: throttle",
@@ -14487,38 +14039,6 @@
         "It must pull smoothly. A stuck cord will not start the engine.",
         "It is the manual start.",
         "Status: seed. Deepen with the generator and the cord."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_box_extender",
-      "nodeId": "entity_circuits",
-      "title": "What this is: box extender",
-      "label": "What this is: box extender",
-      "blocks": [
-        "A box extender brings a box forward when the wall is thicker than the box.",
-        "It must match the box. It must be listed. It must be flush with the wall.",
-        "A box that is too deep without an extender leaves the device recessed and the connections exposed.",
-        "It is a fitting.",
-        "Status: condensed. The detail pages cover the box and the wall."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_mud_ring",
-      "nodeId": "entity_circuits",
-      "title": "What this is: mud ring",
-      "label": "What this is: mud ring",
-      "blocks": [
-        "A mud ring is the ring that finishes a box in drywall.",
-        "It must match the box and the device. It must be flush. It must be listed.",
-        "A mud ring that does not match leaves a gap. A mud ring that is not flush leaves the device proud or recessed.",
-        "It is a finishing part.",
-        "Status: condensed. The detail pages cover the box and the device."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14570,22 +14090,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_old_work_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: old work box",
-      "label": "What this is: old work box",
-      "blocks": [
-        "An old work box is a box that can be installed in a finished wall.",
-        "It clamps to the drywall. It must be listed for the use. It is for retrofit.",
-        "An old work box that is not listed will not hold. An old work box in a location that needs a new work box is not allowed.",
-        "It is a box for retrofit.",
-        "Status: condensed. The detail pages cover the box and the wall."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_voltage_selector",
       "nodeId": "entity_power_electrical",
       "title": "What this is: voltage selector",
@@ -14610,38 +14114,6 @@
         "They protect the generator and the cords. They must match the outlets.",
         "They are the protection on the generator.",
         "Status: seed. Deepen with the generator and the breakers."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_new_work_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: new work box",
-      "label": "What this is: new work box",
-      "blocks": [
-        "A new work box is a box that is nailed to a stud before the wall is closed.",
-        "It is stronger than an old work box. It is used in new construction. It must be listed.",
-        "A new work box that is not secured to the stud will move. A new work box in a finished wall is not the right box.",
-        "It is a box for new work.",
-        "Status: condensed. The detail pages cover the box and the stud."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_adjustable_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: adjustable box",
-      "label": "What this is: adjustable box",
-      "blocks": [
-        "An adjustable box can be moved forward or back to match the wall thickness.",
-        "It is used when the wall thickness is not known. It must be listed. It must be set flush.",
-        "An adjustable box that is not set flush leaves the device recessed or proud. An adjustable box that is not listed is not allowed.",
-        "It is a box for uncertain walls.",
-        "Status: condensed. The detail pages cover the box and the wall."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14693,22 +14165,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_remodel_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: remodel box",
-      "label": "What this is: remodel box",
-      "blocks": [
-        "A remodel box is another name for an old work box.",
-        "It is installed in a finished wall. It clamps to the drywall. It must be listed.",
-        "A remodel box that is not listed will not hold. A remodel box in a location that needs a new work box is not allowed.",
-        "It is a box for retrofit.",
-        "Status: condensed. The detail pages cover the box and the wall."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_idle_control",
       "nodeId": "entity_power_electrical",
       "title": "What this is: idle control",
@@ -14733,22 +14189,6 @@
         "It reduces the engine speed under light load. It is a fuel-saving feature.",
         "It is on some generators.",
         "Status: seed. Deepen with the generator and the mode."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_fan_box",
-      "nodeId": "entity_circuits",
-      "title": "What this is: fan box",
-      "label": "What this is: fan box",
-      "blocks": [
-        "A fan box is a box rated to hold a ceiling fan.",
-        "It must be listed for the fan weight. A regular box is not enough. It must be braced.",
-        "A fan on a regular box will pull free. A fan box without a brace will sag.",
-        "It is a box for a fan.",
-        "Status: condensed. The detail pages cover the box and the brace."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14816,22 +14256,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_listed",
-      "nodeId": "entity_circuits",
-      "title": "What this is: listed",
-      "label": "What this is: listed",
-      "blocks": [
-        "Listed means a part has been tested and approved for the use.",
-        "A box, a breaker, and a connector must be listed. An unlisted part is not allowed. The listing is on the part or in the documentation.",
-        "An unlisted part will not pass inspection. An unlisted part may not perform as expected.",
-        "It is a check on every part.",
-        "Status: condensed. The detail pages cover the part and the listing."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_co_sensor",
       "nodeId": "entity_power_electrical",
       "title": "What this is: CO sensor",
@@ -14856,38 +14280,6 @@
         "It prevents the engine from running dry. It is a convenience and a protection.",
         "It is on some generators.",
         "Status: seed. Deepen with the generator and the sensor."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_approved",
-      "nodeId": "entity_circuits",
-      "title": "What this is: approved",
-      "label": "What this is: approved",
-      "blocks": [
-        "Approved means the authority having jurisdiction has accepted the installation.",
-        "It is not the same as listed. Listed is the part. Approved is the work. It is the final check.",
-        "Work that is not approved cannot be covered or used. Work that is approved has passed the inspection.",
-        "It is the final check.",
-        "Status: condensed. The detail pages cover the inspection and the authority."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_authority_having_jurisdiction",
-      "nodeId": "entity_circuits",
-      "title": "What this is: authority having jurisdiction",
-      "label": "What this is: authority having jurisdiction",
-      "blocks": [
-        "The authority having jurisdiction is the inspector or the office that approves the work.",
-        "It can be the city, the county, or the utility. It has the final say. It sets the local rules.",
-        "Work that is not accepted by the authority cannot be used. The authority can require changes.",
-        "It is the gate for the work.",
-        "Status: condensed. The detail pages cover the local office."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14939,22 +14331,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_permit",
-      "nodeId": "entity_circuits",
-      "title": "What this is: permit",
-      "label": "What this is: permit",
-      "blocks": [
-        "A permit is the permission to do the work.",
-        "It is required for most electrical work. It is obtained before the work. It is closed by the inspection.",
-        "Work without a permit is not legal. A permit that is not closed leaves the work incomplete.",
-        "It is the start of the legal work.",
-        "Status: condensed. The detail pages cover the local office."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
       "id": "note_entity_power_electrical_what_this_is_wheel_kit",
       "nodeId": "entity_power_electrical",
       "title": "What this is: wheel kit",
@@ -14979,38 +14355,6 @@
         "It must be removed or vented when the generator runs. A cover on a running generator can overheat it.",
         "It is an accessory.",
         "Status: seed. Deepen with the generator and the cover."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_inspection",
-      "nodeId": "entity_circuits",
-      "title": "What this is: inspection",
-      "label": "What this is: inspection",
-      "blocks": [
-        "An inspection is the check by the authority that the work is correct.",
-        "It is required for permitted work. It must pass before the work is covered. It can be a rough-in or a final.",
-        "Work that is covered before the inspection cannot be checked. Work that fails the inspection must be corrected.",
-        "It is the final check.",
-        "Status: condensed. The detail pages cover the inspector and the work."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 4
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_rough-in",
-      "nodeId": "entity_circuits",
-      "title": "What this is: rough-in",
-      "label": "What this is: rough-in",
-      "blocks": [
-        "A rough-in is the inspection before the walls are closed.",
-        "The wire, the boxes, and the supports are checked. It must pass before the drywall. It is the first inspection.",
-        "A rough-in that is not passed leaves the work unapproved. A wall that is closed before the rough-in cannot be checked.",
-        "It is the first inspection.",
-        "Status: condensed. The detail pages cover the inspector and the work."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -15062,16 +14406,105 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_final_inspection",
+      "id": "note_entity_circuits_connectors",
       "nodeId": "entity_circuits",
-      "title": "What this is: final inspection",
-      "label": "What this is: final inspection",
+      "title": "Connectors",
+      "label": "Connectors",
       "blocks": [
-        "A final inspection is the check after the work is complete.",
-        "The devices, the covers, and the labels are checked. It must pass before the permit is closed. It is the last inspection.",
-        "A final that is not passed leaves the permit open. A permit that is not closed leaves the work incomplete.",
-        "It is the last inspection.",
-        "Status: condensed. The detail pages cover the inspector and the work."
+        "Connectors join wires or land a wire on a device.",
+        "A wire nut twists wires together. A lever connector uses a lever. A crimp connector joins stranded wire to a terminal. A splice is any joint between wires. A pigtail joins several wires to one device.",
+        "Every connector must match the wire size and the count. Every connection must be tight and in a box. A loose connection heats. A wrong-size connector fails.",
+        "Status: condensed. This page holds the connector types that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_support_and_mounting",
+      "nodeId": "entity_circuits",
+      "title": "Support and mounting",
+      "label": "Support and mounting",
+      "blocks": [
+        "Support and mounting parts hold wire, conduit, and boxes in place.",
+        "A staple holds cable to a stud. A strap holds conduit. A clamp holds cable or conduit. A hanger holds conduit from a ceiling. An anchor holds a box or a strap to a surface. A support keeps wire or conduit from sagging.",
+        "Every support must be spaced correctly and must not damage the insulation. A missing support lets the wire sag and pull on the connections.",
+        "Status: condensed. This page holds the support parts that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_boxes",
+      "nodeId": "entity_circuits",
+      "title": "Boxes",
+      "label": "Boxes",
+      "blocks": [
+        "Boxes hold connections and devices.",
+        "A junction box holds splices. A new work box nails to a stud. An old work (remodel) box clamps to finished drywall. An adjustable box moves to match wall thickness. A fan box is rated for a ceiling fan and needs a brace. A box extender brings a box forward. A mud ring finishes a box in drywall.",
+        "Every box must be large enough for the wires and the device. Every box must be accessible and supported. A box that is too small overheats. A buried box cannot be serviced.",
+        "Status: condensed. This page holds the box types that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_protection_devices",
+      "nodeId": "entity_circuits",
+      "title": "Protection devices",
+      "label": "Protection devices",
+      "blocks": [
+        "Protection devices open a circuit when something is wrong.",
+        "A GFCI breaker protects against ground faults. An AFCI breaker protects against arc faults. A dual-function breaker does both. An arc-fault breaker is the same as an AFCI breaker.",
+        "The right device must be used where the code requires it. A missing GFCI in a wet location is a shock hazard. A missing AFCI in a living area is a fire hazard.",
+        "Status: condensed. This page holds the breaker types that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_service_and_grounding",
+      "nodeId": "entity_circuits",
+      "title": "Service and grounding",
+      "label": "Service and grounding",
+      "blocks": [
+        "Service and grounding parts connect the system to the earth and keep metal parts safe.",
+        "The grounding electrode connects the system to the earth. The grounding electrode conductor runs from the panel to the electrode. The main bonding jumper connects neutral to ground at the service only. The equipment grounding conductor bonds the metal parts of a circuit. Bonding keeps metal parts at the same potential. An isolated ground runs separately for sensitive equipment but still meets the system ground at one point.",
+        "Neutral and ground meet only at the main panel. A bond in the wrong place puts neutral current on the ground. A missing electrode leaves the system without a path to earth.",
+        "Status: condensed. This page holds the grounding parts that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_panel_parts",
+      "nodeId": "entity_circuits",
+      "title": "Panel parts",
+      "label": "Panel parts",
+      "blocks": [
+        "Panel parts make up the distribution center.",
+        "The bus bar carries power to the breakers. A lug lands a large wire. The dead front covers the live parts. A knockout is the removable piece for a conduit entry. The panel cover is the door. The panel schedule (circuit directory) lists what each breaker feeds.",
+        "The schedule must be accurate. The dead front and cover must be in place. A missing schedule leaves the panel unlabeled. An open knockout exposes live parts.",
+        "Status: condensed. This page holds the panel parts that used to be separate pages."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 4
+    },
+    {
+      "id": "note_entity_circuits_inspection_and_approval",
+      "nodeId": "entity_circuits",
+      "title": "Inspection and approval",
+      "label": "Inspection and approval",
+      "blocks": [
+        "Inspection and approval are the legal checks on the work.",
+        "Listed means a part has been tested. Approved means the authority has accepted the installation. The authority having jurisdiction is the inspector or the office. A permit is the permission to do the work. An inspection is the check. A rough-in is the inspection before the walls close. A final inspection is the check after the work is complete.",
+        "Work without a permit is not legal. Work that is covered before the rough-in cannot be checked. Work that fails inspection must be corrected before the permit closes.",
+        "Status: condensed. This page holds the approval steps that used to be separate pages."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",

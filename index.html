@@ -4092,9 +4092,10 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
     };
 
     let openGroups = new Set();
-    let lastRenderedRoot = null;
+    let lastRenderedNode = null;
     function renderNotebookList() {
-      if (treeRootId !== lastRenderedRoot) { openGroups.clear(); lastRenderedRoot = treeRootId; }
+      const currentNode = expandedPath.length ? expandedPath[expandedPath.length - 1] : treeRootId;
+      if (currentNode !== lastRenderedNode) { openGroups.clear(); lastRenderedNode = currentNode; }
       if (treeMode) { renderUnfoldTree(); return; }
       const list = document.getElementById("notebook-list");
       if (!list) return;

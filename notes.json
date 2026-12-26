@@ -15559,6 +15559,426 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 42
+    },
+    {
+      "id": "note_electric_fields_radiation",
+      "nodeId": "electric_fields",
+      "title": "Radiation",
+      "label": "Radiation",
+      "blocks": [
+        "Radiation is energy traveling as electromagnetic waves.",
+        "It can be ionizing (X-rays, gamma rays) or non-ionizing (radio, light). Ionizing radiation can damage atoms. Non-ionizing radiation generally does not.",
+        "This connects to the electromagnetic spectrum and to safety. It is how energy travels through space.",
+        "Status: condensed. This is energy traveling as waves."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 43
+    },
+    {
+      "id": "note_electric_fields_photoelectric",
+      "nodeId": "electric_fields",
+      "title": "Photoelectric effect",
+      "label": "Photoelectric effect",
+      "blocks": [
+        "The photoelectric effect is the emission of electrons from a material when light hits it.",
+        "The energy of the electrons depends on the frequency of the light, not the intensity. This was evidence for the particle nature of light.",
+        "This connects to solar panels and to quantum mechanics. It is how light can free electrons.",
+        "Status: condensed. This is how light frees electrons."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 44
+    },
+    {
+      "id": "note_electric_fields_blackbody",
+      "nodeId": "electric_fields",
+      "title": "Blackbody radiation",
+      "label": "Blackbody radiation",
+      "blocks": [
+        "Blackbody radiation is the electromagnetic radiation emitted by an object due to its temperature.",
+        "A hotter object emits more radiation and at higher frequencies. This is why hot objects glow.",
+        "This connects to thermal radiation and to the electromagnetic spectrum. It is how heat radiates.",
+        "Status: condensed. This is radiation from temperature."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 45
+    },
+    {
+      "id": "note_electric_fields_snells_law",
+      "nodeId": "electric_fields",
+      "title": "Snell's law",
+      "label": "Snell's law",
+      "blocks": [
+        "Snell's law describes how a wave bends when it enters a different material.",
+        "The ratio of the sines of the angles equals the ratio of the speeds in the two materials. It is used for lenses and fiber optics.",
+        "This connects to reflection and refraction. It is the law of bending.",
+        "Status: condensed. This is the law of refraction."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 46
+    },
+    {
+      "id": "note_electric_fields_total_internal_reflection",
+      "nodeId": "electric_fields",
+      "title": "Total internal reflection",
+      "label": "Total internal reflection",
+      "blocks": [
+        "Total internal reflection is when a wave reflects completely at a boundary instead of refracting.",
+        "It happens when the angle is greater than the critical angle and the wave is going from a slower to a faster medium. It is used in fiber optics.",
+        "This connects to Snell's law and to fiber optics. It is how light stays in a fiber.",
+        "Status: condensed. This is how fiber optics works."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 47
+    },
+    {
+      "id": "note_electric_fields_dispersion",
+      "nodeId": "electric_fields",
+      "title": "Dispersion",
+      "label": "Dispersion",
+      "blocks": [
+        "Dispersion is the spreading of a wave because different frequencies travel at different speeds.",
+        "It causes a pulse to spread as it travels. It is a limit in fiber optics and in high-speed signals.",
+        "This connects to transmission lines and to fiber optics. It is a limit on signal speed.",
+        "Status: condensed. This is a limit on signal speed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 48
+    },
+    {
+      "id": "note_electric_fields_attenuation",
+      "nodeId": "electric_fields",
+      "title": "Attenuation",
+      "label": "Attenuation",
+      "blocks": [
+        "Attenuation is the loss of signal strength as it travels.",
+        "It happens in wires, in fibers, and in free space. It is measured in decibels. It must be accounted for in system design.",
+        "This connects to transmission lines, antennas, and communication. It is a loss.",
+        "Status: condensed. This is a loss of signal strength."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 49
+    },
+    {
+      "id": "note_electric_fields_bandwidth",
+      "nodeId": "electric_fields",
+      "title": "Bandwidth",
+      "label": "Bandwidth",
+      "blocks": [
+        "Bandwidth is the range of frequencies a system can handle.",
+        "A wider bandwidth can carry more information. It is limited by the components and by the medium.",
+        "This connects to communication, filters, and transmission lines. It is a measure of capacity.",
+        "Status: condensed. This is a measure of capacity."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 50
+    },
+    {
+      "id": "note_electric_fields_noise",
+      "nodeId": "electric_fields",
+      "title": "Noise",
+      "label": "Noise",
+      "blocks": [
+        "Noise is unwanted signal that interferes with the desired signal.",
+        "It can be thermal, shot, or interference. It limits the smallest signal that can be detected. It must be managed in sensitive circuits.",
+        "This connects to Electronics, communication, and sensors. It is a limit on detection.",
+        "Status: condensed. This is a limit on detection."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 51
+    },
+    {
+      "id": "note_electric_fields_signal_to_noise",
+      "nodeId": "electric_fields",
+      "title": "Signal-to-noise ratio",
+      "label": "Signal-to-noise ratio",
+      "blocks": [
+        "Signal-to-noise ratio is the ratio of the signal power to the noise power.",
+        "A higher ratio means a cleaner signal. It is measured in decibels. It must be high enough for the application.",
+        "This connects to communication, sensors, and audio. It is a measure of signal quality.",
+        "Status: condensed. This is a measure of signal quality."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 52
+    },
+    {
+      "id": "note_electric_fields_modulation",
+      "nodeId": "electric_fields",
+      "title": "Modulation",
+      "label": "Modulation",
+      "blocks": [
+        "Modulation is changing a carrier wave to carry information.",
+        "It can be amplitude, frequency, or phase modulation. It is how radio and data signals carry information.",
+        "This connects to communication and to antennas. It is how information is sent.",
+        "Status: condensed. This is how information is sent."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 53
+    },
+    {
+      "id": "note_electric_fields_demodulation",
+      "nodeId": "electric_fields",
+      "title": "Demodulation",
+      "label": "Demodulation",
+      "blocks": [
+        "Demodulation is extracting the information from a modulated carrier.",
+        "It reverses the modulation. It is how a receiver recovers the signal.",
+        "This connects to communication and to modulation. It is how information is received.",
+        "Status: condensed. This is how information is received."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 54
+    },
+    {
+      "id": "note_electric_fields_fourier",
+      "nodeId": "electric_fields",
+      "title": "Fourier analysis",
+      "label": "Fourier analysis",
+      "blocks": [
+        "Fourier analysis breaks a signal into its frequency components.",
+        "Any periodic signal can be represented as a sum of sine waves. It is used to analyze filters, communication, and noise.",
+        "This connects to filters, modulation, and signal processing. It is a tool for understanding signals.",
+        "Status: condensed. This is a tool for signals."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 55
+    },
+    {
+      "id": "note_electric_fields_sampling",
+      "nodeId": "electric_fields",
+      "title": "Sampling",
+      "label": "Sampling",
+      "blocks": [
+        "Sampling is measuring a continuous signal at discrete times.",
+        "The sampling rate must be at least twice the highest frequency to reconstruct the signal. This is the Nyquist theorem.",
+        "This connects to ADCs and to digital signal processing. It is how analog signals become digital.",
+        "Status: condensed. This is how analog becomes digital."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 56
+    },
+    {
+      "id": "note_electric_fields_aliasing",
+      "nodeId": "electric_fields",
+      "title": "Aliasing",
+      "label": "Aliasing",
+      "blocks": [
+        "Aliasing is when a high-frequency signal appears as a lower frequency after sampling.",
+        "It happens when the sampling rate is too low. It is prevented by filtering before sampling.",
+        "This connects to sampling and to ADCs. It is a sampling error.",
+        "Status: condensed. This is a sampling error."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 57
+    },
+    {
+      "id": "note_electric_fields_quantization",
+      "nodeId": "electric_fields",
+      "title": "Quantization",
+      "label": "Quantization",
+      "blocks": [
+        "Quantization is rounding a continuous value to a discrete level.",
+        "It introduces error. More levels mean less error. It is part of converting analog to digital.",
+        "This connects to ADCs and to digital signal processing. It is a conversion error.",
+        "Status: condensed. This is a conversion error."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 58
+    },
+    {
+      "id": "note_electric_fields_filter_design",
+      "nodeId": "electric_fields",
+      "title": "Filter design",
+      "label": "Filter design",
+      "blocks": [
+        "Filter design is choosing the components to pass or block certain frequencies.",
+        "It can be passive (resistors, capacitors, inductors) or active (with amplifiers). The order and the type set the response.",
+        "This connects to filters, Electronics, and signal processing. It is how filters are made.",
+        "Status: condensed. This is how filters are made."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 59
+    },
+    {
+      "id": "note_electric_fields_transfer_function",
+      "nodeId": "electric_fields",
+      "title": "Transfer function",
+      "label": "Transfer function",
+      "blocks": [
+        "A transfer function describes how a system responds to an input.",
+        "It is the ratio of the output to the input in the frequency domain. It is used to analyze filters, amplifiers, and control systems.",
+        "This connects to filters, control systems, and Electronics. It is a tool for analysis.",
+        "Status: condensed. This is a tool for analysis."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 60
+    },
+    {
+      "id": "note_electric_fields_bode_plot",
+      "nodeId": "electric_fields",
+      "title": "Bode plot",
+      "label": "Bode plot",
+      "blocks": [
+        "A Bode plot shows the magnitude and phase of a transfer function versus frequency.",
+        "It is used to analyze stability and frequency response. It is a standard tool in electronics and control.",
+        "This connects to transfer functions and to filter design. It is a visualization tool.",
+        "Status: condensed. This is a visualization tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 61
+    },
+    {
+      "id": "note_electric_fields_stability",
+      "nodeId": "electric_fields",
+      "title": "Stability",
+      "label": "Stability",
+      "blocks": [
+        "Stability is whether a system returns to equilibrium after a disturbance.",
+        "A stable system settles. An unstable system grows. It is analyzed with poles, zeros, and Bode plots.",
+        "This connects to control systems, amplifiers, and filters. It is a requirement for a working system.",
+        "Status: condensed. This is a requirement for a working system."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 62
+    },
+    {
+      "id": "note_electric_fields_feedback",
+      "nodeId": "electric_fields",
+      "title": "Feedback",
+      "label": "Feedback",
+      "blocks": [
+        "Feedback is using the output of a system to modify the input.",
+        "Negative feedback stabilizes a system. Positive feedback can cause oscillation. It is used in amplifiers, control systems, and oscillators.",
+        "This connects to stability, amplifiers, and control systems. It is a design tool.",
+        "Status: condensed. This is a design tool."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 63
+    },
+    {
+      "id": "note_electric_fields_gain",
+      "nodeId": "electric_fields",
+      "title": "Gain",
+      "label": "Gain",
+      "blocks": [
+        "Gain is the ratio of the output to the input.",
+        "It can be voltage gain, current gain, or power gain. It is measured in decibels or as a ratio. It is a property of an amplifier.",
+        "This connects to amplifiers and to transfer functions. It is a measure of amplification.",
+        "Status: condensed. This is a measure of amplification."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 64
+    },
+    {
+      "id": "note_electric_fields_bandwidth_gain",
+      "nodeId": "electric_fields",
+      "title": "Gain-bandwidth product",
+      "label": "Gain-bandwidth product",
+      "blocks": [
+        "The gain-bandwidth product is the product of the gain and the bandwidth of an amplifier.",
+        "It is roughly constant for a given amplifier. Higher gain means lower bandwidth. It is a limit on amplifier performance.",
+        "This connects to amplifiers and to bandwidth. It is a performance limit.",
+        "Status: condensed. This is a performance limit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 65
+    },
+    {
+      "id": "note_electric_fields_slew_rate",
+      "nodeId": "electric_fields",
+      "title": "Slew rate",
+      "label": "Slew rate",
+      "blocks": [
+        "Slew rate is the maximum rate of change of an amplifier's output.",
+        "It limits how fast the output can change. It is a limit on high-frequency performance.",
+        "This connects to amplifiers and to bandwidth. It is a performance limit.",
+        "Status: condensed. This is a performance limit."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 66
+    },
+    {
+      "id": "note_electric_fields_input_impedance",
+      "nodeId": "electric_fields",
+      "title": "Input impedance",
+      "label": "Input impedance",
+      "blocks": [
+        "Input impedance is the impedance seen by the source at the input of a circuit.",
+        "A high input impedance draws less current from the source. A low input impedance loads the source. It must match the application.",
+        "This connects to amplifiers, buffers, and sensors. It is a property of the input.",
+        "Status: condensed. This is a property of the input."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 67
+    },
+    {
+      "id": "note_electric_fields_output_impedance",
+      "nodeId": "electric_fields",
+      "title": "Output impedance",
+      "label": "Output impedance",
+      "blocks": [
+        "Output impedance is the impedance seen by the load at the output of a circuit.",
+        "A low output impedance can drive more current. A high output impedance cannot. It must match the application.",
+        "This connects to amplifiers, buffers, and power supplies. It is a property of the output.",
+        "Status: condensed. This is a property of the output."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 68
+    },
+    {
+      "id": "note_electric_fields_loading",
+      "nodeId": "electric_fields",
+      "title": "Loading",
+      "label": "Loading",
+      "blocks": [
+        "Loading is when a circuit affects the source or the load it is connected to.",
+        "A low input impedance loads the source. A high output impedance cannot drive the load. It must be managed.",
+        "This connects to input impedance, output impedance, and buffers. It is an effect to manage.",
+        "Status: condensed. This is an effect to manage."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 69
+    },
+    {
+      "id": "note_electric_fields_buffer_amplifier",
+      "nodeId": "electric_fields",
+      "title": "Buffer amplifier",
+      "label": "Buffer amplifier",
+      "blocks": [
+        "A buffer amplifier isolates a source from a load.",
+        "It has a high input impedance and a low output impedance. It prevents loading. It is used to drive loads without affecting the source.",
+        "This connects to loading, input impedance, and output impedance. It is a solution to loading.",
+        "Status: condensed. This is a solution to loading."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 70
     }
   ]
 }

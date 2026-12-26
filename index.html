@@ -80,8 +80,8 @@
       height: 36px;
     }
     #ui { overflow-y: auto; scrollbar-gutter: stable; direction: rtl; }
-    #ui.notes-open #notebook-list, #ui.notes-open #note-editor-wrap { overflow: visible; max-height: none; }
-    #ui > * { direction: ltr; }
+    #ui.notes-open { overflow-y: auto; }
+        #ui > * { direction: ltr; }
     #ui::-webkit-scrollbar { width: 6px; background: #1a1a1a; }
     #ui::-webkit-scrollbar-thumb { background: #444; border-radius: 3px; }
     #ui-resize-r { position: absolute; z-index: 102; right: -20px; top: 50%; transform: translateY(-50%); width: 24px; height: 320px; cursor: ew-resize; background: #444; border-radius: 4px; touch-action: none; }
@@ -114,7 +114,7 @@
       display: none;
       margin-top: 6px;
     }
-    #note-editor-wrap.open { display: block; }
+    #note-editor-wrap.open { display: block; max-height: none; overflow: visible; }
     #chain-controls {
       display: none;
       margin-top: 6px;
@@ -198,10 +198,8 @@
       min-height: 0;
       overflow: hidden;
     }
-    #ui.notes-open { overflow-y: auto; }
     #notebook-list { display: none; }
-    #ui.notes-open #ui.notes-open { overflow-y: auto; }
-    #notebook-list { display: block; }
+    #ui.notes-open #notebook-list { display: block; }
     #notes-split {
       flex: 0 0 auto;
       height: 20px;
@@ -239,7 +237,7 @@
       margin-top: 14px;
       padding-top: 8px;
     }
-    #note-editor-wrap.open { display: block; }
+    #note-editor-wrap.open { display: block; max-height: none; overflow: visible; }
     #note-title {
       width: 100%;
       background: transparent;
@@ -331,7 +329,6 @@
       padding: 6px 0;
     }
     #btn-add-block:hover, #btn-save-note:hover { color: #d0d4dc; background: transparent; }
-    #ui.notes-open { overflow-y: auto; }
     #notebook-list {
       flex: 0 0 auto;
       height: 220px;
@@ -340,8 +337,7 @@
       margin-bottom: 0;
       min-height: 80px;
     }
-    #ui.notes-open #ui.notes-open { overflow-y: auto; }
-    #notebook-list { display: block; }
+    #ui.notes-open #notebook-list { display: block; }
     .nb-section {
       font-size: 10px;
       letter-spacing: 0.08em;
@@ -3334,7 +3330,7 @@
         const items = byGroup[name] || [];
         if (!items.length) continue;
         const gid = "job-" + name.toLowerCase().replace(/\s+/g, "-");
-        html += `<div class="nb-section" data-job-toggle="${gid}" style="cursor:pointer; padding:6px 8px;"><span class="group-arrow" style="margin-right:4px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div class="nb-section" data-job-toggle="${gid}" style="cursor:pointer; padding:6px 8px;"><span class="group-arrow" style="display:inline-block; width:14px; text-align:center; margin-right:4px; font-size:12px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
         html += `<div id="${gid}" style="display:none;">`;
         html += items.map(j => `<div class="nb-item" style="padding:6px 8px 6px 16px; cursor:pointer;" data-id="${j.id}">${j.title}</div>`).join("");
         html += `</div>`;
@@ -4151,7 +4147,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         };
         document.getElementById("regions-about-toggle").onclick = (e) => {
           e.stopPropagation();
-          document.getElementById("regions-about").classList.toggle("collapsed");
+          /* about toggle removed */
         };
         list.querySelector("[data-guide]")?.addEventListener("click", () => {
           treeRootId = "guide_start";
@@ -4237,8 +4233,8 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
       pages.forEach(n => groups[pageType(n.title)].push(n));
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div></div>`;
-      html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▼</span> About</div><div id="about-box" class="nb-about"><strong>${current.label}</strong><p>${about}</p></div>`;
-      html += `<div class="nb-section" data-group-toggle="children" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▼</span> Children</div>`;
+      html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:14px; text-align:center; margin-right:4px; font-size:12px;">▼</span> About · ${current.label}</div><div id="about-box" class="nb-about"><p>${about}</p></div>`;
+      html += `<div class="nb-section" data-group-toggle="children" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:14px; text-align:center; margin-right:4px; font-size:12px;">▼</span> Children</div>`;
       html += `<div id="group-children">${children.length ? children.map(c => { const n = pageCount(c); return nodeRow(c).replace("</div>", `${n ? `<span class="nb-count" title="Pages">${n}</span>` : ""}</div>`); }).join("") : `<div class="nb-empty">No further items</div>`}</div></div>`;
       const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
@@ -4247,7 +4243,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         if (!items.length) continue;
         any = true;
         const gid = name.toLowerCase();
-        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow" style="margin-right:4px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
+        html += `<div class="nb-section" data-group-toggle="${gid}" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:14px; text-align:center; margin-right:4px; font-size:12px;">▶</span> ${name} <span class="nb-count">${items.length}</span></div>`;
         html += `<div id="group-${gid}" style="display:none;">`;
         html += items.map(n => {
           const st = n.props?.status || "";

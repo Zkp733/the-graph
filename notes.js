@@ -765,7 +765,7 @@
       searchTerm = searchInput.value;
       lastIntent = searchTerm.trim() ? "search" : "";
       searchClear.style.display = searchTerm ? "inline-block" : "none";
-      renderSearchNotes();
+      loadNotesFull().then(() => renderSearchNotes());
       const term = searchTerm.trim().toLowerCase();
       if (term) {
         const hits = fullData.nodes.filter(n => (n.label || "").toLowerCase().includes(term));

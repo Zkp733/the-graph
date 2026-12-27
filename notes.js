@@ -177,7 +177,10 @@
           const note = { id, nodeId: node.id, title: "New note", label: "New note", blocks: [""], createdBy: "Hunter", updatedBy: "Hunter", order: 999, local: true };
           notebookNotes.push(note);
           saveNotes();
-          fillEditor(note);
+          loadNotesFull().then(() => {
+            const full = notebookNotes.find(n => n.id === note.id);
+            if (full) fillEditor(full);
+          });
           document.getElementById("note-editor-wrap").classList.add("open");
           document.getElementById("note-editor-wrap").style.display = "";
           setStatus("New note added. It is local only.");
@@ -231,7 +234,10 @@
           document.getElementById("notebook-panel").classList.add("open");
           document.getElementById("ui").classList.add("notes-open");
           document.getElementById("note-editor-wrap").dataset.noteId = note.id;
-          fillEditor(note);
+          loadNotesFull().then(() => {
+            const full = notebookNotes.find(n => n.id === el.dataset.id);
+            if (full) fillEditor(full);
+          });
           document.getElementById("note-editor-wrap").classList.add("open");
           document.getElementById("note-editor-wrap").style.display = "";
         };

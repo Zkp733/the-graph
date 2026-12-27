@@ -1207,11 +1207,13 @@
     Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 160).strength(0);
     let notebookNotes = [];
     let notesReady = false;
+    let notesFull = {};
+    let notesFullLoaded = false;
     function loadNotes() {
       try { notebookNotes = JSON.parse(storeGet("sk_notes") || "[]"); }
       catch (e) { notebookNotes = []; }
-      fetch("notes.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
-        const fileNotes = (data.notes || []).map(n => ({ ...n, __main: true }));
+      fetch("notes-index.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
+        const fileNotes = (data.notes || []).map(n => ({ ...n, __main: true, __index: true }));
         const localNotes = notebookNotes.filter(n => !n.__main);
         const byId = new Map();
         fileNotes.forEach(n => { if (n.id) byId.set(n.id, n); });
@@ -1222,6 +1224,19 @@
         renderNotebookList();
         if (searchTerm) runSearch();
       }).catch(() => { notesReady = true; });
+    }
+    function loadNotesFull() {
+      if (notesFullLoaded) return Promise.resolve();
+      return fetch("notes-full.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
+        notesFull = data;
+        notesFullLoaded = true;
+        notebookNotes.forEach(n => {
+          if (n.id && notesFull[n.id]) {
+            Object.assign(n, notesFull[n.id]);
+            delete n.__index;
+          }
+        });
+      }).catch(() => {});
     }
     function saveNotes() {
       const local = notebookNotes.filter(n => !n.__main);

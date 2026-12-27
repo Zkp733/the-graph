@@ -14765,7 +14765,7 @@
     },
     {
       "id": "note_electric_fields_potential_difference",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Electrical potential difference",
       "label": "Electrical potential difference",
       "blocks": [
@@ -15337,7 +15337,7 @@
     },
     {
       "id": "note_electric_fields_polarization",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Polarization",
       "label": "Polarization",
       "blocks": [
@@ -15367,7 +15367,7 @@
     },
     {
       "id": "note_electric_fields_interference",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Interference",
       "label": "Interference",
       "blocks": [
@@ -16312,7 +16312,7 @@
     },
     {
       "id": "note_electric_fields_sensitivity",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Sensitivity",
       "label": "Sensitivity",
       "blocks": [
@@ -16777,7 +16777,7 @@
     },
     {
       "id": "note_electric_fields_transfer_learning",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Transfer learning",
       "label": "Transfer learning",
       "blocks": [
@@ -17080,7 +17080,7 @@
     },
     {
       "id": "note_electric_fields_error_correcting_code",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Error-correcting code",
       "label": "Error-correcting code",
       "blocks": [
@@ -17106,7 +17106,7 @@
     },
     {
       "id": "note_electric_fields_crc",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "CRC",
       "label": "CRC",
       "blocks": [
@@ -17821,7 +17821,7 @@
     },
     {
       "id": "note_electric_fields_sequence_number",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Sequence number",
       "label": "Sequence number",
       "blocks": [
@@ -19719,7 +19719,7 @@
     },
     {
       "id": "note_electric_fields_differential_mode",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Differential mode",
       "label": "Differential mode",
       "blocks": [
@@ -19745,7 +19745,7 @@
     },
     {
       "id": "note_electric_fields_ferrite_bead",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Ferrite bead",
       "label": "Ferrite bead",
       "blocks": [
@@ -19914,7 +19914,7 @@
     },
     {
       "id": "note_electric_fields_polarization_mismatch",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_communication",
       "title": "Polarization mismatch",
       "label": "Polarization mismatch",
       "blocks": [
@@ -20455,6 +20455,3198 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 402
+    },
+    {
+      "id": "note_electric_fields_feed_point",
+      "nodeId": "electric_fields",
+      "title": "Feed point",
+      "label": "Feed point",
+      "blocks": [
+        "The feed point is where the transmission line connects to the antenna. Its impedance must match the line. It affects efficiency.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 403
+    },
+    {
+      "id": "note_electric_fields_radiation_resistance",
+      "nodeId": "electric_fields",
+      "title": "Radiation resistance",
+      "label": "Radiation resistance",
+      "blocks": [
+        "Radiation resistance is the part of antenna impedance that represents radiated power. Higher is better for efficiency. It is a key antenna property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 404
+    },
+    {
+      "id": "note_electric_fields_antenna_efficiency",
+      "nodeId": "electric_fields",
+      "title": "Antenna efficiency",
+      "label": "Antenna efficiency",
+      "blocks": [
+        "Antenna efficiency is the ratio of radiated power to input power. Losses reduce it. It is a key antenna property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 405
+    },
+    {
+      "id": "note_electric_fields_impedance_bandwidth",
+      "nodeId": "electric_fields",
+      "title": "Impedance bandwidth",
+      "label": "Impedance bandwidth",
+      "blocks": [
+        "Impedance bandwidth is the frequency range where the antenna is well matched. It is measured by SWR. It is a key antenna property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 406
+    },
+    {
+      "id": "note_electric_fields_polarization_bandwidth",
+      "nodeId": "entity_communication",
+      "title": "Polarization bandwidth",
+      "label": "Polarization bandwidth",
+      "blocks": [
+        "Polarization bandwidth is the frequency range where the polarization is maintained. It is important for circular polarization. It is a key antenna property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 407
+    },
+    {
+      "id": "note_electric_fields_ground_plane_effect",
+      "nodeId": "electric_fields",
+      "title": "Ground plane effect",
+      "label": "Ground plane effect",
+      "blocks": [
+        "A ground plane affects antenna impedance and pattern. It acts as a mirror. It is used in monopole antennas.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 408
+    },
+    {
+      "id": "note_electric_fields_image_antenna",
+      "nodeId": "electric_fields",
+      "title": "Image antenna",
+      "label": "Image antenna",
+      "blocks": [
+        "An image antenna is a virtual antenna used to model a ground plane. It simplifies analysis. It is used in antenna theory.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 409
+    },
+    {
+      "id": "note_electric_fields_mutual_coupling",
+      "nodeId": "electric_fields",
+      "title": "Mutual coupling",
+      "label": "Mutual coupling",
+      "blocks": [
+        "Mutual coupling is the interaction between nearby antennas. It affects impedance and pattern. It is managed in arrays.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 410
+    },
+    {
+      "id": "note_electric_fields_isolation",
+      "nodeId": "electric_fields",
+      "title": "Isolation",
+      "label": "Isolation",
+      "blocks": [
+        "Isolation is how well one antenna is separated from another. It is measured in decibels. It is important in MIMO.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 411
+    },
+    {
+      "id": "note_electric_fields_cross_polarization",
+      "nodeId": "entity_communication",
+      "title": "Cross polarization",
+      "label": "Cross polarization",
+      "blocks": [
+        "Cross polarization is the unwanted polarization component. It reduces isolation. It is minimized by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 412
+    },
+    {
+      "id": "note_electric_fields_axial_ratio",
+      "nodeId": "electric_fields",
+      "title": "Axial ratio",
+      "label": "Axial ratio",
+      "blocks": [
+        "Axial ratio measures how circular a polarization is. A value of 1 is perfect. It is used for circular polarization antennas.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 413
+    },
+    {
+      "id": "note_electric_fields_handedness",
+      "nodeId": "electric_fields",
+      "title": "Handedness",
+      "label": "Handedness",
+      "blocks": [
+        "Handedness is the direction of circular polarization. It is left or right. It must match between transmitter and receiver.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 414
+    },
+    {
+      "id": "note_electric_fields_antenna_matching",
+      "nodeId": "electric_fields",
+      "title": "Antenna matching",
+      "label": "Antenna matching",
+      "blocks": [
+        "Antenna matching adjusts the impedance to reduce reflections. It uses networks or stubs. It improves efficiency.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 415
+    },
+    {
+      "id": "note_electric_fields_tuning",
+      "nodeId": "electric_fields",
+      "title": "Tuning",
+      "label": "Tuning",
+      "blocks": [
+        "Tuning adjusts the resonant frequency of an antenna. It uses length or components. It centers the bandwidth.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 416
+    },
+    {
+      "id": "note_electric_fields_loading_coil",
+      "nodeId": "electric_fields",
+      "title": "Loading coil",
+      "label": "Loading coil",
+      "blocks": [
+        "A loading coil shortens an antenna by adding inductance. It is used for low frequencies. It reduces efficiency.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 417
+    },
+    {
+      "id": "note_electric_fields_capacitive_hat",
+      "nodeId": "electric_fields",
+      "title": "Capacitive hat",
+      "label": "Capacitive hat",
+      "blocks": [
+        "A capacitive hat shortens an antenna by adding capacitance. It is used for low frequencies. It is an alternative to a loading coil.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 418
+    },
+    {
+      "id": "note_electric_fields_trap",
+      "nodeId": "electric_fields",
+      "title": "Trap",
+      "label": "Trap",
+      "blocks": [
+        "A trap is a resonant circuit that isolates parts of an antenna. It enables multi-band operation. It is used in amateur radio.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 419
+    },
+    {
+      "id": "note_electric_fields_balanced_feed",
+      "nodeId": "electric_fields",
+      "title": "Balanced feed",
+      "label": "Balanced feed",
+      "blocks": [
+        "A balanced feed has equal and opposite currents. It does not radiate. It is used with dipoles.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 420
+    },
+    {
+      "id": "note_electric_fields_unbalanced_feed",
+      "nodeId": "electric_fields",
+      "title": "Unbalanced feed",
+      "label": "Unbalanced feed",
+      "blocks": [
+        "An unbalanced feed has a ground reference. It is used with coaxial cable. It needs a balun for balanced antennas.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 421
+    },
+    {
+      "id": "note_electric_fields_coaxial_cable",
+      "nodeId": "electric_fields",
+      "title": "Coaxial cable",
+      "label": "Coaxial cable",
+      "blocks": [
+        "Coaxial cable has a center conductor and a shield. It is unbalanced. It is used for RF transmission.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 422
+    },
+    {
+      "id": "note_electric_fields_twin_lead",
+      "nodeId": "electric_fields",
+      "title": "Twin lead",
+      "label": "Twin lead",
+      "blocks": [
+        "Twin lead is a balanced transmission line. It has two parallel conductors. It is used for antennas.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 423
+    },
+    {
+      "id": "note_electric_fields_ladder_line",
+      "nodeId": "electric_fields",
+      "title": "Ladder line",
+      "label": "Ladder line",
+      "blocks": [
+        "Ladder line is a low-loss balanced line. It has wide spacing. It is used for high-power antennas.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 424
+    },
+    {
+      "id": "note_electric_fields_waveguide",
+      "nodeId": "electric_fields",
+      "title": "Waveguide",
+      "label": "Waveguide",
+      "blocks": [
+        "A waveguide is a hollow metal tube that guides waves. It is used at microwave frequencies. It has low loss.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 425
+    },
+    {
+      "id": "note_electric_fields_microstrip",
+      "nodeId": "electric_fields",
+      "title": "Microstrip",
+      "label": "Microstrip",
+      "blocks": [
+        "Microstrip is a transmission line on a circuit board. It has a trace over a ground plane. It is used in RF circuits.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 426
+    },
+    {
+      "id": "note_electric_fields_stripline",
+      "nodeId": "electric_fields",
+      "title": "Stripline",
+      "label": "Stripline",
+      "blocks": [
+        "Stripline is a transmission line between two ground planes. It is shielded. It is used in RF circuits.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 427
+    },
+    {
+      "id": "note_electric_fields_coplanar_waveguide",
+      "nodeId": "electric_fields",
+      "title": "Coplanar waveguide",
+      "label": "Coplanar waveguide",
+      "blocks": [
+        "Coplanar waveguide has the ground on the same plane as the signal. It is easy to connect. It is used in RF circuits.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 428
+    },
+    {
+      "id": "note_electric_fields_coupled_lines",
+      "nodeId": "electric_fields",
+      "title": "Coupled lines",
+      "label": "Coupled lines",
+      "blocks": [
+        "Coupled lines are two transmission lines close together. They transfer energy. They are used in filters and in couplers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 429
+    },
+    {
+      "id": "note_electric_fields_directional_coupler",
+      "nodeId": "electric_fields",
+      "title": "Directional coupler",
+      "label": "Directional coupler",
+      "blocks": [
+        "A directional coupler samples power in one direction. It is used for monitoring. It is used in RF systems.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 430
+    },
+    {
+      "id": "note_electric_fields_power_divider",
+      "nodeId": "electric_fields",
+      "title": "Power divider",
+      "label": "Power divider",
+      "blocks": [
+        "A power divider splits power between outputs. It is used in arrays and in systems. It must be matched.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 431
+    },
+    {
+      "id": "note_electric_fields_combiner",
+      "nodeId": "electric_fields",
+      "title": "Combiner",
+      "label": "Combiner",
+      "blocks": [
+        "A combiner joins power from multiple sources. It is used in transmitters. It must handle the power.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 432
+    },
+    {
+      "id": "note_electric_fields_circulator",
+      "nodeId": "electric_fields",
+      "title": "Circulator",
+      "label": "Circulator",
+      "blocks": [
+        "A circulator routes power in one direction. It isolates the transmitter from the receiver. It is used in radar.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 433
+    },
+    {
+      "id": "note_electric_fields_isolator",
+      "nodeId": "electric_fields",
+      "title": "Isolator",
+      "label": "Isolator",
+      "blocks": [
+        "An isolator passes power in one direction and blocks the other. It protects the source. It is a one-port circulator.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 434
+    },
+    {
+      "id": "note_electric_fields_attenuator",
+      "nodeId": "electric_fields",
+      "title": "Attenuator",
+      "label": "Attenuator",
+      "blocks": [
+        "An attenuator reduces signal level. It is used for level control. It must be matched.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 435
+    },
+    {
+      "id": "note_electric_fields_terminator",
+      "nodeId": "electric_fields",
+      "title": "Terminator",
+      "label": "Terminator",
+      "blocks": [
+        "A terminator absorbs power at the end of a line. It prevents reflections. It is matched to the line.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 436
+    },
+    {
+      "id": "note_electric_fields_dummy_load",
+      "nodeId": "electric_fields",
+      "title": "Dummy load",
+      "label": "Dummy load",
+      "blocks": [
+        "A dummy load absorbs transmitter power for testing. It does not radiate. It is used for tuning.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 437
+    },
+    {
+      "id": "note_electric_fields_rf_switch",
+      "nodeId": "electric_fields",
+      "title": "RF switch",
+      "label": "RF switch",
+      "blocks": [
+        "An RF switch routes signals between paths. It is used in systems. It must have low loss and high isolation.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 438
+    },
+    {
+      "id": "note_electric_fields_mixer",
+      "nodeId": "electric_fields",
+      "title": "Mixer",
+      "label": "Mixer",
+      "blocks": [
+        "A mixer combines two signals to produce sum and difference frequencies. It is used in receivers and in transmitters. It is a nonlinear device.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 439
+    },
+    {
+      "id": "note_electric_fields_local_oscillator",
+      "nodeId": "electric_fields",
+      "title": "Local oscillator",
+      "label": "Local oscillator",
+      "blocks": [
+        "A local oscillator provides a reference frequency. It is used in mixers. It must be stable.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 440
+    },
+    {
+      "id": "note_electric_fields_intermediate_frequency",
+      "nodeId": "electric_fields",
+      "title": "Intermediate frequency",
+      "label": "Intermediate frequency",
+      "blocks": [
+        "Intermediate frequency is a fixed frequency used in receivers. It simplifies filtering. It is used in superheterodyne receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 441
+    },
+    {
+      "id": "note_electric_fields_superheterodyne",
+      "nodeId": "entity_communication",
+      "title": "Superheterodyne",
+      "label": "Superheterodyne",
+      "blocks": [
+        "A superheterodyne receiver converts the signal to a fixed intermediate frequency. It is the standard receiver architecture. It is used in radios.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 442
+    },
+    {
+      "id": "note_electric_fields_image_frequency",
+      "nodeId": "electric_fields",
+      "title": "Image frequency",
+      "label": "Image frequency",
+      "blocks": [
+        "Image frequency is an unwanted frequency that converts to the same intermediate frequency. It is rejected by a filter. It is a receiver issue.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 443
+    },
+    {
+      "id": "note_electric_fields_image_rejection",
+      "nodeId": "entity_communication",
+      "title": "Image rejection",
+      "label": "Image rejection",
+      "blocks": [
+        "Image rejection is the ability to reject the image frequency. It is measured in decibels. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 444
+    },
+    {
+      "id": "note_electric_fields_selectivity",
+      "nodeId": "entity_communication",
+      "title": "Selectivity",
+      "label": "Selectivity",
+      "blocks": [
+        "Selectivity is the ability to reject unwanted frequencies. It is set by the filters. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 445
+    },
+    {
+      "id": "note_electric_fields_sensitivity",
+      "nodeId": "entity_communication",
+      "title": "Sensitivity",
+      "label": "Sensitivity",
+      "blocks": [
+        "Sensitivity is the ability to receive weak signals. It is limited by noise. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 446
+    },
+    {
+      "id": "note_electric_fields_dynamic_range",
+      "nodeId": "entity_communication",
+      "title": "Dynamic range",
+      "label": "Dynamic range",
+      "blocks": [
+        "Dynamic range is the ratio of the strongest to the weakest signal a receiver can handle. It is limited by noise and by distortion. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 447
+    },
+    {
+      "id": "note_electric_fields_noise_figure",
+      "nodeId": "entity_communication",
+      "title": "Noise figure",
+      "label": "Noise figure",
+      "blocks": [
+        "Noise figure is the degradation in signal-to-noise ratio caused by a device. It is measured in decibels. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 448
+    },
+    {
+      "id": "note_electric_fields_minimum_detectable_signal",
+      "nodeId": "electric_fields",
+      "title": "Minimum detectable signal",
+      "label": "Minimum detectable signal",
+      "blocks": [
+        "Minimum detectable signal is the weakest signal a receiver can detect. It depends on noise and on bandwidth. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 449
+    },
+    {
+      "id": "note_electric_fields_third_order_intercept",
+      "nodeId": "electric_fields",
+      "title": "Third-order intercept",
+      "label": "Third-order intercept",
+      "blocks": [
+        "Third-order intercept is a measure of linearity. A higher value means less distortion. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 450
+    },
+    {
+      "id": "note_electric_fields_spurious_free_dynamic_range",
+      "nodeId": "entity_communication",
+      "title": "Spurious free dynamic range",
+      "label": "Spurious free dynamic range",
+      "blocks": [
+        "Spurious free dynamic range is the range where no spurious signals exceed the noise. It is limited by distortion. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 451
+    },
+    {
+      "id": "note_electric_fields_blocking",
+      "nodeId": "entity_communication",
+      "title": "Blocking",
+      "label": "Blocking",
+      "blocks": [
+        "Blocking is when a strong signal reduces sensitivity to a weak signal. It is a receiver limitation. It is managed by filtering.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 452
+    },
+    {
+      "id": "note_electric_fields_desensitization",
+      "nodeId": "entity_communication",
+      "title": "Desensitization",
+      "label": "Desensitization",
+      "blocks": [
+        "Desensitization is the reduction in sensitivity due to a strong signal. It is similar to blocking. It is a receiver limitation.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 453
+    },
+    {
+      "id": "note_electric_fields_intermodulation",
+      "nodeId": "entity_communication",
+      "title": "Intermodulation",
+      "label": "Intermodulation",
+      "blocks": [
+        "Intermodulation is the mixing of two signals to produce unwanted frequencies. It is caused by nonlinearity. It is a receiver limitation.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 454
+    },
+    {
+      "id": "note_electric_fields_harmonic_distortion",
+      "nodeId": "electric_fields",
+      "title": "Harmonic distortion",
+      "label": "Harmonic distortion",
+      "blocks": [
+        "Harmonic distortion is the production of harmonics by a nonlinear device. It is measured as a percentage. It is a transmitter and amplifier specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 455
+    },
+    {
+      "id": "note_electric_fields_adjacent_channel_power",
+      "nodeId": "electric_fields",
+      "title": "Adjacent channel power",
+      "label": "Adjacent channel power",
+      "blocks": [
+        "Adjacent channel power is power that leaks into nearby channels. It is limited by regulation. It is a transmitter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 456
+    },
+    {
+      "id": "note_electric_fields_spectral_regrowth",
+      "nodeId": "electric_fields",
+      "title": "Spectral regrowth",
+      "label": "Spectral regrowth",
+      "blocks": [
+        "Spectral regrowth is the spreading of a signal due to nonlinearity. It is caused by amplifiers. It is a transmitter issue.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 457
+    },
+    {
+      "id": "note_electric_fields_power_amplifier",
+      "nodeId": "electric_fields",
+      "title": "Power amplifier",
+      "label": "Power amplifier",
+      "blocks": [
+        "A power amplifier increases signal power for transmission. It must be efficient and linear. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 458
+    },
+    {
+      "id": "note_electric_fields_efficiency",
+      "nodeId": "electric_fields",
+      "title": "Efficiency",
+      "label": "Efficiency",
+      "blocks": [
+        "Efficiency is the ratio of output power to input power. It is important in power amplifiers. It affects heat and battery life.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 459
+    },
+    {
+      "id": "note_electric_fields_class_a",
+      "nodeId": "electric_fields",
+      "title": "Class A",
+      "label": "Class A",
+      "blocks": [
+        "Class A is an amplifier that conducts for the full cycle. It is linear but inefficient. It is used for low power.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 460
+    },
+    {
+      "id": "note_electric_fields_class_b",
+      "nodeId": "electric_fields",
+      "title": "Class B",
+      "label": "Class B",
+      "blocks": [
+        "Class B is an amplifier that conducts for half the cycle. It is more efficient than class A. It needs two devices for full cycle.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 461
+    },
+    {
+      "id": "note_electric_fields_class_c",
+      "nodeId": "electric_fields",
+      "title": "Class C",
+      "label": "Class C",
+      "blocks": [
+        "Class C is an amplifier that conducts for less than half the cycle. It is efficient but nonlinear. It is used for RF with a tuned load.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 462
+    },
+    {
+      "id": "note_electric_fields_class_d",
+      "nodeId": "electric_fields",
+      "title": "Class D",
+      "label": "Class D",
+      "blocks": [
+        "Class D is a switching amplifier. It is very efficient. It is used for audio and for some RF.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 463
+    },
+    {
+      "id": "note_electric_fields_class_e",
+      "nodeId": "electric_fields",
+      "title": "Class E",
+      "label": "Class E",
+      "blocks": [
+        "Class E is a switching amplifier with a tuned load. It is efficient for RF. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 464
+    },
+    {
+      "id": "note_electric_fields_class_f",
+      "nodeId": "electric_fields",
+      "title": "Class F",
+      "label": "Class F",
+      "blocks": [
+        "Class F is a switching amplifier that shapes the waveform. It is efficient for RF. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 465
+    },
+    {
+      "id": "note_electric_fields_doherty_amplifier",
+      "nodeId": "electric_fields",
+      "title": "Doherty amplifier",
+      "label": "Doherty amplifier",
+      "blocks": [
+        "A Doherty amplifier combines a carrier and a peaking amplifier. It is efficient at varying power. It is used in cellular base stations.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 466
+    },
+    {
+      "id": "note_electric_fields_envelope_tracking",
+      "nodeId": "electric_fields",
+      "title": "Envelope tracking",
+      "label": "Envelope tracking",
+      "blocks": [
+        "Envelope tracking adjusts the supply voltage to follow the signal. It improves efficiency. It is used in cellular transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 467
+    },
+    {
+      "id": "note_electric_fields_predistortion",
+      "nodeId": "electric_fields",
+      "title": "Predistortion",
+      "label": "Predistortion",
+      "blocks": [
+        "Predistortion corrects amplifier nonlinearity. It improves linearity. It is used in high-power transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 468
+    },
+    {
+      "id": "note_electric_fields_feedforward",
+      "nodeId": "electric_fields",
+      "title": "Feedforward",
+      "label": "Feedforward",
+      "blocks": [
+        "Feedforward cancels distortion by adding a correction signal. It improves linearity. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 469
+    },
+    {
+      "id": "note_electric_fields_cartesian_feedback",
+      "nodeId": "electric_fields",
+      "title": "Cartesian feedback",
+      "label": "Cartesian feedback",
+      "blocks": [
+        "Cartesian feedback corrects distortion using feedback. It improves linearity. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 470
+    },
+    {
+      "id": "note_electric_fields_polar_modulation",
+      "nodeId": "entity_communication",
+      "title": "Polar modulation",
+      "label": "Polar modulation",
+      "blocks": [
+        "Polar modulation separates amplitude and phase. It is used in efficient transmitters. It requires careful alignment.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 471
+    },
+    {
+      "id": "note_electric_fields_outphasing",
+      "nodeId": "electric_fields",
+      "title": "Outphasing",
+      "label": "Outphasing",
+      "blocks": [
+        "Outphasing combines two constant-envelope signals. It is efficient. It is used in transmitters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 472
+    },
+    {
+      "id": "note_electric_fields_load_pull",
+      "nodeId": "electric_fields",
+      "title": "Load pull",
+      "label": "Load pull",
+      "blocks": [
+        "Load pull measures amplifier performance with varying load. It finds the best match. It is used in design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 473
+    },
+    {
+      "id": "note_electric_fields_stability_circles",
+      "nodeId": "electric_fields",
+      "title": "Stability circles",
+      "label": "Stability circles",
+      "blocks": [
+        "Stability circles show where an amplifier is stable. They are plotted on a Smith chart. They are used in design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 474
+    },
+    {
+      "id": "note_electric_fields_oscillator",
+      "nodeId": "electric_fields",
+      "title": "Oscillator",
+      "label": "Oscillator",
+      "blocks": [
+        "An oscillator generates a periodic signal. It uses feedback or negative resistance. It is used in transmitters and in clocks.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 475
+    },
+    {
+      "id": "note_electric_fields_crystal_oscillator",
+      "nodeId": "electric_fields",
+      "title": "Crystal oscillator",
+      "label": "Crystal oscillator",
+      "blocks": [
+        "A crystal oscillator uses a quartz crystal for stability. It is very stable. It is used in clocks and in radios.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 476
+    },
+    {
+      "id": "note_electric_fields_vco",
+      "nodeId": "electric_fields",
+      "title": "VCO",
+      "label": "VCO",
+      "blocks": [
+        "A VCO is a voltage-controlled oscillator. Its frequency depends on a voltage. It is used in synthesizers and in PLLs.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 477
+    },
+    {
+      "id": "note_electric_fields_pll",
+      "nodeId": "electric_fields",
+      "title": "PLL",
+      "label": "PLL",
+      "blocks": [
+        "A PLL is a phase-locked loop. It locks an oscillator to a reference. It is used in synthesizers and in clocks.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 478
+    },
+    {
+      "id": "note_electric_fields_frequency_synthesizer",
+      "nodeId": "electric_fields",
+      "title": "Frequency synthesizer",
+      "label": "Frequency synthesizer",
+      "blocks": [
+        "A frequency synthesizer generates precise frequencies. It uses a PLL or a DDS. It is used in radios.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 479
+    },
+    {
+      "id": "note_electric_fields_dds",
+      "nodeId": "electric_fields",
+      "title": "DDS",
+      "label": "DDS",
+      "blocks": [
+        "DDS is direct digital synthesis. It generates a frequency from a digital word. It is flexible. It is used in test equipment.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 480
+    },
+    {
+      "id": "note_electric_fields_phase_noise",
+      "nodeId": "electric_fields",
+      "title": "Phase noise",
+      "label": "Phase noise",
+      "blocks": [
+        "Phase noise is random variation in the phase of a signal. It limits performance. It is a specification for oscillators.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 481
+    },
+    {
+      "id": "note_electric_fields_jitter",
+      "nodeId": "electric_fields",
+      "title": "Jitter",
+      "label": "Jitter",
+      "blocks": [
+        "Jitter is timing variation in a digital signal. It is related to phase noise. It is a specification for clocks.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 482
+    },
+    {
+      "id": "note_electric_fields_allan_variance",
+      "nodeId": "electric_fields",
+      "title": "Allan variance",
+      "label": "Allan variance",
+      "blocks": [
+        "Allan variance measures frequency stability over time. It is used for oscillators. It shows different noise types.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 483
+    },
+    {
+      "id": "note_electric_fields_aging",
+      "nodeId": "electric_fields",
+      "title": "Aging",
+      "label": "Aging",
+      "blocks": [
+        "Aging is the long-term drift of an oscillator. It is a specification. It is managed by design and by calibration.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 484
+    },
+    {
+      "id": "note_electric_fields_temperature_stability",
+      "nodeId": "electric_fields",
+      "title": "Temperature stability",
+      "label": "Temperature stability",
+      "blocks": [
+        "Temperature stability is how frequency changes with temperature. It is a specification. It is managed by compensation or by oven control.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 485
+    },
+    {
+      "id": "note_electric_fields_tcxo",
+      "nodeId": "electric_fields",
+      "title": "TCXO",
+      "label": "TCXO",
+      "blocks": [
+        "A TCXO is a temperature-compensated crystal oscillator. It uses a circuit to correct temperature drift. It is used in portable devices.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 486
+    },
+    {
+      "id": "note_electric_fields_ocxo",
+      "nodeId": "electric_fields",
+      "title": "OCXO",
+      "label": "OCXO",
+      "blocks": [
+        "An OCXO is an oven-controlled crystal oscillator. It keeps the crystal at a constant temperature. It is very stable. It is used in base stations.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 487
+    },
+    {
+      "id": "note_electric_fields_rubidium_standard",
+      "nodeId": "electric_fields",
+      "title": "Rubidium standard",
+      "label": "Rubidium standard",
+      "blocks": [
+        "A rubidium standard uses atomic transitions for frequency. It is more stable than a crystal. It is used in timing.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 488
+    },
+    {
+      "id": "note_electric_fields_cesium_standard",
+      "nodeId": "electric_fields",
+      "title": "Cesium standard",
+      "label": "Cesium standard",
+      "blocks": [
+        "A cesium standard uses atomic transitions for frequency. It is the primary standard. It is used in timekeeping.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 489
+    },
+    {
+      "id": "note_electric_fields_gps_disciplined_oscillator",
+      "nodeId": "electric_fields",
+      "title": "GPS disciplined oscillator",
+      "label": "GPS disciplined oscillator",
+      "blocks": [
+        "A GPS disciplined oscillator locks to GPS time. It is stable and accurate. It is used in networks and in base stations.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 490
+    },
+    {
+      "id": "note_electric_fields_clock_distribution",
+      "nodeId": "electric_fields",
+      "title": "Clock distribution",
+      "label": "Clock distribution",
+      "blocks": [
+        "Clock distribution delivers a clock to multiple devices. It must minimize skew and jitter. It is used in systems.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 491
+    },
+    {
+      "id": "note_electric_fields_skew",
+      "nodeId": "electric_fields",
+      "title": "Skew",
+      "label": "Skew",
+      "blocks": [
+        "Skew is the difference in arrival time of a clock at different devices. It must be small. It is managed by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 492
+    },
+    {
+      "id": "note_electric_fields_clock_tree",
+      "nodeId": "electric_fields",
+      "title": "Clock tree",
+      "label": "Clock tree",
+      "blocks": [
+        "A clock tree is a network that distributes a clock. It balances delays. It is used in chips and in systems.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 493
+    },
+    {
+      "id": "note_electric_fields_pll_bandwidth",
+      "nodeId": "electric_fields",
+      "title": "PLL bandwidth",
+      "label": "PLL bandwidth",
+      "blocks": [
+        "PLL bandwidth is the frequency range where the PLL tracks the reference. It affects noise and lock time. It is a design parameter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 494
+    },
+    {
+      "id": "note_electric_fields_lock_time",
+      "nodeId": "electric_fields",
+      "title": "Lock time",
+      "label": "Lock time",
+      "blocks": [
+        "Lock time is how long a PLL takes to lock. It depends on bandwidth. It is a specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 495
+    },
+    {
+      "id": "note_electric_fields_capture_range",
+      "nodeId": "electric_fields",
+      "title": "Capture range",
+      "label": "Capture range",
+      "blocks": [
+        "Capture range is the frequency range where a PLL can acquire lock. It is wider than the lock range. It is a specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 496
+    },
+    {
+      "id": "note_electric_fields_lock_range",
+      "nodeId": "electric_fields",
+      "title": "Lock range",
+      "label": "Lock range",
+      "blocks": [
+        "Lock range is the frequency range where a PLL stays locked. It is narrower than the capture range. It is a specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 497
+    },
+    {
+      "id": "note_electric_fields_phase_detector",
+      "nodeId": "entity_communication",
+      "title": "Phase detector",
+      "label": "Phase detector",
+      "blocks": [
+        "A phase detector compares two signals and produces an error. It is used in a PLL. It can be analog or digital.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 498
+    },
+    {
+      "id": "note_electric_fields_charge_pump",
+      "nodeId": "electric_fields",
+      "title": "Charge pump",
+      "label": "Charge pump",
+      "blocks": [
+        "A charge pump converts a phase error to a current. It is used in PLLs. It drives the loop filter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 499
+    },
+    {
+      "id": "note_electric_fields_loop_filter",
+      "nodeId": "electric_fields",
+      "title": "Loop filter",
+      "label": "Loop filter",
+      "blocks": [
+        "A loop filter smooths the phase detector output. It sets the PLL bandwidth. It is used in PLLs.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 500
+    },
+    {
+      "id": "note_electric_fields_divider",
+      "nodeId": "electric_fields",
+      "title": "Divider",
+      "label": "Divider",
+      "blocks": [
+        "A divider reduces a frequency by an integer. It is used in PLLs and in synthesizers. It must be low noise.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 501
+    },
+    {
+      "id": "note_electric_fields_fractional_n",
+      "nodeId": "electric_fields",
+      "title": "Fractional-N",
+      "label": "Fractional-N",
+      "blocks": [
+        "Fractional-N synthesis uses a fractional divider. It allows fine frequency steps. It is used in synthesizers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 502
+    },
+    {
+      "id": "note_electric_fields_sigma_delta_modulator",
+      "nodeId": "electric_fields",
+      "title": "Sigma-delta modulator",
+      "label": "Sigma-delta modulator",
+      "blocks": [
+        "A sigma-delta modulator shapes quantization noise. It is used in fractional-N synthesizers. It pushes noise to high frequencies.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 503
+    },
+    {
+      "id": "note_electric_fields_spur",
+      "nodeId": "electric_fields",
+      "title": "Spur",
+      "label": "Spur",
+      "blocks": [
+        "A spur is an unwanted frequency component. It is caused by modulation or by mixing. It is minimized by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 504
+    },
+    {
+      "id": "note_electric_fields_reference_spur",
+      "nodeId": "entity_communication",
+      "title": "Reference spur",
+      "label": "Reference spur",
+      "blocks": [
+        "A reference spur is a spur at the reference frequency offset. It is caused by leakage in a PLL. It is minimized by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 505
+    },
+    {
+      "id": "note_electric_fields_fractional_spur",
+      "nodeId": "electric_fields",
+      "title": "Fractional spur",
+      "label": "Fractional spur",
+      "blocks": [
+        "A fractional spur is a spur caused by fractional-N operation. It is minimized by dithering. It is a synthesizer issue.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 506
+    },
+    {
+      "id": "note_electric_fields_dithering",
+      "nodeId": "electric_fields",
+      "title": "Dithering",
+      "label": "Dithering",
+      "blocks": [
+        "Dithering adds noise to reduce spurs. It is used in fractional-N synthesizers. It trades noise for spurs.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 507
+    },
+    {
+      "id": "note_electric_fields_integer_n",
+      "nodeId": "electric_fields",
+      "title": "Integer-N",
+      "label": "Integer-N",
+      "blocks": [
+        "Integer-N synthesis uses an integer divider. It has coarser steps than fractional-N. It is simpler.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 508
+    },
+    {
+      "id": "note_electric_fields_dual_modulus",
+      "nodeId": "electric_fields",
+      "title": "Dual modulus",
+      "label": "Dual modulus",
+      "blocks": [
+        "A dual modulus divider switches between two ratios. It is used in fractional-N. It enables fine steps.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 509
+    },
+    {
+      "id": "note_electric_fields_prescaler",
+      "nodeId": "electric_fields",
+      "title": "Prescaler",
+      "label": "Prescaler",
+      "blocks": [
+        "A prescaler is a high-speed divider. It reduces frequency for a slower divider. It is used in synthesizers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 510
+    },
+    {
+      "id": "note_electric_fields_adc",
+      "nodeId": "electric_fields",
+      "title": "ADC",
+      "label": "ADC",
+      "blocks": [
+        "An ADC converts an analog signal to digital. It samples and quantizes. It is used in receivers and in measurement.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 511
+    },
+    {
+      "id": "note_electric_fields_dac",
+      "nodeId": "electric_fields",
+      "title": "DAC",
+      "label": "DAC",
+      "blocks": [
+        "A DAC converts a digital signal to analog. It is used in transmitters and in audio. It must be filtered.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 512
+    },
+    {
+      "id": "note_electric_fields_sampling rate",
+      "nodeId": "electric_fields",
+      "title": "Sampling rate",
+      "label": "Sampling rate",
+      "blocks": [
+        "Sampling rate is how often a signal is sampled. It must be at least twice the bandwidth. It is a specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 513
+    },
+    {
+      "id": "note_electric_fields_resolution",
+      "nodeId": "electric_fields",
+      "title": "Resolution",
+      "label": "Resolution",
+      "blocks": [
+        "Resolution is the number of bits in a converter. More bits mean finer steps. It is a specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 514
+    },
+    {
+      "id": "note_electric_fields_enob",
+      "nodeId": "electric_fields",
+      "title": "ENOB",
+      "label": "ENOB",
+      "blocks": [
+        "ENOB is effective number of bits. It accounts for noise and distortion. It is less than the nominal resolution.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 515
+    },
+    {
+      "id": "note_electric_fields_snr",
+      "nodeId": "electric_fields",
+      "title": "SNR",
+      "label": "SNR",
+      "blocks": [
+        "SNR is signal-to-noise ratio. It is measured in decibels. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 516
+    },
+    {
+      "id": "note_electric_fields_sinad",
+      "nodeId": "electric_fields",
+      "title": "SINAD",
+      "label": "SINAD",
+      "blocks": [
+        "SINAD is signal to noise and distortion. It includes distortion. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 517
+    },
+    {
+      "id": "note_electric_fields_sfdr",
+      "nodeId": "electric_fields",
+      "title": "SFDR",
+      "label": "SFDR",
+      "blocks": [
+        "SFDR is spurious free dynamic range. It is the range before spurs appear. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 518
+    },
+    {
+      "id": "note_electric_fields_thd",
+      "nodeId": "electric_fields",
+      "title": "THD",
+      "label": "THD",
+      "blocks": [
+        "THD is total harmonic distortion. It is the sum of harmonic power. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 519
+    },
+    {
+      "id": "note_electric_fields_inl",
+      "nodeId": "electric_fields",
+      "title": "INL",
+      "label": "INL",
+      "blocks": [
+        "INL is integral nonlinearity. It is the deviation from a straight line. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 520
+    },
+    {
+      "id": "note_electric_fields_dnl",
+      "nodeId": "electric_fields",
+      "title": "DNL",
+      "label": "DNL",
+      "blocks": [
+        "DNL is differential nonlinearity. It is the deviation of a step from ideal. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 521
+    },
+    {
+      "id": "note_electric_fields_missing codes",
+      "nodeId": "entity_communication",
+      "title": "Missing codes",
+      "label": "Missing codes",
+      "blocks": [
+        "Missing codes are output codes that never appear. They are caused by DNL greater than 1. They are a converter defect.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 522
+    },
+    {
+      "id": "note_electric_fields_aperture_jitter",
+      "nodeId": "electric_fields",
+      "title": "Aperture jitter",
+      "label": "Aperture jitter",
+      "blocks": [
+        "Aperture jitter is timing uncertainty in sampling. It limits SNR at high frequencies. It is a converter limitation.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 523
+    },
+    {
+      "id": "note_electric_fields_aperture_delay",
+      "nodeId": "electric_fields",
+      "title": "Aperture delay",
+      "label": "Aperture delay",
+      "blocks": [
+        "Aperture delay is the time from the sample command to the actual sample. It is a converter specification. It must be stable.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 524
+    },
+    {
+      "id": "note_electric_fields_settling_time",
+      "nodeId": "electric_fields",
+      "title": "Settling time",
+      "label": "Settling time",
+      "blocks": [
+        "Settling time is how long a DAC takes to reach the final value. It limits update rate. It is a converter specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 525
+    },
+    {
+      "id": "note_electric_fields_glitch",
+      "nodeId": "electric_fields",
+      "title": "Glitch",
+      "label": "Glitch",
+      "blocks": [
+        "A glitch is a transient error in a DAC output. It is caused by code transitions. It is minimized by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 526
+    },
+    {
+      "id": "note_electric_fields_pipeline_adc",
+      "nodeId": "electric_fields",
+      "title": "Pipeline ADC",
+      "label": "Pipeline ADC",
+      "blocks": [
+        "A pipeline ADC uses multiple stages. It is fast and has moderate resolution. It is used in communications.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 527
+    },
+    {
+      "id": "note_electric_fields_sar_adc",
+      "nodeId": "electric_fields",
+      "title": "SAR ADC",
+      "label": "SAR ADC",
+      "blocks": [
+        "A SAR ADC uses successive approximation. It is efficient and has moderate speed. It is used in general applications.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 528
+    },
+    {
+      "id": "note_electric_fields_flash_adc",
+      "nodeId": "electric_fields",
+      "title": "Flash ADC",
+      "label": "Flash ADC",
+      "blocks": [
+        "A flash ADC compares the input to many references at once. It is very fast. It is used for high-speed applications.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 529
+    },
+    {
+      "id": "note_electric_fields_sigma_delta_adc",
+      "nodeId": "electric_fields",
+      "title": "Sigma-delta ADC",
+      "label": "Sigma-delta ADC",
+      "blocks": [
+        "A sigma-delta ADC uses oversampling and noise shaping. It has high resolution. It is used for audio and for precision.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 530
+    },
+    {
+      "id": "note_electric_fields_oversampling",
+      "nodeId": "electric_fields",
+      "title": "Oversampling",
+      "label": "Oversampling",
+      "blocks": [
+        "Oversampling samples faster than the Nyquist rate. It spreads noise. It is used in sigma-delta converters.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 531
+    },
+    {
+      "id": "note_electric_fields_noise_shaping",
+      "nodeId": "electric_fields",
+      "title": "Noise shaping",
+      "label": "Noise shaping",
+      "blocks": [
+        "Noise shaping pushes quantization noise to high frequencies. It improves SNR in the band of interest. It is used in sigma-delta.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 532
+    },
+    {
+      "id": "note_electric_fields_decimation",
+      "nodeId": "electric_fields",
+      "title": "Decimation",
+      "label": "Decimation",
+      "blocks": [
+        "Decimation reduces the sample rate after filtering. It is used in sigma-delta converters. It removes out-of-band noise.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 533
+    },
+    {
+      "id": "note_electric_fields_anti_aliasing_filter",
+      "nodeId": "electric_fields",
+      "title": "Anti-aliasing filter",
+      "label": "Anti-aliasing filter",
+      "blocks": [
+        "An anti-aliasing filter removes frequencies above half the sample rate. It prevents aliasing. It is used before an ADC.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 534
+    },
+    {
+      "id": "note_electric_fields_reconstruction_filter",
+      "nodeId": "electric_fields",
+      "title": "Reconstruction filter",
+      "label": "Reconstruction filter",
+      "blocks": [
+        "A reconstruction filter removes images from a DAC output. It smooths the signal. It is used after a DAC.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 535
+    },
+    {
+      "id": "note_electric_fields_zero_order_hold",
+      "nodeId": "electric_fields",
+      "title": "Zero-order hold",
+      "label": "Zero-order hold",
+      "blocks": [
+        "A zero-order hold holds the DAC output constant between samples. It is the basic DAC output. It has a sinc response.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 536
+    },
+    {
+      "id": "note_electric_fields_sinc_response",
+      "nodeId": "electric_fields",
+      "title": "Sinc response",
+      "label": "Sinc response",
+      "blocks": [
+        "Sinc response is the frequency response of a zero-order hold. It rolls off at high frequencies. It is compensated by design.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 537
+    },
+    {
+      "id": "note_electric_fields_image",
+      "nodeId": "electric_fields",
+      "title": "Image",
+      "label": "Image",
+      "blocks": [
+        "An image is a copy of the signal at multiples of the sample rate. It is removed by filtering. It is a DAC output artifact.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 538
+    },
+    {
+      "id": "note_electric_fields_undersampling",
+      "nodeId": "electric_fields",
+      "title": "Undersampling",
+      "label": "Undersampling",
+      "blocks": [
+        "Undersampling samples a high-frequency signal at a low rate. It aliases the signal to baseband. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 539
+    },
+    {
+      "id": "note_electric_fields_bandpass_sampling",
+      "nodeId": "electric_fields",
+      "title": "Bandpass sampling",
+      "label": "Bandpass sampling",
+      "blocks": [
+        "Bandpass sampling is undersampling a bandpass signal. It requires careful frequency planning. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 540
+    },
+    {
+      "id": "note_electric_fields_i_q_sampling",
+      "nodeId": "electric_fields",
+      "title": "I/Q sampling",
+      "label": "I/Q sampling",
+      "blocks": [
+        "I/Q sampling captures both in-phase and quadrature components. It preserves phase. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 541
+    },
+    {
+      "id": "note_electric_fields_quadrature",
+      "nodeId": "electric_fields",
+      "title": "Quadrature",
+      "label": "Quadrature",
+      "blocks": [
+        "Quadrature is a signal 90 degrees out of phase. It is used in modulation and in receivers. It carries phase information.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 542
+    },
+    {
+      "id": "note_electric_fields_i_q_imbalance",
+      "nodeId": "electric_fields",
+      "title": "I/Q imbalance",
+      "label": "I/Q imbalance",
+      "blocks": [
+        "I/Q imbalance is mismatch between I and Q paths. It causes image rejection problems. It is corrected by calibration.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 543
+    },
+    {
+      "id": "note_electric_fields_dc_offset",
+      "nodeId": "electric_fields",
+      "title": "DC offset",
+      "label": "DC offset",
+      "blocks": [
+        "DC offset is a constant error in a signal. It is caused by mismatches. It is removed by filtering or by calibration.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 544
+    },
+    {
+      "id": "note_electric_fields_image_rejection_ratio",
+      "nodeId": "entity_communication",
+      "title": "Image rejection ratio",
+      "label": "Image rejection ratio",
+      "blocks": [
+        "Image rejection ratio is how well a receiver rejects the image. It is measured in decibels. It is a receiver specification.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 545
+    },
+    {
+      "id": "note_electric_fields_hartley_architecture",
+      "nodeId": "entity_communication",
+      "title": "Hartley architecture",
+      "label": "Hartley architecture",
+      "blocks": [
+        "Hartley architecture is an image-reject receiver. It uses a phase shift. It is an alternative to superheterodyne.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 546
+    },
+    {
+      "id": "note_electric_fields_weaver_architecture",
+      "nodeId": "entity_communication",
+      "title": "Weaver architecture",
+      "label": "Weaver architecture",
+      "blocks": [
+        "Weaver architecture is an image-reject receiver. It uses a second mixer. It is an alternative to Hartley.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 547
+    },
+    {
+      "id": "note_electric_fields_low_if",
+      "nodeId": "entity_communication",
+      "title": "Low-IF",
+      "label": "Low-IF",
+      "blocks": [
+        "Low-IF is a receiver architecture with a low intermediate frequency. It is easier to integrate. It is used in radios.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 548
+    },
+    {
+      "id": "note_electric_fields_zero_if",
+      "nodeId": "entity_communication",
+      "title": "Zero-IF",
+      "label": "Zero-IF",
+      "blocks": [
+        "Zero-IF is a receiver that converts directly to baseband. It is also called direct conversion. It has DC offset issues.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 549
+    },
+    {
+      "id": "note_electric_fields_direct_conversion",
+      "nodeId": "entity_communication",
+      "title": "Direct conversion",
+      "label": "Direct conversion",
+      "blocks": [
+        "Direct conversion is the same as zero-IF. It converts the signal directly to baseband. It is simple but has issues.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 550
+    },
+    {
+      "id": "note_electric_fields_homodyne",
+      "nodeId": "entity_communication",
+      "title": "Homodyne",
+      "label": "Homodyne",
+      "blocks": [
+        "Homodyne is another name for direct conversion. It uses the same frequency for mixing. It is simple.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 551
+    },
+    {
+      "id": "note_electric_fields_heterodyne",
+      "nodeId": "entity_communication",
+      "title": "Heterodyne",
+      "label": "Heterodyne",
+      "blocks": [
+        "Heterodyne mixes two frequencies to produce a difference. It is the basis of superheterodyne. It is widely used.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 552
+    },
+    {
+      "id": "note_electric_fields_if_filter",
+      "nodeId": "entity_communication",
+      "title": "IF filter",
+      "label": "IF filter",
+      "blocks": [
+        "An IF filter selects the desired signal at the intermediate frequency. It sets selectivity. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 553
+    },
+    {
+      "id": "note_electric_fields_if_amplifier",
+      "nodeId": "entity_communication",
+      "title": "IF amplifier",
+      "label": "IF amplifier",
+      "blocks": [
+        "An IF amplifier amplifies the signal at the intermediate frequency. It provides most of the gain. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 554
+    },
+    {
+      "id": "note_electric_fields_agc",
+      "nodeId": "entity_communication",
+      "title": "AGC",
+      "label": "AGC",
+      "blocks": [
+        "AGC is automatic gain control. It adjusts gain to keep the output constant. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 555
+    },
+    {
+      "id": "note_electric_fields_rssi",
+      "nodeId": "entity_communication",
+      "title": "RSSI",
+      "label": "RSSI",
+      "blocks": [
+        "RSSI is received signal strength indicator. It measures signal level. It is used for AGC and for display.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 556
+    },
+    {
+      "id": "note_electric_fields_squelch",
+      "nodeId": "entity_communication",
+      "title": "Squelch",
+      "label": "Squelch",
+      "blocks": [
+        "Squelch mutes the audio when no signal is present. It uses RSSI. It is used in radios.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 557
+    },
+    {
+      "id": "note_electric_fields_limiter",
+      "nodeId": "entity_communication",
+      "title": "Limiter",
+      "label": "Limiter",
+      "blocks": [
+        "A limiter clips the signal to a constant amplitude. It is used in FM receivers. It removes amplitude variations.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 558
+    },
+    {
+      "id": "note_electric_fields_discriminator",
+      "nodeId": "entity_communication",
+      "title": "Discriminator",
+      "label": "Discriminator",
+      "blocks": [
+        "A discriminator converts frequency variations to voltage. It is used in FM demodulation. It is a detector.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 559
+    },
+    {
+      "id": "note_electric_fields_quadrature_detector",
+      "nodeId": "entity_communication",
+      "title": "Quadrature detector",
+      "label": "Quadrature detector",
+      "blocks": [
+        "A quadrature detector uses a phase shift for FM demodulation. It is simple. It is used in FM receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 560
+    },
+    {
+      "id": "note_electric_fields_pll_demodulator",
+      "nodeId": "entity_communication",
+      "title": "PLL demodulator",
+      "label": "PLL demodulator",
+      "blocks": [
+        "A PLL demodulator uses a phase-locked loop for FM demodulation. It is linear. It is used in FM receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 561
+    },
+    {
+      "id": "note_electric_fields_envelope_detector",
+      "nodeId": "entity_communication",
+      "title": "Envelope detector",
+      "label": "Envelope detector",
+      "blocks": [
+        "An envelope detector recovers the amplitude of a signal. It is used in AM demodulation. It is a diode and a capacitor.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 562
+    },
+    {
+      "id": "note_electric_fields_product_detector",
+      "nodeId": "entity_communication",
+      "title": "Product detector",
+      "label": "Product detector",
+      "blocks": [
+        "A product detector mixes the signal with a carrier. It is used in SSB demodulation. It requires a carrier.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 563
+    },
+    {
+      "id": "note_electric_fields_synchronous_detector",
+      "nodeId": "entity_communication",
+      "title": "Synchronous detector",
+      "label": "Synchronous detector",
+      "blocks": [
+        "A synchronous detector uses a phase-locked carrier. It is used in AM demodulation. It rejects noise better than an envelope detector.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 564
+    },
+    {
+      "id": "note_electric_fields_costas_loop",
+      "nodeId": "electric_fields",
+      "title": "Costas loop",
+      "label": "Costas loop",
+      "blocks": [
+        "A Costas loop recovers the carrier from a suppressed-carrier signal. It is used in BPSK demodulation. It is a PLL variant.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 565
+    },
+    {
+      "id": "note_electric_fields_squaring_loop",
+      "nodeId": "electric_fields",
+      "title": "Squaring loop",
+      "label": "Squaring loop",
+      "blocks": [
+        "A squaring loop recovers the carrier by squaring the signal. It is used in BPSK. It is an alternative to a Costas loop.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 566
+    },
+    {
+      "id": "note_electric_fields_carrier_recovery",
+      "nodeId": "entity_communication",
+      "title": "Carrier recovery",
+      "label": "Carrier recovery",
+      "blocks": [
+        "Carrier recovery extracts the carrier from a modulated signal. It is needed for coherent demodulation. It uses a PLL or a loop.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 567
+    },
+    {
+      "id": "note_electric_fields_clock_recovery",
+      "nodeId": "entity_communication",
+      "title": "Clock recovery",
+      "label": "Clock recovery",
+      "blocks": [
+        "Clock recovery extracts the timing from a data signal. It is needed for digital demodulation. It uses a PLL.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 568
+    },
+    {
+      "id": "note_electric_fields_symbol_timing",
+      "nodeId": "entity_communication",
+      "title": "Symbol timing",
+      "label": "Symbol timing",
+      "blocks": [
+        "Symbol timing is the correct sampling instant for a symbol. It is recovered from the signal. It is critical for digital communication.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 569
+    },
+    {
+      "id": "note_electric_fields_eye_diagram",
+      "nodeId": "entity_communication",
+      "title": "Eye diagram",
+      "label": "Eye diagram",
+      "blocks": [
+        "An eye diagram shows the quality of a digital signal. A open eye means good quality. It is used for debugging.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 570
+    },
+    {
+      "id": "note_electric_fields_constellation_diagram",
+      "nodeId": "entity_communication",
+      "title": "Constellation diagram",
+      "label": "Constellation diagram",
+      "blocks": [
+        "A constellation diagram shows the symbol points in the I/Q plane. It shows modulation quality. It is used for debugging.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 571
+    },
+    {
+      "id": "note_electric_fields_evm",
+      "nodeId": "entity_communication",
+      "title": "EVM",
+      "label": "EVM",
+      "blocks": [
+        "EVM is error vector magnitude. It measures how far symbols are from ideal. It is a modulation quality metric.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 572
+    },
+    {
+      "id": "note_electric_fields_ber",
+      "nodeId": "entity_communication",
+      "title": "BER",
+      "label": "BER",
+      "blocks": [
+        "BER is bit error rate. It is the fraction of bits received in error. It is a communication quality metric.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 573
+    },
+    {
+      "id": "note_electric_fields_fer",
+      "nodeId": "entity_communication",
+      "title": "FER",
+      "label": "FER",
+      "blocks": [
+        "FER is frame error rate. It is the fraction of frames received in error. It is a communication quality metric.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 574
+    },
+    {
+      "id": "note_electric_fields_coding_gain",
+      "nodeId": "entity_communication",
+      "title": "Coding gain",
+      "label": "Coding gain",
+      "blocks": [
+        "Coding gain is the improvement in SNR from error correction. It is measured in decibels. It is a coding benefit.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 575
+    },
+    {
+      "id": "note_electric_fields_shannon_limit",
+      "nodeId": "entity_communication",
+      "title": "Shannon limit",
+      "label": "Shannon limit",
+      "blocks": [
+        "The Shannon limit is the maximum data rate for a given bandwidth and SNR. It is a theoretical limit. It is approached by modern codes.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 576
+    },
+    {
+      "id": "note_electric_fields_capacity",
+      "nodeId": "entity_communication",
+      "title": "Capacity",
+      "label": "Capacity",
+      "blocks": [
+        "Capacity is the maximum reliable data rate. It is given by the Shannon formula. It is a channel property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 577
+    },
+    {
+      "id": "note_electric_fields_bandwidth_efficiency",
+      "nodeId": "entity_communication",
+      "title": "Bandwidth efficiency",
+      "label": "Bandwidth efficiency",
+      "blocks": [
+        "Bandwidth efficiency is bits per second per hertz. It measures how well bandwidth is used. It is a modulation property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 578
+    },
+    {
+      "id": "note_electric_fields_power_efficiency",
+      "nodeId": "entity_communication",
+      "title": "Power efficiency",
+      "label": "Power efficiency",
+      "blocks": [
+        "Power efficiency is how much power is needed for a given error rate. It is a modulation property. It trades with bandwidth efficiency.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 579
+    },
+    {
+      "id": "note_electric_fields_tradeoff",
+      "nodeId": "entity_communication",
+      "title": "Tradeoff",
+      "label": "Tradeoff",
+      "blocks": [
+        "There is a tradeoff between bandwidth efficiency and power efficiency. Higher bandwidth efficiency needs more power. It is a design choice.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 580
+    },
+    {
+      "id": "note_electric_fields_modulation_order",
+      "nodeId": "entity_communication",
+      "title": "Modulation order",
+      "label": "Modulation order",
+      "blocks": [
+        "Modulation order is the number of symbols. Higher order carries more bits per symbol. It needs more SNR.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 581
+    },
+    {
+      "id": "note_electric_fields_symbol_rate",
+      "nodeId": "entity_communication",
+      "title": "Symbol rate",
+      "label": "Symbol rate",
+      "blocks": [
+        "Symbol rate is the number of symbols per second. It is related to bandwidth. It is a modulation parameter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 582
+    },
+    {
+      "id": "note_electric_fields_bpsk",
+      "nodeId": "entity_communication",
+      "title": "BPSK",
+      "label": "BPSK",
+      "blocks": [
+        "BPSK is binary phase shift keying. It uses two phases. It is robust but has low bandwidth efficiency.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 583
+    },
+    {
+      "id": "note_electric_fields_qpsk",
+      "nodeId": "entity_communication",
+      "title": "QPSK",
+      "label": "QPSK",
+      "blocks": [
+        "QPSK is quadrature phase shift keying. It uses four phases. It doubles the bandwidth efficiency of BPSK.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 584
+    },
+    {
+      "id": "note_electric_fields_8psk",
+      "nodeId": "entity_communication",
+      "title": "8PSK",
+      "label": "8PSK",
+      "blocks": [
+        "8PSK uses eight phases. It has higher bandwidth efficiency than QPSK. It needs more SNR.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 585
+    },
+    {
+      "id": "note_electric_fields_16qam",
+      "nodeId": "entity_communication",
+      "title": "16QAM",
+      "label": "16QAM",
+      "blocks": [
+        "16QAM uses 16 amplitude and phase combinations. It has high bandwidth efficiency. It needs more SNR than PSK.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 586
+    },
+    {
+      "id": "note_electric_fields_64qam",
+      "nodeId": "entity_communication",
+      "title": "64QAM",
+      "label": "64QAM",
+      "blocks": [
+        "64QAM uses 64 combinations. It has very high bandwidth efficiency. It needs high SNR.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 587
+    },
+    {
+      "id": "note_electric_fields_256qam",
+      "nodeId": "entity_communication",
+      "title": "256QAM",
+      "label": "256QAM",
+      "blocks": [
+        "256QAM uses 256 combinations. It has extremely high bandwidth efficiency. It needs very high SNR.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 588
+    },
+    {
+      "id": "note_electric_fields_ofdm",
+      "nodeId": "entity_communication",
+      "title": "OFDM",
+      "label": "OFDM",
+      "blocks": [
+        "OFDM splits a channel into many subcarriers. It is robust to multipath. It is used in Wi-Fi and in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 589
+    },
+    {
+      "id": "note_electric_fields_ofdma",
+      "nodeId": "entity_communication",
+      "title": "OFDMA",
+      "label": "OFDMA",
+      "blocks": [
+        "OFDMA assigns subcarriers to different users. It is used in cellular. It is multi-user OFDM.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 590
+    },
+    {
+      "id": "note_electric_fields_sc_fdma",
+      "nodeId": "electric_fields",
+      "title": "SC-FDMA",
+      "label": "SC-FDMA",
+      "blocks": [
+        "SC-FDMA is single-carrier frequency division multiple access. It has lower peak power than OFDM. It is used in LTE uplink.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 591
+    },
+    {
+      "id": "note_electric_fields_papr",
+      "nodeId": "entity_communication",
+      "title": "PAPR",
+      "label": "PAPR",
+      "blocks": [
+        "PAPR is peak to average power ratio. High PAPR needs a larger amplifier. It is a problem in OFDM.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 592
+    },
+    {
+      "id": "note_electric_fields_crest_factor",
+      "nodeId": "electric_fields",
+      "title": "Crest factor",
+      "label": "Crest factor",
+      "blocks": [
+        "Crest factor is another name for PAPR. It is the ratio of peak to RMS. It is a signal property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 593
+    },
+    {
+      "id": "note_electric_fields_clipping",
+      "nodeId": "electric_fields",
+      "title": "Clipping",
+      "label": "Clipping",
+      "blocks": [
+        "Clipping reduces PAPR by cutting peaks. It causes distortion. It is a tradeoff.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 594
+    },
+    {
+      "id": "note_electric_fields_cyclic_prefix",
+      "nodeId": "entity_communication",
+      "title": "Cyclic prefix",
+      "label": "Cyclic prefix",
+      "blocks": [
+        "A cyclic prefix is a copy of the end of an OFDM symbol added to the start. It handles multipath. It is used in OFDM.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 595
+    },
+    {
+      "id": "note_electric_fields_guard_interval",
+      "nodeId": "entity_communication",
+      "title": "Guard interval",
+      "label": "Guard interval",
+      "blocks": [
+        "A guard interval is time between symbols to handle multipath. It can be empty or a cyclic prefix. It is used in OFDM.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 596
+    },
+    {
+      "id": "note_electric_fields_subcarrier_spacing",
+      "nodeId": "entity_communication",
+      "title": "Subcarrier spacing",
+      "label": "Subcarrier spacing",
+      "blocks": [
+        "Subcarrier spacing is the frequency difference between OFDM subcarriers. It must be larger than the Doppler spread. It is a design parameter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 597
+    },
+    {
+      "id": "note_electric_fields_fft_size",
+      "nodeId": "entity_communication",
+      "title": "FFT size",
+      "label": "FFT size",
+      "blocks": [
+        "FFT size is the number of points in the OFDM transform. It sets the number of subcarriers. It is a design parameter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 598
+    },
+    {
+      "id": "note_electric_fields_resource_block",
+      "nodeId": "entity_communication",
+      "title": "Resource block",
+      "label": "Resource block",
+      "blocks": [
+        "A resource block is a group of subcarriers and symbols. It is the unit of allocation in cellular. It is used in LTE and 5G.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 599
+    },
+    {
+      "id": "note_electric_fields_pilot",
+      "nodeId": "entity_communication",
+      "title": "Pilot",
+      "label": "Pilot",
+      "blocks": [
+        "A pilot is a known signal used for channel estimation. It is inserted in the data. It is used in OFDM.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 600
+    },
+    {
+      "id": "note_electric_fields_channel_estimation",
+      "nodeId": "entity_communication",
+      "title": "Channel estimation",
+      "label": "Channel estimation",
+      "blocks": [
+        "Channel estimation measures the channel response. It uses pilots. It is needed for equalization.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 601
+    },
+    {
+      "id": "note_electric_fields_equalization",
+      "nodeId": "entity_communication",
+      "title": "Equalization",
+      "label": "Equalization",
+      "blocks": [
+        "Equalization corrects channel distortion. It can be in time or frequency. It is used in receivers.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 602
+    },
+    {
+      "id": "note_electric_fields_zero_forcing",
+      "nodeId": "entity_communication",
+      "title": "Zero forcing",
+      "label": "Zero forcing",
+      "blocks": [
+        "Zero forcing equalizes by inverting the channel. It amplifies noise. It is a simple equalizer.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 603
+    },
+    {
+      "id": "note_electric_fields_mmse",
+      "nodeId": "entity_communication",
+      "title": "MMSE",
+      "label": "MMSE",
+      "blocks": [
+        "MMSE is minimum mean square error equalization. It balances distortion and noise. It is better than zero forcing.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 604
+    },
+    {
+      "id": "note_electric_fields_decision_feedback",
+      "nodeId": "entity_communication",
+      "title": "Decision feedback",
+      "label": "Decision feedback",
+      "blocks": [
+        "Decision feedback uses past decisions to cancel interference. It is used in equalization. It can propagate errors.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 605
+    },
+    {
+      "id": "note_electric_fields_viterbi",
+      "nodeId": "entity_communication",
+      "title": "Viterbi",
+      "label": "Viterbi",
+      "blocks": [
+        "Viterbi is an algorithm for decoding convolutional codes. It finds the most likely sequence. It is widely used.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 606
+    },
+    {
+      "id": "note_electric_fields_convolutional_code",
+      "nodeId": "entity_communication",
+      "title": "Convolutional code",
+      "label": "Convolutional code",
+      "blocks": [
+        "A convolutional code adds redundancy continuously. It is decoded by Viterbi. It is used in communication.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 607
+    },
+    {
+      "id": "note_electric_fields_block_code",
+      "nodeId": "entity_communication",
+      "title": "Block code",
+      "label": "Block code",
+      "blocks": [
+        "A block code adds redundancy to a block of data. It is decoded as a unit. It is used in communication.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 608
+    },
+    {
+      "id": "note_electric_fields_turbo_code",
+      "nodeId": "entity_communication",
+      "title": "Turbo code",
+      "label": "Turbo code",
+      "blocks": [
+        "A turbo code uses two convolutional codes with interleaving. It approaches the Shannon limit. It is used in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 609
+    },
+    {
+      "id": "note_electric_fields_ldpc",
+      "nodeId": "entity_communication",
+      "title": "LDPC",
+      "label": "LDPC",
+      "blocks": [
+        "LDPC is low density parity check code. It approaches the Shannon limit. It is used in Wi-Fi and in 5G.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 610
+    },
+    {
+      "id": "note_electric_fields_polar_code",
+      "nodeId": "entity_communication",
+      "title": "Polar code",
+      "label": "Polar code",
+      "blocks": [
+        "A polar code is a capacity-achieving code. It is used in 5G control channels. It is relatively new.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 611
+    },
+    {
+      "id": "note_electric_fields_interleaving",
+      "nodeId": "entity_communication",
+      "title": "Interleaving",
+      "label": "Interleaving",
+      "blocks": [
+        "Interleaving spreads errors over time. It helps with burst errors. It is used with coding.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 612
+    },
+    {
+      "id": "note_electric_fields_puncturing",
+      "nodeId": "entity_communication",
+      "title": "Puncturing",
+      "label": "Puncturing",
+      "blocks": [
+        "Puncturing removes some coded bits to increase rate. It is used to adjust code rate. It reduces protection.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 613
+    },
+    {
+      "id": "note_electric_fields_code_rate",
+      "nodeId": "entity_communication",
+      "title": "Code rate",
+      "label": "Code rate",
+      "blocks": [
+        "Code rate is the ratio of information bits to total bits. Higher rate means less protection. It is a design parameter.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 614
+    },
+    {
+      "id": "note_electric_fields_hamming_distance",
+      "nodeId": "entity_communication",
+      "title": "Hamming distance",
+      "label": "Hamming distance",
+      "blocks": [
+        "Hamming distance is the number of bits that differ. It determines error correction capability. It is a code property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 615
+    },
+    {
+      "id": "note_electric_fields_minimum_distance",
+      "nodeId": "entity_communication",
+      "title": "Minimum distance",
+      "label": "Minimum distance",
+      "blocks": [
+        "Minimum distance is the smallest Hamming distance between codewords. It sets the error correction capability. It is a code property.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 616
+    },
+    {
+      "id": "note_electric_fields_soft_decision",
+      "nodeId": "entity_communication",
+      "title": "Soft decision",
+      "label": "Soft decision",
+      "blocks": [
+        "Soft decision uses probability information. It is better than hard decision. It is used in modern decoders.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 617
+    },
+    {
+      "id": "note_electric_fields_hard_decision",
+      "nodeId": "entity_communication",
+      "title": "Hard decision",
+      "label": "Hard decision",
+      "blocks": [
+        "Hard decision uses only bit values. It is simpler than soft decision. It loses information.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 618
+    },
+    {
+      "id": "note_electric_fields_reed_solomon",
+      "nodeId": "entity_communication",
+      "title": "Reed-Solomon",
+      "label": "Reed-Solomon",
+      "blocks": [
+        "Reed-Solomon is a block code that corrects burst errors. It is used in storage and in communication. It is widely used.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 619
+    },
+    {
+      "id": "note_electric_fields_bch",
+      "nodeId": "entity_communication",
+      "title": "BCH",
+      "label": "BCH",
+      "blocks": [
+        "BCH is a block code that corrects multiple errors. It is a generalization of Hamming. It is used in communication.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 620
+    },
+    {
+      "id": "note_electric_fields_hamming_code",
+      "nodeId": "entity_communication",
+      "title": "Hamming code",
+      "label": "Hamming code",
+      "blocks": [
+        "Hamming code corrects single errors. It is simple. It is used in memory and in communication.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 621
+    },
+    {
+      "id": "note_electric_fields_crc",
+      "nodeId": "entity_communication",
+      "title": "CRC",
+      "label": "CRC",
+      "blocks": [
+        "CRC is a checksum for error detection. It is not a correction code. It is used in communication and in storage.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 622
+    },
+    {
+      "id": "note_electric_fields_arq",
+      "nodeId": "entity_communication",
+      "title": "ARQ",
+      "label": "ARQ",
+      "blocks": [
+        "ARQ is automatic repeat request. It retransmits on error. It is used with detection codes.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 623
+    },
+    {
+      "id": "note_electric_fields_harq",
+      "nodeId": "entity_communication",
+      "title": "HARQ",
+      "label": "HARQ",
+      "blocks": [
+        "HARQ is hybrid ARQ. It combines coding with retransmission. It is used in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 624
+    },
+    {
+      "id": "note_electric_fields_chase_combining",
+      "nodeId": "entity_communication",
+      "title": "Chase combining",
+      "label": "Chase combining",
+      "blocks": [
+        "Chase combining adds repeated transmissions. It is a HARQ method. It improves SNR.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 625
+    },
+    {
+      "id": "note_electric_fields_incremental_redundancy",
+      "nodeId": "entity_communication",
+      "title": "Incremental redundancy",
+      "label": "Incremental redundancy",
+      "blocks": [
+        "Incremental redundancy sends more parity on retry. It is a HARQ method. It is more efficient than Chase.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 626
+    },
+    {
+      "id": "note_electric_fields_rate_matching",
+      "nodeId": "entity_communication",
+      "title": "Rate matching",
+      "label": "Rate matching",
+      "blocks": [
+        "Rate matching adjusts the code rate to fit the channel. It uses puncturing and repetition. It is used in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 627
+    },
+    {
+      "id": "note_electric_fields_transport_block",
+      "nodeId": "entity_communication",
+      "title": "Transport block",
+      "label": "Transport block",
+      "blocks": [
+        "A transport block is a unit of data for coding. It is used in cellular. It is the input to the coder.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 628
+    },
+    {
+      "id": "note_electric_fields_code_block",
+      "nodeId": "entity_communication",
+      "title": "Code block",
+      "label": "Code block",
+      "blocks": [
+        "A code block is a segment of a transport block. It is coded separately. It is used in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 629
+    },
+    {
+      "id": "note_electric_fields_crc_attachment",
+      "nodeId": "entity_communication",
+      "title": "CRC attachment",
+      "label": "CRC attachment",
+      "blocks": [
+        "CRC attachment adds a checksum to a block. It is used for error detection. It is used in cellular.",
+        "Source: standard reference. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 630
     }
   ]
 }

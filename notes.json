@@ -30181,6 +30181,90 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 105
+    },
+    {
+      "id": "note_to_sort_lee_science_outline_comparison",
+      "nodeId": "entity_to_sort",
+      "title": "Lee: Science outline comparison",
+      "label": "Lee: Science outline comparison",
+      "blocks": [
+        "Lee compared a science outline against the graph. No Natural Science or Physical Sciences nodes exist (do not add them). Biochemistry should link to Chemistry. Merge Population & Community into Population Ecology. Move Special/General Relativity under Relativity. Link Ecology under Life Sciences. Many thin spots with 0 pages.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 20
+    },
+    {
+      "id": "note_to_sort_lee_merge_candidates",
+      "nodeId": "entity_to_sort",
+      "title": "Lee: Merge candidates",
+      "label": "Lee: Merge candidates",
+      "blocks": [
+        "Fold Population & Community into Population Ecology. Fold Earths Atmosphere into Atmosphere. Pick one home for Climate Systems, Climate & Weather, and Weather.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 21
+    },
+    {
+      "id": "note_to_sort_lee_link_candidates",
+      "nodeId": "entity_to_sort",
+      "title": "Lee: Link candidates",
+      "label": "Lee: Link candidates",
+      "blocks": [
+        "Add Chemistry as second parent of Biochemistry. Put Special Relativity and General Relativity under Relativity. Remove duplicate Fundamental Forces from Electromagnetism parents. Link Ecology under Life Sciences. Give Bioinformatics Life Sciences as second parent. Link Astrophysics from Physics.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 22
+    },
+    {
+      "id": "note_to_sort_lee_page_candidates",
+      "nodeId": "entity_to_sort",
+      "title": "Lee: Page candidates",
+      "label": "Lee: Page candidates",
+      "blocks": [
+        "Classical Mechanics on Mechanics. Waves & Optics on Waves & Matter. Hydrology on Hydrosphere. Meteorology on Weather. Climatology on Climate Systems. Atmospheric Physics/Chemistry/Aeronomy on Atmosphere. Rock cycle on Rocks. Carbon cycle on Biogeochemical Cycles. Histology on Tissue & Organ. Parasitology on Parasitism. Biotechnology on Genetic Engineering.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 23
+    },
+    {
+      "id": "note_to_sort_lee_geology_gap",
+      "nodeId": "entity_to_sort",
+      "title": "Lee: Geology gap",
+      "label": "Lee: Geology gap",
+      "blocks": [
+        "Geology is the only gap to consider as a node. A single Geology node over Solid Earth, Earth Materials, and Earth History would match the outline without rewriting above it.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 24
+    },
+    {
+      "id": "note_to_sort_verification_note",
+      "nodeId": "entity_to_sort",
+      "title": "Verification note",
+      "label": "Verification note",
+      "blocks": [
+        "Graph marks 2281 of 2377 items verified but only 3 list sources. 2119 share confidence 0.8. Use three labels: unchecked, has a source, checked by me. Never mark verified without a source actually opened. Do not invent links.",
+        "Source: Lee and Claude, Dec 2026.",
+        "Status: to sort."
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Grok",
+      "order": 25
     }
   ]
 }

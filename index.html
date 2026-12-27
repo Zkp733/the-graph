@@ -994,6 +994,18 @@
 
   <script>
     let fullData = { nodes: [], links: [] };
+    // One-time lookup tables, so nothing has to scan every node or link
+    let _ix = null;
+    function ix() {
+      const N = fullData.nodes, L = fullData.links;
+      if (_ix && _ix.N === N && _ix.nl === N.length && _ix.L === L) return _ix;
+      const byId = new Map(), kids = new Map(), out = new Map(), into = new Map();
+      const add = (m, k, v) => { const a = m.get(k); if (a) a.push(v); else m.set(k, [v]); };
+      const idOf = e => typeof e === "object" ? e.id : e;
+      for (const n of N) { byId.set(n.id, n); if (n.primary_parent) add(kids, n.primary_parent, n); }
+      for (const l of L) { const s = idOf(l.source), t = idOf(l.target); add(out, s, t); add(into, t, s); }
+      return (_ix = { N, nl: N.length, L, byId, kids, out, into });
+    }
     let currentFilter = "all";
     let showFilteredDimmed = true;
     let hideOutsideFocus = false;
@@ -1175,7 +1187,7 @@
       while (cur && !seen.has(cur.id)) {
         seen.add(cur.id);
         chain.unshift(cur);
-        cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+        cur = ix().byId.get(cur.primary_parent);
       }
       return chain;
     }
@@ -1192,7 +1204,7 @@
       while (cur && !seen.has(cur.id)) {
         seen.add(cur.id);
         labels.unshift(cur.label);
-        cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+        cur = ix().byId.get(cur.primary_parent);
       }
       return labels.join(" / ");
     }
@@ -1229,7 +1241,7 @@
       if (notes.length) {
         html += `<div style="color:#caa; margin-bottom:2px;">Pages</div>`;
         html += notes.map(n => {
-          const host = fullData.nodes.find(x => x.id === n.nodeId);
+          const host = ix().byId.get(n.nodeId);
           const path = host ? nodePath(host) : "Unplaced";
           return `<div class="tree-item${window.__lastSearchHit === n.id ? " hit-selected" : ""}" data-note-id="${n.id}" style="cursor:pointer; padding:3px 0;"><div>✎ ${n.label}</div><div style="color:#7d8ea8; font-size:11px;">${path}</div></div>`;
         }).join("");
@@ -1245,7 +1257,7 @@
       setStatus(`Search: ${term} — ${notes.length + nodes.length} hits`);
       box.querySelectorAll("[data-node-id]").forEach(el => {
         el.onclick = () => {
-          const node = fullData.nodes.find(n => n.id === el.dataset.nodeId);
+          const node = ix().byId.get(el.dataset.nodeId);
           if (!node) return;
           lastClickedNode = node;
           window.__lastSearchHit = node.id;
@@ -1264,7 +1276,7 @@
           if (!note) return;
           window.__lastSearchHit = note.id;
           window.__lastNoteId = note.id;
-          const host = fullData.nodes.find(n => n.id === note.nodeId);
+          const host = ix().byId.get(note.nodeId);
           document.getElementById("notebook-panel").classList.add("open");
           document.getElementById("ui").classList.add("notes-open");
           if (host) {
@@ -1294,13 +1306,9 @@
       // Walk upward and accumulate scores on ancestors
       function addToAncestors(id, amount, depth = 0) {
         if (depth > 6) return;
-        fullData.links.forEach(l => {
-          const s = typeof l.source === "object" ? l.source.id : l.source;
-          const t = typeof l.target === "object" ? l.target.id : l.target;
-          if (t === id) {
-            matchScores.set(s, (matchScores.get(s) || 0) + amount);
-            addToAncestors(s, amount * 0.7, depth + 1);
-          }
+        (ix().into.get(id) || []).forEach(s => {
+          matchScores.set(s, (matchScores.get(s) || 0) + amount);
+          addToAncestors(s, amount * 0.7, depth + 1);
         });
       }
       matches.forEach(m => addToAncestors(m.id, 1));
@@ -1372,7 +1380,7 @@
         const pers = chainBox.querySelector("#toggle-personal-node");
         if (pers) pers.onclick = () => {
           node.showPersonal = !node.showPersonal;
-          const original = fullData.nodes.find(n => n.id === node.id);
+          const original = ix().byId.get(node.id);
           if (original) original.showPersonal = node.showPersonal;
           applyFilter();
           showNodeDetails(node);
@@ -1393,7 +1401,7 @@
     function descendants(node) {
       const out = [];
       const walk = (id) => {
-        fullData.nodes.filter(n => n.primary_parent === id).forEach(c => {
+        (ix().kids.get(id) || []).forEach(c => {
           out.push(c);
           walk(c.id);
         });
@@ -1428,22 +1436,10 @@
       function walk(id, depth) {
         if (depth > maxChainDepth || visited.has(id)) return;
         visited.add(id);
-        fullData.links.forEach(l => {
-          const s = typeof l.source === "object" ? l.source.id : l.source;
-          const t = typeof l.target === "object" ? l.target.id : l.target;
-          if (direction === "up" && t === id) {
-            const parent = fullData.nodes.find(n => n.id === s);
-            if (parent && parent.layer === "verified") {
-              result.push(parent);
-              walk(s, depth + 1);
-            }
-          } else if (direction === "down" && s === id) {
-            const child = fullData.nodes.find(n => n.id === t);
-            if (child) {
-              result.push(child);
-              walk(t, depth + 1);
-            }
-          }
+        const up = direction === "up";
+        ((up ? ix().into : ix().out).get(id) || []).forEach(other => {
+          const hit = ix().byId.get(other);
+          if (hit && (!up || hit.layer === "verified")) { result.push(hit); walk(other, depth + 1); }
         });
       }
       walk(node.id, 0);
@@ -1460,19 +1456,19 @@
       if (mushroomAll) return true;
       if (node.node_type === "region") return true;
       if (node.node_type === "draft") return false;
-      const parent = fullData.nodes.find(n => n.id === node.primary_parent);
+      const parent = ix().byId.get(node.primary_parent);
       if (parent && parent.node_type === "region") return true;
       return mushroomChainOpen(node.id);
     }
     function mushroomChainOpen(id) {
       ensureMushroomOpen();
-      let cur = (fullData.nodes || []).find(n => n.id === id);
+      let cur = ix().byId.get(id);
       const seen = new Set();
       while (cur && !seen.has(cur.id)) {
         seen.add(cur.id);
         if (cur.node_type === "region") return true;
         if (!cur.primary_parent || !mushroomOpen.has(cur.primary_parent)) return false;
-        cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+        cur = ix().byId.get(cur.primary_parent);
       }
       return false;
     }
@@ -1507,7 +1503,7 @@
         while (cur && !seen.has(cur.id)) {
           seen.add(cur.id);
           mushroomOpen.add(cur.id);
-          cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+          cur = ix().byId.get(cur.primary_parent);
         }
         mushroomTip = node.id;
       }
@@ -1545,7 +1541,7 @@
       } else if (viewMode === "geo") {
         visibleIds = new Set(allNodes.filter(n => n.node_type !== "region" && n.lat != null && n.lon != null).map(n => n.id));
       } else if (viewMode === "isolate" && isolateRootId) {
-        const root = fullData.nodes.find(n => n.id === isolateRootId);
+        const root = ix().byId.get(isolateRootId);
         const down = root ? getChain(root, "down").map(n => n.id) : [];
         visibleIds = new Set([isolateRootId, ...down]);
       } else if (searchTerm.trim()) {
@@ -1561,7 +1557,7 @@
       } else if (document.getElementById("notebook-panel")?.classList.contains("open") && treeRootId) {
         const pathIds = [treeRootId, ...expandedPath];
         const currentId = pathIds[pathIds.length - 1];
-        const current = fullData.nodes.find(n => n.id === currentId);
+        const current = ix().byId.get(currentId);
         const allDown = current ? getChain(current, "down").map(n => n.id) : [];
         visibleIds = new Set([...pathIds, ...allDown]);
         fullData.nodes.filter(n => n.node_type === "region").forEach(r => visibleIds.add(r.id));
@@ -1591,13 +1587,13 @@
         }).map(n => n.id));
         allNodes.forEach(n => {
           if (n.layer === "personal" && n.primary_parent) {
-            const parent = fullData.nodes.find(p => p.id === n.primary_parent);
+            const parent = ix().byId.get(n.primary_parent);
             if (parent && parent.showPersonal === false) visibleIds.delete(n.id);
           }
         });
       }
       if (focusMode && focusedNodeId && viewMode !== "geo") {
-        const focused = fullData.nodes.find(n => n.id === focusedNodeId);
+        const focused = ix().byId.get(focusedNodeId);
         if (focused) {
           const down = descendants(focused).map(n => n.id);
           visibleIds = new Set([focusedNodeId, ...down]);
@@ -1611,7 +1607,7 @@
       let links = allLinks.map(l => {
         const s = typeof l.source === "object" ? l.source.id : l.source;
         const t = typeof l.target === "object" ? l.target.id : l.target;
-        const targetNode = fullData.nodes.find(n => n.id === t);
+        const targetNode = ix().byId.get(t);
         const isPrimary = targetNode && targetNode.primary_parent === s;
         const isSecondary = !isPrimary && l.relation_type === "contains";
         return {
@@ -1655,7 +1651,7 @@
       if (viewMode === "mushroom" && !mushroomAll && !(lastIntent === "search" && (searchTerm || "").trim())) {
         ensureMushroomOpen();
         visibleIds = new Set([...visibleIds].filter(id => {
-          const n = fullData.nodes.find(x => x.id === id);
+          const n = ix().byId.get(id);
           return n && (n.node_type === "region" || mushroomChainOpen(id));
         }));
         nodes = nodes.filter(n => visibleIds.has(n.id)).map(n => ({ ...n, __opened: mushroomOpen.has(n.id) }));
@@ -1735,7 +1731,7 @@
       regionsEl.querySelectorAll("button").forEach(btn => {
         btn.onclick = (e) => {
           e.stopPropagation();
-          const node = fullData.nodes.find(n => n.id === btn.dataset.region);
+          const node = ix().byId.get(btn.dataset.region);
           if (!node) return;
           lastClickedNode = node;
           treeRootId = node.id;
@@ -1837,7 +1833,7 @@
     }
 
     function centerOnRegion(regionId) {
-      const node = fullData.nodes.find(n => n.id === regionId);
+      const node = ix().byId.get(regionId);
       if (!node) return;
       const tx = node.fx || node.x || 0;
       const ty = node.fy || node.y || 0;
@@ -1968,7 +1964,7 @@
         [-radius, 0, 0]
       ];
       regionIds.forEach((id, i) => {
-        const node = fullData.nodes.find(n => n.id === id);
+        const node = ix().byId.get(id);
         if (node && positions[i]) {
           const [x, y, z] = positions[i];
           node.fx = x; node.fy = y; node.fz = z;
@@ -2070,7 +2066,7 @@
     function loadNotes() {
       try { notebookNotes = JSON.parse(storeGet("sk_notes") || "[]"); }
       catch (e) { notebookNotes = []; }
-      fetch("notes.json?v=" + Date.now()).then(r => r.json()).then(data => {
+      fetch("notes.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
         const fileNotes = (data.notes || []).map(n => ({ ...n, __main: true }));
         const localNotes = notebookNotes.filter(n => !n.__main);
         const byId = new Map();
@@ -2163,13 +2159,13 @@
     }
     function setNodeIcon(id, icon, color) {
       storeSet("sk_icon_" + id, JSON.stringify({ icon, color }));
-      const node = fullData.nodes.find(n => n.id === id);
+      const node = ix().byId.get(id);
       if (node) { node.icon = icon; node.color = color; }
       rebuildLookup();
     }
     function rebuildLookup() {
       window.__lookup = fullData.nodes.map(n => {
-        const parent = fullData.nodes.find(p => p.id === n.primary_parent);
+        const parent = ix().byId.get(n.primary_parent);
         return {
           id: n.id,
           label: n.label || "",
@@ -2237,7 +2233,7 @@
       }).join("");
       view.querySelectorAll(".mention").forEach(el => {
         el.onclick = () => {
-          const node = fullData.nodes.find(n => n.id === el.dataset.open);
+          const node = ix().byId.get(el.dataset.open);
           if (!node) return;
           lastClickedNode = node;
           treeRootId = node.node_type === "region" ? node.id : (node.primary_parent || node.id);
@@ -2446,7 +2442,7 @@
       const detail = document.getElementById("timeline-overlay-detail");
       const mode = document.getElementById("timeline-overlay-mode")?.value || "entered_at";
       if (!track) return;
-      const root = treeRootId ? fullData.nodes.find(n => n.id === treeRootId) : lastClickedNode;
+      const root = treeRootId ? ix().byId.get(treeRootId) : lastClickedNode;
       title.textContent = root ? `${root.label} — journey` : "Timeline";
       // Collect events for the root and its direct children
       const scope = root ? [root, ...getDirectChildren(root)] : fullData.nodes;
@@ -2519,7 +2515,7 @@
         : `<em style='color:#666;'>No events for “${modeLabel}” yet</em>`;
       list.querySelectorAll("[data-node-id]").forEach(el => {
         el.onclick = () => {
-          const node = fullData.nodes.find(n => n.id === el.dataset.nodeId);
+          const node = ix().byId.get(el.dataset.nodeId);
           if (node) {
             lastClickedNode = node;
             showNodeDetails(node);
@@ -2621,7 +2617,7 @@
       while (cur && !seen.has(cur.id)) {
         seen.add(cur.id);
         if (cur.node_type === "region") return cur;
-        cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+        cur = ix().byId.get(cur.primary_parent);
       }
       return null;
     }
@@ -2735,7 +2731,8 @@
       function placeChildren(parent, outward, depth, phase) {
         const kids = getDirectChildren(parent);
         if (!kids.length) return;
-        kids.sort((a, b) => subtreeDepth(b) - subtreeDepth(a));
+        const deep = new Map(kids.map(k => [k, subtreeDepth(k)]));
+        kids.sort((a, b) => deep.get(b) - deep.get(a));
         const px = parent.fx ?? parent.x ?? 0, py = parent.fy ?? parent.y ?? 0, pz = parent.fz ?? parent.z ?? 0;
         const { u, v } = basis(outward);
         const gap = depth === 0 ? 800 : Math.max(500, 700 - depth * 60);
@@ -3943,7 +3940,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       if (!blocks.length && !title) return;
       const content = blocks.join("\n\n");
       const pathNodes = treeRootId
-        ? [fullData.nodes.find(n => n.id === treeRootId), ...expandedPath.map(id => fullData.nodes.find(n => n.id === id))].filter(Boolean)
+        ? [ix().byId.get(treeRootId), ...expandedPath.map(id => ix().byId.get(id))].filter(Boolean)
         : [];
       const current = pathNodes[pathNodes.length - 1] || lastClickedNode;
       const existingId = document.getElementById("note-editor-wrap").dataset.noteId;
@@ -4010,7 +4007,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll("[data-tree]").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
-          const node = (fullData.nodes || []).find(n => n.id === el.dataset.tree);
+          const node = ix().byId.get(el.dataset.tree);
           if (!node) return;
           if (treeOpen.has(node.id)) treeOpen.delete(node.id);
           else treeOpen.add(node.id);
@@ -4122,13 +4119,13 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         return;
       }
       const root = treeRootId
-        ? fullData.nodes.find(n => n.id === treeRootId)
+        ? ix().byId.get(treeRootId)
         : null;
       // Default: six regions + unsorted
       if (!root) {
         const regions = fullData.nodes.filter(n => n.node_type === "region");
         const unsorted = fullData.nodes.filter(n =>
-          n.node_type !== "region" && n.node_type !== "draft" && n.id !== "draft_center" && (!n.primary_parent || !fullData.nodes.find(p => p.id === n.primary_parent))
+          n.node_type !== "region" && n.node_type !== "draft" && n.id !== "draft_center" && (!n.primary_parent || !ix().byId.get(n.primary_parent))
         );
         let html = `<div class="nb-row" data-guide="1"><span class="mark">?</span><span>How to use this</span></div>`;
         html += `<div class="nb-section" id="regions-header" style="display:none;"><span id="regions-about-toggle" style="cursor:pointer; color:#fff;">Regions</span> <button id="regions-toggle" title="Show or hide the list" style="background:transparent; color:#8a8a8a; padding:0 4px;">−</button></div>`;
@@ -4172,7 +4169,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
             const id = el.dataset.nodeId;
             treeRootId = id;
             expandedPath = [];
-            const node = fullData.nodes.find(n => n.id === id);
+            const node = ix().byId.get(id);
             if (node) {
               lastClickedNode = node;
               showNodeDetails(node);
@@ -4202,7 +4199,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         list.querySelectorAll(".nb-add").forEach(btn => {
           btn.onclick = (e) => {
             e.stopPropagation();
-            const node = fullData.nodes.find(n => n.id === btn.dataset.add);
+            const node = ix().byId.get(btn.dataset.add);
             if (!node) return;
             lastClickedNode = node;
             treeRootId = node.id;
@@ -4215,7 +4212,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
         return;
       }
       // Inside a topic: breadcrumb + children + notes-to-sort under this parent
-      const pathNodes = [root, ...expandedPath.map(id => fullData.nodes.find(n => n.id === id)).filter(Boolean)];
+      const pathNodes = [root, ...expandedPath.map(id => ix().byId.get(id)).filter(Boolean)];
       const current = pathNodes[pathNodes.length - 1];
       const crumb = pathNodes.map((p, i) => {
         const active = i === pathNodes.length - 1;
@@ -4266,7 +4263,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll("[data-new-note]").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
-          const node = fullData.nodes.find(n => n.id === current.id);
+          const node = ix().byId.get(current.id);
           if (!node) return;
           const id = "note_local_" + Date.now();
           const note = { id, nodeId: node.id, title: "New note", label: "New note", blocks: [""], createdBy: "Hunter", updatedBy: "Hunter", order: 999, local: true };
@@ -4349,7 +4346,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll("[data-related]").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
-          const node = fullData.nodes.find(n => n.id === el.dataset.related);
+          const node = ix().byId.get(el.dataset.related);
           if (!node) return;
           lastClickedNode = node;
           treeRootId = node.node_type === "region" ? node.id : (node.primary_parent || node.id);
@@ -4364,7 +4361,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll(".chain-chip").forEach(el => {
         el.onclick = (e) => {
           e.stopPropagation();
-          const node = fullData.nodes.find(n => n.id === el.dataset.chain);
+          const node = ix().byId.get(el.dataset.chain);
           if (!node) return;
           lastClickedNode = node;
           if (node.node_type === "region") { treeRootId = node.id; expandedPath = []; }
@@ -4419,7 +4416,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
           if (e.target.classList.contains("nb-add")) return;
           e.stopPropagation();
           const id = el.dataset.nodeId;
-          const node = fullData.nodes.find(n => n.id === id);
+          const node = ix().byId.get(id);
           document.getElementById("note-editor-wrap").classList.remove("open");
           if (node) {
             lastClickedNode = node;
@@ -4497,7 +4494,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       list.querySelectorAll(".nb-add").forEach(btn => {
         btn.onclick = (e) => {
           e.stopPropagation();
-          const node = fullData.nodes.find(n => n.id === btn.dataset.add);
+          const node = ix().byId.get(btn.dataset.add);
           if (!node) return;
           lastClickedNode = node;
           delete document.getElementById("note-editor-wrap").dataset.noteId;
@@ -4524,7 +4521,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
     function getDirectChildren(node) {
       if (!node) return [];
       // Only primary-parent children so each layer is a true folder
-      return fullData.nodes.filter(n => n.primary_parent === node.id);
+      return (ix().kids.get(node.id) || []).slice();
     }
 
     function renderTopicTree(node, depth) {
@@ -4835,7 +4832,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       while (cur && !seen.has(cur.id)) {
         seen.add(cur.id);
         path.add(cur.id);
-        cur = fullData.nodes.find(n => n.id === cur.primary_parent);
+        cur = ix().byId.get(cur.primary_parent);
       }
       return path;
     }
@@ -4923,7 +4920,7 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
     async function loadGraph() {
       setStatus("Loading graph…");
       try {
-        const response = await fetch("example_graph.json?v=" + Date.now());
+        const response = await fetch("example_graph.json", { cache: "no-cache" });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const data = await response.json();
         if (!data.nodes || !data.edges) throw new Error("Invalid graph format");

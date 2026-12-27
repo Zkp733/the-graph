@@ -42958,6 +42958,14 @@
         "region_info_comp"
       ],
       "primary_parent": "region_info_comp"
+    },
+    {
+      "id": "entity_to_sort",
+      "label": "To Sort",
+      "parents": [
+        "region_methods_tools"
+      ],
+      "primary_parent": "region_methods_tools"
     }
   ],
   "edges": [
@@ -54894,6 +54902,11 @@
     {
       "source": "region_info_comp",
       "target": "entity_operating_systems",
+      "relation_type": "contains"
+    },
+    {
+      "source": "region_methods_tools",
+      "target": "entity_to_sort",
       "relation_type": "contains"
     }
   ]

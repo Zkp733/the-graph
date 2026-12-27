@@ -19,7 +19,10 @@
             document.getElementById("notebook-panel").classList.add("open");
             document.getElementById("ui").classList.add("notes-open");
             document.getElementById("note-editor-wrap").dataset.noteId = note.id;
-            fillEditor(note);
+            loadNotesFull().then(() => {
+            const full = notebookNotes.find(n => n.id === note.id);
+            if (full) fillEditor(full);
+          });
             document.getElementById("note-editor-wrap").classList.add("open");
             document.getElementById("note-editor-wrap").style.display = "";
           };
@@ -99,7 +102,10 @@
             document.getElementById("notebook-panel").classList.add("open");
             document.getElementById("ui").classList.add("notes-open");
             document.getElementById("note-editor-wrap").dataset.noteId = note.id;
-            fillEditor(note);
+            loadNotesFull().then(() => {
+            const full = notebookNotes.find(n => n.id === note.id);
+            if (full) fillEditor(full);
+          });
             document.getElementById("note-editor-wrap").classList.add("open");
             document.getElementById("note-editor-wrap").style.display = "";
           };
@@ -235,7 +241,7 @@
           document.getElementById("ui").classList.add("notes-open");
           document.getElementById("note-editor-wrap").dataset.noteId = note.id;
           loadNotesFull().then(() => {
-            const full = notebookNotes.find(n => n.id === el.dataset.id);
+            const full = notebookNotes.find(n => n.id === note.id);
             if (full) fillEditor(full);
           });
           document.getElementById("note-editor-wrap").classList.add("open");
@@ -423,7 +429,10 @@
           window.__lastNoteId = note.id;
           window.__lastSearchHit = null;
           document.getElementById("note-editor-wrap").dataset.noteId = note.id;
-          fillEditor(note);
+          loadNotesFull().then(() => {
+            const full = notebookNotes.find(n => n.id === note.id);
+            if (full) fillEditor(full);
+          });
           brightenMentions(note.content);
           document.getElementById("note-editor-wrap").classList.add("open");
           document.getElementById("note-editor-wrap").style.display = "";

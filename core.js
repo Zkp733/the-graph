@@ -1,143 +1,3 @@
-
-    try {
-      document.getElementById("ui").classList.add("collapsed");
-      document.getElementById("collapse-btn").textContent = "+";
-      document.getElementById("view-dock").classList.add("collapsed");
-      document.getElementById("view-dock-toggle").textContent = "+";
-    } catch (e) {}
-  </script>
-  <div id="icon-picker" style="display:none; position:fixed; background:#1b1b1b; border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:12px; z-index:300; width:min(480px, calc(100vw - 24px)); max-height:70vh; overflow:auto;">
-    <div style="display:flex; gap:8px; margin-bottom:6px;">
-      <button type="button" data-tab="icons" style="background:transparent; color:#e8e8e8; padding:2px 6px;">Icons</button>
-      <button type="button" data-tab="emoji" style="background:transparent; color:#8a8a8a; padding:2px 6px;">Emoji</button>
-    </div>
-    <input id="icon-search" placeholder="Search Phosphor" style="width:100%; margin-bottom:6px; background:#111; color:#e8e8e8; border:1px solid #333; border-radius:6px; padding:4px 6px;" />
-    <div id="emoji-grid" style="display:grid; grid-template-columns:repeat(7,1fr); gap:8px; margin-bottom:12px; max-height:320px; overflow:auto;"></div>
-    <div id="color-row" style="display:flex; gap:4px; flex-wrap:wrap;"></div>
-    <button id="btn-export-icons-picker" type="button" style="margin-top:8px; background:#333; color:#aaa; padding:4px 8px; border-radius:4px; font-size:12px;">Export icons</button>
-  </div>
-  <div id="view-dock" class="collapsed">
-    <button id="view-dock-toggle" title="Views and node controls">+</button>
-    <div class="dock-label">View · Build 233</div>
-    <div class="controls">
-      <button id="btn-all" class="active" title="Mushroom view: the default outward layout">Mushroom</button>
-      <button id="btn-isolate" title="Show only this region and its descendants">Isolate</button>
-      <button id="btn-geo" title="Geographic view: places on a globe, seen from outside">Geo</button>
-      <button id="btn-poly" title="Show links across regions, not only the primary parent">Poly</button>
-      <button id="btn-timeline-view" title="Timeline as its own view">Timeline</button>
-      <button id="btn-jobs" title="Job checklists for trades and processes">Jobs</button>
-    </div>
-    <div class="dock-label">Node controls</div>
-    <button id="btn-toggle-chain" title="Show or hide node controls">More</button>
-    <div id="more-settings" style="display:none; margin-top:8px; padding-top:8px; border-top:1px solid #333;">
-      <label title="Collapse about text by default"><input type="checkbox" id="chk-about-collapsed"> About collapsed</label>
-      <button id="btn-borders" title="Show or hide the region sectors." style="display:block; margin-top:6px;">Borders</button>
-    </div>
-    <div class="filter-group" id="nodes-group">
-      <button id="btn-nodes" title="Filter by node layer">Nodes ▾</button>
-      <div class="filter-dropdown">
-        <label title="Show or hide verified-layer nodes"><input type="checkbox" id="chk-verified" checked> Verified</label>
-        <label title="Show or hide personal-layer nodes (your notes and overlays)"><input type="checkbox" id="chk-personal" checked> Personal</label>
-        <label title="Show or hide primary-parent links"><input type="checkbox" id="chk-links" checked> Primary links</label>
-        <label title="Show or hide people" style="margin-top:6px; border-top:1px solid #444; padding-top:6px;"><input type="checkbox" id="chk-people" checked> People</label>
-        <label title="Show or hide places"><input type="checkbox" id="chk-places" checked> Places</label>
-        <label title="Show or hide websites"><input type="checkbox" id="chk-websites" checked> Websites</label>
-        <label title="Show or hide quotes"><input type="checkbox" id="chk-quotes" checked> Quotes</label>
-        <label title="Show or hide materials"><input type="checkbox" id="chk-material" checked> Material</label>
-        <label title="Show or hide money and finance"><input type="checkbox" id="chk-money" checked> Money</label>
-        <label title="Show or hide social media"><input type="checkbox" id="chk-social" checked> Social media</label>
-        <label title="Show or hide technology"><input type="checkbox" id="chk-technology" checked> Technology</label>
-        <label title="Show or hide sports"><input type="checkbox" id="chk-sports" checked> Sports</label>
-        <label title="Show or hide language"><input type="checkbox" id="chk-language" checked> Language</label>
-        <label title="Show or hide food"><input type="checkbox" id="chk-food" checked> Food</label>
-        <label title="Show or hide entertainment"><input type="checkbox" id="chk-entertainment" checked> Entertainment</label>
-        <label title="Show or hide web pages"><input type="checkbox" id="chk-webpages" checked> Web pages</label>
-        <label title="Show or hide books and reading material"><input type="checkbox" id="chk-books" checked> Books</label>
-        <label title="Show or hide products"><input type="checkbox" id="chk-products" checked> Products</label>
-        <label title="Dim nodes that do not match the current filters" style="margin-top:6px; border-top:1px solid #444; padding-top:6px;"><input type="checkbox" id="chk-dim"> Dim filtered</label>
-        <label title="Completely hide nodes that do not match the current filters"><input type="checkbox" id="chk-hide"> Hide filtered</label>
-      </div>
-    </div>
-    <div class="controls" style="margin-top:8px;">
-      <button id="btn-undo" title="Undo the last action">Undo</button>
-      <button id="btn-redo" title="Redo the last undone action">Redo</button>
-    </div>
-    <div id="chain-controls"></div>
-  </div>
-  <div id="scene-overlay">
-    <div id="scene-header">
-      <span id="scene-title">Interactive</span>
-      <button id="scene-close">×</button>
-    </div>
-    <canvas id="scene-canvas"></canvas>
-  </div>
-  <div id="graph" class="view-canvas active"></div>
-  <div id="graph-geo" class="view-canvas"></div>
-  <div id="graph-poly" class="view-canvas"></div>
-  <div id="graph-timeline" class="view-canvas"></div>
-  <div id="graph-isolate" class="view-canvas"></div>
-  <div id="graph-test" class="view-canvas"></div>
-  <div id="poly-job" style="display:none; position:fixed; top:16px; left:430px; width:360px; height:520px; overflow:auto; background:#1b1b1b; border:1px solid rgba(255,255,255,0.06); border-radius:12px; padding:16px; z-index:40; color:#e8e8e8; resize:both; min-width:280px; min-height:200px; box-shadow:0 8px 32px rgba(0,0,0,0.45);">
-    <div style="display:flex; justify-content:space-between; align-items:center;">
-      <strong id="poly-job-title">Notes</strong>
-      <span>
-        <button id="poly-pin" type="button" title="Pin this as the second topic" style="background:transparent; color:#aaa;">Pin</button>
-        <button id="poly-job-close" type="button" style="background:transparent; color:#aaa;">×</button>
-      </span>
-    </div>
-    <div id="poly-job-meta" style="color:#8a8a8a; font-size:12px; margin:6px 0 10px;"></div>
-    <div id="poly-job-what" style="font-size:14px; line-height:1.5; margin-bottom:12px;"></div>
-    <div id="poly-job-order" style="font-size:13px; line-height:1.5;"></div>
-    <div id="poly-job-related" style="margin-top:12px; font-size:12px;"></div>
-  </div>
-  <div id="poly-job-2" style="display:none; position:fixed; top:16px; left:786px; width:340px; max-height:calc(100vh - 32px); overflow:auto; background:#16161c; border:1px solid rgba(255,255,255,0.08); border-radius:14px; padding:16px; z-index:40; color:#e8e8e8;">
-    <div style="display:flex; justify-content:space-between; align-items:center;">
-      <strong id="poly-job-2-title">Pinned</strong>
-      <button id="poly-job-2-close" type="button" style="background:transparent; color:#aaa;">×</button>
-    </div>
-    <div id="poly-job-2-meta" style="color:#8a8a8a; font-size:12px; margin:6px 0 10px;"></div>
-    <div id="poly-job-2-what" style="font-size:14px; line-height:1.5; margin-bottom:12px;"></div>
-  </div>
-    <button id="timeline-collapse" title="Collapse timeline">+</button>
-    <div id="timeline-overlay-header">
-      <span id="timeline-overlay-title">Timeline</span>
-      <button id="timeline-overlay-close" style="background:transparent; border:none; color:#aaa; cursor:pointer;">×</button>
-    </div>
-    <select id="timeline-overlay-mode" style="width:100%; margin-bottom:4px; background:#1a1a28; color:#e8e8e8; border:1px solid #333; border-radius:4px; padding:3px; font-size:12px;">
-      <option value="entered_at">Added to system</option>
-      <option value="discovered">First discovered / proposed</option>
-      <option value="developed">Further developed</option>
-      <option value="manufactured">Manufactured / built</option>
-      <option value="constructed">Construction / demolition</option>
-      <option value="personal">Personal note / travel</option>
-      <option value="discovery_event">Scientific discovery</option>
-    </select>
-    <div id="timeline-track"></div>
-    <div id="timeline-overlay-detail" style="font-size:12px; color:#aac; min-height:1.2em;"></div>
-  </div>
-  <div id="gyro" class="collapsed">
-    <button id="gyro-collapse" title="Collapse gyro">+</button>
-    <div id="gyro-visual">
-      <div id="gyro-axes-x"></div>
-      <div id="gyro-axes-y"></div>
-      <div id="gyro-axes-z"></div>
-    </div>
-    <div id="gyro-readout">Yaw —° / Pitch —°</div>
-    <div style="text-align:center; font-size:10px; color:#88a; margin-bottom:6px;" id="gyro-status">active</div>
-    <div class="gyro-row" id="gyro-regions"></div>
-    <div class="gyro-row">
-      <div class="drag-arrow" id="drag-yaw-left" title="Drag left/right for yaw">←</div>
-      <div class="drag-arrow" id="drag-yaw-right" title="Drag left/right for yaw">→</div>
-      <div class="drag-arrow" id="drag-pitch-up" title="Drag up/down for pitch">↑</div>
-      <div class="drag-arrow" id="drag-pitch-down" title="Drag up/down for pitch">↓</div>
-    </div>
-    <div class="gyro-row">
-      <button id="gyro-center" title="Move view to the origin">Center</button>
-      <button id="gyro-reset">Reset view</button>
-    </div>
-  </div>
-
-  <script>
     let fullData = { nodes: [], links: [] };
     // One-time lookup tables, so nothing has to scan every node or link
     let _ix = null;
@@ -1202,9 +1062,10 @@
       return { nodes, links };
     }
 
-    // Forces off — nodes are pinned
+    // Previous soft forces
     Graph.d3Force("charge").strength(0);
-    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 160).strength(0);
+    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 160).strength(0.25);
+    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 260).strength(0);
     let notebookNotes = [];
     let notesReady = false;
     let notesFull = {};
@@ -1231,10 +1092,7 @@
         notesFull = data;
         notesFullLoaded = true;
         notebookNotes.forEach(n => {
-          if (n.id && notesFull[n.id]) {
-            Object.assign(n, notesFull[n.id]);
-            delete n.__index;
-          }
+          if (n.id && notesFull[n.id]) Object.assign(n, notesFull[n.id]);
         });
       }).catch(() => {});
     }

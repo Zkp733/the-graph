@@ -783,7 +783,6 @@
     }
   </style>
   <script src="https://unpkg.com/3d-force-graph@1.73.4"></script>
-  <script src="height_grid.js"></script>
 </head>
 <body>
   <div id="ui">
@@ -2057,10 +2056,9 @@
       return { nodes, links };
     }
 
-    // Previous soft forces
-    Graph.d3Force("charge").strength(-120);
-    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 160).strength(0.25);
-    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 260).strength(0.15);
+    // Forces off — nodes are pinned
+    Graph.d3Force("charge").strength(0);
+    Graph.d3Force("link").distance(link => link.relation_type === "personal_comment_on" ? 50 : 160).strength(0);
     let notebookNotes = [];
     let notesReady = false;
     function loadNotes() {

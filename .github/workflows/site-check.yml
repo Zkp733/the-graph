@@ -1,0 +1,38 @@
+name: Site check
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check site loads
+        run: |
+          sleep 30
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://zkp733.github.io/the-graph/)
+          if [ "$STATUS" != "200" ]; then
+            echo "Site returned $STATUS"
+            exit 1
+          fi
+          echo "Site returned 200"
+      - name: Check JS files load
+        run: |
+          for f in core.js graph.js notes.js main.js; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zkp733.github.io/the-graph/$f")
+            if [ "$STATUS" != "200" ]; then
+              echo "$f returned $STATUS"
+              exit 1
+            fi
+            echo "$f OK"
+          done
+      - name: Check notes files load
+        run: |
+          for f in notes-index.json notes-full.json; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://zkp733.github.io/the-graph/$f")
+            if [ "$STATUS" != "200" ]; then
+              echo "$f returned $STATUS"
+              exit 1
+            fi
+            echo "$f OK"
+          done

@@ -163,7 +163,10 @@
         html += items.map(n => {
           const st = n.props?.status || "";
           const mark = st === "disputed" ? "!" : st === "supported" ? "✓" : st === "rejected" ? "×" : "✎";
-          return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}</div>`;
+          const blocks = n.blocks || [];
+          const hasSource = blocks.some(b => String(b).toLowerCase().includes("source:"));
+          const unsourced = blocks.length > 0 && !hasSource ? `<span class="nb-count" style="color:#caa;" title="No source line">unsourced</span>` : "";
+          return `<div class="nb-row" data-id="${n.id}"><span class="mark">${mark}</span><span>${n.title || "Untitled"}</span>${st ? `<span class="nb-count">${st}</span>` : ""}${unsourced}</div>`;
         }).join("");
         html += `</div>`;
       }
@@ -666,7 +669,7 @@
       }
     });
 
-    ["chk-verified", "chk-personal", "chk-links", "chk-people", "chk-places", "chk-websites", "chk-quotes", "chk-material", "chk-money", "chk-social", "chk-technology", "chk-sports", "chk-language", "chk-food", "chk-entertainment", "chk-webpages", "chk-books", "chk-products", "chk-dim", "chk-hide"].forEach(id => {
+    ["chk-verified", "chk-personal", "chk-links", "chk-people", "chk-places", "chk-websites", "chk-quotes", "chk-material", "chk-money", "chk-social", "chk-technology", "chk-sports", "chk-language", "chk-food", "chk-entertainment", "chk-webpages", "chk-books", "chk-products", "chk-nsfw", "chk-dim", "chk-hide"].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.onchange = () => { applyFilter(); };
     });
@@ -708,7 +711,7 @@
       document.getElementById("chk-entertainment").checked = true;
       document.getElementById("chk-webpages").checked = true;
       document.getElementById("chk-books").checked = true;
-      document.getElementById("chk-products").checked = true;
+      document.getElementById("chk-products", "chk-nsfw").checked = true;
       document.getElementById("chk-dim").checked = false;
       document.getElementById("chk-hide").checked = false;
       isolateMode = false;

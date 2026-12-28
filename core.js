@@ -589,6 +589,12 @@
             const box = document.getElementById(id);
             if (kinds.has(kind) && box && !box.checked) return false;
           }
+          const showAdult = document.getElementById("chk-nsfw")?.checked === true;
+          if (!showAdult) {
+            const tags = (n.tags || []).map(t => t.toLowerCase());
+            const label = (n.label || "").toLowerCase();
+            if (tags.includes("nsfw") || tags.includes("adult") || label.includes("nsfw")) return false;
+          }
           return true;
         }).map(n => n.id));
         allNodes.forEach(n => {
@@ -1311,6 +1317,18 @@
       document.getElementById("note-confidence").value = note?.props?.confidence || "";
       const who = note?.updatedBy || note?.createdBy || "";
       document.getElementById("note-author").textContent = who ? `By ${who}` : "New page — will be marked as Hunter";
+      const blocks = note?.blocks || [];
+      const hasSource = blocks.some(b => String(b).toLowerCase().includes("source:"));
+      const unsourced = document.getElementById("note-unsourced");
+      if (unsourced) unsourced.style.display = (blocks.length > 0 && !hasSource) ? "block" : "none";
+      const copyBtn = document.getElementById("btn-copy-link");
+      if (copyBtn) {
+        copyBtn.onclick = () => {
+          const id = note?.nodeId || note?.id || "";
+          const url = location.origin + location.pathname + "#" + encodeURIComponent(id);
+          navigator.clipboard.writeText(url).then(() => setStatus("Link copied"));
+        };
+      }
       const prev = document.getElementById("note-previous");
       if (prev) {
         const old = note?.previous || [];

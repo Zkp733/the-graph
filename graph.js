@@ -322,7 +322,19 @@
       setViewActive();
       setStatus("Test — all layers wider, faces less squared.");
     }
-    function showGeoFresh() {
+    
+    let heightGridLoaded = false;
+    function loadHeightGrid() {
+      if (heightGridLoaded) return Promise.resolve();
+      return new Promise((resolve) => {
+        const s = document.createElement('script');
+        s.src = 'height_grid.js';
+        s.onload = () => { heightGridLoaded = true; resolve(); };
+        s.onerror = () => resolve();
+        document.head.appendChild(s);
+      });
+    }
+function showGeoFresh() {
       viewMode = "geo";
       geoMode = true;
       showCanvas("geo");

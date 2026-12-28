@@ -77,6 +77,7 @@
     let matchScores = new Map(); // for aura intensity during search
 
     const Graph = ForceGraph3D()(document.getElementById("graph"))
+      .cooldownTicks(0)
       .backgroundColor("#121212")
       .nodeRelSize(5)
       .nodeLabel(node => node.label || "")

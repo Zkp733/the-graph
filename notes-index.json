@@ -14328,6 +14328,13 @@
       "title": "Verification note",
       "label": "Verification note",
       "order": 25
+    },
+    {
+      "id": "note_test_workflow",
+      "nodeId": "entity_to_sort",
+      "title": "Workflow test",
+      "label": "Workflow test",
+      "order": 99
     }
   ]
 }

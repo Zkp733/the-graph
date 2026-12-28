@@ -30265,6 +30265,20 @@
       "createdBy": "Lee",
       "updatedBy": "Grok",
       "order": 25
+    },
+    {
+      "id": "note_test_workflow",
+      "nodeId": "entity_to_sort",
+      "title": "Workflow test",
+      "label": "Workflow test",
+      "blocks": [
+        "This page tests the rebuild workflow.",
+        "Source: test. Last checked: 2026-12-27.",
+        "Status: condensed."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 99
     }
   ]
 }

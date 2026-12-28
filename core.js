@@ -1100,6 +1100,15 @@
     function saveNotes() {
       const local = notebookNotes.filter(n => !n.__main);
       storeSet("sk_notes", JSON.stringify(local));
+      showLocalReminder();
+    }
+    function showLocalReminder() {
+      const local = notebookNotes.filter(n => !n.__main);
+      const el = document.getElementById("status");
+      if (!el) return;
+      if (local.length > 0) {
+        el.innerHTML = `<span style="color:#caa;">${local.length} note${local.length === 1 ? "" : "s"} not yet saved to GitHub. Use Export notes.</span>`;
+      }
     }
     function exportLocalNotes() {
       const local = notebookNotes.filter(n => !n.__main);

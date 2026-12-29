@@ -15,6 +15,7 @@
     let showFilteredDimmed = true;
     let hideOutsideFocus = false;
     let showSecondaryParents = false; // toggle to reveal non-primary upward links
+    let showBorders = false;
     let polyMode = false;
     let layoutMode = "force"; // "force" or "radial"
     let showUpChain = false;

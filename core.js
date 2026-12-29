@@ -124,7 +124,7 @@
         expandedPath = [];
         showNodeDetails(node);
         if (viewMode === "mushroom") {
-          if (node.node_type === "region") expandRegion(node);
+          if (node.node_type === "region" && document.getElementById("chk-expand-region")?.checked) expandRegion(node);
           else openBranch(node);
         }
         setStatus(node.label);
@@ -683,8 +683,8 @@
           const t = typeof l.target === "object" ? l.target.id : l.target;
           return { ...l, source: s, target: t, __path: mushroomOpen.has(s) && mushroomOpen.has(t) };
         });
-        Graph.nodeColor(n => n.id === mushroomTip ? "#ff9f1a" : (n.__opened ? "#ffe566" : (n.node_type === "region" ? "#eef6ff" : "#f4fff8")));
-        Graph.nodeVal(n => n.id === mushroomTip ? 48 : (n.__opened ? 32 : (n.node_type === "region" ? 14 : 5)));
+        Graph.nodeColor(n => n.node_type === "region" ? "#eef6ff" : "#f4fff8");
+        Graph.nodeVal(n => n.node_type === "region" ? 14 : 5);
         Graph.nodeLabel(n => n.label || "");
         Graph.linkColor(l => l.__path ? "#ffcc33" : "#f0f0f0");
         Graph.linkWidth(l => l.__path ? 4.2 : 1.2);
@@ -1210,7 +1210,7 @@
           expandedPath = [];
           showNodeDetails(node);
           if (viewMode === "mushroom") {
-          if (node.node_type === "region") expandRegion(node);
+          if (node.node_type === "region" && document.getElementById("chk-expand-region")?.checked) expandRegion(node);
           else openBranch(node);
         }
           else focusOn(node);
@@ -1729,7 +1729,8 @@
         const { u, v } = basis(outward);
         const stemHere = depth === 0 ? 1800 : 900 + depth * 160;
         const baseRing = depth === 0 ? 900 : Math.max(280, 500 - depth * 40);
-        const ring = baseRing * Math.max(1, Math.sqrt(kids.length / 4));
+        const share = kids.length ? 1 / kids.length : 1;
+        const ring = baseRing * Math.max(0.6, Math.sqrt(share * 6));
         const angles = evenAngles(kids.length);
         const offset = depth % 2 === 1 ? Math.PI / kids.length : 0;
         kids.forEach((n, i) => {

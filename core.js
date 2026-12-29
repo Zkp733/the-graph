@@ -1627,53 +1627,55 @@
       return pullInsideFence(pos, owningRegion(node) || owningRegion({ primary_parent: node && node.id }));
     };
 
+
+    function norm(v) {
+      const l = Math.hypot(v.x, v.y, v.z) || 1;
+      return { x: v.x / l, y: v.y / l, z: v.z / l };
+    }
+    function cross(a, b) {
+      return { x: a.y * b.z - a.z * b.y, y: a.z * b.x - a.x * b.z, z: a.x * b.y - a.y * b.x };
+    }
+    function basis(dir) {
+      const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
+      const u = norm(cross(dir, up));
+      const v = norm(cross(dir, u));
+      return { u, v };
+    }
+    function subtreeDepth(node, seen = new Set()) {
+      if (!node || seen.has(node.id)) return 0;
+      seen.add(node.id);
+      const kids = getDirectChildren(node);
+      if (!kids.length) return 1;
+      return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
+    }
+    function evenAngles(count) {
+      if (count <= 0) return [];
+      if (count === 1) return [0];
+      const order = [0];
+      const used = new Set([0]);
+      const opp = Math.round(count / 2) % count;
+      if (!used.has(opp)) { order.push(opp); used.add(opp); }
+      while (order.length < count) {
+        let best = -1, bestMin = -1;
+        for (let i = 0; i < count; i++) {
+          if (used.has(i)) continue;
+          let minD = Infinity;
+          for (const j of order) {
+            const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
+            if (d < minD) minD = d;
+          }
+          if (minD > bestMin) { bestMin = minD; best = i; }
+        }
+        order.push(best);
+        used.add(best);
+      }
+      return order.map(i => (i / count) * Math.PI * 2);
+    }
+
     function applyMushroomLayout() {
       const regions = fullData.nodes.filter(n => n.node_type === "region");
       const stem = 1040;
       const capR = 520;
-      function norm(v) {
-        const l = Math.hypot(v.x, v.y, v.z) || 1;
-        return { x: v.x / l, y: v.y / l, z: v.z / l };
-      }
-      function cross(a, b) {
-        return { x: a.y * b.z - a.z * b.y, y: a.z * b.x - a.x * b.z, z: a.x * b.y - a.y * b.x };
-      }
-      function basis(dir) {
-        const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
-        const u = norm(cross(dir, up));
-        const v = norm(cross(dir, u));
-        return { u, v };
-      }
-      function subtreeDepth(node, seen = new Set()) {
-        if (!node || seen.has(node.id)) return 0;
-        seen.add(node.id);
-        const kids = getDirectChildren(node);
-        if (!kids.length) return 1;
-        return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
-      }
-      function evenAngles(count) {
-        if (count <= 0) return [];
-        if (count === 1) return [0];
-        const order = [0];
-        const used = new Set([0]);
-        const opp = Math.round(count / 2) % count;
-        if (!used.has(opp)) { order.push(opp); used.add(opp); }
-        while (order.length < count) {
-          let best = -1, bestMin = -1;
-          for (let i = 0; i < count; i++) {
-            if (used.has(i)) continue;
-            let minD = Infinity;
-            for (const j of order) {
-              const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
-              if (d < minD) minD = d;
-            }
-            if (minD > bestMin) { bestMin = minD; best = i; }
-          }
-          order.push(best);
-          used.add(best);
-        }
-        return order.map(i => (i / count) * Math.PI * 2);
-      }
       const takenRays = new Set();
       function rayKey(dir) {
         return [dir.x, dir.y, dir.z].map(v => Math.round(v * 48)).join(",");

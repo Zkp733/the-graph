@@ -843,7 +843,8 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       const kidsOf = id => (fullData.nodes || []).filter(n => n.primary_parent === id && n.node_type !== "draft");
       function branch(node, depth) {
         const kids = kidsOf(node.id);
-        const open = treeOpen.has(node.id);
+        const showAll = document.getElementById("chk-tree-all")?.checked;
+        const open = showAll || treeOpen.has(node.id);
         const arrow = kids.length ? (open ? "▾" : "▸") : "·";
         const pad = depth * 14;
         let html = `<div class="nb-row" data-tree="${node.id}" style="padding-left:${pad}px;"><span class="mark">${arrow}</span><span>${node.label}</span></div>`;

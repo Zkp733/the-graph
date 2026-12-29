@@ -1731,8 +1731,9 @@
         const baseRing = depth === 0 ? 900 : Math.max(280, 500 - depth * 40);
         const ring = baseRing * Math.max(1, Math.sqrt(kids.length / 4));
         const angles = evenAngles(kids.length);
+        const offset = depth % 2 === 1 ? Math.PI / kids.length : 0;
         kids.forEach((n, i) => {
-          const a = angles[i];
+          const a = angles[i] + offset;
           let pos = {
             x: px + outward.x * stemHere + (u.x * Math.cos(a) + v.x * Math.sin(a)) * ring,
             y: py + outward.y * stemHere + (u.y * Math.cos(a) + v.y * Math.sin(a)) * ring,

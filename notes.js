@@ -586,8 +586,8 @@
           const startH = list.offsetHeight;
           function onMove(ev) {
             const ui = document.getElementById("ui");
-            const limit = ui.getBoundingClientRect().bottom - searchBox.getBoundingClientRect().top - 36;
-            searchBox.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";
+            const limit = ui.getBoundingClientRect().bottom - list.getBoundingClientRect().top - 36;
+            list.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";
           }
           function onUp() {
             split.removeEventListener("pointermove", onMove);
@@ -596,6 +596,28 @@
           }
           split.addEventListener("pointermove", onMove);
           split.addEventListener("pointerup", onUp);
+        });
+      }
+      const searchSplit = document.getElementById("search-split");
+      const searchNotes = document.getElementById("search-notes");
+      if (searchSplit && searchNotes) {
+        searchSplit.addEventListener("pointerdown", (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          searchSplit.setPointerCapture(e.pointerId);
+          const startY = e.clientY;
+          const startH = searchNotes.offsetHeight;
+          function onMove(ev) {
+            const ui = document.getElementById("ui");
+            const limit = ui.getBoundingClientRect().bottom - searchNotes.getBoundingClientRect().top - 36;
+            searchNotes.style.height = clamp(startH + (ev.clientY - startY), 60, Math.max(60, limit)) + "px";
+          }
+          function onUp() {
+            searchSplit.removeEventListener("pointermove", onMove);
+            searchSplit.removeEventListener("pointerup", onUp);
+          }
+          searchSplit.addEventListener("pointermove", onMove);
+          searchSplit.addEventListener("pointerup", onUp);
         });
       }
     })();

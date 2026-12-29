@@ -906,25 +906,30 @@
     }
 
     function pinMainRegions() {
-      if (window.__xyzFrame) return;
-      const THREE = window.THREE || Graph.constructor?.THREE;
-      // 3d-force-graph exposes scene; draw simple axis helpers via node-less approach
-      const scene = Graph.scene();
-      if (!scene || typeof THREE === "undefined") return;
-      const matX = new THREE.LineBasicMaterial({ color: 0x664444 });
-      const matY = new THREE.LineBasicMaterial({ color: 0x446644 });
-      const matZ = new THREE.LineBasicMaterial({ color: 0x444466 });
-      const len = 1800;
-      function line(mat, a, b) {
-        const g = new THREE.BufferGeometry().setFromPoints([
-          new THREE.Vector3(...a), new THREE.Vector3(...b)
-        ]);
-        scene.add(new THREE.Line(g, mat));
-      }
-      line(matX, [-len, 0, 0], [len, 0, 0]);
-      line(matY, [0, -len, 0], [0, len, 0]);
-      line(matZ, [0, 0, -len], [0, 0, len]);
-      window.__xyzFrame = true;
+      const regionIds = [
+        "region_physical_world",
+        "region_living_systems",
+        "region_matter_energy",
+        "region_info_comp",
+        "region_human_activity",
+        "region_methods_tools"
+      ];
+      const radius = 2800;
+      const positions = [
+        { x: radius, y: 0, z: 0 },
+        { x: radius / 2, y: 0, z: radius * 0.866 },
+        { x: -radius / 2, y: 0, z: radius * 0.866 },
+        { x: -radius, y: 0, z: 0 },
+        { x: -radius / 2, y: 0, z: -radius * 0.866 },
+        { x: radius / 2, y: 0, z: -radius * 0.866 }
+      ];
+      regionIds.forEach((id, i) => {
+        const node = fullData.nodes.find(n => n.id === id);
+        if (!node) return;
+        const p = positions[i];
+        node.x = p.x; node.y = p.y; node.z = p.z;
+        node.fx = p.x; node.fy = p.y; node.fz = p.z;
+      });
     }
 
     // Stronger spherical pinning + gentler forces so children orbit the trunk

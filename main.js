@@ -44,11 +44,9 @@
           nodes: [...fullData.nodes.map(n => ({ ...n })), ...border.nodes],
           links: [...primaryLinks(fullData.links).map(l => ({ ...l })), ...border.links]
         });
-        setStatus("Build 234 — hash links, unsourced mark, phone hint");
+        setStatus("Build 233 — source list");
         rebuildLookup();
         startGyro();
-        showPhoneHint();
-        openFromHash();
         let lastDist = 9999;
         setInterval(() => {
           const cam = Graph.cameraPosition();
@@ -85,25 +83,5 @@
     window.addEventListener("resize", () => {
       if (Graph) Graph.width(window.innerWidth).height(window.innerHeight);
     });
-
-
-    function showPhoneHint() {
-      if (window.innerWidth > 600) return;
-      const regions = (fullData.nodes || []).filter(n => n.node_type === "region").map(n => n.label).join(", ");
-      const el = document.getElementById("status");
-      if (el) el.innerHTML = `<span style="color:#8ab;">Tap a region to start. Regions: ${regions}</span>`;
-    }
-    function openFromHash() {
-      const hash = (location.hash || "").replace("#", "").trim();
-      if (!hash) return;
-      const node = fullData.nodes.find(n => n.id === hash || (n.label || "").toLowerCase() === hash.toLowerCase());
-      if (node) {
-        lastClickedNode = node;
-        showNodeDetails(node);
-        if (typeof openTreeAt === "function") openTreeAt(node);
-        setStatus(`Opened ${node.label}`);
-      }
-    }
-    window.addEventListener("hashchange", openFromHash);
 
        loadGraph();

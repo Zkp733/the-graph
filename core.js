@@ -1718,8 +1718,8 @@
         kids.sort((a, b) => deep.get(b) - deep.get(a));
         const px = parent.fx ?? parent.x ?? 0, py = parent.fy ?? parent.y ?? 0, pz = parent.fz ?? parent.z ?? 0;
         const { u, v } = basis(outward);
-        const stemHere = depth === 0 ? 1400 : 1000 + depth * 200;
-        const ring = depth === 0 ? 520 : Math.max(280, 480 - depth * 40);
+        const stemHere = depth === 0 ? 1800 : 900 + depth * 160;
+        const ring = depth === 0 ? 780 : Math.max(240, 420 - depth * 50);
         const angles = evenAngles(kids.length);
         kids.forEach((n, i) => {
           const a = angles[i];

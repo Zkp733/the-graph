@@ -1628,6 +1628,11 @@
     };
 
 
+
+    function getDirectChildren(node) {
+      if (!node) return [];
+      return (ix().kids.get(node.id) || []).slice();
+    }
     function norm(v) {
       const l = Math.hypot(v.x, v.y, v.z) || 1;
       return { x: v.x / l, y: v.y / l, z: v.z / l };
@@ -1708,22 +1713,15 @@
         kids.sort((a, b) => deep.get(b) - deep.get(a));
         const px = parent.fx ?? parent.x ?? 0, py = parent.fy ?? parent.y ?? 0, pz = parent.fz ?? parent.z ?? 0;
         const { u, v } = basis(outward);
-        const gap = depth === 0 ? 800 : Math.max(500, 700 - depth * 60);
-        const stemHere = depth === 0 ? 1400 : 1000 + depth * 400;
-        const cols = Math.ceil(Math.sqrt(kids.length));
-        const rows = Math.ceil(kids.length / cols);
+        const stemHere = depth === 0 ? 1400 : 1000 + depth * 200;
+        const ring = depth === 0 ? 520 : Math.max(280, 480 - depth * 40);
+        const angles = evenAngles(kids.length);
         kids.forEach((n, i) => {
-          const col = i % cols;
-          const row = Math.floor(i / cols);
-          const ox = (col - (cols - 1) / 2) * gap;
-          const oy = (row - (rows - 1) / 2) * gap;
-          const dist = Math.hypot(ox, oy);
-          const maxDist = Math.hypot((cols - 1) / 2 * gap, (rows - 1) / 2 * gap) || 1;
-          const pull = 0.7 + 0.3 * Math.sqrt(dist / maxDist);
+          const a = angles[i];
           let pos = {
-            x: px + outward.x * stemHere + u.x * ox * pull + v.x * oy * pull,
-            y: py + outward.y * stemHere + u.y * ox * pull + v.y * oy * pull,
-            z: pz + outward.z * stemHere + u.z * ox * pull + v.z * oy * pull
+            x: px + outward.x * stemHere + (u.x * Math.cos(a) + v.x * Math.sin(a)) * ring,
+            y: py + outward.y * stemHere + (u.y * Math.cos(a) + v.y * Math.sin(a)) * ring,
+            z: pz + outward.z * stemHere + (u.z * Math.cos(a) + v.z * Math.sin(a)) * ring
           };
           const region = owningRegion(parent.node_type === "region" ? parent : parent);
           pos = pullInsideFence(pos, region);

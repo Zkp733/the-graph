@@ -590,12 +590,12 @@
             searchBox.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";
           }
           function onUp() {
-            searchSplit.removeEventListener("pointermove", onMove);
-            searchSplit.removeEventListener("pointerup", onUp);
-            storeSet("sk_search_split", JSON.stringify({ height: searchBox.offsetHeight }));
+            split.removeEventListener("pointermove", onMove);
+            split.removeEventListener("pointerup", onUp);
+            storeSet("sk_notes_split", JSON.stringify({ list: list.offsetHeight }));
           }
-          searchSplit.addEventListener("pointermove", onMove);
-          searchSplit.addEventListener("pointerup", onUp);
+          split.addEventListener("pointermove", onMove);
+          split.addEventListener("pointerup", onUp);
         });
       }
     })();

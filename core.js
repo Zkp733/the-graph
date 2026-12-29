@@ -686,8 +686,8 @@
         Graph.nodeColor(n => n.node_type === "region" ? "#eef6ff" : "#f4fff8");
         Graph.nodeVal(n => n.node_type === "region" ? 14 : 5);
         Graph.nodeLabel(n => n.label || "");
-        Graph.linkColor(l => l.__path ? "#ffcc33" : "#f0f0f0");
-        Graph.linkWidth(l => l.__path ? 4.2 : 1.2);
+        Graph.linkColor(l => "#f0f0f0");
+        Graph.linkWidth(l => l.__path ? 2.4 : 1.2);
       }
 
       if (viewMode === "isolate") {
@@ -1728,9 +1728,8 @@
         const px = parent.fx ?? parent.x ?? 0, py = parent.fy ?? parent.y ?? 0, pz = parent.fz ?? parent.z ?? 0;
         const { u, v } = basis(outward);
         const stemHere = depth === 0 ? 1800 : 900 + depth * 160;
-        const baseRing = depth === 0 ? 900 : Math.max(280, 500 - depth * 40);
-        const share = kids.length ? 1 / kids.length : 1;
-        const ring = baseRing * Math.max(0.6, Math.sqrt(share * 6));
+        const baseRing = depth === 0 ? 900 : Math.max(200, 700 - depth * 120);
+        const ring = baseRing * Math.max(0.5, Math.sqrt(kids.length / 6));
         const angles = evenAngles(kids.length);
         const offset = depth % 2 === 1 ? Math.PI / kids.length : 0;
         kids.forEach((n, i) => {

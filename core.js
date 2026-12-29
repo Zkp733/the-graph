@@ -81,7 +81,7 @@
       .cooldownTicks(0)
       .backgroundColor("#121212")
       .nodeRelSize(5)
-      .nodeLabel(node => "")
+      .nodeLabel(node => node.label || "")
       .nodeColor(node => {
         if (node.node_type === "globe") return "#1d4e89";
         if (node.node_type === "outline") return "#d7e6f2";
@@ -116,29 +116,19 @@
         if (typeof Graph.enableNodeDrag === "function") Graph.enableNodeDrag(false);
         setStatus("Pinned: " + node.label);
       })
-      .onNodeHover(node => {
-        let tip = document.getElementById("node-tip");
-        if (!tip) {
-          tip = document.createElement("div");
-          tip.id = "node-tip";
-          tip.style.cssText = "position:fixed; z-index:40; pointer-events:none; background:rgba(0,0,0,.75); color:#fff; padding:4px 8px; border-radius:4px; font:13px system-ui; display:none;";
-          document.body.appendChild(tip);
-          document.addEventListener("pointermove", (e) => { window.__mx = e.clientX; window.__my = e.clientY; });
-        }
-        if (!node) { tip.style.display = "none"; return; }
-        tip.textContent = node.label || "";
-        tip.style.display = "block";
-        tip.style.left = (window.__mx || 0) + 12 + "px";
-        tip.style.top = (window.__my || 0) + 12 + "px";
-      })
+      .onNodeHover(node => {})
       .onNodeClick(node => {
         if (node.__dimmed && node.node_type !== "region") return;
         lastClickedNode = node;
         treeRootId = node.id;
         expandedPath = [];
         showNodeDetails(node);
+        if (viewMode === "mushroom") {
+          if (node.node_type === "region") expandRegion(node);
+          else openBranch(node);
+        }
         setStatus(node.label);
-        if (document.getElementById("notebook-panel").classList.contains("open")) {
+        if (document.getElementById("notebook-panel")?.classList.contains("open")) {
           renderNotebookList();
         }
       });
@@ -493,6 +483,22 @@
       (fullData.nodes || []).forEach(n => mushroomOpen.add(n.id));
       applyFilter();
       setStatus("Mushroom — all open");
+    }
+    function expandRegion(node) {
+      if (!node || node.node_type !== "region") return;
+      ensureMushroomOpen();
+      const down = getChain(node, "down").map(n => n.id);
+      const open = down.every(id => mushroomOpen.has(id));
+      if (open) {
+        down.forEach(id => { if (id !== node.id) mushroomOpen.delete(id); });
+        mushroomTip = node.id;
+        setStatus(node.label + " — collapsed");
+      } else {
+        down.forEach(id => mushroomOpen.add(id));
+        mushroomTip = node.id;
+        setStatus(node.label + " — expanded");
+      }
+      applyFilter();
     }
     function openBranch(node) {
       if (!node) return;
@@ -1203,7 +1209,10 @@
           treeRootId = node.node_type === "region" ? node.id : (node.primary_parent || node.id);
           expandedPath = [];
           showNodeDetails(node);
-          if (viewMode === "mushroom") openBranch(node);
+          if (viewMode === "mushroom") {
+          if (node.node_type === "region") expandRegion(node);
+          else openBranch(node);
+        }
           else focusOn(node);
           renderNotebookList();
           applyFilter();

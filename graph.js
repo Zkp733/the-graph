@@ -712,29 +712,6 @@ const COUNTRY_LINES = [[[61.2, 35.7], [65.7, 37.7], [69.5, 37.6], [71.4, 37.1], 
       sprite.scale.set(80, 20, 1);
       return sprite;
     }
-    function loadCountryLines(THREE, group) {
-      fetch("https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json")
-        .then(r => r.json())
-        .then(data => {
-          const mat = new THREE.LineBasicMaterial({ color: 0xd7e6f2 });
-          const labelMat = new Set();
-          (data.features || []).forEach(f => {
-            const name = f.properties?.name;
-            drawRings(THREE, group, mat, f.geometry);
-            if (name && !labelMat.has(name)) {
-              labelMat.add(name);
-              const c = featureCenter(f.geometry);
-              if (!c) return;
-              const p = latLonToVec(c[1], c[0], 690);
-              const sprite = makeLabel(THREE, name, "#e8eef4");
-              sprite.scale.set(46, 12, 1);
-              sprite.position.set(p.x, p.y, p.z);
-              group.add(sprite);
-            }
-          });
-        })
-        .catch(() => setStatus("Country outlines did not load", true));
-    }
     function drawRings(THREE, group, mat, geometry) {
       const polys = geometry?.type === "Polygon" ? [geometry.coordinates] : geometry?.coordinates || [];
       polys.forEach(poly => {

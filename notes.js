@@ -585,34 +585,6 @@
           const startY = e.clientY;
           const startH = list.offsetHeight;
           function onMove(ev) {
-            const delta = ev.clientY - startY;
-            const next = Math.max(80, Math.min(600, startH + delta));
-            list.style.height = next + "px";
-            list.style.flex = "none";
-          }
-          function onUp() {
-            split.removeEventListener("pointermove", onMove);
-            split.removeEventListener("pointerup", onUp);
-            storeSet("sk_notes_split", JSON.stringify({ list: list.offsetHeight }));
-          }
-          split.addEventListener("pointermove", onMove);
-          split.addEventListener("pointerup", onUp);
-        });
-      }
-      const searchSplit = document.getElementById("search-split");
-      const searchBox = document.getElementById("search-notes");
-      try {
-        const savedSearch = JSON.parse(storeGet("sk_search_split") || "null");
-        if (savedSearch?.height) searchBox.style.height = savedSearch.height + "px";
-      } catch (e) {}
-      if (searchSplit && searchBox) {
-        searchSplit.addEventListener("pointerdown", (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          searchSplit.setPointerCapture(e.pointerId);
-          const startY = e.clientY;
-          const startH = searchBox.offsetHeight;
-          function onMove(ev) {
             const ui = document.getElementById("ui");
             const limit = ui.getBoundingClientRect().bottom - searchBox.getBoundingClientRect().top - 36;
             searchBox.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";

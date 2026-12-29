@@ -904,36 +904,6 @@
       );
     }
 
-    function setupDragArrow(id, axis, direction) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      let dragging = false;
-      let lastX = 0, lastY = 0;
-      el.addEventListener("pointerdown", (e) => {
-        dragging = true;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        el.setPointerCapture(e.pointerId);
-        e.preventDefault();
-      });
-      el.addEventListener("pointermove", (e) => {
-        if (!dragging) return;
-        const dx = e.clientX - lastX;
-        const dy = e.clientY - lastY;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        // Lower sensitivity and only apply meaningful movement
-        if (axis === "yaw" && Math.abs(dx) > 1) nudgeYaw(dx * 0.25 * direction);
-        if (axis === "pitch" && Math.abs(dy) > 1) nudgePitch(-dy * 0.25 * direction);
-      });
-      const endDrag = () => { dragging = false; };
-      el.addEventListener("pointerup", endDrag);
-      el.addEventListener("pointercancel", endDrag);
-      el.addEventListener("pointerleave", endDrag);
-    }
-
-    // Gyro Reset view is the single overview control
-    // Mono XYZ frame: faint axis lines through the origin
     function pinMainRegions() {
       if (window.__xyzFrame) return;
       const THREE = window.THREE || Graph.constructor?.THREE;
@@ -957,51 +927,6 @@
     }
 
     // Stronger spherical pinning + gentler forces so children orbit the trunk
-    function pinMainRegions() {
-      const regionIds = [
-        "region_physical_world",
-        "region_living_systems",
-        "region_matter_energy",
-        "region_info_comp",
-        "region_human_activity",
-        "region_methods_tools"
-      ];
-      const radius = 2800;
-      const positions = [
-        [0, radius, 0],
-        [0, -radius, 0],
-        [0, 0, radius],
-        [radius, 0, 0],
-        [0, 0, -radius],
-        [-radius, 0, 0]
-      ];
-      regionIds.forEach((id, i) => {
-        const node = ix().byId.get(id);
-        if (node && positions[i]) {
-          const [x, y, z] = positions[i];
-          node.fx = x; node.fy = y; node.fz = z;
-          node.x = x; node.y = y; node.z = z;
-          // Place direct children outward from the start
-          const children = fullData.nodes.filter(n => n.primary_parent === id);
-          children.forEach((c, j) => {
-            const angle = (j / Math.max(children.length, 1)) * Math.PI * 2;
-            c.x = x + Math.cos(angle) * 320;
-            c.y = y + Math.sin(angle) * 220;
-            c.z = z + Math.sin(angle * 1.1) * 240;
-            // Also place their children further out
-            const grandchildren = fullData.nodes.filter(n => n.primary_parent === c.id);
-            grandchildren.forEach((g, k) => {
-              const a2 = angle + (k - grandchildren.length/2) * 0.4;
-              g.x = c.x + Math.cos(a2) * 120;
-              g.y = c.y + Math.sin(a2) * 80;
-              g.z = c.z + Math.sin(a2) * 90;
-            });
-          });
-        }
-      });
-    }
-
-    let showBorders = false;
     function hemisphereAsNodes() {
       const nodes = [];
       const links = [];
@@ -1344,8 +1269,8 @@
       }
       const box = document.getElementById("note-blocks");
       box.innerHTML = "";
-      const blocks = note?.blocks?.length ? note.blocks : (note?.content ? note.content.split(/\n\n+/) : [""]);
-      blocks.forEach(b => addBlock(typeof b === "string" ? b : b.text || ""));
+      const editorBlocks = note?.blocks?.length ? note.blocks : (note?.content ? note.content.split(/\n\n+/) : [""]);
+      editorBlocks.forEach(b => addBlock(typeof b === "string" ? b : b.text || ""));
       if (!box.children.length) addBlock("");
       renderReading(note);
       showReading(!!note);
@@ -1849,47 +1774,6 @@
       region.fx = hx; region.fy = hy; region.fz = hz;
       const stem = 1100;
       const capR = 220;
-      function norm(v) {
-        const l = Math.hypot(v.x, v.y, v.z) || 1;
-        return { x: v.x / l, y: v.y / l, z: v.z / l };
-      }
-      function basis(dir) {
-        const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
-        const c = { x: dir.y * up.z - dir.z * up.y, y: dir.z * up.x - dir.x * up.z, z: dir.x * up.y - dir.y * up.x };
-        const u = norm(c);
-        const v = norm({ x: dir.y * u.z - dir.z * u.y, y: dir.z * u.x - dir.x * u.z, z: dir.x * u.y - dir.y * u.x });
-        return { u, v };
-      }
-      function subtreeDepth(node, seen = new Set()) {
-        if (!node || seen.has(node.id)) return 0;
-        seen.add(node.id);
-        const kids = kidsOf(node);
-        if (!kids.length) return 1;
-        return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
-      }
-      function evenAngles(count) {
-        if (count <= 0) return [];
-        if (count === 1) return [0];
-        const order = [0];
-        const used = new Set([0]);
-        const opp = Math.round(count / 2) % count;
-        if (!used.has(opp)) { order.push(opp); used.add(opp); }
-        while (order.length < count) {
-          let best = -1, bestMin = -1;
-          for (let i = 0; i < count; i++) {
-            if (used.has(i)) continue;
-            let minD = Infinity;
-            for (const j of order) {
-              const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
-              if (d < minD) minD = d;
-            }
-            if (minD > bestMin) { bestMin = minD; best = i; }
-          }
-          order.push(best);
-          used.add(best);
-        }
-        return order.map(i => (i / count) * Math.PI * 2);
-      }
       function spherePoint(i, n, radius) {
         const y = 1 - ((i + 0.5) / n) * 2;
         const ringR = Math.sqrt(Math.max(0, 1 - y * y));

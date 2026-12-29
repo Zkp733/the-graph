@@ -15,6 +15,7 @@
     let showFilteredDimmed = true;
     let hideOutsideFocus = false;
     let showSecondaryParents = false; // toggle to reveal non-primary upward links
+    let showBorders = false;
     let polyMode = false;
     let layoutMode = "force"; // "force" or "radial"
     let showUpChain = false;
@@ -80,7 +81,7 @@
       .cooldownTicks(0)
       .backgroundColor("#121212")
       .nodeRelSize(5)
-      .nodeLabel(node => node.label || "")
+      .nodeLabel(node => "")
       .nodeColor(node => {
         if (node.node_type === "globe") return "#1d4e89";
         if (node.node_type === "outline") return "#d7e6f2";
@@ -904,59 +905,6 @@
       );
     }
 
-    function setupDragArrow(id, axis, direction) {
-      const el = document.getElementById(id);
-      if (!el) return;
-      let dragging = false;
-      let lastX = 0, lastY = 0;
-      el.addEventListener("pointerdown", (e) => {
-        dragging = true;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        el.setPointerCapture(e.pointerId);
-        e.preventDefault();
-      });
-      el.addEventListener("pointermove", (e) => {
-        if (!dragging) return;
-        const dx = e.clientX - lastX;
-        const dy = e.clientY - lastY;
-        lastX = e.clientX;
-        lastY = e.clientY;
-        // Lower sensitivity and only apply meaningful movement
-        if (axis === "yaw" && Math.abs(dx) > 1) nudgeYaw(dx * 0.25 * direction);
-        if (axis === "pitch" && Math.abs(dy) > 1) nudgePitch(-dy * 0.25 * direction);
-      });
-      const endDrag = () => { dragging = false; };
-      el.addEventListener("pointerup", endDrag);
-      el.addEventListener("pointercancel", endDrag);
-      el.addEventListener("pointerleave", endDrag);
-    }
-
-    // Gyro Reset view is the single overview control
-    // Mono XYZ frame: faint axis lines through the origin
-    function pinMainRegions() {
-      if (window.__xyzFrame) return;
-      const THREE = window.THREE || Graph.constructor?.THREE;
-      // 3d-force-graph exposes scene; draw simple axis helpers via node-less approach
-      const scene = Graph.scene();
-      if (!scene || typeof THREE === "undefined") return;
-      const matX = new THREE.LineBasicMaterial({ color: 0x664444 });
-      const matY = new THREE.LineBasicMaterial({ color: 0x446644 });
-      const matZ = new THREE.LineBasicMaterial({ color: 0x444466 });
-      const len = 1800;
-      function line(mat, a, b) {
-        const g = new THREE.BufferGeometry().setFromPoints([
-          new THREE.Vector3(...a), new THREE.Vector3(...b)
-        ]);
-        scene.add(new THREE.Line(g, mat));
-      }
-      line(matX, [-len, 0, 0], [len, 0, 0]);
-      line(matY, [0, -len, 0], [0, len, 0]);
-      line(matZ, [0, 0, -len], [0, 0, len]);
-      window.__xyzFrame = true;
-    }
-
-    // Stronger spherical pinning + gentler forces so children orbit the trunk
     function pinMainRegions() {
       const regionIds = [
         "region_physical_world",
@@ -968,40 +916,23 @@
       ];
       const radius = 2800;
       const positions = [
-        [0, radius, 0],
-        [0, -radius, 0],
-        [0, 0, radius],
-        [radius, 0, 0],
-        [0, 0, -radius],
-        [-radius, 0, 0]
+        { x: radius, y: 0, z: 0 },
+        { x: -radius, y: 0, z: 0 },
+        { x: 0, y: radius, z: 0 },
+        { x: 0, y: -radius, z: 0 },
+        { x: 0, y: 0, z: radius },
+        { x: 0, y: 0, z: -radius }
       ];
       regionIds.forEach((id, i) => {
-        const node = ix().byId.get(id);
-        if (node && positions[i]) {
-          const [x, y, z] = positions[i];
-          node.fx = x; node.fy = y; node.fz = z;
-          node.x = x; node.y = y; node.z = z;
-          // Place direct children outward from the start
-          const children = fullData.nodes.filter(n => n.primary_parent === id);
-          children.forEach((c, j) => {
-            const angle = (j / Math.max(children.length, 1)) * Math.PI * 2;
-            c.x = x + Math.cos(angle) * 320;
-            c.y = y + Math.sin(angle) * 220;
-            c.z = z + Math.sin(angle * 1.1) * 240;
-            // Also place their children further out
-            const grandchildren = fullData.nodes.filter(n => n.primary_parent === c.id);
-            grandchildren.forEach((g, k) => {
-              const a2 = angle + (k - grandchildren.length/2) * 0.4;
-              g.x = c.x + Math.cos(a2) * 120;
-              g.y = c.y + Math.sin(a2) * 80;
-              g.z = c.z + Math.sin(a2) * 90;
-            });
-          });
-        }
+        const node = fullData.nodes.find(n => n.id === id);
+        if (!node) return;
+        const p = positions[i];
+        node.x = p.x; node.y = p.y; node.z = p.z;
+        node.fx = p.x; node.fy = p.y; node.fz = p.z;
       });
     }
 
-    let showBorders = false;
+    // Stronger spherical pinning + gentler forces so children orbit the trunk
     function hemisphereAsNodes() {
       const nodes = [];
       const links = [];
@@ -1317,6 +1248,18 @@
       document.getElementById("note-confidence").value = note?.props?.confidence || "";
       const who = note?.updatedBy || note?.createdBy || "";
       document.getElementById("note-author").textContent = who ? `By ${who}` : "New page — will be marked as Hunter";
+      const blocks = note?.blocks || [];
+      const hasSource = blocks.some(b => String(b).toLowerCase().includes("source:"));
+      const unsourced = document.getElementById("note-unsourced");
+      if (unsourced) unsourced.style.display = (blocks.length > 0 && !hasSource) ? "block" : "none";
+      const copyBtn = document.getElementById("btn-copy-link");
+      if (copyBtn) {
+        copyBtn.onclick = () => {
+          const id = note?.nodeId || note?.id || "";
+          const url = location.origin + location.pathname + "#" + encodeURIComponent(id);
+          navigator.clipboard.writeText(url).then(() => setStatus("Link copied"));
+        };
+      }
       const prev = document.getElementById("note-previous");
       if (prev) {
         const old = note?.previous || [];
@@ -1332,8 +1275,8 @@
       }
       const box = document.getElementById("note-blocks");
       box.innerHTML = "";
-      const blocks = note?.blocks?.length ? note.blocks : (note?.content ? note.content.split(/\n\n+/) : [""]);
-      blocks.forEach(b => addBlock(typeof b === "string" ? b : b.text || ""));
+      const editorBlocks = note?.blocks?.length ? note.blocks : (note?.content ? note.content.split(/\n\n+/) : [""]);
+      editorBlocks.forEach(b => addBlock(typeof b === "string" ? b : b.text || ""));
       if (!box.children.length) addBlock("");
       renderReading(note);
       showReading(!!note);
@@ -1689,53 +1632,60 @@
       return pullInsideFence(pos, owningRegion(node) || owningRegion({ primary_parent: node && node.id }));
     };
 
+
+
+    function getDirectChildren(node) {
+      if (!node) return [];
+      return (ix().kids.get(node.id) || []).slice();
+    }
+    function norm(v) {
+      const l = Math.hypot(v.x, v.y, v.z) || 1;
+      return { x: v.x / l, y: v.y / l, z: v.z / l };
+    }
+    function cross(a, b) {
+      return { x: a.y * b.z - a.z * b.y, y: a.z * b.x - a.x * b.z, z: a.x * b.y - a.y * b.x };
+    }
+    function basis(dir) {
+      const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
+      const u = norm(cross(dir, up));
+      const v = norm(cross(dir, u));
+      return { u, v };
+    }
+    function subtreeDepth(node, seen = new Set()) {
+      if (!node || seen.has(node.id)) return 0;
+      seen.add(node.id);
+      const kids = getDirectChildren(node);
+      if (!kids.length) return 1;
+      return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
+    }
+    function evenAngles(count) {
+      if (count <= 0) return [];
+      if (count === 1) return [0];
+      const order = [0];
+      const used = new Set([0]);
+      const opp = Math.round(count / 2) % count;
+      if (!used.has(opp)) { order.push(opp); used.add(opp); }
+      while (order.length < count) {
+        let best = -1, bestMin = -1;
+        for (let i = 0; i < count; i++) {
+          if (used.has(i)) continue;
+          let minD = Infinity;
+          for (const j of order) {
+            const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
+            if (d < minD) minD = d;
+          }
+          if (minD > bestMin) { bestMin = minD; best = i; }
+        }
+        order.push(best);
+        used.add(best);
+      }
+      return order.map(i => (i / count) * Math.PI * 2);
+    }
+
     function applyMushroomLayout() {
       const regions = fullData.nodes.filter(n => n.node_type === "region");
       const stem = 1040;
       const capR = 520;
-      function norm(v) {
-        const l = Math.hypot(v.x, v.y, v.z) || 1;
-        return { x: v.x / l, y: v.y / l, z: v.z / l };
-      }
-      function cross(a, b) {
-        return { x: a.y * b.z - a.z * b.y, y: a.z * b.x - a.x * b.z, z: a.x * b.y - a.y * b.x };
-      }
-      function basis(dir) {
-        const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
-        const u = norm(cross(dir, up));
-        const v = norm(cross(dir, u));
-        return { u, v };
-      }
-      function subtreeDepth(node, seen = new Set()) {
-        if (!node || seen.has(node.id)) return 0;
-        seen.add(node.id);
-        const kids = getDirectChildren(node);
-        if (!kids.length) return 1;
-        return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
-      }
-      function evenAngles(count) {
-        if (count <= 0) return [];
-        if (count === 1) return [0];
-        const order = [0];
-        const used = new Set([0]);
-        const opp = Math.round(count / 2) % count;
-        if (!used.has(opp)) { order.push(opp); used.add(opp); }
-        while (order.length < count) {
-          let best = -1, bestMin = -1;
-          for (let i = 0; i < count; i++) {
-            if (used.has(i)) continue;
-            let minD = Infinity;
-            for (const j of order) {
-              const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
-              if (d < minD) minD = d;
-            }
-            if (minD > bestMin) { bestMin = minD; best = i; }
-          }
-          order.push(best);
-          used.add(best);
-        }
-        return order.map(i => (i / count) * Math.PI * 2);
-      }
       const takenRays = new Set();
       function rayKey(dir) {
         return [dir.x, dir.y, dir.z].map(v => Math.round(v * 48)).join(",");
@@ -1768,22 +1718,16 @@
         kids.sort((a, b) => deep.get(b) - deep.get(a));
         const px = parent.fx ?? parent.x ?? 0, py = parent.fy ?? parent.y ?? 0, pz = parent.fz ?? parent.z ?? 0;
         const { u, v } = basis(outward);
-        const gap = depth === 0 ? 800 : Math.max(500, 700 - depth * 60);
-        const stemHere = depth === 0 ? 1400 : 1000 + depth * 400;
-        const cols = Math.ceil(Math.sqrt(kids.length));
-        const rows = Math.ceil(kids.length / cols);
+        const stemHere = depth === 0 ? 1800 : 900 + depth * 160;
+        const baseRing = depth === 0 ? 900 : Math.max(280, 500 - depth * 40);
+        const ring = baseRing * Math.max(1, Math.sqrt(kids.length / 4));
+        const angles = evenAngles(kids.length);
         kids.forEach((n, i) => {
-          const col = i % cols;
-          const row = Math.floor(i / cols);
-          const ox = (col - (cols - 1) / 2) * gap;
-          const oy = (row - (rows - 1) / 2) * gap;
-          const dist = Math.hypot(ox, oy);
-          const maxDist = Math.hypot((cols - 1) / 2 * gap, (rows - 1) / 2 * gap) || 1;
-          const pull = 0.7 + 0.3 * Math.sqrt(dist / maxDist);
+          const a = angles[i];
           let pos = {
-            x: px + outward.x * stemHere + u.x * ox * pull + v.x * oy * pull,
-            y: py + outward.y * stemHere + u.y * ox * pull + v.y * oy * pull,
-            z: pz + outward.z * stemHere + u.z * ox * pull + v.z * oy * pull
+            x: px + outward.x * stemHere + (u.x * Math.cos(a) + v.x * Math.sin(a)) * ring,
+            y: py + outward.y * stemHere + (u.y * Math.cos(a) + v.y * Math.sin(a)) * ring,
+            z: pz + outward.z * stemHere + (u.z * Math.cos(a) + v.z * Math.sin(a)) * ring
           };
           const region = owningRegion(parent.node_type === "region" ? parent : parent);
           pos = pullInsideFence(pos, region);
@@ -1837,47 +1781,6 @@
       region.fx = hx; region.fy = hy; region.fz = hz;
       const stem = 1100;
       const capR = 220;
-      function norm(v) {
-        const l = Math.hypot(v.x, v.y, v.z) || 1;
-        return { x: v.x / l, y: v.y / l, z: v.z / l };
-      }
-      function basis(dir) {
-        const up = Math.abs(dir.y) < 0.9 ? { x: 0, y: 1, z: 0 } : { x: 1, y: 0, z: 0 };
-        const c = { x: dir.y * up.z - dir.z * up.y, y: dir.z * up.x - dir.x * up.z, z: dir.x * up.y - dir.y * up.x };
-        const u = norm(c);
-        const v = norm({ x: dir.y * u.z - dir.z * u.y, y: dir.z * u.x - dir.x * u.z, z: dir.x * u.y - dir.y * u.x });
-        return { u, v };
-      }
-      function subtreeDepth(node, seen = new Set()) {
-        if (!node || seen.has(node.id)) return 0;
-        seen.add(node.id);
-        const kids = kidsOf(node);
-        if (!kids.length) return 1;
-        return 1 + Math.max(...kids.map(k => subtreeDepth(k, seen)));
-      }
-      function evenAngles(count) {
-        if (count <= 0) return [];
-        if (count === 1) return [0];
-        const order = [0];
-        const used = new Set([0]);
-        const opp = Math.round(count / 2) % count;
-        if (!used.has(opp)) { order.push(opp); used.add(opp); }
-        while (order.length < count) {
-          let best = -1, bestMin = -1;
-          for (let i = 0; i < count; i++) {
-            if (used.has(i)) continue;
-            let minD = Infinity;
-            for (const j of order) {
-              const d = Math.min(Math.abs(i - j), count - Math.abs(i - j));
-              if (d < minD) minD = d;
-            }
-            if (minD > bestMin) { bestMin = minD; best = i; }
-          }
-          order.push(best);
-          used.add(best);
-        }
-        return order.map(i => (i / count) * Math.PI * 2);
-      }
       function spherePoint(i, n, radius) {
         const y = 1 - ((i + 0.5) / n) * 2;
         const ringR = Math.sqrt(Math.max(0, 1 - y * y));

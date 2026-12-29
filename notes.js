@@ -585,10 +585,9 @@
           const startY = e.clientY;
           const startH = list.offsetHeight;
           function onMove(ev) {
-            const delta = ev.clientY - startY;
-            const next = Math.max(80, Math.min(600, startH + delta));
-            list.style.height = next + "px";
-            list.style.flex = "none";
+            const ui = document.getElementById("ui");
+            const limit = ui.getBoundingClientRect().bottom - list.getBoundingClientRect().top - 36;
+            list.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";
           }
           function onUp() {
             split.removeEventListener("pointermove", onMove);
@@ -600,27 +599,22 @@
         });
       }
       const searchSplit = document.getElementById("search-split");
-      const searchBox = document.getElementById("search-notes");
-      try {
-        const savedSearch = JSON.parse(storeGet("sk_search_split") || "null");
-        if (savedSearch?.height) searchBox.style.height = savedSearch.height + "px";
-      } catch (e) {}
-      if (searchSplit && searchBox) {
+      const searchNotes = document.getElementById("search-notes");
+      if (searchSplit && searchNotes) {
         searchSplit.addEventListener("pointerdown", (e) => {
           e.preventDefault();
           e.stopPropagation();
           searchSplit.setPointerCapture(e.pointerId);
           const startY = e.clientY;
-          const startH = searchBox.offsetHeight;
+          const startH = searchNotes.offsetHeight;
           function onMove(ev) {
             const ui = document.getElementById("ui");
-            const limit = ui.getBoundingClientRect().bottom - searchBox.getBoundingClientRect().top - 36;
-            searchBox.style.height = clamp(startH + (ev.clientY - startY), 80, Math.max(80, limit)) + "px";
+            const limit = ui.getBoundingClientRect().bottom - searchNotes.getBoundingClientRect().top - 36;
+            searchNotes.style.height = clamp(startH + (ev.clientY - startY), 60, Math.max(60, limit)) + "px";
           }
           function onUp() {
             searchSplit.removeEventListener("pointermove", onMove);
             searchSplit.removeEventListener("pointerup", onUp);
-            storeSet("sk_search_split", JSON.stringify({ height: searchBox.offsetHeight }));
           }
           searchSplit.addEventListener("pointermove", onMove);
           searchSplit.addEventListener("pointerup", onUp);

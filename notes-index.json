@@ -14335,6 +14335,27 @@
       "title": "Workflow test",
       "label": "Workflow test",
       "order": 99
+    },
+    {
+      "id": "note_doppler_what",
+      "nodeId": "entity_doppler_effect",
+      "title": "What this is",
+      "label": "What this is",
+      "order": 1
+    },
+    {
+      "id": "note_doppler_glance",
+      "nodeId": "entity_doppler_effect",
+      "title": "At a glance",
+      "label": "At a glance",
+      "order": 2
+    },
+    {
+      "id": "note_doppler_sources",
+      "nodeId": "entity_doppler_effect",
+      "title": "Sources",
+      "label": "Sources",
+      "order": 99
     }
   ]
 }

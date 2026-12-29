@@ -30279,6 +30279,67 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 99
+    },
+    {
+      "id": "note_doppler_what",
+      "nodeId": "entity_doppler_effect",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Doppler effect is the change in observed frequency of a wave when the source and observer are moving relative to each other.",
+        "When the source moves toward the observer, the wavelength shortens and the frequency rises. When the source moves away, the wavelength lengthens and the frequency falls.",
+        "It applies to sound, light, and any wave. The medium for sound is usually air. Light needs no medium.",
+        "Source: OpenStax University Physics Volume 1, section 17.7. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-28.",
+        "Status: condensed."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 1,
+      "props": {
+        "status": "supported",
+        "source": "OpenStax University Physics 17.7",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "note_doppler_glance",
+      "nodeId": "entity_doppler_effect",
+      "title": "At a glance",
+      "label": "At a glance",
+      "blocks": [
+        "Rule: relative motion toward each other raises the observed frequency. Relative motion apart lowers it.",
+        "Check: a train whistle sounds higher as it approaches and lower as it leaves. A radar gun uses the same shift in radio waves.",
+        "Off-course stop: if the source and observer are both stationary relative to the medium, there is no shift.",
+        "Source: OpenStax University Physics Volume 1, section 17.7. Last checked: 2026-12-28.",
+        "Status: condensed."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 2,
+      "props": {
+        "status": "supported",
+        "source": "OpenStax University Physics 17.7",
+        "date": "2026-12-28"
+      }
+    },
+    {
+      "id": "note_doppler_sources",
+      "nodeId": "entity_doppler_effect",
+      "title": "Sources",
+      "label": "Sources",
+      "blocks": [
+        "OpenStax University Physics Volume 1, section 17.7: The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Textbook. Class A.",
+        "OpenStax College Physics for AP Courses, section 17.4. Video: https://www.youtube.com/watch?v=rq9ZJ-hZRxw. Class B.",
+        "Status: condensed. Last checked: 2026-12-28."
+      ],
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 99,
+      "props": {
+        "status": "supported",
+        "source": "OpenStax",
+        "date": "2026-12-28"
+      }
     }
   ]
 }

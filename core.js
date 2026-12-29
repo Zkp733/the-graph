@@ -917,11 +917,11 @@
       const radius = 2800;
       const positions = [
         { x: radius, y: 0, z: 0 },
-        { x: radius / 2, y: 0, z: radius * 0.866 },
-        { x: -radius / 2, y: 0, z: radius * 0.866 },
         { x: -radius, y: 0, z: 0 },
-        { x: -radius / 2, y: 0, z: -radius * 0.866 },
-        { x: radius / 2, y: 0, z: -radius * 0.866 }
+        { x: 0, y: radius, z: 0 },
+        { x: 0, y: -radius, z: 0 },
+        { x: 0, y: 0, z: radius },
+        { x: 0, y: 0, z: -radius }
       ];
       regionIds.forEach((id, i) => {
         const node = fullData.nodes.find(n => n.id === id);

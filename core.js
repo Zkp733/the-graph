@@ -589,6 +589,12 @@
             const box = document.getElementById(id);
             if (kinds.has(kind) && box && !box.checked) return false;
           }
+          const showAdult = document.getElementById("chk-nsfw")?.checked === true;
+          if (!showAdult) {
+            const tags = (n.tags || []).map(t => t.toLowerCase());
+            const label = (n.label || "").toLowerCase();
+            if (tags.includes("nsfw") || tags.includes("adult") || label.includes("nsfw")) return false;
+          }
           return true;
         }).map(n => n.id));
         allNodes.forEach(n => {

@@ -12970,10 +12970,8 @@
       "label": "What this is: panel",
       "blocks": [
         "A panel is the box that distributes power to the circuits in a building.",
-        "It has a main disconnect that can isolate the whole service. It has breakers that protect each circuit. It has a neutral bar and a ground bar. It has a schedule on the door that says what each breaker feeds.",
-        "The main disconnect must be able to turn off every circuit. The breakers must match the wire they protect. The schedule must be accurate.",
-        "It is the center of the electrical system. Every circuit starts here.",
-        "Status: condensed. The detail pages cover the breaker, the wire, the schedule, and the jobs."
+        "Status: folded into the Panel and service umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13035,10 +13033,8 @@
       "label": "What this is: meter",
       "blocks": [
         "A meter measures the power the utility delivers.",
-        "It is owned by the utility. It sits before the main disconnect. It is sealed. It is the point where the utility and the customer meet.",
-        "Work on the line side of the meter requires the utility. Work on the load side is the customer.",
-        "It is the boundary of the service.",
-        "Status: condensed. The detail pages cover the service and the utility."
+        "Status: folded into the Panel and service umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13051,10 +13047,8 @@
       "label": "What this is: service size",
       "blocks": [
         "The service size is the amperage of the main service.",
-        "It is set by the load calculation. It is 100 A, 200 A, or larger. It sets the main breaker and the wire. It must be approved by the utility.",
-        "A service that is too small for the load will trip or overheat. A service that is not approved by the utility cannot be connected.",
-        "It is the capacity of the building.",
-        "Status: condensed. The detail pages cover the load calculation and the utility."
+        "Status: folded into the Panel and service umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13067,10 +13061,8 @@
       "label": "What this is: load calculation",
       "blocks": [
         "A load calculation is the sum of the loads a service or a generator must carry.",
-        "It includes the general load, the fixed appliances, and the largest motor. It sets the size of the service or the generator. It uses demand factors where the code allows.",
-        "A calculation that misses a load undersizes the service. A calculation that does not apply the demand factors oversizes it.",
-        "It is the first step for a panel or a generator.",
-        "Status: condensed. The detail pages cover the loads and the code."
+        "Status: folded into the Panel and service umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13083,10 +13075,8 @@
       "label": "What this is: demand factor",
       "blocks": [
         "A demand factor is the reduction applied to a load because not every load runs at once.",
-        "It is used in a load calculation. It is set by the code. It is not a guess. It applies to some loads and not to others.",
-        "A demand factor that is applied where it is not allowed undersizes the service. A demand factor that is not applied where it is allowed oversizes it.",
-        "It is a part of the load calculation.",
-        "Status: condensed. The detail pages cover the code and the loads."
+        "Status: folded into the Panel and service umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13145,10 +13135,8 @@
       "label": "What this is: branch circuit",
       "blocks": [
         "A branch circuit is the circuit from the panel to the outlets or the devices.",
-        "It has a breaker, a wire, and the devices. It must be sized for the load. It must be protected.",
-        "A branch circuit that is overloaded trips or overheats. A branch circuit without protection is a hazard.",
-        "It is the circuit that feeds the loads.",
-        "Status: condensed. The detail pages cover the sizing and the protection."
+        "Status: folded into the Basic circuits umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13161,10 +13149,8 @@
       "label": "What this is: feeder",
       "blocks": [
         "A feeder is the wire that carries power from one panel to another.",
-        "It is sized for the load of the downstream panel. It has its own overcurrent protection at the source. It can be in conduit or be a cable.",
-        "A feeder that is too small overheats. A feeder without protection at the source is unprotected.",
-        "It is the path between panels.",
-        "Status: condensed. The detail pages cover the sizing and the protection."
+        "Status: folded into the Basic circuits umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13177,11 +13163,8 @@
       "label": "What this is: wire",
       "blocks": [
         "Wire is the conductor that carries current from the panel to the load.",
-        "It has a size, an insulation, and a rating. The size must carry the load for the length of the run. The insulation must match the location. The rating is the ampacity.",
-        "A wire that is too small overheats. A wire with the wrong insulation fails in a wet or hot location.",
-        "It is the path in a circuit.",
-        "Status: condensed. The detail pages cover the sizing, the types, and the jobs.",
-        "Status: folded into the Wire and ampacity umbrella."
+        "Status: folded into the Wire and ampacity umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13210,11 +13193,8 @@
       "label": "What this is: ampacity",
       "blocks": [
         "Ampacity is the current a wire can carry without overheating.",
-        "It depends on the wire size, the insulation, the ambient temperature, and how many wires are bundled. It is the limit for the wire.",
-        "A load that exceeds the ampacity overheats the wire. The breaker must be at or below the ampacity.",
-        "It is the check for every wire.",
-        "Status: condensed. The detail pages cover the charts and the derating.",
-        "Status: folded into the Wire and ampacity umbrella."
+        "Status: folded into the Wire and ampacity umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13243,11 +13223,8 @@
       "label": "What this is: derating",
       "blocks": [
         "Derating is the reduction of a wire or a breaker rating for heat or for bundling.",
-        "More wires in a conduit, or higher ambient temperature, lowers the allowed current. The adjusted ampacity must still be above the load.",
-        "A wire that is not derated in a hot or bundled location will overheat.",
-        "It is a check on every circuit.",
-        "Status: condensed. The detail pages cover the tables and the location.",
-        "Status: folded into the Wire and ampacity umbrella."
+        "Status: folded into the Wire and ampacity umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13291,11 +13268,8 @@
       "label": "What this is: breaker",
       "blocks": [
         "A breaker is a switch that opens when the current is too high.",
-        "It protects the wire. It can be reset after the fault is fixed. It has a rating in amps. That rating must be at or below the ampacity of the wire.",
-        "A breaker that is larger than the wire will not protect the wire. A breaker that trips under normal load is too small or the load is too large.",
-        "It is the protection for a circuit.",
-        "Status: condensed. The detail pages cover the sizing, the types, and the jobs.",
-        "Status: folded into the Protection devices umbrella."
+        "Status: folded into the Protection devices umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13340,11 +13314,8 @@
       "label": "What this is: overcurrent protection",
       "blocks": [
         "Overcurrent protection is the breaker or the fuse that opens when the current is too high.",
-        "It protects the wire. It must be sized at or below the ampacity of the wire. It must be able to interrupt the available fault current.",
-        "A protection device that is too large does not protect the wire. A device that cannot interrupt the fault current fails.",
-        "It is the safety device for a circuit.",
-        "Status: condensed. The detail pages cover the breaker and the fuse.",
-        "Status: folded into the Protection devices umbrella."
+        "Status: folded into the Protection devices umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13352,7 +13323,7 @@
     },
     {
       "id": "note_entity_circuits_protection_devices",
-      "nodeId": "entity_building_circuits",
+      "nodeId": "entity_circuits",
       "title": "Protection devices",
       "label": "Protection devices",
       "blocks": [
@@ -13372,11 +13343,8 @@
       "label": "What this is: GFCI",
       "blocks": [
         "A GFCI is a device that opens when current leaves the intended path.",
-        "It compares the current going out to the current coming back. If they differ by a few milliamps, it trips. It protects people in wet locations. It can protect outlets downstream of it.",
-        "It does not replace an AFCI. An AFCI protects against arcs. A GFCI protects against ground faults.",
-        "It is required where water and electricity can meet.",
-        "Status: condensed. The detail pages cover the locations and the jobs.",
-        "Status: folded into the Protection devices umbrella."
+        "Status: folded into the Protection devices umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13453,11 +13421,8 @@
       "label": "What this is: continuous load",
       "blocks": [
         "A continuous load is a load that runs for three hours or more.",
-        "It must be sized at 125% of the load. The breaker and the wire must both be larger than the load.",
-        "A continuous load on a breaker that is not sized at 125% will trip or overheat.",
-        "It is a check on heaters, lighting, and EV chargers.",
-        "Status: condensed. The detail pages cover the calculation and the jobs.",
-        "Status: folded into the Wire and ampacity umbrella."
+        "Status: folded into the Wire and ampacity umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13486,10 +13451,8 @@
       "label": "What this is: neutral",
       "blocks": [
         "Neutral is the return path for current.",
-        "It carries the unbalanced current from the loads. It meets ground at one point, at the main panel. It is not a ground. It is insulated.",
-        "An open neutral can put full voltage on a device. A neutral that is bonded to ground in a subpanel creates a parallel path.",
-        "It is the return in a circuit.",
-        "Status: condensed. The detail pages cover the bonding and the subpanel."
+        "Status: folded into the Grounding and bonding umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13518,10 +13481,8 @@
       "label": "What this is: ground",
       "blocks": [
         "Ground is the safety path and the reference.",
-        "It carries current only during a fault. It meets neutral at one point, at the main panel. It is bonded to the earth through the grounding electrode.",
-        "A ground that is open leaves a fault with no path. A ground that is used as a neutral carries current it should not.",
-        "It is the safety path in a circuit.",
-        "Status: condensed. The detail pages cover the electrode and the bonding."
+        "Status: folded into the Grounding and bonding umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13565,10 +13526,8 @@
       "label": "What this is: bonding",
       "blocks": [
         "Bonding is the connection of metal parts so they stay at the same potential.",
-        "It includes the main bonding jumper, the equipment grounding conductors, and the bonding of pipes and steel. It keeps metal from becoming live during a fault.",
-        "A missing bond leaves a metal part that can become live with no path for the fault current.",
-        "It is the safety path that ties the system together.",
-        "Status: condensed. The detail pages cover the jumper and the electrode."
+        "Status: folded into the Grounding and bonding umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13596,10 +13555,8 @@
       "label": "What this is: outlet",
       "blocks": [
         "An outlet is the point where a load connects to a circuit.",
-        "It has a type, an amp rating, and a voltage. It must match the breaker and the wire. A 15 amp outlet goes on a 15 or 20 amp circuit. A 20 amp outlet goes on a 20 amp circuit.",
-        "An outlet that is larger than the wire is a hazard. An outlet in a wet location must be GFCI protected.",
-        "It is where the user plugs in.",
-        "Status: condensed. The detail pages cover the types and the locations."
+        "Status: folded into the Basic circuits umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13659,10 +13616,8 @@
       "label": "What this is: conduit",
       "blocks": [
         "Conduit is the pipe that protects wire.",
-        "It has a size and a type. It must not be filled beyond the limit. It must be supported. It must be the right type for the location.",
-        "A conduit that is too full heats the wire and is hard to pull. A conduit that is the wrong type fails outdoors or in a wet location.",
-        "It is used where wire needs protection.",
-        "Status: condensed. The detail pages cover the fill and the types."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13675,10 +13630,8 @@
       "label": "What this is: raceway",
       "blocks": [
         "A raceway is a channel that holds and protects wire.",
-        "It can be conduit, a wireway, or a cable tray. It must be supported. It must not be overfilled.",
-        "A raceway that is too full heats the wire. A raceway that is not supported sags.",
-        "It is the path that protects the wire.",
-        "Status: condensed. The detail pages cover the conduit and the fill."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13723,10 +13676,8 @@
       "label": "What this is: weatherproof cover",
       "blocks": [
         "A weatherproof cover keeps water out of an outdoor outlet or switch.",
-        "It can be in-use or not. An in-use cover lets a cord stay plugged in. It is required outdoors.",
-        "A cover that is not weatherproof will let water in. A cover that is not in-use will not protect a plugged-in cord.",
-        "It is the protection for an outdoor device.",
-        "Status: condensed. The detail pages cover the location and the cover."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14179,10 +14130,8 @@
       "label": "What this is: short circuit",
       "blocks": [
         "A short circuit is a path with almost no resistance.",
-        "It draws a large current. The breaker or the fuse must open before the wire melts. The available fault current must be less than the interrupting rating of the breaker.",
-        "A short that is not cleared melts the wire or starts a fire. A breaker that cannot interrupt the current fails.",
-        "It is a fault that must be cleared.",
-        "Status: condensed. The detail pages cover the breaker and the fault current."
+        "Status: folded into the Fault current and coordination umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14195,10 +14144,8 @@
       "label": "What this is: fault current",
       "blocks": [
         "Fault current is the current that flows during a short.",
-        "It is large. The breaker must interrupt it. The wire must survive it. The available fault current is set by the utility and the service.",
-        "A breaker that cannot interrupt the fault current fails. A wire that cannot survive the fault melts.",
-        "It is a check on the protection.",
-        "Status: condensed. The detail pages cover the breaker and the available fault current."
+        "Status: folded into the Fault current and coordination umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14211,10 +14158,8 @@
       "label": "What this is: available fault current",
       "blocks": [
         "Available fault current is the maximum current the utility can deliver to a short.",
-        "The breaker must be rated to interrupt it. A breaker that cannot will fail. The utility can provide the number.",
-        "A main breaker that is not rated for the available fault current is a hazard.",
-        "It is a check on the main breaker.",
-        "Status: condensed. The detail pages cover the utility and the breaker."
+        "Status: folded into the Fault current and coordination umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14227,10 +14172,8 @@
       "label": "What this is: selective coordination",
       "blocks": [
         "Selective coordination is the arrangement of breakers so the one closest to the fault opens first.",
-        "It keeps the rest of the system on. It requires breakers that work together. It is required in some systems.",
-        "Breakers that are not coordinated will open the upstream breaker and take out more of the system than necessary.",
-        "It is a check on multi-level systems.",
-        "Status: condensed. The detail pages cover the breakers and the fault."
+        "Status: folded into the Fault current and coordination umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14243,10 +14186,8 @@
       "label": "What this is: multi-wire branch circuit",
       "blocks": [
         "A multi-wire branch circuit is two circuits that share a neutral.",
-        "The breakers must be tied so they open together. The neutral must be sized for the unbalanced load. The loads must be on opposite phases.",
-        "Breakers that are not tied can leave the neutral carrying full current from both circuits. A neutral that is too small overheats.",
-        "It is a common way to save wire.",
-        "Status: condensed. The detail pages cover the breakers and the neutral."
+        "Status: folded into the Basic circuits umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14259,10 +14200,8 @@
       "label": "What this is: handle tie",
       "blocks": [
         "A handle tie connects two breakers so they open together.",
-        "It is required on a multi-wire branch circuit. It is not a common trip. It is a mechanical link.",
-        "Breakers without a handle tie can be turned off one at a time and leave the shared neutral energized.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the breakers and the circuit."
+        "Status: folded into the Breaker variants umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14275,10 +14214,8 @@
       "label": "What this is: common trip",
       "blocks": [
         "A common trip is a breaker that opens both poles when either pole sees a fault.",
-        "It is stronger than a handle tie. It is used on 240 V circuits. It clears both legs.",
-        "A 240 V circuit without a common trip can leave one leg energized after a fault.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the breaker and the circuit."
+        "Status: folded into the Breaker variants umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14291,10 +14228,8 @@
       "label": "What this is: tandem breaker",
       "blocks": [
         "A tandem breaker is two breakers in one slot.",
-        "It saves space in a panel. It is not allowed in every panel. It must be listed for the panel.",
-        "A tandem breaker in a panel that does not allow it is not listed. A tandem breaker that is not listed will not protect.",
-        "It is a way to add circuits.",
-        "Status: condensed. The detail pages cover the panel and the breaker."
+        "Status: folded into the Breaker variants umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14307,10 +14242,8 @@
       "label": "What this is: quad breaker",
       "blocks": [
         "A quad breaker is four poles in two slots.",
-        "It can be two 240 V circuits or a mix. It must be listed for the panel. It saves space.",
-        "A quad breaker in a panel that does not allow it is not listed. A quad breaker that is not listed will not protect.",
-        "It is a way to add 240 V circuits in a full panel.",
-        "Status: condensed. The detail pages cover the panel and the breaker."
+        "Status: folded into the Breaker variants umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14323,10 +14256,8 @@
       "label": "What this is: breaker lockout",
       "blocks": [
         "A breaker lockout is a device that keeps a breaker off.",
-        "It is used for safety during work. It can be a lock or a tag. It prevents the breaker from being turned on while the work is in progress.",
-        "A breaker that is not locked out can be turned on and energize the work. A lockout that is not used leaves the worker unprotected.",
-        "It is a safety tool.",
-        "Status: condensed. The detail pages cover the breaker and the work."
+        "Status: folded into the Breaker variants umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14339,10 +14270,8 @@
       "label": "What this is: torque",
       "blocks": [
         "Torque is the tightness of a connection.",
-        "A lug or a breaker terminal has a torque value. Too loose and the connection heats. Too tight and the wire or the terminal is damaged.",
-        "A connection that is not torqued to the value will fail over time.",
-        "It is a check on every termination.",
-        "Status: condensed. The detail pages cover the values and the tools."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14418,10 +14347,8 @@
       "label": "What this is: switch",
       "blocks": [
         "A switch opens and closes a circuit.",
-        "It must be rated for the load. It must fit in the box. A three-way or four-way switch controls a light from more than one place.",
-        "A switch that is not rated for the load will fail. A switch in a box that is too small will not fit.",
-        "It is the control for a circuit.",
-        "Status: condensed. The detail pages cover the types and the box fill."
+        "Status: folded into the Basic circuits umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14434,11 +14361,8 @@
       "label": "What this is: fuse",
       "blocks": [
         "A fuse opens when the current is too high and must be replaced.",
-        "It protects the wire. It has a rating. That rating must be at or below the ampacity of the wire. It is not resettable.",
-        "A fuse that is larger than the wire does not protect the wire. A fuse that blows under normal load is too small.",
-        "It is the protection for a circuit that uses a fuse.",
-        "Status: condensed. The detail pages cover the sizing and the types.",
-        "Status: folded into the Protection devices umbrella."
+        "Status: folded into the Protection devices umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14451,10 +14375,8 @@
       "label": "What this is: bushing",
       "blocks": [
         "A bushing protects a wire where it enters a box or a panel.",
-        "It prevents the sharp edge from cutting the insulation. It is required. It must match the connector.",
-        "A missing bushing lets the edge cut the insulation. A cut insulation is a short waiting to happen.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the box and the wire."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14467,10 +14389,8 @@
       "label": "What this is: connector",
       "blocks": [
         "A connector joins two wires or a wire to a device.",
-        "It has a type and a rating. It must match the wire and the load. It must be tight. It must be in a box.",
-        "A connector that is the wrong size fails. A connector that is loose heats.",
-        "It is the joint in a circuit.",
-        "Status: condensed. The detail pages cover the connector and the wire."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14483,10 +14403,8 @@
       "label": "What this is: strain relief",
       "blocks": [
         "A strain relief holds a cable so the connection is not pulled.",
-        "It is on a cord or a cable entry. It must match the cable. It must be tight. It protects the connection.",
-        "A missing strain relief lets the connection be pulled apart. A strain relief that is too tight damages the cable.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the cable and the entry."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14499,10 +14417,8 @@
       "label": "What this is: cord grip",
       "blocks": [
         "A cord grip is another name for a strain relief.",
-        "It holds the cord. It seals the entry. It must match the cord. It must be tight.",
-        "A missing cord grip lets the cord be pulled out. A cord grip that does not seal lets water in.",
-        "It is a safety part.",
-        "Status: condensed. The detail pages cover the cord and the entry."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14515,10 +14431,8 @@
       "label": "What this is: cable tie",
       "blocks": [
         "A cable tie holds wires together.",
-        "It must not be too tight. It must be rated for the location. It is for organization, not for support.",
-        "A cable tie that is too tight damages the insulation. A cable tie that is used for support fails.",
-        "It is a finishing part.",
-        "Status: condensed. The detail pages cover the wires and the location."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14531,10 +14445,8 @@
       "label": "What this is: brace",
       "blocks": [
         "A brace holds a fan box between joists.",
-        "It must be rated for the fan. It must be secure. It must span the joists.",
-        "A brace that is not rated will fail. A brace that does not span the joists will not hold.",
-        "It is the support for a fan box.",
-        "Status: condensed. The detail pages cover the box and the joists."
+        "Status: folded into the Connections and raceways umbrella.",
+        "See the umbrella page for the full detail."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -33301,6 +33213,66 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 13
+    },
+    {
+      "id": "note_entity_circuits_breaker_variants",
+      "nodeId": "entity_circuits",
+      "title": "Breaker variants",
+      "label": "Breaker variants",
+      "blocks": [
+        "Not every breaker is a full-size single. Some are half-size, some trip together, and some are locked so they cannot be turned off by accident.",
+        "A tandem breaker is two half-size breakers in one full-size space. A quad is two pairs of half-size breakers. Common trip means two poles open together. A handle tie forces two single-pole breakers to open together. A breaker lockout holds the breaker off so it cannot be turned on while someone is working.",
+        "The breaker must still match the wire. The handle tie or common trip must be used when the circuit needs both poles to open together. The lockout must be able to take a lock.",
+        "Status: umbrella. The individual pages for tandem breaker, quad breaker, common trip, handle tie, and breaker lockout are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 14
+    },
+    {
+      "id": "note_entity_circuits_grounding_and_bonding",
+      "nodeId": "entity_circuits",
+      "title": "Grounding and bonding",
+      "label": "Grounding and bonding",
+      "blocks": [
+        "Neutral carries the return current. Ground is the safety path that should only carry current during a fault. Bonding joins metal parts so they stay at the same voltage.",
+        "The neutral and ground are bonded together only at the main service. Downstream they stay separate. Every metal box, conduit, and equipment must be bonded. The ground wire must be continuous back to the panel.",
+        "The neutral must not be used as a ground. The ground must not carry normal current. The bonding jumper must be tight and the right size.",
+        "Status: umbrella. The individual pages for neutral, ground, and bonding are folded in here. Read the separate pages first if the difference is not clear yet."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 15
+    },
+    {
+      "id": "note_entity_circuits_fault_and_coordination",
+      "nodeId": "entity_circuits",
+      "title": "Fault current and coordination",
+      "label": "Fault current and coordination",
+      "blocks": [
+        "Fault current is the high current that flows when a short happens. Available fault current is how much the utility and the building can deliver. Selective coordination means the device closest to the fault opens and the ones farther away stay closed.",
+        "The breaker or fuse must be able to interrupt the available fault current. Selective coordination keeps the rest of the building on when one circuit faults. A short circuit is a low-resistance path that causes the high current.",
+        "The device rating must be higher than the available fault current. The coordination study must show which device opens first.",
+        "Status: umbrella. The individual pages for available fault current, fault current, short circuit, and selective coordination are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 16
+    },
+    {
+      "id": "note_entity_circuits_basic_circuits",
+      "nodeId": "entity_circuits",
+      "title": "Basic circuits",
+      "label": "Basic circuits",
+      "blocks": [
+        "A branch circuit is the wiring from the panel breaker to the outlets and lights. A feeder is the wiring from one panel to another panel. A multi-wire branch circuit shares a neutral between two hot wires.",
+        "An outlet is the place a plug goes. A switch opens and closes the circuit. The multi-wire circuit must have the two hots on different phases so the neutral only carries the difference.",
+        "The branch circuit wire and breaker must match the load. The feeder must be sized for the panel it feeds. The multi-wire must use a handle tie or common trip so both poles open together.",
+        "Status: umbrella. The individual pages for branch circuit, feeder, multi-wire branch circuit, outlet, and switch are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 17
     }
   ]
 }

@@ -8358,22 +8358,6 @@
       "order": 1000
     },
     {
-      "id": "note_entity_electronics_jobs_to_add_later",
-      "nodeId": "entity_electronics",
-      "title": "Jobs to add later",
-      "label": "Jobs to add later",
-      "blocks": [
-        "Jobs that came up while filling this field. Add them when the field is ready.",
-        "CNC motion. A job that uses motors, encoders, and endstops together.",
-        "3D printer axis. A job for one axis with a stepper, an endstop, and a limit.",
-        "Temperature control. A job that holds a temperature with a sensor and a heater.",
-        "Status: list. Add the pages when the parts are in place."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1000
-    },
-    {
       "id": "note_entity_electronics_heaters",
       "nodeId": "entity_electronics",
       "title": "Heaters",
@@ -15159,14 +15143,16 @@
       "title": "Doppler effect",
       "label": "Doppler effect",
       "blocks": [
-        "The Doppler effect is the change in frequency of a wave when the source or the observer is moving.",
-        "A source moving toward the observer has a higher frequency. A source moving away has a lower frequency.",
-        "This connects to radar, astronomy, and sound. It is a wave property.",
-        "Status: condensed. This is a wave property."
+        "The Doppler effect is the change in observed frequency of a wave when the source and the observer move relative to each other.",
+        "The full treatment is on the Doppler Effect node (entity_doppler_effect). That node holds the sound formulas, the light formulas, the radar formula, and the uses.",
+        "This page stays here as a cross-link because Electric Fields covers electromagnetic waves, and light is one of them.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-30."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 32
+      "order": 32,
+      "content": "The Doppler effect is the change in observed frequency of a wave when the source and the observer move relative to each other.\n\nThe full treatment is on the Doppler Effect node (entity_doppler_effect). That node holds the sound formulas, the light formulas, the radar formula, and the uses.\n\nThis page stays here as a cross-link because Electric Fields covers electromagnetic waves, and light is one of them.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-30.",
+      "status": "unreviewed"
     },
     {
       "id": "note_electric_fields_standing_waves",
@@ -19819,12 +19805,16 @@
       "title": "Doppler spread",
       "label": "Doppler spread",
       "blocks": [
-        "Doppler spread is the range of frequency shifts due to motion. It causes time variation. It is used in mobile communication.",
-        "Status: condensed."
+        "Doppler spread is the range of frequency shifts caused by motion. In mobile communication, it causes the signal to vary with time.",
+        "This is a use of the Doppler effect in a medium with many moving reflectors. The full Doppler treatment is on entity_doppler_effect.",
+        "This page stays here as a cross-link. It will likely become its own node under a communications branch when that branch is built.",
+        "Source: none yet. The definition is standard. Last checked: 2026-12-30."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 374
+      "order": 374,
+      "content": "Doppler spread is the range of frequency shifts caused by motion. In mobile communication, it causes the signal to vary with time.\n\nThis is a use of the Doppler effect in a medium with many moving reflectors. The full Doppler treatment is on entity_doppler_effect.\n\nThis page stays here as a cross-link. It will likely become its own node under a communications branch when that branch is built.\n\nSource: none yet. The definition is standard. Last checked: 2026-12-30.",
+      "status": "unreviewed"
     },
     {
       "id": "note_electric_fields_diversity",
@@ -30340,6 +30330,574 @@
         "source": "OpenStax",
         "date": "2026-12-28"
       }
+    },
+    {
+      "id": "note_entity_doppler_effect_2051",
+      "nodeId": "entity_doppler_effect",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law. It starts from the two pages already on this node, What this is and At a glance, and then splits by the rule that governs the wave.",
+        "1. Read What this is on this node: the observed frequency of a wave changes when the source and the observer move relative to each other.",
+        "2. Read At a glance on this node for the rule, the check, and the off-course stop.",
+        "3. Read The pieces on this node. It sorts the terms by governing rule: sound and other mechanical waves in a medium, then the regime where the source reaches or passes the wave speed, then light in vacuum.",
+        "Part A. Sound in a medium, source slower than the speed of sound. For sound, the equations differ depending on whether the source, the observer, or the air is moving, according to OpenStax University Physics Volume 3, 5.7.",
+        "4. Angle (sound, medium): moving source. A moving source bunches the waves ahead of it and stretches them behind it.",
+        "5. Angle (sound, medium): moving observer. A moving observer meets wave crests more or less often, while the wavelength in the air stays the same.",
+        "6. Angle (sound, medium): moving source and moving observer give different formulas. Then Angle (sound, medium): moving together, no shift, and Angle (sound, medium): the shift toward and the shift away are not equal.",
+        "Part B. Sound in a medium, source at or above the speed of sound.",
+        "7. Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity. Then Angle (sound, medium, source faster than sound): sonic boom.",
+        "Part C. Light in vacuum. Light needs no medium, and its Doppler shift depends only on the relative speed of observer and source, according to OpenStax University Physics Volume 3, 5.7.",
+        "8. Angle (light, vacuum): only relative speed matters.",
+        "9. The two light formulas, kept as separate angles: Angle (light, vacuum, relativistic): University Physics Volume 3 formula, and Angle (light, vacuum, low speed): Astronomy 2e approximation.",
+        "10. Angle (light, vacuum): redshift and blueshift, then Angle (light, vacuum): radial velocity, then Angle (light, vacuum, low speed): measuring speed from spectral lines.",
+        "Part D. Where the effect is used.",
+        "11. Found in: blood flow (ultrasound, a sound wave in a medium), Found in: police radar and Found in: weather radar (microwaves), and Found in: galaxies (light).",
+        "Where the order changes for a different job: a radar or ultrasound technician can go from steps 1\u20132 straight to the Found in pages for blood flow and police radar, and come back to the formulas when a number is needed. An astronomy learner can go from steps 1\u20132 to Part C and skip the sound formulas, but should still read Angle (light, vacuum): only relative speed matters to see why the sound formulas do not carry over. A sound or acoustics learner stays with Part A and Part B.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29."
+      ],
+      "content": "This is the default learning path. It is not a law. It starts from the two pages already on this node, What this is and At a glance, and then splits by the rule that governs the wave.\n\n1. Read What this is on this node: the observed frequency of a wave changes when the source and the observer move relative to each other.\n\n2. Read At a glance on this node for the rule, the check, and the off-course stop.\n\n3. Read The pieces on this node. It sorts the terms by governing rule: sound and other mechanical waves in a medium, then the regime where the source reaches or passes the wave speed, then light in vacuum.\n\nPart A. Sound in a medium, source slower than the speed of sound. For sound, the equations differ depending on whether the source, the observer, or the air is moving, according to OpenStax University Physics Volume 3, 5.7.\n\n4. Angle (sound, medium): moving source. A moving source bunches the waves ahead of it and stretches them behind it.\n\n5. Angle (sound, medium): moving observer. A moving observer meets wave crests more or less often, while the wavelength in the air stays the same.\n\n6. Angle (sound, medium): moving source and moving observer give different formulas. Then Angle (sound, medium): moving together, no shift, and Angle (sound, medium): the shift toward and the shift away are not equal.\n\nPart B. Sound in a medium, source at or above the speed of sound.\n\n7. Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity. Then Angle (sound, medium, source faster than sound): sonic boom.\n\nPart C. Light in vacuum. Light needs no medium, and its Doppler shift depends only on the relative speed of observer and source, according to OpenStax University Physics Volume 3, 5.7.\n\n8. Angle (light, vacuum): only relative speed matters.\n\n9. The two light formulas, kept as separate angles: Angle (light, vacuum, relativistic): University Physics Volume 3 formula, and Angle (light, vacuum, low speed): Astronomy 2e approximation.\n\n10. Angle (light, vacuum): redshift and blueshift, then Angle (light, vacuum): radial velocity, then Angle (light, vacuum, low speed): measuring speed from spectral lines.\n\nPart D. Where the effect is used.\n\n11. Found in: blood flow (ultrasound, a sound wave in a medium), Found in: police radar and Found in: weather radar (microwaves), and Found in: galaxies (light).\n\nWhere the order changes for a different job: a radar or ultrasound technician can go from steps 1\u20132 straight to the Found in pages for blood flow and police radar, and come back to the formulas when a number is needed. An astronomy learner can go from steps 1\u20132 to Part C and skip the sound formulas, but should still read Angle (light, vacuum): only relative speed matters to see why the sound formulas do not carry over. A sound or acoustics learner stays with Part A and Part B.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2052",
+      "nodeId": "entity_doppler_effect",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "The pieces are grouped by the rule that governs the wave.",
+        "Shared terms. Source: the thing that sends out the wave. Observer: the person or instrument that receives it. Source frequency (fs): the frequency the source produces. Observed frequency (fo): the frequency the observer receives. Doppler shift: the actual change in frequency due to relative motion of source and observer, according to OpenStax University Physics Volume 1, 17.7.",
+        "Rule A: mechanical waves in a medium, such as sound. The sound moves in a medium and has the same speed v in that medium whether the source is moving or not, according to OpenStax University Physics Volume 1, 17.7. The speeds vs (source) and vo (observer) are measured relative to the medium.",
+        "Rule A formula, moving source and stationary observer: fo = fs v / (v \u2213 vs). The top sign is for the source approaching, the bottom sign for the source departing.",
+        "Rule A formula, moving observer and stationary source: fo = fs (v \u00b1 vo) / v. The top sign is for the observer approaching, the bottom sign for the observer departing.",
+        "Rule A combined formula: fo = fs (v \u00b1 vo) / (v \u2213 vs). The top sign is for approaching and the bottom sign is for departing.",
+        "Rule A, source at or above the wave speed: as the source speed approaches the speed of sound, the observed frequency in front approaches infinity; above the speed of sound a shock wave called a sonic boom forms, according to OpenStax College Physics 2e, 17.4.",
+        "Rule B: light in vacuum. Light requires no medium, and the Doppler shift for light traveling in vacuum depends only on the relative speed of the observer and source, according to OpenStax University Physics Volume 3, 5.7. Here v is the relative velocity, positive for motion away from the observer and negative for motion toward the observer, and c is the speed of light.",
+        "Rule B, relativistic formula: \u03bbobs = \u03bbs \u221a((1 + v/c) / (1 \u2212 v/c)) and fobs = fs \u221a((1 \u2212 v/c) / (1 + v/c)), according to OpenStax University Physics Volume 3, 5.7.",
+        "Rule B, low-speed formula: \u0394\u03bb / \u03bb = v / c, for relative motion entirely along the line of sight, according to OpenStax Astronomy 2e, 5.6.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+        "Source: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "The pieces are grouped by the rule that governs the wave.\n\nShared terms. Source: the thing that sends out the wave. Observer: the person or instrument that receives it. Source frequency (fs): the frequency the source produces. Observed frequency (fo): the frequency the observer receives. Doppler shift: the actual change in frequency due to relative motion of source and observer, according to OpenStax University Physics Volume 1, 17.7.\n\nRule A: mechanical waves in a medium, such as sound. The sound moves in a medium and has the same speed v in that medium whether the source is moving or not, according to OpenStax University Physics Volume 1, 17.7. The speeds vs (source) and vo (observer) are measured relative to the medium.\n\nRule A formula, moving source and stationary observer: fo = fs v / (v \u2213 vs). The top sign is for the source approaching, the bottom sign for the source departing.\n\nRule A formula, moving observer and stationary source: fo = fs (v \u00b1 vo) / v. The top sign is for the observer approaching, the bottom sign for the observer departing.\n\nRule A combined formula: fo = fs (v \u00b1 vo) / (v \u2213 vs). The top sign is for approaching and the bottom sign is for departing.\n\nRule A, source at or above the wave speed: as the source speed approaches the speed of sound, the observed frequency in front approaches infinity; above the speed of sound a shock wave called a sonic boom forms, according to OpenStax College Physics 2e, 17.4.\n\nRule B: light in vacuum. Light requires no medium, and the Doppler shift for light traveling in vacuum depends only on the relative speed of the observer and source, according to OpenStax University Physics Volume 3, 5.7. Here v is the relative velocity, positive for motion away from the observer and negative for motion toward the observer, and c is the speed of light.\n\nRule B, relativistic formula: \u03bbobs = \u03bbs \u221a((1 + v/c) / (1 \u2212 v/c)) and fobs = fs \u221a((1 \u2212 v/c) / (1 + v/c)), according to OpenStax University Physics Volume 3, 5.7.\n\nRule B, low-speed formula: \u0394\u03bb / \u03bb = v / c, for relative motion entirely along the line of sight, according to OpenStax Astronomy 2e, 5.6.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.\n\nSource: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "part-of"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2053",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium): moving source",
+      "label": "Angle (sound, medium): moving source",
+      "blocks": [
+        "Each sound wave spreads out in a sphere from the point where it was emitted. When the source moves, that point of emission moves too.",
+        "So the waves bunch closer together in the direction the source is moving, and spread farther apart behind it.",
+        "Sound travels at the same speed in the medium whether the source moves or not. A shorter wavelength therefore means a higher frequency, and a longer wavelength means a lower frequency.",
+        "A stationary observer ahead of the moving source hears a higher frequency. A stationary observer behind it hears a lower frequency.",
+        "Stationary observer, source approaching: fo = fs v / (v \u2212 vs). Stationary observer, source departing: fo = fs v / (v + vs). Here v is the speed of sound in the medium and vs is the speed of the source.",
+        "This formula holds while the source is slower than the speed of sound. What happens as the source reaches the speed of sound is on Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "Each sound wave spreads out in a sphere from the point where it was emitted. When the source moves, that point of emission moves too.\n\nSo the waves bunch closer together in the direction the source is moving, and spread farther apart behind it.\n\nSound travels at the same speed in the medium whether the source moves or not. A shorter wavelength therefore means a higher frequency, and a longer wavelength means a lower frequency.\n\nA stationary observer ahead of the moving source hears a higher frequency. A stationary observer behind it hears a lower frequency.\n\nStationary observer, source approaching: fo = fs v / (v \u2212 vs). Stationary observer, source departing: fo = fs v / (v + vs). Here v is the speed of sound in the medium and vs is the speed of the source.\n\nThis formula holds while the source is slower than the speed of sound. What happens as the source reaches the speed of sound is on Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2054",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium): moving observer",
+      "label": "Angle (sound, medium): moving observer",
+      "blocks": [
+        "When the source is stationary and the observer moves, the wavelength in the air does not change. What changes is how often the observer meets the wave crests.",
+        "An observer moving toward the source passes through more wave crests than a stationary observer would, so the observed frequency is higher.",
+        "An observer moving away from the source passes through fewer wave crests, so the observed frequency is lower.",
+        "Example from the source: if you ride a train past a stationary warning horn, you hear the horn's frequency shift from high to low as you pass by.",
+        "Observer approaching a stationary source: fo = fs (v + vo) / v. Observer departing from a stationary source: fo = fs (v \u2212 vo) / v. Here v is the speed of sound and vo is the speed of the observer.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "When the source is stationary and the observer moves, the wavelength in the air does not change. What changes is how often the observer meets the wave crests.\n\nAn observer moving toward the source passes through more wave crests than a stationary observer would, so the observed frequency is higher.\n\nAn observer moving away from the source passes through fewer wave crests, so the observed frequency is lower.\n\nExample from the source: if you ride a train past a stationary warning horn, you hear the horn's frequency shift from high to low as you pass by.\n\nObserver approaching a stationary source: fo = fs (v + vo) / v. Observer departing from a stationary source: fo = fs (v \u2212 vo) / v. Here v is the speed of sound and vo is the speed of the observer.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2055",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium): moving source and moving observer give different formulas",
+      "label": "Angle (sound, medium): moving source and moving observer give different formulas",
+      "blocks": [
+        "For sound, the formula is not the same when the source moves as when the observer moves. A moving source changes the wavelength. A moving observer changes how often crests are met.",
+        "Moving source, stationary observer: fo = fs v / (v \u2213 vs). Moving observer, stationary source: fo = fs (v \u00b1 vo) / v.",
+        "University Physics Volume 3 puts it this way: for sound waves, the equations for the Doppler shift differ markedly depending on whether it is the source, the observer, or the air which is moving.",
+        "Light in vacuum is different: its Doppler shift depends only on the relative speed of observer and source. See Angle (light, vacuum): only relative speed matters.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29."
+      ],
+      "content": "For sound, the formula is not the same when the source moves as when the observer moves. A moving source changes the wavelength. A moving observer changes how often crests are met.\n\nMoving source, stationary observer: fo = fs v / (v \u2213 vs). Moving observer, stationary source: fo = fs (v \u00b1 vo) / v.\n\nUniversity Physics Volume 3 puts it this way: for sound waves, the equations for the Doppler shift differ markedly depending on whether it is the source, the observer, or the air which is moving.\n\nLight in vacuum is different: its Doppler shift depends only on the relative speed of observer and source. See Angle (light, vacuum): only relative speed matters.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2056",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium): moving together, no shift",
+      "label": "Angle (sound, medium): moving together, no shift",
+      "blocks": [
+        "If the source and the observer move together at the same velocity, there is no Doppler shift.",
+        "Worked case from the source: the engineer on a train hears the train's own 150 Hz horn at 150 Hz, because the relative velocity between them is zero.",
+        "The source treats the two shifts separately. Relative to the medium (air), the speeds are vs = vo = 35.0 m/s. The first Doppler shift is for the moving observer and the second is for the moving source, and because the train carries both at the same velocity, everything but fs cancels, yielding fo = fs.",
+        "There is also no Doppler shift in the frequency of conversations between driver and passenger on a motorcycle, or between people talking when a wind moves the air between them.",
+        "The crucial point is that the source and observer are not moving relative to each other.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "If the source and the observer move together at the same velocity, there is no Doppler shift.\n\nWorked case from the source: the engineer on a train hears the train's own 150 Hz horn at 150 Hz, because the relative velocity between them is zero.\n\nThe source treats the two shifts separately. Relative to the medium (air), the speeds are vs = vo = 35.0 m/s. The first Doppler shift is for the moving observer and the second is for the moving source, and because the train carries both at the same velocity, everything but fs cancels, yielding fo = fs.\n\nThere is also no Doppler shift in the frequency of conversations between driver and passenger on a motorcycle, or between people talking when a wind moves the air between them.\n\nThe crucial point is that the source and observer are not moving relative to each other.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2057",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium): the shift toward and the shift away are not equal",
+      "label": "Angle (sound, medium): the shift toward and the shift away are not equal",
+      "blocks": [
+        "For a moving source, the rise in frequency as it approaches is not the same size as the drop after it passes.",
+        "Worked example: a train with a 150 Hz horn moves at 35.0 m/s in still air, with the speed of sound 340 m/s.",
+        "A stationary person beside the tracks hears 167 Hz as the train approaches and 136 Hz after it passes.",
+        "The shift is 17.0 Hz for motion toward and 14.0 Hz for motion away. The shifts are not symmetric.",
+        "These numbers hold when the train is far enough away that its motion is nearly along the line joining source and observer.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "For a moving source, the rise in frequency as it approaches is not the same size as the drop after it passes.\n\nWorked example: a train with a 150 Hz horn moves at 35.0 m/s in still air, with the speed of sound 340 m/s.\n\nA stationary person beside the tracks hears 167 Hz as the train approaches and 136 Hz after it passes.\n\nThe shift is 17.0 Hz for motion toward and 14.0 Hz for motion away. The shifts are not symmetric.\n\nThese numbers hold when the train is far enough away that its motion is nearly along the line joining source and observer.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2058",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity",
+      "label": "Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity",
+      "blocks": [
+        "Suppose a jet airplane is coming nearly straight at you, emitting a sound of frequency fs. The greater the plane's speed vs, the greater the Doppler shift and the greater the value observed for the frequency.",
+        "As vs approaches the speed of sound, the observed frequency approaches infinity, because the denominator in fobs = fs vw / (vw \u00b1 vs) approaches zero. Here vw is the speed of sound.",
+        "At the speed of sound, in front of the source, each successive wave is superimposed on the previous one because the source moves forward at the speed of sound. The observer gets them all at the same instant, and so the frequency is infinite.",
+        "The source adds that before airplanes exceeded the speed of sound, some people argued it would be impossible because such constructive superposition would produce pressures great enough to destroy the airplane.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "Suppose a jet airplane is coming nearly straight at you, emitting a sound of frequency fs. The greater the plane's speed vs, the greater the Doppler shift and the greater the value observed for the frequency.\n\nAs vs approaches the speed of sound, the observed frequency approaches infinity, because the denominator in fobs = fs vw / (vw \u00b1 vs) approaches zero. Here vw is the speed of sound.\n\nAt the speed of sound, in front of the source, each successive wave is superimposed on the previous one because the source moves forward at the speed of sound. The observer gets them all at the same instant, and so the frequency is infinite.\n\nThe source adds that before airplanes exceeded the speed of sound, some people argued it would be impossible because such constructive superposition would produce pressures great enough to destroy the airplane.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2059",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium, source faster than sound): sonic boom",
+      "label": "Angle (sound, medium, source faster than sound): sonic boom",
+      "blocks": [
+        "If the source exceeds the speed of sound, no sound is received by the observer until the source has passed, so that the sounds from the approaching source are mixed with those from it when receding. This mixing appears messy, but a sonic boom is created.",
+        "Sound waves from a source moving faster than the speed of sound spread spherically from the point where they are emitted, but the source moves ahead of each. Constructive interference along lines that form a cone in three dimensions creates a shock wave called a sonic boom. The faster the source, the smaller the angle of the cone.",
+        "A sonic boom is a constructive interference of sound created by an object moving faster than sound. Inside the cone, the interference is mostly destructive, so the sound intensity there is much less than on the shock wave.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "If the source exceeds the speed of sound, no sound is received by the observer until the source has passed, so that the sounds from the approaching source are mixed with those from it when receding. This mixing appears messy, but a sonic boom is created.\n\nSound waves from a source moving faster than the speed of sound spread spherically from the point where they are emitted, but the source moves ahead of each. Constructive interference along lines that form a cone in three dimensions creates a shock wave called a sonic boom. The faster the source, the smaller the angle of the cone.\n\nA sonic boom is a constructive interference of sound created by an object moving faster than sound. Inside the cone, the interference is mostly destructive, so the sound intensity there is much less than on the shock wave.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "similar-to"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2060",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium, source faster than sound): two booms from an aircraft",
+      "label": "Angle (sound, medium, source faster than sound): two booms from an aircraft",
+      "blocks": [
+        "An aircraft creates two sonic booms, one from its nose and one from its tail.",
+        "During television coverage of space shuttle landings, two distinct booms could often be heard, separated by exactly the time it would take the shuttle to pass by a point.",
+        "Observers on the ground often do not see the aircraft creating the sonic boom, because it has passed by before the shock wave reaches them.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "An aircraft creates two sonic booms, one from its nose and one from its tail.\n\nDuring television coverage of space shuttle landings, two distinct booms could often be heard, separated by exactly the time it would take the shuttle to pass by a point.\n\nObservers on the ground often do not see the aircraft creating the sonic boom, because it has passed by before the shock wave reaches them.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2061",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (sound, medium, source faster than sound): damage and the ban on supersonic flights",
+      "label": "Angle (sound, medium, source faster than sound): damage and the ban on supersonic flights",
+      "blocks": [
+        "If the aircraft flies close by at low altitude, pressures in the sonic boom can be destructive and break windows as well as rattle nerves.",
+        "Because of how destructive sonic booms can be, supersonic flights are banned over populated areas of the United States.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "If the aircraft flies close by at low altitude, pressures in the sonic boom can be destructive and break windows as well as rattle nerves.\n\nBecause of how destructive sonic booms can be, supersonic flights are banned over populated areas of the United States.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "regulated-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2062",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (waves, source faster than the wave speed): bow wakes",
+      "label": "Angle (waves, source faster than the wave speed): bow wakes",
+      "blocks": [
+        "Sonic booms are one example of a broader phenomenon called bow wakes. A bow wake is created when the wave source moves faster than the wave propagation speed.",
+        "Water waves spread out in circles from the point where they are created, and the bow wake is the familiar V-shaped wake trailing the source.",
+        "A more exotic bow wake is created when a subatomic particle travels through a medium faster than the speed of light travels in that medium. In a vacuum the maximum speed of light is c = 3.00 \u00d7 10^8 m/s; in water the speed of light is closer to 0.75c. Such a bow wake is called Cerenkov radiation and is commonly observed in particle physics.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "Sonic booms are one example of a broader phenomenon called bow wakes. A bow wake is created when the wave source moves faster than the wave propagation speed.\n\nWater waves spread out in circles from the point where they are created, and the bow wake is the familiar V-shaped wake trailing the source.\n\nA more exotic bow wake is created when a subatomic particle travels through a medium faster than the speed of light travels in that medium. In a vacuum the maximum speed of light is c = 3.00 \u00d7 10^8 m/s; in water the speed of light is closer to 0.75c. Such a bow wake is called Cerenkov radiation and is commonly observed in particle physics.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "similar-to"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2063",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum): only relative speed matters",
+      "label": "Angle (light, vacuum): only relative speed matters",
+      "blocks": [
+        "Light requires no medium, and the Doppler shift for light traveling in vacuum depends only on the relative speed of the observer and source.",
+        "This differs from sound, where the equations for the Doppler shift differ markedly depending on whether it is the source, the observer, or the air which is moving.",
+        "The source states both points together: light requires no medium, and the shift depends only on relative speed. It does not spell out a separate reason beyond that contrast with sound.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29."
+      ],
+      "content": "Light requires no medium, and the Doppler shift for light traveling in vacuum depends only on the relative speed of the observer and source.\n\nThis differs from sound, where the equations for the Doppler shift differ markedly depending on whether it is the source, the observer, or the air which is moving.\n\nThe source states both points together: light requires no medium, and the shift depends only on relative speed. It does not spell out a separate reason beyond that contrast with sound.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "depends-on"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2064",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum, relativistic): University Physics Volume 3 formula",
+      "label": "Angle (light, vacuum, relativistic): University Physics Volume 3 formula",
+      "blocks": [
+        "The observed wavelength is \u03bbobs = \u03bbs \u221a((1 + v/c) / (1 \u2212 v/c)), and the observed frequency is fobs = fs \u221a((1 \u2212 v/c) / (1 + v/c)). Here \u03bbs is the wavelength in the frame of reference of the source, v is the relative velocity of the two frames, positive for motion away from the observer and negative for motion toward the observer, and c is the speed of light. The signs in the frequency equation are different from those in the wavelength equation.",
+        "The source derives this from two effects: the wavelength measured in the source's frame changes by a factor set by length contraction when measured in the observer's frame, and the wave pattern is stretched by the factor 1 + v/c because the source is moving away.",
+        "Worked example: a galaxy moving away from Earth at 0.825c emits radio waves with a wavelength of 0.525 m. Because the galaxy is moving at a relativistic speed, the source uses the relativistic Doppler shift instead of the classical Doppler shift. The wavelength detected on Earth is 1.70 m.",
+        "The low-speed form of the light formula is kept separately on Angle (light, vacuum, low speed): Astronomy 2e approximation.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29."
+      ],
+      "content": "The observed wavelength is \u03bbobs = \u03bbs \u221a((1 + v/c) / (1 \u2212 v/c)), and the observed frequency is fobs = fs \u221a((1 \u2212 v/c) / (1 + v/c)). Here \u03bbs is the wavelength in the frame of reference of the source, v is the relative velocity of the two frames, positive for motion away from the observer and negative for motion toward the observer, and c is the speed of light. The signs in the frequency equation are different from those in the wavelength equation.\n\nThe source derives this from two effects: the wavelength measured in the source's frame changes by a factor set by length contraction when measured in the observer's frame, and the wave pattern is stretched by the factor 1 + v/c because the source is moving away.\n\nWorked example: a galaxy moving away from Earth at 0.825c emits radio waves with a wavelength of 0.525 m. Because the galaxy is moving at a relativistic speed, the source uses the relativistic Doppler shift instead of the classical Doppler shift. The wavelength detected on Earth is 1.70 m.\n\nThe low-speed form of the light formula is kept separately on Angle (light, vacuum, low speed): Astronomy 2e approximation.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2065",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum, low speed): Astronomy 2e approximation",
+      "label": "Angle (light, vacuum, low speed): Astronomy 2e approximation",
+      "blocks": [
+        "If the relative motion is entirely along the line of sight, the formula for the Doppler shift of light is \u0394\u03bb / \u03bb = v / c.",
+        "Here \u03bb is the wavelength emitted by the source, \u0394\u03bb is the difference between \u03bb and the wavelength measured by the observer, c is the speed of light, and v is the relative speed of the observer and the source in the line of sight. v is counted as positive for recession and negative for approach.",
+        "Solving for the velocity gives v = c \u00d7 \u0394\u03bb / \u03bb.",
+        "This is a different path from the relativistic formula on Angle (light, vacuum, relativistic): University Physics Volume 3 formula. Both are kept. Astronomy 2e does not say at what speed its formula stops being accurate.",
+        "Source: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "If the relative motion is entirely along the line of sight, the formula for the Doppler shift of light is \u0394\u03bb / \u03bb = v / c.\n\nHere \u03bb is the wavelength emitted by the source, \u0394\u03bb is the difference between \u03bb and the wavelength measured by the observer, c is the speed of light, and v is the relative speed of the observer and the source in the line of sight. v is counted as positive for recession and negative for approach.\n\nSolving for the velocity gives v = c \u00d7 \u0394\u03bb / \u03bb.\n\nThis is a different path from the relativistic formula on Angle (light, vacuum, relativistic): University Physics Volume 3 formula. Both are kept. Astronomy 2e does not say at what speed its formula stops being accurate.\n\nSource: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2066",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum): redshift and blueshift",
+      "label": "Angle (light, vacuum): redshift and blueshift",
+      "blocks": [
+        "When a source of light moves toward you, the wavelength decreases. For visible light the color shifts toward the blue end of the spectrum, which astronomers call a blueshift.",
+        "When the source moves away and the wavelength gets longer, the change is called a redshift.",
+        "The terms became well established because the Doppler effect was first used with visible light in astronomy. Today astronomers use redshift and blueshift for radio waves and X-rays as well as visible light.",
+        "The greater the motion toward or away from us, the greater the Doppler shift.",
+        "Source: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "When a source of light moves toward you, the wavelength decreases. For visible light the color shifts toward the blue end of the spectrum, which astronomers call a blueshift.\n\nWhen the source moves away and the wavelength gets longer, the change is called a redshift.\n\nThe terms became well established because the Doppler effect was first used with visible light in astronomy. Today astronomers use redshift and blueshift for radio waves and X-rays as well as visible light.\n\nThe greater the motion toward or away from us, the greater the Doppler shift.\n\nSource: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2067",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum): University Physics Volume 3 names for red shift and blue shift",
+      "label": "Angle (light, vacuum): University Physics Volume 3 names for red shift and blue shift",
+      "blocks": [
+        "The observed wavelength of electromagnetic radiation is longer, called a red shift, than that emitted by the source when the source moves away from the observer.",
+        "The wavelength is shorter, called a blue shift, when the source moves toward the observer.",
+        "Astronomy 2e, 5.6 uses the same names, blueshift and redshift, and explains them through the color of visible light. Both are kept.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29."
+      ],
+      "content": "The observed wavelength of electromagnetic radiation is longer, called a red shift, than that emitted by the source when the source moves away from the observer.\n\nThe wavelength is shorter, called a blue shift, when the source moves toward the observer.\n\nAstronomy 2e, 5.6 uses the same names, blueshift and redshift, and explains them through the color of visible light. Both are kept.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2068",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum): radial velocity",
+      "label": "Angle (light, vacuum): radial velocity",
+      "blocks": [
+        "The Doppler effect is produced only by motion toward or away from the observer, a motion called radial velocity.",
+        "Sideways motion does not produce a Doppler shift. An observer whose line of sight is at right angles to the source's motion sees no change in wavelength or frequency.",
+        "An observer in between sees a shift only for the part of the motion that lies along their line of sight.",
+        "Source: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "The Doppler effect is produced only by motion toward or away from the observer, a motion called radial velocity.\n\nSideways motion does not produce a Doppler shift. An observer whose line of sight is at right angles to the source's motion sees no change in wavelength or frequency.\n\nAn observer in between sees a shift only for the part of the motion that lies along their line of sight.\n\nSource: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2069",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, vacuum, low speed): measuring speed from spectral lines",
+      "label": "Angle (light, vacuum, low speed): measuring speed from spectral lines",
+      "blocks": [
+        "A star's Doppler shift is not easily detected in its continuous spectrum. Unless its speed is tens of thousands of kilometers per second, the star does not appear noticeably bluer or redder than normal.",
+        "The wavelengths of the absorption lines can be measured accurately, and their Doppler shift is relatively simple to detect.",
+        "Worked example: a hydrogen emission line originally emitted at 656.3 nm is observed at 656.6 nm from a gas cloud. The light is redshifted, so the cloud is moving away, at 140 km/s, using v = c \u00d7 \u0394\u03bb / \u03bb.",
+        "Motion does not change the pattern of lines from a given element. It only shifts the whole pattern slightly toward redder or bluer wavelengths, so the pattern is still easy to recognize, and the amount of shift gives the speed along the line of sight.",
+        "Source: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "A star's Doppler shift is not easily detected in its continuous spectrum. Unless its speed is tens of thousands of kilometers per second, the star does not appear noticeably bluer or redder than normal.\n\nThe wavelengths of the absorption lines can be measured accurately, and their Doppler shift is relatively simple to detect.\n\nWorked example: a hydrogen emission line originally emitted at 656.3 nm is observed at 656.6 nm from a gas cloud. The light is redshifted, so the cloud is moving away, at 140 km/s, using v = c \u00d7 \u0394\u03bb / \u03bb.\n\nMotion does not change the pattern of lines from a given element. It only shifts the whole pattern slightly toward redder or bluer wavelengths, so the pattern is still easy to recognize, and the amount of shift gives the speed along the line of sight.\n\nSource: OpenStax Astronomy 2e, 5.6 The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "measured-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2070",
+      "nodeId": "entity_doppler_effect",
+      "title": "Found in: blood flow",
+      "label": "Found in: blood flow",
+      "blocks": [
+        "The Doppler shift in ultrasound can be used to measure blood velocity, when ultrasound is reflected from blood in a medical diagnostic, according to OpenStax University Physics Volume 1, 17.7.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Note: this topic will likely become its own node when that branch is built. The page stays here until then."
+      ],
+      "content": "The Doppler shift in ultrasound can be used to measure blood velocity, when ultrasound is reflected from blood in a medical diagnostic, according to OpenStax University Physics Volume 1, 17.7.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nNote: this topic will likely become its own node when that branch is built. The page stays here until then.",
+      "status": "unreviewed",
+      "tags": [
+        "found-in",
+        "used-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2071",
+      "nodeId": "entity_doppler_effect",
+      "title": "Found in: police radar",
+      "label": "Found in: police radar",
+      "blocks": [
+        "Police use the Doppler shift in radar, which is a microwave, to measure car velocities, according to OpenStax University Physics Volume 1, 17.7.",
+        "The source does not say which Doppler formula a radar gun uses, so this page does not assign one.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Note: this topic will likely become its own node when that branch is built. The page stays here until then."
+      ],
+      "content": "Police use the Doppler shift in radar, which is a microwave, to measure car velocities, according to OpenStax University Physics Volume 1, 17.7.\n\nThe source does not say which Doppler formula a radar gun uses, so this page does not assign one.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nNote: this topic will likely become its own node when that branch is built. The page stays here until then.",
+      "status": "unreviewed",
+      "tags": [
+        "found-in",
+        "used-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2072",
+      "nodeId": "entity_doppler_effect",
+      "title": "Found in: weather radar",
+      "label": "Found in: weather radar",
+      "blocks": [
+        "In meteorology, the Doppler shift is used to track the motion of storm clouds. Doppler radar can give the velocity and direction of rain or snow in weather fronts, according to OpenStax University Physics Volume 1, 17.7.",
+        "University Physics Volume 3 lists Doppler radar storm monitoring among the applications of the relativistic Doppler effect.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.",
+        "Note: this topic will likely become its own node when that branch is built. The page stays here until then."
+      ],
+      "content": "In meteorology, the Doppler shift is used to track the motion of storm clouds. Doppler radar can give the velocity and direction of rain or snow in weather fronts, according to OpenStax University Physics Volume 1, 17.7.\n\nUniversity Physics Volume 3 lists Doppler radar storm monitoring among the applications of the relativistic Doppler effect.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax University Physics Volume 3, 5.7 Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Last checked: 2026-12-29.\n\nNote: this topic will likely become its own node when that branch is built. The page stays here until then.",
+      "status": "unreviewed",
+      "tags": [
+        "found-in",
+        "used-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2073",
+      "nodeId": "entity_doppler_effect",
+      "title": "Found in: galaxies",
+      "label": "Found in: galaxies",
+      "blocks": [
+        "In astronomy, the light emitted from distant galaxies can be examined to determine their speed relative to ours. As galaxies move away from us, their light is shifted to a lower frequency and so to a longer wavelength, the so-called red shift, according to OpenStax University Physics Volume 1, 17.7.",
+        "The same paragraph gives an estimate of the age of the universe. The two books word that estimate differently; see the two Angle pages on the age of the universe.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Note: this topic will likely become its own node when that branch is built. The page stays here until then."
+      ],
+      "content": "In astronomy, the light emitted from distant galaxies can be examined to determine their speed relative to ours. As galaxies move away from us, their light is shifted to a lower frequency and so to a longer wavelength, the so-called red shift, according to OpenStax University Physics Volume 1, 17.7.\n\nThe same paragraph gives an estimate of the age of the universe. The two books word that estimate differently; see the two Angle pages on the age of the universe.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nNote: this topic will likely become its own node when that branch is built. The page stays here until then.",
+      "status": "unreviewed",
+      "tags": [
+        "found-in",
+        "used-by"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2074",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, galaxies): age of the universe as University Physics Volume 1 states it",
+      "label": "Angle (light, galaxies): age of the universe as University Physics Volume 1 states it",
+      "blocks": [
+        "University Physics Volume 1, 17.7 says: \"Such information from galaxies far, far away has allowed us to estimate the age of the universe (from the Big Bang) as about 14 \u00d7 10^10 years.\" The exponent 10 is printed as a superscript in the source.",
+        "College Physics 2e, 17.4 gives the same sentence with a different figure. See Angle (light, galaxies): age of the universe as College Physics 2e states it. The difference is flagged on Conflicts with: age-of-universe wording. It is not resolved here.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29."
+      ],
+      "content": "University Physics Volume 1, 17.7 says: \"Such information from galaxies far, far away has allowed us to estimate the age of the universe (from the Big Bang) as about 14 \u00d7 10^10 years.\" The exponent 10 is printed as a superscript in the source.\n\nCollege Physics 2e, 17.4 gives the same sentence with a different figure. See Angle (light, galaxies): age of the universe as College Physics 2e states it. The difference is flagged on Conflicts with: age-of-universe wording. It is not resolved here.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2075",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (light, galaxies): age of the universe as College Physics 2e states it",
+      "label": "Angle (light, galaxies): age of the universe as College Physics 2e states it",
+      "blocks": [
+        "College Physics 2e, 17.4 says: \"Such information from galaxies far, far away has allowed us to estimate the age of the universe (from the Big Bang) as about 14 billion years.\"",
+        "University Physics Volume 1, 17.7 gives the same sentence with a different figure. See Angle (light, galaxies): age of the universe as University Physics Volume 1 states it. The difference is flagged on Conflicts with: age-of-universe wording. It is not resolved here.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "College Physics 2e, 17.4 says: \"Such information from galaxies far, far away has allowed us to estimate the age of the universe (from the Big Bang) as about 14 billion years.\"\n\nUniversity Physics Volume 1, 17.7 gives the same sentence with a different figure. See Angle (light, galaxies): age of the universe as University Physics Volume 1 states it. The difference is flagged on Conflicts with: age-of-universe wording. It is not resolved here.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2076",
+      "nodeId": "entity_doppler_effect",
+      "title": "Conflicts with: age-of-universe wording",
+      "label": "Conflicts with: age-of-universe wording",
+      "blocks": [
+        "Two sources close their Doppler applications paragraph with the same sentence about the age of the universe, but the figures differ.",
+        "University Physics Volume 1, 17.7 says \"about 14 \u00d7 10^10 years\". College Physics 2e, 17.4 says \"about 14 billion years\".",
+        "This is flagged, not resolved. The age of the universe is a result drawn from galaxy redshifts, not a Doppler formula, so neither figure is used on any other page in this set.",
+        "Source: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.",
+        "Source: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29."
+      ],
+      "content": "Two sources close their Doppler applications paragraph with the same sentence about the age of the universe, but the figures differ.\n\nUniversity Physics Volume 1, 17.7 says \"about 14 \u00d7 10^10 years\". College Physics 2e, 17.4 says \"about 14 billion years\".\n\nThis is flagged, not resolved. The age of the universe is a result drawn from galaxy redshifts, not a Doppler formula, so neither figure is used on any other page in this set.\n\nSource: OpenStax University Physics Volume 1, 17.7 The Doppler Effect. https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect. Last checked: 2026-12-29.\n\nSource: OpenStax College Physics 2e, 17.4 Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Last checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [
+        "conflicts-with"
+      ],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2077",
+      "nodeId": "entity_doppler_effect",
+      "title": "Sources (additions)",
+      "label": "Sources (additions)",
+      "blocks": [
+        "Merge these into the existing Sources page on this node. Do not keep this as a second Sources page.",
+        "OpenStax University Physics Volume 3, section 5.7: Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Textbook. Class A.",
+        "OpenStax Astronomy 2e, section 5.6: The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Textbook. Class A.",
+        "OpenStax College Physics 2e, section 17.4: Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Textbook. Class A.",
+        "Last checked: 2026-12-29."
+      ],
+      "content": "Merge these into the existing Sources page on this node. Do not keep this as a second Sources page.\n\nOpenStax University Physics Volume 3, section 5.7: Doppler Effect for Light. https://openstax.org/books/university-physics-volume-3/pages/5-7-doppler-effect-for-light. Textbook. Class A.\n\nOpenStax Astronomy 2e, section 5.6: The Doppler Effect. https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect. Textbook. Class A.\n\nOpenStax College Physics 2e, section 17.4: Doppler Effect and Sonic Booms. https://openstax.org/books/college-physics-2e/pages/17-4-doppler-effect-and-sonic-booms. Textbook. Class A.\n\nLast checked: 2026-12-29.",
+      "status": "unreviewed",
+      "tags": [],
+      "createdBy": "Lee",
+      "updatedBy": "Lee"
+    },
+    {
+      "id": "note_entity_doppler_effect_2077",
+      "nodeId": "entity_doppler_effect",
+      "title": "Outcome: age of the universe",
+      "label": "Outcome: age of the universe",
+      "blocks": [
+        "The conflict between the two OpenStax wordings is resolved by a newer source.",
+        "University Physics Volume 1, 17.7 says \"about 14 \u00d7 10^10 years.\" That is 140 billion years. College Physics 2e, 17.4 says \"about 14 billion years.\"",
+        "The current accepted age is 13.787 \u00b1 0.020 billion years, from the Planck 2018 analysis of the cosmic microwave background. \"About 14 billion\" is the rounded figure. \"14 \u00d7 10^10\" is a typo in Volume 1. The correct power is 10^9.",
+        "The two Angle pages and the Conflicts with page stay. This page is the resolution.",
+        "Source: Planck Collaboration, 2018 results. Age of the universe 13.787 \u00b1 0.020 billion years. https://en.wikipedia.org/wiki/Age_of_the_universe. Last checked: 2026-12-30."
+      ],
+      "content": "The conflict between the two OpenStax wordings is resolved by a newer source.\n\nUniversity Physics Volume 1, 17.7 says \"about 14 \u00d7 10^10 years.\" That is 140 billion years. College Physics 2e, 17.4 says \"about 14 billion years.\"\n\nThe current accepted age is 13.787 \u00b1 0.020 billion years, from the Planck 2018 analysis of the cosmic microwave background. \"About 14 billion\" is the rounded figure. \"14 \u00d7 10^10\" is a typo in Volume 1. The correct power is 10^9.\n\nThe two Angle pages and the Conflicts with page stay. This page is the resolution.\n\nSource: Planck Collaboration, 2018 results. Age of the universe 13.787 \u00b1 0.020 billion years. https://en.wikipedia.org/wiki/Age_of_the_universe. Last checked: 2026-12-30.",
+      "status": "unreviewed",
+      "tags": [
+        "outcome"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Hunter"
+    },
+    {
+      "id": "note_entity_doppler_effect_2078",
+      "nodeId": "entity_doppler_effect",
+      "title": "Angle (radar): the formula a speed gun uses",
+      "label": "Angle (radar): the formula a speed gun uses",
+      "blocks": [
+        "A police radar gun uses the low-speed light formula with a factor of 2, because the wave makes a round trip.",
+        "The gun emits a continuous radio wave at frequency f0. The wave hits the car and reflects back. The frequency shift is \u0394f = 2 * f0 * v / c, where v is the speed of the car along the line of sight and c is the speed of light.",
+        "Solving for speed: v = c * \u0394f / (2 * f0).",
+        "The factor of 2 is the round trip. The wave is shifted once on the way to the car and once on the way back.",
+        "This is the low-speed approximation. The relativistic correction is proportional to (v/c)^2 and is too small to measure for ordinary car speeds.",
+        "Source: Wikipedia, Radar speed gun. https://en.wikipedia.org/wiki/Radar_speed_gun. Last checked: 2026-12-30.",
+        "Source: MathPages, Radar Speed Guns and Tuning Forks. https://www.mathpages.com/home/kmath174/kmath174.htm. Last checked: 2026-12-30."
+      ],
+      "content": "A police radar gun uses the low-speed light formula with a factor of 2, because the wave makes a round trip.\n\nThe gun emits a continuous radio wave at frequency f0. The wave hits the car and reflects back. The frequency shift is \u0394f = 2 * f0 * v / c, where v is the speed of the car along the line of sight and c is the speed of light.\n\nSolving for speed: v = c * \u0394f / (2 * f0).\n\nThe factor of 2 is the round trip. The wave is shifted once on the way to the car and once on the way back.\n\nThis is the low-speed approximation. The relativistic correction is proportional to (v/c)^2 and is too small to measure for ordinary car speeds.\n\nSource: Wikipedia, Radar speed gun. https://en.wikipedia.org/wiki/Radar_speed_gun. Last checked: 2026-12-30.\n\nSource: MathPages, Radar Speed Guns and Tuning Forks. https://www.mathpages.com/home/kmath174/kmath174.htm. Last checked: 2026-12-30.",
+      "status": "unreviewed",
+      "tags": [
+        "found-in",
+        "measured-by"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Hunter"
     }
   ]
 }

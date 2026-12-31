@@ -36916,11 +36916,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Social Networks are the patterns of relationships among people. Ties and nodes are the parts. It sits under Social Structures.",
-        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+        "A social network is a social structure made up of social actors and the ties between them. Social network analysis finds patterns and influential actors. It sits under Social Structures.",
+        "Source: Wikipedia, Social network. https://en.wikipedia.org/wiki/Social_network Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36929,11 +36929,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Social Class and Stratification is the ranking of people by wealth, income, or status. Upper, middle, and lower are common classes. It sits under Social Structures.",
-        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+        "Social stratification is a society's categorization of its people into rankings based on factors such as wealth, income, education, and power. A class system is open. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 9.1 What Is Social Stratification?. https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36942,11 +36942,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Caste Systems are hereditary rankings that limit mobility. Birth determines position. It sits under Social Structures.",
-        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+        "Caste systems are closed stratification systems in which people can do little or nothing to change the social standing of their birth. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 9.1 What Is Social Stratification?. https://openstax.org/books/introduction-sociology-3e/pages/9-1-what-is-social-stratification Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36955,11 +36955,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Demographics is the study of population size, structure, and change. Age, sex, and fertility are measures. It sits under Social Structures.",
-        "Source: none yet; standard demography reference. Last checked: 2026-12-31."
+        "Demography is the study of populations. Fertility, mortality, and migration are three critical aspects. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 20.1 Demography and Population. https://openstax.org/books/introduction-sociology-3e/pages/20-1-demography-and-population Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36968,11 +36968,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Kinship and Family Units are the relationships based on blood, marriage, or adoption. Nuclear and extended are forms. It sits under Social Structures.",
-        "Source: none yet; standard anthropology reference. Last checked: 2026-12-31."
+        "Kinship is a sociocultural construction that creates a network of social and biological relationships. A household is a group that lives in the same residence and shares socioeconomic needs. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Anthropology, 11.1 What Is Kinship?. https://openstax.org/books/introduction-anthropology/pages/11-1-what-is-kinship Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36981,11 +36981,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Social Mobility is the movement of people between social positions. Upward and downward are directions. It sits under Social Structures.",
-        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+        "Social mobility is the ability of individuals to change positions within a social stratification system. Mobility can be upward or downward. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 9.2 Social Stratification and Mobility in the United States. https://openstax.org/books/introduction-sociology-3e/pages/9-2-social-stratification-and-mobility-in-the-united-states Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36994,11 +36994,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Status and Roles are the positions people hold and the behaviors expected of them. Ascribed and achieved are types of status. It sits under Social Structures.",
-        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+        "Status is the responsibilities and benefits a person experiences according to their rank. Roles are patterns of behavior that represent a person's social status. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 4.3 Social Constructions of Reality. https://openstax.org/books/introduction-sociology-3e/pages/4-3-social-constructions-of-reality Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37007,11 +37007,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Constitutions are the basic laws that set the structure of a government and the rights of the people. It sits under Law and Legal Systems.",
-        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+        "The United States Constitution is the foremost law of the land. Its first ten amendments, the Bill of Rights, offer specific protections of individual liberty and justice. It sits under Law and Legal Systems.",
+        "Source: OpenStax Business Law I Essentials, 1.2 Sources and Types of Law. https://openstax.org/books/business-law-i-essentials/pages/1-2-sources-and-types-of-law Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37020,11 +37020,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Courts and Judges resolve disputes and interpret the law. Trial and appellate are levels. It sits under Law and Legal Systems.",
-        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+        "The judicial system is the court system that interprets, defends, and applies the law. The U.S. judiciary is a dual court system with trial, appellate, and supreme courts. It sits under Law and Legal Systems.",
+        "Source: OpenStax Introduction to Political Science, 11.1 What Is the Judiciary?. https://openstax.org/books/introduction-political-science/pages/11-1-what-is-the-judiciary Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37033,11 +37033,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Policing and Law Enforcement is the work of maintaining order and investigating crime. It sits under Law and Legal Systems.",
-        "Source: none yet; standard criminal justice reference. Last checked: 2026-12-31."
+        "Police are a civil force in charge of enforcing laws and public order. They are one of the three branches of the U.S. criminal justice system. It sits under Law and Legal Systems.",
+        "Source: OpenStax Introduction to Sociology 3e, 7.3 Crime and the Law. https://openstax.org/books/introduction-sociology-3e/pages/7-3-crime-and-the-law Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37046,11 +37046,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Prisons and Rehabilitation are the institutions that hold people convicted of crimes and the programs that aim to change their behavior. It sits under Law and Legal Systems.",
-        "Source: none yet; standard criminal justice reference. Last checked: 2026-12-31."
+        "The corrections system supervises individuals who have been arrested, convicted, and sentenced. Many are placed on probation or parole rather than held in prison. It sits under Law and Legal Systems.",
+        "Source: OpenStax Introduction to Sociology 3e, 7.3 Crime and the Law. https://openstax.org/books/introduction-sociology-3e/pages/7-3-crime-and-the-law Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37059,11 +37059,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Contracts are agreements that create legal obligations. Offer, acceptance, and consideration are the elements. It sits under Law and Legal Systems.",
-        "Source: none yet; standard contract law reference. Last checked: 2026-12-31."
+        "A contract is an agreement between two or more parties that is enforceable by law. Offer, acceptance, consideration, capacity, and legality are elements. It sits under Law and Legal Systems.",
+        "Source: OpenStax Business Law I Essentials, 7.1 Agreement, Consideration, and Promissory Estoppel. https://openstax.org/books/business-law-i-essentials/pages/7-1-agreement-consideration-and-promissory-estoppel Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37103,6 +37103,422 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bureaucracies_what_lee_inst",
+      "nodeId": "entity_bureaucracies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Formal organizations are highly bureaucratized. Max Weber characterized a bureaucracy as having a hierarchy of authority, a clear division of labor, explicit rules, and impersonality. It sits under Social Structures.",
+        "Source: OpenStax Introduction to Sociology 3e, 6.3 Formal Organizations. https://openstax.org/books/introduction-sociology-3e/pages/6-3-formal-organizations Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_torts_what_lee_inst",
+      "nodeId": "entity_torts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Torts are acts or omissions that result in injury or harm and lead to a civil wrong. Tort law acts to compensate persons who have suffered damages. It sits under Law and Legal Systems.",
+        "Source: OpenStax Business Law I Essentials, 6.1 Intentional Torts and Negligence. https://openstax.org/books/business-law-i-essentials/pages/6-1-intentional-torts-and-negligence Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_international_law_what_lee_inst",
+      "nodeId": "entity_international_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "International law is a set of formal and informal rules that govern the international system. It is the sum of treaties and customary law. It sits under Law and Legal Systems.",
+        "Source: OpenStax Introduction to Political Science, 15.2 International Law. https://openstax.org/books/introduction-political-science/pages/15-2-international-law Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_administrative_law_what_lee_inst",
+      "nodeId": "entity_administrative_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Administrative law is the law related to administrative agencies. Agencies are created by federal or state governments to carry out certain goals. It sits under Law and Legal Systems.",
+        "Source: OpenStax Business Law I Essentials, 10.1 Administrative Law. https://openstax.org/books/business-law-i-essentials/pages/10-1-administrative-law Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_taxation_what_lee_inst",
+      "nodeId": "entity_taxation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Taxes are a source of government revenue. Income taxes in the United States are progressive. It sits under Government and the State.",
+        "Source: OpenStax American Government 4e, 16.5 Budgeting and Tax Policy. https://openstax.org/books/american-government-4e/pages/16-5-budgeting-and-tax-policy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_branches_what_lee_inst",
+      "nodeId": "entity_branches",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Constitution divides the federal government into three branches: legislative, executive, and judicial. It sits under Government and the State.",
+        "Source: USA.gov, Branches of government. https://www.usa.gov/branches-of-government Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gov_levels_what_lee_inst",
+      "nodeId": "entity_gov_levels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Federalism creates two relatively autonomous levels of government. County and municipal governments are lower levels. It sits under Government and the State.",
+        "Source: OpenStax American Government 4e, 3.1 The Division of Powers. https://openstax.org/books/american-government-4e/pages/3-1-the-division-of-powers Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_public_admin_what_lee_inst",
+      "nodeId": "entity_public_admin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public administration is the implementation of public policy in government bureaucracies. It sits under Government and the State.",
+        "Source: OpenStax American Government 4e, 15.1 Bureaucracy and the Evolution of Public Administration. https://openstax.org/books/american-government-4e/pages/15-1-bureaucracy-and-the-evolution-of-public-administration Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sovereignty_what_lee_inst",
+      "nodeId": "entity_sovereignty",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sovereignty is the ability of a state to run its institutions without fear of interference from other states. It sits under Government and the State.",
+        "Source: OpenStax Introduction to Political Science, 14.3 Sovereignty and Anarchy. https://openstax.org/books/introduction-political-science/pages/14-3-sovereignty-and-anarchy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_public_policy_what_lee_inst",
+      "nodeId": "entity_public_policy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public policy is the relatively stable set of purposive governmental actions that address matters of concern to some part of society. It sits under Government and the State.",
+        "Source: OpenStax American Government 4e, 16.1 What Is Public Policy?. https://openstax.org/books/american-government-4e/pages/16-1-what-is-public-policy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_legislatures_what_lee_inst",
+      "nodeId": "entity_legislatures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A legislator's work includes creating new laws, evaluating existing arrangements, and overseeing other parts of the government. It sits under Government and the State.",
+        "Source: OpenStax Introduction to Political Science, 9.1 What Do Legislatures Do?. https://openstax.org/books/introduction-political-science/pages/9-1-what-do-legislatures-do Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_democracies_what_lee_inst",
+      "nodeId": "entity_democracies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A democracy is a form of government that strives to provide all citizens with an equal voice in determining state policy. It sits under Political Systems.",
+        "Source: OpenStax Introduction to Sociology 3e, 17.2 Forms of Government. https://openstax.org/books/introduction-sociology-3e/pages/17-2-forms-of-government Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_republics_what_lee_inst",
+      "nodeId": "entity_republics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A representative democracy, which is virtually synonymous with republic, is a government in which citizens elect representatives. It sits under Political Systems.",
+        "Source: OpenStax American Government 4e, 1.1 What is Government?. https://openstax.org/books/american-government-4e/pages/1-1-what-is-government Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monarchies_what_lee_inst",
+      "nodeId": "entity_monarchies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A monarchy is a government in which a single person rules until he or she dies or abdicates. Monarchies can be absolute or constitutional. It sits under Political Systems.",
+        "Source: OpenStax Introduction to Sociology 3e, 17.2 Forms of Government. https://openstax.org/books/introduction-sociology-3e/pages/17-2-forms-of-government Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_authoritarian_what_lee_inst",
+      "nodeId": "entity_authoritarian",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Authoritarian regimes authorize institutions to use power without seeking the approval of the people. A dictatorship is rule by a single person or very small group. It sits under Political Systems.",
+        "Source: OpenStax Introduction to Political Science, 13.2 Categorizing Contemporary Regimes. https://openstax.org/books/introduction-political-science/pages/13-2-categorizing-contemporary-regimes Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parties_what_lee_inst",
+      "nodeId": "entity_parties",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Political parties are groups that organize around a shared political ideology, with the primary goal of electing party members to positions in government. It sits under Political Systems.",
+        "Source: OpenStax Introduction to Political Science, 8.3 Political Parties. https://openstax.org/books/introduction-political-science/pages/8-3-political-parties Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_elections_what_lee_inst",
+      "nodeId": "entity_elections",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An election is a formal decision-making process in which groups determine which individuals will hold public office. It sits under Political Systems.",
+        "Source: OpenStax Introduction to Political Science, 8.5 What Are Elections and Who Participates?. https://openstax.org/books/introduction-political-science/pages/8-5-what-are-elections-and-who-participates Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_federalism_what_lee_inst",
+      "nodeId": "entity_federalism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Federalism is an institutional arrangement that creates two relatively autonomous levels of government. A unitary system makes subnational governments dependent on the national government. It sits under Political Systems.",
+        "Source: OpenStax American Government 4e, 3.1 The Division of Powers. https://openstax.org/books/american-government-4e/pages/3-1-the-division-of-powers Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_human_rights_what_lee_inst",
+      "nodeId": "entity_human_rights",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Human rights are moral principles or norms that establish standards of human behavior and are often protected by both national and international laws. The Universal Declaration of Human Rights set them out. It sits under Rights and Citizenship.",
+        "Source: United Nations, Universal Declaration of Human Rights. https://www.un.org/en/about-us/universal-declaration-of-human-rights Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_civil_liberties_what_lee_inst",
+      "nodeId": "entity_civil_liberties",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Civil liberties are limitations on government power, intended to protect freedoms upon which governments may not legally intrude. The First Amendment protects free expression. It sits under Rights and Citizenship.",
+        "Source: OpenStax American Government 4e, 4.1 What Are Civil Liberties?. https://openstax.org/books/american-government-4e/pages/4-1-what-are-civil-liberties Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_voting_rights_what_lee_inst",
+      "nodeId": "entity_voting_rights",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Registration allows governments to determine which citizens are allowed to vote. The Voting Rights Act of 1965 protected the rights of minority voters. It sits under Rights and Citizenship.",
+        "Source: OpenStax American Government 4e, 7.1 Voter Registration. https://openstax.org/books/american-government-4e/pages/7-1-voter-registration Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_freedom_of_expression_what_lee_inst",
+      "nodeId": "entity_freedom_of_expression",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The First Amendment says Congress shall make no law abridging the freedom of speech or of the press. It protects the right to free expression. It sits under Rights and Citizenship.",
+        "Source: OpenStax American Government 4e, 4.2 Securing Basic Freedoms. https://openstax.org/books/american-government-4e/pages/4-2-securing-basic-freedoms Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_privacy_what_lee_inst",
+      "nodeId": "entity_privacy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Privacy is the ability to think, speak, and behave without being monitored. In the United States, the courts have recognized a general right to privacy. It sits under Rights and Citizenship.",
+        "Source: OpenStax Introduction to Political Science, 4.3 The Right to Privacy, Self-Determination, and the Freedom of Ideas. https://openstax.org/books/introduction-political-science/pages/4-3-the-right-to-privacy-self-determination-and-the-freedom-of-ideas Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_un_what_lee_inst",
+      "nodeId": "entity_un",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The United Nations was created after World War II to ensure international peace and stability. 193 of 195 recognized sovereign countries are members. It sits under International Relations and Organizations.",
+        "Source: OpenStax Introduction to Political Science, 15.3 The United Nations and Global Intergovernmental Organizations (IGOs). https://openstax.org/books/introduction-political-science/pages/15-3-the-united-nations-and-global-intergovernmental-organizations-igos Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diplomacy_what_lee_inst",
+      "nodeId": "entity_diplomacy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diplomacy is the communication by representatives of state intended to influence events in the international system. A treaty is an international agreement between sovereign states. It sits under International Relations and Organizations.",
+        "Source: OpenStax American Government 4e, 17.2 Foreign Policy Instruments. https://openstax.org/books/american-government-4e/pages/17-2-foreign-policy-instruments Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alliances_what_lee_inst",
+      "nodeId": "entity_alliances",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Alliances are designed to serve as deterrents against attacks on any member states. NATO is the largest and oldest regional intergovernmental organization. It sits under International Relations and Organizations.",
+        "Source: OpenStax Introduction to Political Science, 15.4 How Do Regional IGOs Contribute to Global Governance?. https://openstax.org/books/introduction-political-science/pages/15-4-how-do-regional-igos-contribute-to-global-governance Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_imf_wb_what_lee_inst",
+      "nodeId": "entity_imf_wb",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Bretton Woods Conference of 1944 created the International Monetary Fund and the World Bank. The IMF's original role was to maintain parity between currencies. It sits under International Relations and Organizations.",
+        "Source: OpenStax Introduction to Political Science, 16.3 The Bretton Woods Institutions. https://openstax.org/books/introduction-political-science/pages/16-3-the-bretton-woods-institutions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_globalization_what_lee_inst",
+      "nodeId": "entity_globalization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Globalization refers to the process of integrating governments, cultures, and financial markets through international trade into a single world market. It sits under International Relations and Organizations.",
+        "Source: OpenStax Introduction to Sociology 3e, 18.2 Globalization and the Economy. https://openstax.org/books/introduction-sociology-3e/pages/18-2-globalization-and-the-economy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_management_what_lee_inst",
+      "nodeId": "entity_management",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Management is the process of guiding the development, maintenance, and allocation of resources to attain organizational goals. Planning, organizing, leading, and controlling are the four key functions. It sits under Corporations and Organizational Structure.",
+        "Source: OpenStax Introduction to Business, 6.1 The Role of Management. https://openstax.org/books/introduction-business/pages/6-1-the-role-of-management Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_leadership_what_lee_inst",
+      "nodeId": "entity_leadership",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Leadership is the process of guiding and motivating others toward the achievement of organizational goals. It sits under Corporations and Organizational Structure.",
+        "Source: OpenStax Introduction to Business, 6.4 Leading, Guiding, and Motivating Others. https://openstax.org/books/introduction-business/pages/6-4-leading-guiding-and-motivating-others Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_human_resources_what_lee_inst",
+      "nodeId": "entity_human_resources",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Human resource management is the process of hiring, developing, motivating, and evaluating employees to achieve organizational goals. It sits under Corporations and Organizational Structure.",
+        "Source: OpenStax Introduction to Business, 8.1 Achieving High Performance through Human Resources Management. https://openstax.org/books/introduction-business/pages/8-1-achieving-high-performance-through-human-resources-management Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mergers_and_acquisitions_what_lee_inst",
+      "nodeId": "entity_mergers_and_acquisitions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A merger occurs when two or more firms combine to form one new company. In an acquisition, a corporation purchases a target company. It sits under Corporations and Organizational Structure.",
+        "Source: OpenStax Introduction to Business, 4.6 Mergers and Acquisitions. https://openstax.org/books/introduction-business/pages/4-6-mergers-and-acquisitions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
       "order": 1
     }
   ]

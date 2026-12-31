@@ -1198,7 +1198,10 @@
       "nodeId": "entity_chemistry",
       "title": "What this is",
       "blocks": [
-        "Chemistry is the study of matter and its transformations. Atoms bond to form molecules. Reactions rearrange bonds and release or absorb energy."
+        "Chemistry is the field that studies how substances change and what they are made of at the molecular level.",
+        "It lives under Interact because its core question is change. Under it: the branches (organic, inorganic, physical, analytical, nuclear, and others), Chemical Reactions, and Acids and Bases.",
+        "Atomic Structure moved up to Classification, because atoms come before the substances they make.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok"
@@ -1667,10 +1670,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar holds what matter is and how you tell one kind from another.",
-        "Under it: States of Matter, Elements and Compounds, Mixtures, Physical vs Chemical Changes, The Periodic Table, Chemical Bonding, Density, Chemistry (Organic, Inorganic, Physical, Analytical, Nuclear, and the other branches), Materials, Fundamental Particles, and Exotic States of Matter.",
-        "You use it when you pick a material, read a label, or ask what something is made of. Start with States of Matter or Elements and Compounds if the question is basic. Go to Chemistry when you need the branches of the field.",
-        "Source: synthesized from current children and pages. Last checked: 2026-12-31."
+        "This pillar answers: what is the stuff, and how do we sort it?",
+        "Under it, in learning order: Fundamental Particles, Atomic Structure, Elements and Compounds (with the Periodic Table and Chemical Bonding), Mixtures, States of Matter (including Exotic States), and Materials.",
+        "Start here when the question is what something is made of or what form it is in. Chemistry as a field lives under Interact, because it is about how substances change.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "content": "This pillar answers what something is made of, and which properties follow from that. A property is something you can observe or measure: mass, state, conductivity, hardness.\n\nYou use it when you choose a material for a job, read what is in a product, or sort a substance. Is it a metal, a gas, a mixture? Does it conduct? Will it melt? Those questions land here.\n\nChemistry is the reactions and the compounds. Materials is the stuff you build with. Fundamental Particles and Subatomic Structure are what the stuff is made of underneath. Exotic States are the ones you do not meet in a kitchen.\n\nA named material or a single compound stays on a page until it has enough of its own to teach. The split is the kind, not the example.",
       "group": "course"
@@ -1684,10 +1687,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar holds the kinds of energy and how one kind becomes another.",
-        "The main kinds under it: kinetic, potential (gravitational and elastic), thermal, mechanical, electrical, radiant, chemical, and nuclear. Also work, power, efficiency, energy loss, and heat transfer (conduction, convection, radiation).",
-        "You use it when something moves, heats, lights, or stores power. The pages also cover the units (joule, calorie, watt, kilowatt-hour, BTU) and machines that turn heat into work (heat engine, Carnot, refrigerator, heat pump).",
-        "Source: synthesized from current pages. Last checked: 2026-12-31."
+        "This pillar answers: what is energy, and what kinds are there?",
+        "Under it: kinetic, potential, thermal, mechanical, electrical, radiant, nuclear, sound, biological, and cosmic, plus energy transfer and units.",
+        "Energy Systems moved to Human Activity (Work & Production), because that is how energy is used, not what energy is.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "content": "Energy is the capacity to move something or change it. This pillar holds the kinds: kinetic, potential, thermal, electrical, chemical, nuclear, and the rest.\n\nYou see it when a thing falls, a battery runs down, food is burned, a wire carries current, or the sun heats a surface. The question is which kind is in play, and what it turns into.\n\nHeat, work, and power are not kinds of energy. Heat and work are ways energy moves. Power is how fast. They live on the Energy page, not as their own nodes.\n\nStart here when the question is what is powering the change. Go to How Matter & Energy Interact when the question is the mechanism.",
       "group": "course"
@@ -1701,10 +1704,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar holds how matter and energy act on each other.",
-        "Under it: Physics (the main mechanism home), Phase Changes, Chemical Reactions, Endothermic and Exothermic, and Complex Systems.",
-        "You use it when you need the how: why it falls, why it heats, why a reaction runs, why a phase changes. Phase changes and chemical reactions sit here because they are matter changing under energy.",
-        "Source: synthesized from current children. Last checked: 2026-12-31."
+        "This pillar answers: how do matter and energy act on each other, and how do things change?",
+        "Under it: Physics (forces, motion, fields, waves), Chemistry (how substances change, including chemical reactions and acids and bases), Phase Changes, and Complex Systems.",
+        "Physical vs chemical change lives here as pages, because it is a comparison, not a kind of stuff.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "content": "This pillar is the mechanism. Classification says what it is. Forms of Energy says which energy. This one says how the change actually happens.\n\nYou use it when you are building, troubleshooting, or predicting. Why does the object fall. Why does the pan heat. Why does the motor turn. Why does a small push sometimes do nothing and sometimes run away.\n\nPhysics holds the established mechanisms: forces, fields, waves, classical, quantum, light, relativity. Complex Systems holds what only shows up in the whole: emergence, self-organization, networks, nonlinear change.\n\nA formula or a worked example belongs on the page of the mechanism, not as its own node."
     },
@@ -1717,10 +1720,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar holds what cannot be created or destroyed in a closed change.",
-        "Under it: Conservation of Energy, Conservation of Momentum, Conservation of Angular Momentum, Conservation of Charge, Conservation of Baryon and Lepton Number, and When a Conservation Law Holds.",
-        "You use it as a check. If the books do not balance, the account of the change is wrong or incomplete. Pages also cover the laws of thermodynamics (zeroth through third) and the temperature scales.",
-        "Source: synthesized from current children and pages. Last checked: 2026-12-31."
+        "Conservation laws say what cannot be created or destroyed in a closed change.",
+        "Under it: Energy, Momentum, Angular Momentum, Charge, Baryon and Lepton Number, and When a Conservation Law Holds.",
+        "Use them as a check. If the books do not balance, the account of the change is wrong or incomplete.",
+        "Source: page pass. Last checked: 2026-12-31."
       ],
       "content": "A conservation law says a quantity stays the same through a change, inside the system you defined. Mass, energy, momentum, angular momentum, charge. Mass\u2013energy is its own claim, not a restatement of energy.\n\nYou use it to check an account. A battery that seems to make energy from nothing is wrong, or you missed an input. A collision where momentum does not add up is the same. The law is the audit.\n\nThese are leaves. The law is the split. The conditions and the worked cases live on the page. When a Conservation Law Holds says when the audit applies.\n\nReversible and irreversible processes, and open, closed, and isolated systems, live under Thermodynamics. They are about systems, not about one law."
     },
@@ -2195,9 +2198,10 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Physics is the study of matter, energy, and the rules that govern both. It is the trunk under How Matter & Energy Interact.",
-        "Open Mechanics for motion and forces. Open Thermodynamics for heat and the direction of change. Open Electromagnetism for fields and waves. Open Quantum & Particles for the small and the nuclear.",
-        "Chemistry is the sister. It owns composition and reactions. Physics owns the rules those reactions obey."
+        "Physics is the field that studies matter, energy, force, and motion, and the rules that govern them.",
+        "Under it: Fundamental Forces, Mechanics, Thermodynamics, Waves & Matter, Light & Matter, Quantum & Particles, Relativity & Chaos, and Fields & Quantum.",
+        "It lives under Interact because its core question is how things move and change.",
+        "Source: page pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -2832,9 +2836,10 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Energy is the trunk under Forms of Energy for the kinds of energy and how they move. It is the place you open when the job is a form of energy, not a machine that uses it.",
-        "Open Kinetic for motion. Open Potential for stored. Open Thermal for heat. Open Electrical for charge in motion.",
-        "Power & Electrical owns the machines. This owns the forms."
+        "This pillar answers: what is energy, and what kinds are there?",
+        "Under it: kinetic, potential, thermal, mechanical, electrical, radiant, nuclear, sound, biological, and cosmic, plus energy transfer and units.",
+        "Energy Systems moved to Human Activity (Work & Production), because that is how energy is used, not what energy is.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -22086,9 +22091,9 @@
       "title": "The order",
       "label": "The order",
       "blocks": [
-        "The order to learn this branch. Start with what matter is. Then pure substances and mixtures. Then states of matter. Then physical and chemical properties. This is the default order. It is not a law.",
-        "Source: none yet. Last checked: 2026-12-31.",
-        "Status: condensed."
+        "Default order: Fundamental Particles, then Atomic Structure, then Elements and Compounds, then Mixtures, then States of Matter, then Materials.",
+        "Each step depends on the one before it. This is the default. It changes when the job changes.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -22102,12 +22107,12 @@
       "title": "The pieces",
       "label": "The pieces",
       "blocks": [
-        "The pieces under Classification & Properties of Matter.",
-        "What it is made of: Elements and Compounds (Elements, Compounds, Allotropes, The Periodic Table, Chemical Bonding), Mixtures, Chemistry and its branches, Fundamental Particles.",
-        "How it is arranged: States of Matter, Exotic States of Matter.",
-        "How it changes identity or not: Physical vs Chemical Changes.",
-        "Applied: Materials.",
-        "Pages on this node cover classification of matter, physical and chemical properties, density, and the branches of chemistry.",
+        "Fundamental Particles: quarks, leptons, bosons, antimatter, hadrons.",
+        "Atomic Structure: nucleus, electron shells, isotopes.",
+        "Elements and Compounds: elements, compounds, allotropes, the Periodic Table, chemical bonding.",
+        "Mixtures: solutions, colloids, suspensions, separation.",
+        "States of Matter: solids, liquids, gases, plasma, plus exotic states.",
+        "Materials: metals, ceramics, composites, and the rest of the applied materials.",
         "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -22250,9 +22255,9 @@
       "title": "States of matter",
       "label": "States of matter",
       "blocks": [
-        "The states of matter are solid, liquid, gas, and plasma. They differ in particle arrangement, shape, and volume.",
-        "Source: none yet. Last checked: 2026-12-31.",
-        "Status: condensed."
+        "The common forms a substance can take: solid, liquid, gas, and plasma. They differ in particle arrangement, shape, and volume.",
+        "Exotic States of Matter sits under this node. Phase changes (how a substance moves between states) live under Interact.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -23238,7 +23243,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_reaction",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Chemical reaction",
       "label": "Chemical reaction",
       "blocks": [
@@ -23366,7 +23371,7 @@
     },
     {
       "id": "note_pillar_matter_class_combustion",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Combustion",
       "label": "Combustion",
       "blocks": [
@@ -23478,7 +23483,7 @@
     },
     {
       "id": "note_pillar_matter_class_half_reaction",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Half-reaction",
       "label": "Half-reaction",
       "blocks": [
@@ -24054,7 +24059,7 @@
     },
     {
       "id": "note_pillar_matter_class_reaction_quotient",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Reaction quotient",
       "label": "Reaction quotient",
       "blocks": [
@@ -24214,7 +24219,7 @@
     },
     {
       "id": "note_pillar_matter_class_reaction_rate",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Reaction rate",
       "label": "Reaction rate",
       "blocks": [
@@ -25206,7 +25211,7 @@
     },
     {
       "id": "note_pillar_matter_class_transcription",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_genetics",
       "title": "Transcription",
       "label": "Transcription",
       "blocks": [
@@ -25318,7 +25323,7 @@
     },
     {
       "id": "note_pillar_matter_class_alpha_decay",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_nuclear_chemistry",
       "title": "Alpha decay",
       "label": "Alpha decay",
       "blocks": [
@@ -25414,7 +25419,7 @@
     },
     {
       "id": "note_pillar_matter_class_chain_reaction",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_chemical_reactions",
       "title": "Chain reaction",
       "label": "Chain reaction",
       "blocks": [
@@ -25606,7 +25611,7 @@
     },
     {
       "id": "note_pillar_matter_class_chromatography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Chromatography",
       "label": "Chromatography",
       "blocks": [
@@ -27559,7 +27564,7 @@
     },
     {
       "id": "note_pillar_matter_class_chromatography_types",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Chromatography types",
       "label": "Chromatography types",
       "blocks": [
@@ -27575,7 +27580,7 @@
     },
     {
       "id": "note_pillar_matter_class_paper_chromatography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Paper chromatography",
       "label": "Paper chromatography",
       "blocks": [
@@ -27591,7 +27596,7 @@
     },
     {
       "id": "note_pillar_matter_class_thin_layer_chromatography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Thin-layer chromatography",
       "label": "Thin-layer chromatography",
       "blocks": [
@@ -27607,7 +27612,7 @@
     },
     {
       "id": "note_pillar_matter_class_column_chromatography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Column chromatography",
       "label": "Column chromatography",
       "blocks": [
@@ -27623,7 +27628,7 @@
     },
     {
       "id": "note_pillar_matter_class_gas_chromatography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "Gas chromatography",
       "label": "Gas chromatography",
       "blocks": [
@@ -30529,12 +30534,11 @@
       "title": "The pieces",
       "label": "The pieces",
       "blocks": [
-        "The pieces under How Matter & Energy Interact.",
-        "Physics: the main home for forces, motion, fields, and the mechanisms of change.",
-        "Changes of matter: Phase Changes, Chemical Reactions, Endothermic and Exothermic.",
-        "Also: Complex Systems.",
-        "Pages on this node cover phase changes and heat transfer.",
-        "Source: synthesized from current children. Last checked: 2026-12-31."
+        "Physics: fundamental forces, mechanics, thermodynamics, waves, quantum, relativity.",
+        "Chemistry: the branches, chemical reactions, acids and bases.",
+        "Phase Changes: melting, vaporization, sublimation, phase diagrams.",
+        "Complex Systems: emergence, self-organization, networks.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -30590,9 +30594,10 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A physical change keeps the same substance. A chemical change makes a new substance. Properties follow the same split: physical properties are observed without changing identity; chemical properties show up when a new substance forms.",
-        "Use this node when the question is whether something only changed form or whether it became something else.",
-        "Source: synthesized from existing pages. Last checked: 2026-12-31."
+        "This pillar answers: how do matter and energy act on each other, and how do things change?",
+        "Under it: Physics (forces, motion, fields, waves), Chemistry (how substances change, including chemical reactions and acids and bases), Phase Changes, and Complex Systems.",
+        "Physical vs chemical change lives here as pages, because it is a comparison, not a kind of stuff.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -30620,6 +30625,110 @@
         "Pure substances. An element is one type of atom. A compound is two or more elements bonded in a fixed ratio.",
         "Under it: Elements, Compounds, Allotropes, The Periodic Table (how we organize the elements), and Chemical Bonding (how atoms join to make compounds).",
         "Source: layout pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_reactions_what_this_is",
+      "nodeId": "entity_chemical_reactions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A chemical reaction is a change that makes new substances. Atoms rearrange; the elements stay the same.",
+        "Under it: Redox, Combustion, Precipitation, Catalysis, Stoichiometry, and Acids and Bases.",
+        "Endothermic and exothermic live here as pages. They describe whether the reaction takes in or gives off energy.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mixtures_what_this_is",
+      "nodeId": "entity_mixtures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A mixture is two or more substances that are not bonded. It can be separated by physical means.",
+        "Homogeneous mixtures are uniform (saltwater, air). Heterogeneous mixtures have visible parts (salad, granite).",
+        "Under it: Solutions, Colloids, Suspensions, and Separation of Mixtures.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_bonding_what_this_is",
+      "nodeId": "entity_chemical_bonding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chemical bonding is how atoms join to make compounds and molecules.",
+        "Under it: Ionic Bonding, Covalent Bonding, Metallic Bonding, Intermolecular Forces, and Molecular Geometry.",
+        "It lives under Elements and Compounds because bonding is how compounds form.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_periodic_table_what_this_is",
+      "nodeId": "entity_periodic_table",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The periodic table organizes the elements by atomic number and recurring properties.",
+        "Under it: the groups \u2014 alkali metals, alkaline earth metals, transition metals, lanthanides, actinides, halogens, noble gases, metalloids, and superheavy elements.",
+        "It lives under Elements and Compounds because it is how we organize elements.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atomic_structure_what_this_is",
+      "nodeId": "entity_atomic_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atomic structure is how an atom is built: a nucleus of protons and neutrons, and electrons in shells.",
+        "Under it: Atomic Nucleus, Electron Shells and Orbitals, and Isotopes.",
+        "It lives under Classification, between Fundamental Particles and Elements and Compounds, because atoms come before the substances they make.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fundamental_particles_what_this_is",
+      "nodeId": "entity_fundamental_particles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fundamental particles are the smallest known building blocks of matter and the carriers of force.",
+        "Under it: Quarks, Leptons, Bosons, Hadrons, and Antimatter. Hadrons are made of quarks, so they sit as a sibling, not under Quarks.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_phase_changes_what_this_is",
+      "nodeId": "entity_phase_changes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A phase change is a substance moving between states without becoming a new substance.",
+        "Under it: Melting and Freezing, Vaporization and Condensation, Sublimation and Deposition, and Phase Diagrams.",
+        "It lives under Interact because it is matter changing under energy. The states themselves live under States of Matter.",
+        "Source: page pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",

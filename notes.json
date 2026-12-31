@@ -22103,10 +22103,12 @@
       "label": "The pieces",
       "blocks": [
         "The pieces under Classification & Properties of Matter.",
-        "Core: States of Matter, Elements and Compounds, Mixtures, Physical vs Chemical Changes, The Periodic Table, Chemical Bonding, Density.",
-        "Field: Chemistry and its branches (Inorganic, Organic, Nuclear, Analytical, Physical, Theoretical, Medicinal, Polymer, Environmental, Computational).",
-        "Also: Materials, Fundamental Particles, Exotic States of Matter.",
-        "Pages on this node cover classification of matter, physical and chemical properties, and the branches of chemistry."
+        "What it is made of: Elements and Compounds (Elements, Compounds, Allotropes, The Periodic Table, Chemical Bonding), Mixtures, Chemistry and its branches, Fundamental Particles.",
+        "How it is arranged: States of Matter, Exotic States of Matter.",
+        "How it changes identity or not: Physical vs Chemical Changes.",
+        "Applied: Materials.",
+        "Pages on this node cover classification of matter, physical and chemical properties, density, and the branches of chemistry.",
+        "Source: layout pass. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -30608,6 +30610,20 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 20
+    },
+    {
+      "id": "note_entity_elements_compounds_what",
+      "nodeId": "entity_elements_compounds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pure substances. An element is one type of atom. A compound is two or more elements bonded in a fixed ratio.",
+        "Under it: Elements, Compounds, Allotropes, The Periodic Table (how we organize the elements), and Chemical Bonding (how atoms join to make compounds).",
+        "Source: layout pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

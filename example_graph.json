@@ -11309,7 +11309,7 @@
     {
       "id": "entity_periodic_table",
       "label": "The Periodic Table",
-      "primary_parent": "pillar_matter_class",
+      "primary_parent": "entity_elements_compounds",
       "description": "Elements arranged by atomic number so that properties repeat in a pattern. Rows are periods; columns are groups.",
       "node_type": "concept",
       "confidence": 4,
@@ -12652,7 +12652,7 @@
     {
       "id": "entity_chemical_bonding",
       "label": "Chemical Bonding",
-      "primary_parent": "pillar_matter_class",
+      "primary_parent": "entity_elements_compounds",
       "description": "How atoms join. Ionic, covalent, and metallic bonds. Chemistry already holds the course; this is the concept node.",
       "node_type": "concept",
       "confidence": 5,

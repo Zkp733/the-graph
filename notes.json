@@ -33282,6 +33282,2671 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_energy_systems_what_ha",
+      "nodeId": "entity_energy_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Energy Systems are the networks that generate, transmit, and distribute energy. A grid connects power plants to users. It sits under Work & Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_occupations_what_ha",
+      "nodeId": "entity_occupations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Occupations are the kinds of work people do for a living. They range from trades to professional roles. It sits under Work & Production.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_energy_sources_what_ha",
+      "nodeId": "entity_energy_sources",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Energy Sources are the materials or processes that supply usable energy. Coal, oil, gas, nuclear, solar, and wind are sources. It sits under Work & Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_extraction_what_ha",
+      "nodeId": "entity_extraction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Resource Extraction is the removal of raw materials from the earth. Mining, drilling, and logging are forms of extraction. It sits under Work & Production.",
+        "Source: none yet; standard geography reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_division_labor_what_ha",
+      "nodeId": "entity_division_labor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Division of Labor and Specialization is the splitting of work into separate tasks so each person does one part. It raises output. It sits under Work & Production.",
+        "Source: none yet; Smith, The Wealth of Nations. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sports_what_ha",
+      "nodeId": "entity_sports",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sports are organized physical activities played by rules. They involve skill, competition, and often teams. It sits under Daily Life & Behavior.",
+        "Source: none yet; standard reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_clothing_what_ha",
+      "nodeId": "entity_clothing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Clothing is the covering worn on the body. It protects, signals identity, and follows custom. It sits under Daily Life & Behavior.",
+        "Source: none yet; standard reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_projects_what_ha",
+      "nodeId": "entity_projects",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Projects are temporary efforts to make a specific result. A project has a start, a goal, and an end. It sits under Daily Life & Behavior.",
+        "Source: none yet; standard project management reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_habits_what_ha",
+      "nodeId": "entity_habits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Habits and Routines are repeated actions that become automatic. A habit is one action. A routine is a sequence of actions. It sits under Daily Life & Behavior.",
+        "Source: none yet; standard psychology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_econ_institutions_what_ha",
+      "nodeId": "entity_econ_institutions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Economic Institutions are the rules and organizations that shape how goods and money move. Banks, markets, and property rules are institutions. It sits under Institutions & Governance.",
+        "Source: none yet; standard economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_values_what_ha",
+      "nodeId": "entity_values",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Values and Norms are the shared ideas of what is good and what is expected. A value is a belief about what matters. A norm is a rule of behavior. It sits under Culture & Meaning.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_history_memory_what_ha",
+      "nodeId": "entity_history_memory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "History and Collective Memory is how a group remembers its past. History is the record. Collective memory is the shared story. It sits under Culture & Meaning.",
+        "Source: none yet; standard history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electronics_what_ha",
+      "nodeId": "entity_electronics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electronics is the use of circuits that control the flow of electrons. Components include resistors, capacitors, and transistors. It sits under Technology & Tools.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fire_harness_what_ha",
+      "nodeId": "entity_fire_harness",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fire and Energy Harnessing is the control of combustion and other energy releases for human use. Fire is the oldest form. It sits under Technology & Tools.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genetic_eng_what_ha",
+      "nodeId": "entity_genetic_eng",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genetic Engineering is the direct change of an organism's DNA. It is used in medicine, agriculture, and research. It sits under Technology & Tools.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_systems_thinking_what_mt",
+      "nodeId": "entity_systems_thinking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Systems Thinking looks at a whole as parts that affect each other. A change in one part changes the others. It sits under Methods.",
+        "Source: none yet; standard systems reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_risk_analysis_what_mt",
+      "nodeId": "entity_risk_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Risk Analysis estimates how likely a bad outcome is and how bad it would be. It is used before a decision. It sits under Methods.",
+        "Source: none yet; standard decision reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_observation_what_mt",
+      "nodeId": "entity_observation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Observation is the careful watching and recording of what happens. It is the first step of the scientific method. It sits under Methods.",
+        "Source: none yet; standard scientific method reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_surveys_what_mt",
+      "nodeId": "entity_surveys",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Surveys and Longitudinal Studies collect answers from people over time. A survey asks once. A longitudinal study follows the same people. It sits under Methods.",
+        "Source: none yet; standard research methods reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_operations_research_what_mt",
+      "nodeId": "entity_operations_research",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Operations Research uses mathematical models to improve decisions. It is used in logistics, scheduling, and resource allocation. It sits under Methods.",
+        "Source: none yet; standard operations research reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dna_seq_what_mt",
+      "nodeId": "entity_dna_seq",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "DNA Sequencing determines the order of bases in a DNA molecule. Sanger sequencing and next-generation sequencing are methods. It sits under Methods.",
+        "Source: none yet; standard molecular biology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_control_theory_what_mt",
+      "nodeId": "entity_control_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Control Theory is the study of how to make a system follow a desired behavior. A feedback loop measures the output and adjusts the input. It sits under Methods.",
+        "Source: none yet; standard control engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biomes_what_pw",
+      "nodeId": "entity_biomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A biome is a large region with a characteristic climate, plants, and animals. Forests, deserts, and tundra are biomes. It sits under Geography & Place.",
+        "Source: none yet; standard ecology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_astrochemistry_what_pw",
+      "nodeId": "entity_astrochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Astrochemistry is the study of chemical reactions in space. It covers the molecules found in interstellar clouds and planetary atmospheres. It sits under Astronomy.",
+        "Source: none yet; standard astronomy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_remote_sensing_what_pw",
+      "nodeId": "entity_remote_sensing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Remote Sensing is the gathering of information about the Earth from a distance. Satellites and aircraft carry the sensors. It sits under Earth Sciences.",
+        "Source: none yet; standard earth science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_earth_materials_what_pw",
+      "nodeId": "entity_earth_materials",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Earth Materials are the rocks, minerals, and sediments that make up the solid Earth. They are studied by geology. It sits under Earth Sciences.",
+        "Source: none yet; standard geology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biophysics_what_ls",
+      "nodeId": "entity_biophysics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biophysics applies the methods of physics to living systems. It covers the mechanics of molecules and the electrical behavior of cells. It sits under Life Sciences.",
+        "Source: none yet; standard biophysics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_molecular_biology_what_ls",
+      "nodeId": "entity_molecular_biology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Molecular Biology studies the molecules that carry out life, especially DNA, RNA, and proteins. It sits under Life Sciences.",
+        "Source: none yet; standard molecular biology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_zoology_what_ls",
+      "nodeId": "entity_zoology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Zoology is the study of animals. It covers their structure, behavior, and classification. It sits under Life Sciences.",
+        "Source: none yet; standard biology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_anatomy_what_ls",
+      "nodeId": "entity_anatomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Anatomy is the study of the structure of living things. It describes organs, tissues, and how they are arranged. It sits under Life Sciences.",
+        "Source: none yet; standard anatomy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_marine_biology_what_ls",
+      "nodeId": "entity_marine_biology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marine Biology is the study of life in the ocean. It covers fish, invertebrates, and marine plants. It sits under Life Sciences.",
+        "Source: none yet; standard marine biology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_halting_what_lee8",
+      "nodeId": "entity_halting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The halting problem asks whether a given Turing machine halts on a particular input. It is undecidable. It sits under Turing Machines.",
+        "Source: Jeff Erickson, Models of Computation, Lecture 7: Undecidability. https://jeffe.cs.illinois.edu/teaching/algorithms/models/07-undecidable.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_complexity_classes_what_lee8",
+      "nodeId": "entity_complexity_classes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Complexity classes group problems by the resources the most efficient algorithms need. P holds problems with polynomial-time algorithms. NP holds problems a nondeterministic algorithm could solve in polynomial time. It sits under Turing Machines.",
+        "Source: OpenStax Introduction to Computer Science, 3.6 Computer Science Theory. https://openstax.org/books/introduction-computer-science/pages/3-6-computer-science-theory Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_big_o_what_lee8",
+      "nodeId": "entity_big_o",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Asymptotic notation describes how a function behaves as its input grows. Big-O is an upper bound. Big-Omega is a lower bound. Big-Theta is a tight bound. It sits under Algorithm Analysis.",
+        "Source: University of Hawai\u02bbi ICS 311 Review, Chapter 3 Notes: Growth of Functions. http://courses.ics.hawaii.edu/ReviewICS311/morea/030.growth/reading-notes.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_master_theorem_what_lee8",
+      "nodeId": "entity_master_theorem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The master theorem solves recurrences of the form T(n) = a\u00b7T(n/b) + O(n^d). It gives the running time of divide-and-conquer algorithms. It sits under Algorithm Analysis.",
+        "Source: Stanford CS 161, Lecture 3: Solving Recurrences. https://stanford-cs161.github.io/winter2025/assets/files/lecture3-notes.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bst_what_lee8",
+      "nodeId": "entity_bst",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A binary search tree is a binary tree where every value in a node's left subtree is smaller than the node's value and every value in its right subtree is larger. It sits under Tree Structures.",
+        "Source: Pat Morin, Open Data Structures, 6.2 BinarySearchTree. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_merge_sort_what_lee8",
+      "nodeId": "entity_merge_sort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Merge sort divides the data into sublists until each sublist is one element, then merges adjacent sorted sublists. It sits under Sorting Algorithms.",
+        "Source: OpenStax Introduction to Computer Science, 3.5 Sample Algorithms by Problem. https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quicksort_what_lee8",
+      "nodeId": "entity_quicksort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quicksort partitions data around a pivot, then sorts each part recursively. It is in-place. It sits under Sorting Algorithms.",
+        "Source: OpenStax Introduction to Computer Science, 3.5 Sample Algorithms by Problem. https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_divide_conquer_what_lee8",
+      "nodeId": "entity_divide_conquer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A divide-and-conquer algorithm breaks a problem into smaller subproblems, solves each, and combines the results. Merge sort is an example. It sits under Algorithm Design Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 3.4 Algorithmic Paradigms. https://openstax.org/books/introduction-computer-science/pages/3-4-algorithmic-paradigms Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dynamic_prog_what_lee8",
+      "nodeId": "entity_dynamic_prog",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dynamic programming solves a problem by breaking it into subproblems and reusing the results of subproblems that come up more than once. It sits under Algorithm Design Paradigms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 3: Dynamic Programming. https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_shortest_path_what_lee8",
+      "nodeId": "entity_shortest_path",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The shortest path problem asks for the path from a source to a target whose edge weights add up to the smallest total. Dijkstra's algorithm is one method. It sits under Graph Algorithms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 8: Shortest Paths. https://jeffe.cs.illinois.edu/teaching/algorithms/book/08-sssp.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tcpip_what_lee8",
+      "nodeId": "entity_tcpip",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Internet architecture is a stack of protocols: network protocols at the bottom, IP above them, TCP and UDP as transport, and application protocols such as HTTP on top. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 1.3.5 Internet Architecture. https://book.systemsapproach.org/foundation/architecture.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_processes_threads_what_lee8",
+      "nodeId": "entity_processes_threads",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A process is an instance of a program being executed. A process may have one or more threads. Threads are the operating system's unit of concurrency. It sits under Operating Systems.",
+        "Source: OpenStax Introduction to Computer Science, 6.3 Processes and Concurrency. https://openstax.org/books/introduction-computer-science/pages/6-3-processes-and-concurrency Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_virtual_memory_what_lee8",
+      "nodeId": "entity_virtual_memory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Virtual memory gives each process its own view of memory. The operating system translates each process memory request into a region of physical memory. It sits under Memory Hierarchy.",
+        "Source: OpenStax Introduction to Computer Science, 6.4 Memory Management. https://openstax.org/books/introduction-computer-science/pages/6-4-memory-management Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_consensus_what_lee8",
+      "nodeId": "entity_consensus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Consensus algorithms allow a collection of machines to work as a coherent group that can survive the failures of some members. Raft and Paxos are examples. It sits under Distributed Systems.",
+        "Source: Diego Ongaro and John Ousterhout, In Search of an Understandable Consensus Algorithm. https://raft.github.io/raft.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mapreduce_what_lee8",
+      "nodeId": "entity_mapreduce",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "MapReduce is a programming model for processing large data sets. A map function processes key/value pairs. A reduce function merges values for the same key. It sits under Distributed Systems.",
+        "Source: Jeffrey Dean and Sanjay Ghemawat, MapReduce, OSDI 2004. https://research.google.com/archive/mapreduce-osdi04.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_microeconomics_what_wp",
+      "nodeId": "entity_microeconomics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Microeconomics studies the decisions of individuals and firms. It covers supply, demand, and price. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics textbook. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_macroeconomics_what_wp",
+      "nodeId": "entity_macroeconomics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Macroeconomics studies the economy as a whole. It covers growth, inflation, and unemployment. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics textbook. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gdp_what_wp",
+      "nodeId": "entity_gdp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "GDP is the total value of goods and services produced in a country in a period. Growth is the change in GDP over time. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics textbook. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trades_crafts_what_wp",
+      "nodeId": "entity_trades_crafts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Trades and crafts are skilled work done by hand or with tools. Carpentry, plumbing, and welding are trades. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_white_collar_what_wp",
+      "nodeId": "entity_white_collar",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "White-collar professions are office and professional work. Lawyers, accountants, and managers are white-collar. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_service_roles_what_wp",
+      "nodeId": "entity_service_roles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Service roles provide a service rather than a product. Retail, hospitality, and healthcare are service roles. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quality_control_what_wp",
+      "nodeId": "entity_quality_control",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quality Control checks that a product meets a standard. Inspection and testing are methods. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mass_production_what_wp",
+      "nodeId": "entity_mass_production",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mass Production makes large numbers of the same item. Assembly lines are a method. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_machining_what_wp",
+      "nodeId": "entity_machining",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Machining removes material from a workpiece to shape it. Lathes, mills, and drills are machines. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_injection_molding_what_wp",
+      "nodeId": "entity_injection_molding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Injection Molding forces melted plastic into a mold. The part hardens and is ejected. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crop_cultivation_what_wp",
+      "nodeId": "entity_crop_cultivation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Crop Cultivation is the growing of plants for food or fiber. Soil, water, and climate set the limits. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_livestock_what_wp",
+      "nodeId": "entity_livestock",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Livestock and Pastoralism is the raising of animals for food or fiber. Cattle, sheep, and poultry are livestock. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_residential_building_what_wp",
+      "nodeId": "entity_residential_building",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Residential and Commercial Building is the construction of houses and offices. Codes and materials set the rules. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard construction reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_roads_bridges_what_wp",
+      "nodeId": "entity_roads_bridges",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Roads, Bridges and Tunnels are the paths that move people and goods. Design and load set the limits. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard civil engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mining_what_wp",
+      "nodeId": "entity_mining",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mining and Quarrying removes minerals and rock from the earth. Open-pit and underground are methods. It sits under Resource Extraction.",
+        "Source: none yet; standard geology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_oil_gas_what_wp",
+      "nodeId": "entity_oil_gas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Oil and Gas Drilling extracts petroleum and natural gas from underground. Wells and pipelines are the path. It sits under Resource Extraction.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fossil_fuels_what_wp",
+      "nodeId": "entity_fossil_fuels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fossil Fuels are coal, oil, and natural gas. They are burned to release energy. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_power_what_wp",
+      "nodeId": "entity_nuclear_power",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear Power uses the energy released by splitting or fusing atoms. Reactors control the reaction. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_renewables_what_wp",
+      "nodeId": "entity_renewables",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Renewables are energy sources that are not depleted by use. Solar, wind, and hydro are renewables. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_retail_wholesale_what_wp",
+      "nodeId": "entity_retail_wholesale",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Retail and Wholesale move goods from makers to buyers. Retail sells to the public. Wholesale sells to other businesses. It sits under Services and Trade.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_state_space_what_lee9",
+      "nodeId": "entity_state_space",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A state space is the set of all possible states in a problem. Searching it means starting from an initial state and applying actions until a goal state is reached. It sits under Artificial Intelligence.",
+        "Source: UC Berkeley CS188, 1.2 State Spaces and Search Problems. https://inst.eecs.berkeley.edu/~cs188/textbook/search/state.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heuristic_search_what_lee9",
+      "nodeId": "entity_heuristic_search",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A heuristic estimates how far a state is from a goal. Heuristic search uses those estimates to steer toward a goal. A* combines the cost of reaching a state with the estimated cost remaining. It sits under Artificial Intelligence.",
+        "Source: UC Berkeley CS188, 1.4 Informed Search. https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supervised_what_lee9",
+      "nodeId": "entity_supervised",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supervised learning teaches a model to predict known labels from inputs, using examples whose features are paired with the target label. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, Introduction. https://d2l.ai/chapter_introduction/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_unsupervised_what_lee9",
+      "nodeId": "entity_unsupervised",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Unsupervised learning extracts structure from data that has no labels. Clustering and dimensionality reduction are methods. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, Introduction. https://d2l.ai/chapter_introduction/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reinforcement_what_lee9",
+      "nodeId": "entity_reinforcement",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In reinforcement learning, an agent observes its environment, chooses an action, and receives a reward. The agent's actions change the future states. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, Introduction. https://d2l.ai/chapter_introduction/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gradient_descent_what_lee9",
+      "nodeId": "entity_gradient_descent",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gradient descent trains a model by repeatedly computing the gradient of its loss and changing the parameters in the opposite direction. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, 9.1 Landscapes and Gradient Descent. https://d2l.ai/chapter_optimization/gd.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_llms_what_lee9",
+      "nodeId": "entity_llms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A large language model is a neural network that takes preceding text as input and assigns probabilities to possible next words. It can generate new text. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 1. https://web.stanford.edu/~jurafsky/slp3/1.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_embeddings_what_lee9",
+      "nodeId": "entity_embeddings",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A word embedding represents the meaning of a word as a vector. It can be learned from patterns in how words are distributed. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 5. https://web.stanford.edu/~jurafsky/slp3/5.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_object_detection_what_lee9",
+      "nodeId": "entity_object_detection",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Object detection identifies the categories of objects in an image and finds where each object is located. It marks them with bounding boxes. It sits under Computer Vision.",
+        "Source: Dive into Deep Learning, 20.3 Object Detection and Bounding Boxes. https://d2l.ai/chapter_computer-vision/bounding-box.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_segmentation_what_lee9",
+      "nodeId": "entity_segmentation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Semantic segmentation divides an image into regions belonging to different classes by labeling individual pixels. It sits under Computer Vision.",
+        "Source: Dive into Deep Learning, 20.9 Semantic Segmentation. https://d2l.ai/chapter_computer-vision/semantic-segmentation-and-dataset.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_slam_what_lee9",
+      "nodeId": "entity_slam",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Simultaneous localization and mapping is the problem a moving robot solves when it builds a map of an unknown environment and works out where it is relative to that map. It sits under Robotics and Control.",
+        "Source: Andrew Davison, Imperial College London, Robotics Lecture 8: SLAM. http://www.doc.ic.ac.uk/~ajd/Robotics/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pid_what_lee9",
+      "nodeId": "entity_pid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A PID controller computes a control signal from three terms: proportional to the error, proportional to the integral of the error, and proportional to the derivative of the error. It sits under Robotics and Control.",
+        "Source: FBSwiki, Feedback Systems (\u00c5str\u00f6m and Murray), Chapter 10 PID Control. http://fbswiki.org/wiki/index.php/PID_Control Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_path_planning_what_lee9",
+      "nodeId": "entity_path_planning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Path planning finds a path between a starting configuration and a goal that avoids collisions. It sits under Robotics and Control.",
+        "Source: Lynch and Park, Modern Robotics, Chapter 10 Motion Planning. http://modernrobotics.org Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_action_potentials_what_lee9",
+      "nodeId": "entity_action_potentials",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An action potential is a brief reversal of a neuron's resting membrane voltage that carries a signal from the neuron's input side to the end of its axon. It sits under Biological Neural Computation.",
+        "Source: OpenStax Biology 2e, 35.2 How Neurons Communicate. https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_synapses_what_lee9",
+      "nodeId": "entity_synapses",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Synapses are specialized junctions where one neuron receives messages from another. At a chemical synapse the sending neuron releases neurotransmitters. It sits under Biological Neural Computation.",
+        "Source: OpenStax Biology 2e, 35.2 How Neurons Communicate. https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fault_tolerance_what_lee9",
+      "nodeId": "entity_fault_tolerance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fault tolerance is the ability of a system to keep working when some of its parts fail. It is a core problem of distributed systems. It sits under Distributed Systems.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Introduction to Distributed Systems. https://pages.cs.wisc.edu/~remzi/OSTEP/dist-intro.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cloud_computing_what_lee9",
+      "nodeId": "entity_cloud_computing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cloud computing is a model for enabling on-demand network access to a shared pool of computing resources. NIST lists five essential characteristics. It sits under Distributed Systems.",
+        "Source: OpenStax Foundations of Information Systems, 7.1 Fundamentals of Cloud Computing. https://openstax.org/books/foundations-information-systems/pages/7-1-fundamentals-of-cloud-computing Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blockchain_what_lee9",
+      "nodeId": "entity_blockchain",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blockchain is a way of recording transactions that uses a chain of blocks. Once a block is full, it is linked to the previous one. It sits under Distributed Systems.",
+        "Source: OpenStax Introduction to Computer Science, 2.3 Evolving Architectures. https://openstax.org/books/introduction-computer-science/pages/2-3-evolving-architectures-into-useable-products Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_universal_tm_what_lee10",
+      "nodeId": "entity_universal_tm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A universal Turing machine is a single Turing machine that can simulate any other Turing machine. Its input encodes both an arbitrary machine and an input string. It sits under Turing Machines.",
+        "Source: Jeff Erickson, Models of Computation, Lecture 6. https://jeffe.cs.illinois.edu/teaching/algorithms/models/06-turing-machines.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reductions_what_lee10",
+      "nodeId": "entity_reductions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A reduction solves a problem by transforming it into another problem that already has a solution. Reductions also relate the difficulty of problems. It sits under Turing Machines.",
+        "Source: OpenStax Introduction to Computer Science, 3.4 Algorithmic Paradigms. https://openstax.org/books/introduction-computer-science/pages/3-4-algorithmic-paradigms Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_correctness_what_lee10",
+      "nodeId": "entity_correctness",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Correctness asks whether the outputs an algorithm produces match the expected results across the range of possible inputs. It sits under Algorithm Analysis.",
+        "Source: OpenStax Introduction to Computer Science, 3.2 Algorithm Design and Discovery. https://openstax.org/books/introduction-computer-science/pages/3-2-algorithm-design-and-discovery Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_amortized_analysis_what_lee10",
+      "nodeId": "entity_amortized_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Amortized analysis bounds the cost of a typical operation over a sequence of operations rather than the worst case of any single one. It sits under Algorithm Analysis.",
+        "Source: Jeff Erickson, Algorithms lecture notes, Lecture 9: Amortized Analysis. https://jeffe.cs.illinois.edu/teaching/algorithms/notes/09-amortize.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_avl_rb_what_lee10",
+      "nodeId": "entity_avl_rb",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Self-balancing trees are binary search trees that keep their height small as items are added and removed. AVL trees and red-black trees are examples. It sits under Tree Structures.",
+        "Source: Pat Morin, Open Data Structures, Chapter 9 Red-Black Trees. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heaps_what_lee10",
+      "nodeId": "entity_heaps",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A heap is a special kind of binary tree used to implement a priority queue. The smallest value is at the root. It sits under Tree Structures.",
+        "Source: Pat Morin, Open Data Structures, Chapter 10 Heaps. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tries_what_lee10",
+      "nodeId": "entity_tries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A trie stores keys by the parts they are made of, so that the path from the root spells out the key. It sits under Tree Structures.",
+        "Source: Pat Morin, Open Data Structures, 13.1 BinaryTrie. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_union_find_what_lee10",
+      "nodeId": "entity_union_find",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Union-find maintains a collection of disjoint sets. It supports MakeSet, Find, and Union. It sits under Tree Structures.",
+        "Source: Jeff Erickson, Algorithms lecture notes, Lecture 11: Disjoint Sets. https://jeffe.cs.illinois.edu/teaching/algorithms/notes/11-unionfind.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_b_trees_what_lee10",
+      "nodeId": "entity_b_trees",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A B-tree is a generalization of binary trees that is efficient in external memory. All leaves have the same depth. It sits under Tree Structures.",
+        "Source: Pat Morin, Open Data Structures, 14.2 B-Trees. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comparison_sorts_what_lee10",
+      "nodeId": "entity_comparison_sorts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A comparison sort orders a list by comparing elements with one another. No comparison sort can avoid roughly n log n comparisons in the worst case. It sits under Sorting Algorithms.",
+        "Source: Jeff Erickson, Algorithms lecture notes, Lecture 12: Lower Bounds. https://jeffe.cs.illinois.edu/teaching/algorithms/notes/12-lowerbounds.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_non_comparison_what_lee10",
+      "nodeId": "entity_non_comparison",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Non-comparison sorts order data without comparing elements. Counting sort and radix sort are examples. It sits under Sorting Algorithms.",
+        "Source: Pat Morin, Open Data Structures, 11.2 Counting Sort and Radix Sort. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heapsort_what_lee10",
+      "nodeId": "entity_heapsort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heapsort adds all elements to a binary heap, then returns them in sorted order by repeatedly removing elements. Its running time is O(N log N). It sits under Sorting Algorithms.",
+        "Source: Pat Morin, Open Data Structures, 11.1.3 Heap-sort. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_insertion_sort_what_lee10",
+      "nodeId": "entity_insertion_sort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Insertion sort builds up a sorted section of the list one element at a time. Its worst-case running time is O(n\u00b2). It sits under Sorting Algorithms.",
+        "Source: University of Toronto CSC110, 18.3 Insertion Sort. https://www.teach.cs.toronto.edu/~csc110y/fall/notes/18-sorting/03-insertion-sort.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radix_sort_what_lee10",
+      "nodeId": "entity_radix_sort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radix sort sorts w-bit integers by running counting sort several times, sorting d bits at a time. It sits under Sorting Algorithms.",
+        "Source: Pat Morin, Open Data Structures, 11.2.2 Radix-Sort. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_approximation_what_lee10",
+      "nodeId": "entity_approximation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An approximation algorithm finds a solution that is provably close to the best one for a problem that is too hard to solve exactly. It sits under Algorithm Design Paradigms.",
+        "Source: Jeff Erickson, Algorithms lecture notes, J: Approximation Algorithms. https://jeffe.cs.illinois.edu/teaching/algorithms/notes/J-approx.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_backtracking_what_lee10",
+      "nodeId": "entity_backtracking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A backtracking algorithm tries to construct a solution one piece at a time. Whenever it must choose, it tries every alternative and chooses the best. It sits under Algorithm Design Paradigms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 2: Backtracking. https://jeffe.cs.illinois.edu/teaching/algorithms/book/02-backtracking.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_greedy_what_lee10",
+      "nodeId": "entity_greedy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A greedy algorithm solves a problem by repeatedly applying a simple rule to select the next element, choosing by immediate benefit. It sits under Algorithm Design Paradigms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 4: Greedy Algorithms. https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_randomized_what_lee10",
+      "nodeId": "entity_randomized",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Randomized algorithms make random choices that are independent of the data. They are analyzed by their average or expected running times. It sits under Algorithm Design Paradigms.",
+        "Source: Pat Morin, Open Data Structures, 1.3 Mathematical Background. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bfs_dfs_what_lee10",
+      "nodeId": "entity_bfs_dfs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Breadth-first search and depth-first search are two ways of exploring a graph from a starting vertex. BFS uses a queue. DFS uses a stack. It sits under Graph Algorithms.",
+        "Source: Pat Morin, Open Data Structures, 12.3 Graph Traversal. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mst_what_lee10",
+      "nodeId": "entity_mst",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A minimum spanning tree is a lowest-cost way to connect all the vertices of a weighted graph. Kruskal's algorithm and Prim's algorithm are the two canonical greedy algorithms. It sits under Graph Algorithms.",
+        "Source: OpenStax Introduction to Computer Science, 3.5 Sample Algorithms by Problem. https://openstax.org/books/introduction-computer-science/pages/3-5-sample-algorithms-by-problem Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_topological_sort_what_lee10",
+      "nodeId": "entity_topological_sort",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A topological ordering of a directed graph is a total order on its vertices such that for every edge from u to v, u comes before v. It sits under Graph Algorithms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 6: Depth-First Search, 6.6 Topological Sort. https://jeffe.cs.illinois.edu/teaching/algorithms/book/06-dfs.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_network_flow_what_lee10",
+      "nodeId": "entity_network_flow",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In the maximum flow problem, the input is a directed graph with a source and a target. The problem asks for the maximum rate at which some resource can be moved from source to target. It sits under Graph Algorithms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 10: Maximum Flows & Minimum Cuts. https://jeffe.cs.illinois.edu/teaching/algorithms/book/10-maxflow.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_graph_coloring_what_lee10",
+      "nodeId": "entity_graph_coloring",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A proper k-coloring of a graph assigns one of k colors to each vertex so that every edge has two different colors at its endpoints. It sits under Graph Algorithms.",
+        "Source: Jeff Erickson, Algorithms, Chapter 12: NP-Hardness, Graph Coloring. https://jeffe.cs.illinois.edu/teaching/algorithms/book/12-nphard.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lexing_parsing_what_lee10",
+      "nodeId": "entity_lexing_parsing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Scanning groups source code into tokens. Parsing turns that sequence of tokens into a syntax tree. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 4: Scanning. https://craftinginterpreters.com/scanning.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ir_what_lee10",
+      "nodeId": "entity_ir",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An intermediate representation is a form in which a compiler stores the code in the middle of its pipeline. It is not tightly tied to the source language or the target machine. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 2. https://craftinginterpreters.com/a-map-of-the-territory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_jit_what_lee10",
+      "nodeId": "entity_jit",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Just-in-time compilation compiles a program to native machine code on the end user's machine when the program is loaded. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 2. https://craftinginterpreters.com/a-map-of-the-territory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gc_what_lee10",
+      "nodeId": "entity_gc",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Garbage collection automatically reclaims memory that a program no longer uses. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 26: Garbage Collection. https://craftinginterpreters.com/garbage-collection.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_code_optimization_what_lee10",
+      "nodeId": "entity_code_optimization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Optimization changes a program so that it runs more efficiently while keeping its meaning. Constant folding is an example. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 2. https://craftinginterpreters.com/a-map-of-the-territory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_code_generation_what_lee10",
+      "nodeId": "entity_code_generation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Code generation is the last step of a compiler, converting the program into a form the machine can actually run. It sits under Compilers and Interpreters.",
+        "Source: Robert Nystrom, Crafting Interpreters, Chapter 2. https://craftinginterpreters.com/a-map-of-the-territory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_type_checking_what_lee10",
+      "nodeId": "entity_type_checking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Type checking tests for type mismatches in a program. It is part of semantic analysis. It sits under Compilers and Interpreters.",
+        "Source: OpenStax Introduction to Computer Science, 7.4 Programming Language Implementation. https://openstax.org/books/introduction-computer-science/pages/7-4-programming-language-implementation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_imperative_what_lee10",
+      "nodeId": "entity_imperative",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Imperative languages emphasize a tell-the-computer-what-to-do approach. Pascal and C are imperative. It sits under Programming Languages and Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 7.1 Programming Language Foundations. https://openstax.org/books/introduction-computer-science/pages/7-1-programming-language-foundations Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_oop_what_lee10",
+      "nodeId": "entity_oop",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Object-oriented programming designs software around classes and objects. Encapsulation, inheritance, and polymorphism are its main principles. It sits under Programming Languages and Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 7.3 Alternative Programming Models. https://openstax.org/books/introduction-computer-science/pages/7-3-alternative-programming-models Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_functional_what_lee10",
+      "nodeId": "entity_functional",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Functional programming builds programs by composing functions. A pure function returns the same result every time given the same arguments. It sits under Programming Languages and Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 7.3 Alternative Programming Models. https://openstax.org/books/introduction-computer-science/pages/7-3-alternative-programming-models Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_type_systems_what_lee10",
+      "nodeId": "entity_type_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The data types of a language are the legal kinds of data it can manipulate. Languages differ in how strictly they enforce types. It sits under Programming Languages and Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 7.2 Programming Language Constructs. https://openstax.org/books/introduction-computer-science/pages/7-2-programming-language-constructs Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_logic_programming_what_lee10",
+      "nodeId": "entity_logic_programming",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Logic-based programming languages incorporate a syntax to represent facts and rules. Prolog is the most common. It sits under Programming Languages and Paradigms.",
+        "Source: OpenStax Introduction to Computer Science, 7.1 Programming Language Foundations. https://openstax.org/books/introduction-computer-science/pages/7-1-programming-language-foundations Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_containers_what_lee10",
+      "nodeId": "entity_containers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A virtual machine monitor sits between one or more operating systems and the hardware. A container isolates an application so it can run independently of physical resources. It sits under Operating Systems.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Virtual Machine Monitors. https://pages.cs.wisc.edu/~remzi/OSTEP/vmm-intro.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scheduling_what_lee10",
+      "nodeId": "entity_scheduling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CPU scheduling decides which process or job runs next on the processor. FIFO is the most basic policy. It sits under Operating Systems.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Scheduling: Introduction. https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_deadlocks_what_lee10",
+      "nodeId": "entity_deadlocks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A deadlock occurs when a set of threads are blocked forever, waiting for each other to release resources. It sits under Operating Systems.",
+        "Source: OpenStax Introduction to Computer Science, 6.3 Processes and Concurrency. https://openstax.org/books/introduction-computer-science/pages/6-3-processes-and-concurrency Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_i_o_and_device_drivers_what_lee10",
+      "nodeId": "entity_i_o_and_device_drivers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A device driver's routines interact directly with specific device types. They initialize the device, request I/O, and respond to interrupts. It sits under Operating Systems.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, I/O Devices. https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kernel_what_lee10",
+      "nodeId": "entity_kernel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The kernel is the program that is running at all times on the computer and provides basic services for all parts of the operating system. It sits under Operating Systems.",
+        "Source: OpenStax Introduction to Computer Science, 6.1 What Is an Operating System? https://openstax.org/books/introduction-computer-science/pages/6-1-what-is-an-operating-system Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_system_calls_what_lee10",
+      "nodeId": "entity_system_calls",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A system call is a request that arises from user mode and asks the kernel to perform a specific action. It sits under Operating Systems.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, Introduction. https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_osi_what_lee10",
+      "nodeId": "entity_osi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The OSI model partitions network functionality into seven layers. It is a reference model. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 1.3.4 OSI Model. https://book.systemsapproach.org/foundation/architecture.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_packet_switching_what_lee10",
+      "nodeId": "entity_packet_switching",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In a datagram network, every packet contains the complete destination address. Any switch that receives it can decide how to get it to its destination. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 3.1 Switching Basics. https://book.systemsapproach.org/internetworking/switching.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dns_http_what_lee10",
+      "nodeId": "entity_dns_http",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Domain Name System translates host names into host addresses. HTTP is the protocol that lets web browsers request pages from web servers. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 9.3 Infrastructure Applications. https://book.systemsapproach.org/applications/infrastructure.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ip_addressing_what_lee10",
+      "nodeId": "entity_ip_addressing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "IP defines its own global address space. IP addresses are hierarchical: a network part and a host part. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 3.3 Internet (IP). https://book.systemsapproach.org/internetworking/basic-ip.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nat_what_lee10",
+      "nodeId": "entity_nat",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Network Address Translation lets many hosts in a local network be represented by a single public IP address. It sits under Computer Networking.",
+        "Source: UC Berkeley CS 168 Textbook, NAT. https://textbook.cs168.io/end-to-end/nat.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sockets_what_lee10",
+      "nodeId": "entity_sockets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A socket is the point where a local application process attaches to the network. The socket interface defines operations for creating a socket and sending and receiving messages. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 1.4.1 Socket API. https://book.systemsapproach.org/foundation/software.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_routers_what_lee10",
+      "nodeId": "entity_routers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A router is a device that forwards data packets to the appropriate parts of a computer network. A switch connects components within a local network. It sits under Computer Networking.",
+        "Source: OpenStax Foundations of Information Systems, 5.1 The Importance of Network Security. https://openstax.org/books/foundations-information-systems/pages/5-1-the-importance-of-network-security Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_routing_protocols_what_lee10",
+      "nodeId": "entity_routing_protocols",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Routing is the process by which forwarding tables are built. The two main classes of routing protocols are distance vector and link state. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 3.4 Routing. https://book.systemsapproach.org/internetworking/routing.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ethernet_what_lee10",
+      "nodeId": "entity_ethernet",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ethernet is a multiple-access network technology in which nodes send and receive frames over a shared link. Modern Ethernet links are largely point to point. It sits under Computer Networking.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, Ethernet. https://book.systemsapproach.org/direct/ethernet.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_engineering_what_lee10",
+      "nodeId": "entity_software_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The IEEE defines software engineering as the application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 9.1 Software Engineering Fundamentals. https://openstax.org/books/introduction-computer-science/pages/9-1-software-engineering-fundamentals Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_human_computer_what_lee10",
+      "nodeId": "entity_human_computer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Human\u2013computer interaction is the process through which people operate and engage with computer systems. It covers the design and use of interfaces. It sits under Software.",
+        "Source: Wikipedia, Human\u2013computer interaction. https://en.wikipedia.org/wiki/Human%E2%80%93computer_interaction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_apis_what_lee10",
+      "nodeId": "entity_apis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An application programming interface is a set of rules and tools that allows different software applications to communicate with each other. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 6.2 Fundamental OS Concepts. https://openstax.org/books/introduction-computer-science/pages/6-2-fundamental-os-concepts Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_testing_what_lee10",
+      "nodeId": "entity_software_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The purpose of testing is to verify that the software being developed delivers on the requirements without unintended errors. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 9.3 Special Topics. https://openstax.org/books/introduction-computer-science/pages/9-3-special-topics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_architecture_what_lee10",
+      "nodeId": "entity_software_architecture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A software architecture provides a high-level overview of a software system. It describes the system's major components and their interrelationships. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 9.2 Software Engineering Process. https://openstax.org/books/introduction-computer-science/pages/9-2-software-engineering-process Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_design_patterns_what_lee10",
+      "nodeId": "entity_design_patterns",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A design pattern is a reusable solution to a design problem that software engineers repeatedly encounter. The Singleton pattern is an example. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 9.3 Special Topics. https://openstax.org/books/introduction-computer-science/pages/9-3-special-topics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_open_source_software_what_lee10",
+      "nodeId": "entity_open_source_software",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Open-source software provides access to the underlying code and generally allows the code to be reused and modified. It sits under Software.",
+        "Source: OpenStax Introduction to Computer Science, 9.3 Special Topics. https://openstax.org/books/introduction-computer-science/pages/9-3-special-topics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_von_neumann_what_lee10",
+      "nodeId": "entity_von_neumann",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Von Neumann model describes what happens when a program runs. The processor fetches an instruction, decodes it, and executes it, then moves on to the next. It sits under CPU Architecture.",
+        "Source: Arpaci-Dusseau, Operating Systems: Three Easy Pieces, 2 Introduction. https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_isa_what_lee10",
+      "nodeId": "entity_isa",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The instruction set architecture is the set of instructions recognized by each processor family. x86-64 and ARM are examples. It sits under CPU Architecture.",
+        "Source: OpenStax Introduction to Computer Science, 5.2 Computer Levels of Abstraction. https://openstax.org/books/introduction-computer-science/pages/5-2-computer-levels-of-abstraction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pipelining_what_lee10",
+      "nodeId": "entity_pipelining",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pipelining divides the processor's work on each instruction into phases. Different phases work on different instructions at the same time. It sits under CPU Architecture.",
+        "Source: OpenStax Introduction to Computer Science, 5.6 Processor Architectures. https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_branch_prediction_what_lee10",
+      "nodeId": "entity_branch_prediction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Branch prediction guesses the next fetch address so a pipelined processor does not stall. A misprediction wastes instruction slots. It sits under CPU Architecture.",
+        "Source: ETH Z\u00fcrich, Digital Design and Computer Architecture, Lecture 15b: Branch Prediction. https://safari.ethz.ch/ddca/spring2025/lib/exe/fetch.php?media=onur-ddca-2025-lecture15b-branch-prediction-afterlecture.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_out_of_order_execution_what_lee10",
+      "nodeId": "entity_out_of_order_execution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Out-of-order execution moves instructions that are not ready out of the way of independent ones. Reservation stations hold the instructions that are not ready. It sits under CPU Architecture.",
+        "Source: ETH Z\u00fcrich, Digital Design and Computer Architecture, Lecture 14: Out-of-Order Execution. https://safari.ethz.ch/ddca/spring2025/lib/exe/fetch.php?media=onur-ddca-2025-lecture14-out-of-order-execution-afterlecture.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_caches_what_lee10",
+      "nodeId": "entity_caches",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cache memory is made of static random access memory. It is very fast, expensive, and small. Processors use more than one level of cache. It sits under Memory Hierarchy.",
+        "Source: OpenStax Introduction to Computer Science, 5.5 Memory Hierarchy. https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ram_what_lee10",
+      "nodeId": "entity_ram",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Random access memory allows the processor to access any part of the memory in any order. DRAM is used for main memory. SRAM is used for cache. It sits under Memory Hierarchy.",
+        "Source: OpenStax Introduction to Computer Science, 5.5 Memory Hierarchy. https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_secondary_storage_what_lee10",
+      "nodeId": "entity_secondary_storage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Secondary storage keeps data persistently. Solid-state drives and hard disk drives are the two main technologies. It sits under Memory Hierarchy.",
+        "Source: OpenStax Introduction to Computer Science, 5.5 Memory Hierarchy. https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_registers_what_lee10",
+      "nodeId": "entity_registers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A register is a memory unit that functions at very high speed. In x86 assembly, any instruction uses only the 16 registers shown in the programmer's view. It sits under Memory Hierarchy.",
+        "Source: OpenStax Introduction to Computer Science, 5.4 Machine-Level Program Representation. https://openstax.org/books/introduction-computer-science/pages/5-4-machine-level-program-representation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cap_what_lee10",
+      "nodeId": "entity_cap",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The CAP Theorem is the idea that there is a fundamental trade-off between consistency, availability, and partition tolerance in a distributed system. It sits under Distributed Systems.",
+        "Source: Seth Gilbert and Nancy Lynch, Perspectives on the CAP Theorem. https://groups.csail.mit.edu/tds/papers/Gilbert/Brewer2.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_replication_what_lee10",
+      "nodeId": "entity_replication",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Replication and Sharding covers two ways a distributed system spreads data. Replication keeps copies of the same data. Sharding splits the records. It sits under Distributed Systems.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_clocks_and_ordering_what_lee10",
+      "nodeId": "entity_clocks_and_ordering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A logical clock orders events in a distributed system without relying on physical time. Lamport's 1978 paper defined this. It sits under Distributed Systems.",
+        "Source: Leslie Lamport, Time, Clocks, and the Ordering of Events in a Distributed System. https://lamport.azurewebsites.net/pubs/time-clocks.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_peer_to_peer_networks_what_lee10",
+      "nodeId": "entity_peer_to_peer_networks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A peer-to-peer network allows a community of users to pool their resources. Individual nodes organize themselves without centralized coordination. It sits under Distributed Systems.",
+        "Source: Peterson and Davie, Computer Networks: A Systems Approach, 9.4.2 Peer-to-Peer Networks. https://book.systemsapproach.org/applications/overlays.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_csp_what_lee10",
+      "nodeId": "entity_csp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In a constraint satisfaction problem, each variable must receive a value from its domain while respecting constraints. It sits under Artificial Intelligence.",
+        "Source: UC Berkeley CS188, 2.1 Constraint Satisfaction Problems. https://inst.eecs.berkeley.edu/~cs188/textbook/csp/csps.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_minimax_what_lee10",
+      "nodeId": "entity_minimax",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Adversarial search deals with problems in which one or more opponents try to stop an agent. In the minimax algorithm, the agent assumes that its opponent always makes the move worst for the agent. It sits under Artificial Intelligence.",
+        "Source: UC Berkeley CS188, 3.2 Minimax. https://inst.eecs.berkeley.edu/~cs188/textbook/games/minimax.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_knowledge_rep_what_lee10",
+      "nodeId": "entity_knowledge_rep",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Knowledge representation concerns how to represent knowledge about a world so that it is easy to acquire, maintain, share, and reason with. It sits under Artificial Intelligence.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, Chapter 16. https://artint.info/3e/html/ArtInt3e.Ch16.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_planning_what_lee10",
+      "nodeId": "entity_planning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Deterministic planning finds a sequence of actions that achieves a goal, starting from a given state. It sits under Artificial Intelligence.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, Chapter 6. https://artint.info/3e/html/ArtInt3e.Ch6.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_expert_systems_what_lee10",
+      "nodeId": "entity_expert_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An expert system aims to capture the knowledge of an expert in a particular domain. MYCIN diagnosed infectious blood diseases. It sits under Artificial Intelligence.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, 1.2 A Brief History. https://artint.info/3e/html/ArtInt3e.Ch1.S2.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_multi_agent_systems_what_lee10",
+      "nodeId": "entity_multi_agent_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A multiagent system is a collection of agents that interact with one another. Each may have its own goals. It sits under Artificial Intelligence.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, Chapter 14. https://artint.info/3e/html/ArtInt3e.Ch14.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ai_alignment_what_lee10",
+      "nodeId": "entity_ai_alignment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The alignment problem is a safety concern that arises when an AI system's goals are not aligned with the long-term survival of humans. It sits under Artificial Intelligence.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, 18.3. https://artint.info/3e/html/ArtInt3e.Ch18.S3.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_self_supervised_learning_what_lee10",
+      "nodeId": "entity_self_supervised_learning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Self-supervised learning creates its own training targets directly from unlabeled data. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, Introduction. https://d2l.ai/chapter_introduction/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_generative_models_what_lee10",
+      "nodeId": "entity_generative_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A generative model learns the distribution of its data well enough to create realistic new samples. A discriminative model maps data to a label. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, Introduction. https://d2l.ai/chapter_introduction/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_decision_trees_what_lee10",
+      "nodeId": "entity_decision_trees",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A decision tree classifies an example by testing it against a sequence of true-or-false conditions. It sits under Machine Learning.",
+        "Source: Poole and Mackworth, Artificial Intelligence: Foundations of Computational Agents, 7.3. https://artint.info/3e/html/ArtInt3e.Ch7.S3.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_support_vector_machines_what_lee10",
+      "nodeId": "entity_support_vector_machines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A multiclass support vector machine is a classifier whose training loss pushes it to give the correct class a higher score than every incorrect class. It sits under Machine Learning.",
+        "Source: Stanford CS231n, Linear Classification. https://cs231n.github.io/linear-classify/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_regression_what_lee10",
+      "nodeId": "entity_regression",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Regression predicts a continuous numerical quantity. Classification assigns an input to one of several discrete categories. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, 2.1 Linear Regression. https://d2l.ai/chapter_linear-regression/linear-regression.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_model_evaluation_what_lee10",
+      "nodeId": "entity_model_evaluation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Evaluating a model checks how well it generalizes. An honest measurement uses independent held-out data. It sits under Machine Learning.",
+        "Source: Dive into Deep Learning, 2.6 Generalization. https://d2l.ai/chapter_linear-regression/generalization.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ner_what_lee10",
+      "nodeId": "entity_ner",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Named entity recognition finds stretches of text that are proper names and tags each one with the type of thing it names. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 9. https://web.stanford.edu/~jurafsky/slp3/9.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_machine_translation_what_lee10",
+      "nodeId": "entity_machine_translation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Machine translation uses computers to translate from one language into another. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 13. https://web.stanford.edu/~jurafsky/slp3/13.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_speech_recognition_what_lee10",
+      "nodeId": "entity_speech_recognition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Automatic speech recognition converts a sound waveform into the string of words that was spoken. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 16. https://web.stanford.edu/~jurafsky/slp3/16.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_information_retrieval_what_lee10",
+      "nodeId": "entity_information_retrieval",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Information retrieval returns documents to a user in response to a query. Ranked retrieval puts those documents in order of estimated relevance. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 11. https://web.stanford.edu/~jurafsky/slp3/11.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_text_classification_what_lee10",
+      "nodeId": "entity_text_classification",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Text classification assigns a category to a piece of writing. Labeling an email as spam is an example. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 4. https://web.stanford.edu/~jurafsky/slp3/4.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_speech_synthesis_what_lee10",
+      "nodeId": "entity_speech_synthesis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Speech synthesis turns written text into an acoustic waveform of spoken words. It sits under Natural Language Processing.",
+        "Source: Jurafsky and Martin, Speech and Language Processing, Chapter 17. https://web.stanford.edu/~jurafsky/slp3/17.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_edge_detection_what_lee10",
+      "nodeId": "entity_edge_detection",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Image filtering computes a new value for each pixel from the values of nearby pixels. Edge detection looks for places where an image's brightness changes sharply. It sits under Computer Vision.",
+        "Source: Richard Szeliski, Computer Vision: Algorithms and Applications, Chapter 4. https://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_image_classification_what_lee10",
+      "nodeId": "entity_image_classification",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Image classification recognizes the category of the main object in an image. It assumes the image has only one major object. It sits under Computer Vision.",
+        "Source: Dive into Deep Learning, Chapter 20 Computer Vision. https://d2l.ai/chapter_computer-vision/index.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_3d_reconstruction_what_lee10",
+      "nodeId": "entity_3d_reconstruction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "3D reconstruction recovers the three-dimensional shape of objects or scenes from images. It uses two or more views or cues such as shading. It sits under Computer Vision.",
+        "Source: Richard Szeliski, Computer Vision: Algorithms and Applications, Chapter 12. https://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_image_processing_what_lee10",
+      "nodeId": "entity_image_processing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Image processing maps the pixel values of one image into another image. It can correct exposure, balance colors, or reduce noise. It sits under Computer Vision.",
+        "Source: Richard Szeliski, Computer Vision: Algorithms and Applications, Chapter 3. https://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_optical_character_recognition_what_lee10",
+      "nodeId": "entity_optical_character_recognition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Optical character recognition converts images of typed, handwritten, or printed text into text that a computer can store and process. It sits under Computer Vision.",
+        "Source: Wikipedia, Optical character recognition. https://en.wikipedia.org/wiki/Optical_character_recognition Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_feedback_what_lee10",
+      "nodeId": "entity_feedback",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In a feedback control loop, a robot uses sensors to measure what it is actually doing, compares that with the desired behavior, and adjusts the control signals. It sits under Robotics and Control.",
+        "Source: Lynch and Park, Modern Robotics, Chapter 11 Robot Control. http://modernrobotics.org Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_robot_kinematics_what_lee10",
+      "nodeId": "entity_robot_kinematics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forward kinematics calculates the position and orientation of a robot's end-effector from the positions of the robot's joints. Inverse kinematics finds the joint positions that put the end-effector in a desired configuration. It sits under Robotics and Control.",
+        "Source: Lynch and Park, Modern Robotics, Chapters 4 and 6. http://modernrobotics.org Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_actuators_what_lee10",
+      "nodeId": "entity_actuators",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Actuators deliver forces or torques to a robot's joints and thereby move its links. They are usually electrically driven. It sits under Robotics and Control.",
+        "Source: Lynch and Park, Modern Robotics, Chapters 1 and 2. http://modernrobotics.org Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spiking_what_lee10",
+      "nodeId": "entity_spiking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A spiking neural network processes and communicates information as sparse binary signals called spikes. It acts only when these events occur. It sits under Biological Neural Computation.",
+        "Source: Ben Abdallah and Dang, Neuromorphic Computing 1. Introduction. https://web-ext.u-aizu.ac.jp/misc/neuro-eng/book/NeuromorphicComputing/slides.2ed/Chapter1.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neuromorphic_what_lee10",
+      "nodeId": "entity_neuromorphic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neuromorphic hardware uses integrated circuits to simulate the biological architecture of the human nervous system. It sits under Biological Neural Computation.",
+        "Source: Ben Abdallah and Dang, Neuromorphic Computing 1. Introduction. https://web-ext.u-aizu.ac.jp/misc/neuro-eng/book/NeuromorphicComputing/slides.2ed/Chapter1.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neural_coding_what_lee10",
+      "nodeId": "entity_neural_coding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neural coding describes how information is represented by the spikes of neurons. Rate coding uses the number of spikes. Temporal coding uses the timing of spikes. It sits under Biological Neural Computation.",
+        "Source: Ben Abdallah and Dang, Neuromorphic Computing 2. Fundamentals. https://web-ext.u-aizu.ac.jp/misc/neuro-eng/book/NeuromorphicComputing/slides/Chapter2.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_brain_computer_interfaces_what_lee10",
+      "nodeId": "entity_brain_computer_interfaces",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A brain-computer interface records neural activity and sends those signals to a computer trained to decode them. It sits under Biological Neural Computation.",
+        "Source: OpenStax Biology 2e, 35.2 How Neurons Communicate. https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_informal_markets_what_wp2",
+      "nodeId": "entity_informal_markets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Informal and black markets are economic activity outside official regulation. Cash work and unlicensed trade are examples. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wealth_dist_what_wp2",
+      "nodeId": "entity_wealth_dist",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wealth Distribution is how assets and income are spread across a population. Inequality measures the spread. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comparative_advantage_what_wp2",
+      "nodeId": "entity_comparative_advantage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Comparative Advantage is the ability of a person or country to produce a good at a lower opportunity cost than another. It is the basis of trade. It sits under Economy & Exchange.",
+        "Source: none yet; Ricardo, On the Principles of Political Economy. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_business_cycles_what_wp2",
+      "nodeId": "entity_business_cycles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Business Cycles are the rise and fall of economic activity over time. Expansion and recession are phases. It sits under Economy & Exchange.",
+        "Source: none yet; standard macroeconomics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_economic_systems_what_wp2",
+      "nodeId": "entity_economic_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Economic Systems are the rules that decide what is produced, how, and for whom. Market, command, and mixed systems are types. It sits under Economy & Exchange.",
+        "Source: none yet; standard economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_behavioral_economics_what_wp2",
+      "nodeId": "entity_behavioral_economics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Behavioral Economics studies how people actually make decisions. It includes biases and heuristics. It sits under Economy & Exchange.",
+        "Source: none yet; Kahneman and Tversky. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_caregiving_what_wp2",
+      "nodeId": "entity_caregiving",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Caregiving is the work of looking after people who cannot fully care for themselves. It includes child care and elder care. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_civil_service_what_wp2",
+      "nodeId": "entity_civil_service",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public Sector and Civil Service is work done for the government. It includes administration, teaching, and policing. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_skilled_trades_what_wp2",
+      "nodeId": "entity_skilled_trades",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Skilled Trades are occupations that require specialized training and often a license. Electricians and plumbers are skilled trades. It sits under Occupations.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_qa_standards_what_wp2",
+      "nodeId": "entity_qa_standards",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Manufacturing and QA Standards are the rules that set how a product is made and checked. ISO 9001 is an example. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fishing_aqua_what_wp2",
+      "nodeId": "entity_fishing_aqua",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fishing and Aquaculture is the catching or farming of fish and other water animals. Wild catch and farmed fish are both sources. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forestry_what_wp2",
+      "nodeId": "entity_forestry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forestry is the management of forests for timber and other products. It includes planting, cutting, and replanting. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard forestry reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_food_processing_what_wp2",
+      "nodeId": "entity_food_processing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Food Processing and Preservation turns raw food into a form that lasts longer. Canning, freezing, and drying are methods. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard food science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_water_sewage_what_wp2",
+      "nodeId": "entity_water_sewage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Water and Sewage Systems move clean water to users and waste water away. Treatment plants clean the water. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard civil engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrical_grids_what_wp2",
+      "nodeId": "entity_electrical_grids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrical Grids transmit and distribute electricity from generators to users. Transformers change the voltage. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard power engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ports_airports_what_wp2",
+      "nodeId": "entity_ports_airports",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ports and Airports are the places where ships and planes load and unload. They are nodes in the transport network. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_freshwater_what_wp2",
+      "nodeId": "entity_freshwater",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Freshwater Extraction is the removal of water from rivers, lakes, and aquifers for human use. It sits under Resource Extraction.",
+        "Source: none yet; standard hydrology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_recycling_what_wp2",
+      "nodeId": "entity_recycling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Recycling and Salvage turns used materials into new products. Metals, paper, and plastics are commonly recycled. It sits under Resource Extraction.",
+        "Source: none yet; standard environmental reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bioenergy_what_wp2",
+      "nodeId": "entity_bioenergy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bioenergy is energy from organic material. Wood, crops, and waste are sources. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_energy_storage_what_wp2",
+      "nodeId": "entity_energy_storage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Energy Storage and Grid Distribution holds energy for later use and moves it to where it is needed. Batteries and pumped hydro are storage. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

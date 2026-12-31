@@ -31995,6 +31995,591 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_biological_energy_what_lee3",
+      "nodeId": "entity_biological_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biological Energy is how living things take in, store, and use energy. The study of energy flow through living systems is bioenergetics. Under it: ATP. It sits under Forms of Energy.",
+        "Source: OpenStax Biology 2e, 6.1 Energy and Metabolism. https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_energy_what_lee3",
+      "nodeId": "entity_cosmic_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cosmic Energy is energy on astronomical scales. Under it: Supernovae and Cosmic Rays. It sits under Forms of Energy.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrical_what_lee3",
+      "nodeId": "entity_electrical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrical energy is the energy used by a device that draws electrical power. The energy unit on electric bills is the kilowatt-hour. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 2, 9.5 Electrical Energy and Power. https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_energy_transfer_what_lee3",
+      "nodeId": "entity_energy_transfer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Energy transfer is energy moving from one place or system to another. For heat, the three methods are conduction, convection, and radiation. Under it: Conduction, Convection, Thermal Radiation, and Work. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 2, 1.6 Mechanisms of Heat Transfer. https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kinetic_what_lee3",
+      "nodeId": "entity_kinetic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Kinetic energy is the energy an object has because of its motion. For a particle it is one-half the mass times the square of the speed. It sits under Forms of Energy.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mechanical_what_lee3",
+      "nodeId": "entity_mechanical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mechanical energy is the sum of kinetic and potential energy. It stays constant unless outside or non-conservative forces do work. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 1, 8.3 Conservation of Energy. https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_what_lee3",
+      "nodeId": "entity_nuclear",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear energy is energy associated with the atomic nucleus. The binding energy of a nucleus is the energy released in forming it, equal to the mass difference times c\u00b2. Under it: Binding Energy. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 3, 10.2 Nuclear Binding Energy. https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_potential_what_lee3",
+      "nodeId": "entity_potential",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Potential energy is the energy an object has because of its position, composition, or condition. Under it: Gravitational, Elastic, Chemical, and Electric Potential Energy. It sits under Forms of Energy.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radiant_what_lee3",
+      "nodeId": "entity_radiant",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radiant energy is energy carried by electromagnetic waves. Once created, the fields carry energy away from the source. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 2, 16.3 Energy Carried by Electromagnetic Waves. https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sound_what_lee3",
+      "nodeId": "entity_sound",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sound is a disturbance of matter transmitted from its source outward. All waves carry energy, and sound is a wave. It sits under Forms of Energy.",
+        "Source: OpenStax University Physics Volume 1, 17.1 Sound Waves. https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermal_what_lee3",
+      "nodeId": "entity_thermal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Thermal energy is kinetic energy associated with the random motion of atoms and molecules. It sits under Forms of Energy.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atp_what_lee3",
+      "nodeId": "entity_atp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "ATP is the cell's primary energy currency. It powers the majority of energy-requiring cellular reactions. It sits under Biological Energy.",
+        "Source: OpenStax Biology 2e, 6.4 ATP: Adenosine Triphosphate. https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_binding_energy_what_lee3",
+      "nodeId": "entity_binding_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The binding energy of a nucleus is the energy released in forming the nucleus. It equals the mass difference times c\u00b2. It sits under Nuclear Energy.",
+        "Source: OpenStax University Physics Volume 3, 10.2 Nuclear Binding Energy. https://openstax.org/books/university-physics-volume-3/pages/10-2-nuclear-binding-energy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_potential_energy_what_lee3",
+      "nodeId": "entity_chemical_potential_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chemical energy is potential energy stored in molecules, such as the molecules that compose gasoline. It sits under Potential Energy.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_conduction_what_lee3",
+      "nodeId": "entity_conduction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conduction is heat transfer through stationary matter by physical contact. It sits under Energy Transfer.",
+        "Source: OpenStax University Physics Volume 2, 1.6 Mechanisms of Heat Transfer. https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_convection_what_lee3",
+      "nodeId": "entity_convection",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Convection is heat transfer by the macroscopic movement of a fluid. It sits under Energy Transfer.",
+        "Source: OpenStax University Physics Volume 2, 1.6 Mechanisms of Heat Transfer. https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_rays_what_lee3",
+      "nodeId": "entity_cosmic_rays",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cosmic rays are mostly high-speed atomic nuclei and electrons. Almost 90% are hydrogen nuclei (protons). It sits under Cosmic Energy.",
+        "Source: OpenStax Astronomy 2e, 20.4 Cosmic Rays. https://openstax.org/books/astronomy-2e/pages/20-4-cosmic-rays Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_elastic_potential_energy_what_lee3",
+      "nodeId": "entity_elastic_potential_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Elastic potential energy is the potential energy of a spring-like system. It sits under Potential Energy.",
+        "Source: OpenStax University Physics Volume 1, 8.1 Potential Energy of a System. https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electric_potential_energy_what_lee3",
+      "nodeId": "entity_electric_potential_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electric potential energy is the energy a charge has because of its position relative to other charges. It sits under Potential Energy.",
+        "Source: OpenStax University Physics Volume 2, 7.1 Electric Potential Energy. https://openstax.org/books/university-physics-volume-2/pages/7-1-electric-potential-energy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gravitational_potential_energy_what_lee3",
+      "nodeId": "entity_gravitational_potential_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gravitational potential energy is the energy an object has because of its position, such as water at the top of a dam. It sits under Potential Energy.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supernovae_what_lee3",
+      "nodeId": "entity_supernovae",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supernovae are classified by their spectra. Type Ia is ignited when material is dumped on a white dwarf. Type II is produced when the core of a massive star collapses. It sits under Cosmic Energy.",
+        "Source: OpenStax Astronomy 2e, 23.3 Supernova Observations. https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermal_radiation_what_lee3",
+      "nodeId": "entity_thermal_radiation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heat transfer by radiation occurs when electromagnetic radiation is emitted or absorbed. It sits under Energy Transfer.",
+        "Source: OpenStax University Physics Volume 2, 1.6 Mechanisms of Heat Transfer. https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_work_what_lee3",
+      "nodeId": "entity_work",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Work is done when a force acts on something that undergoes a displacement, transferring energy. It sits under Energy Transfer.",
+        "Source: OpenStax University Physics Volume 1, 7.1 Work. https://openstax.org/books/university-physics-volume-1/pages/7-1-work Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cons_angular_what_lee4",
+      "nodeId": "entity_cons_angular",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conservation of angular momentum says the angular momentum of a system around a point is conserved if there is no net external torque around that point. It sits under Conservation Laws.",
+        "Source: OpenStax University Physics Volume 1, 11.3 Conservation of Angular Momentum. https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cons_charge_what_lee4",
+      "nodeId": "entity_cons_charge",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conservation of charge says charge can be transferred, but the net charge of a closed system stays constant. No known physical process violates it. It sits under Conservation Laws.",
+        "Source: OpenStax University Physics Volume 2, 5.1 Electric Charge. https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cons_conditions_what_lee4",
+      "nodeId": "entity_cons_conditions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "When a Conservation Law Holds gathers the conditions under which a conserved quantity stays constant. Under it: Noether's Theorem and Symmetry Violation. It sits under Conservation Laws.",
+        "Source: OpenStax University Physics Volume 1, 11.3 Conservation of Angular Momentum. https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cons_energy_what_lee4",
+      "nodeId": "entity_cons_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conservation of energy says that during a chemical or physical change, energy is neither created nor destroyed, though it can change form. This is also one version of the first law of thermodynamics. It sits under Conservation Laws.",
+        "Source: OpenStax Chemistry 2e, 5.1 Energy Basics. https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cons_momentum_what_lee4",
+      "nodeId": "entity_cons_momentum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conservation of momentum says the total momentum of a closed system is conserved. Under it: Collisions. It sits under Conservation Laws.",
+        "Source: OpenStax University Physics Volume 1, 9.3 Conservation of Linear Momentum. https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_conservation_of_baryon_and_lepton_number_what_lee4",
+      "nodeId": "entity_conservation_of_baryon_and_lepton_number",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Baryon number and lepton number are conservation laws of particle physics. The sums before and after a reaction must match for the reaction to occur. It sits under Conservation Laws.",
+        "Source: OpenStax University Physics Volume 3, 11.2 Particle Conservation Laws. https://openstax.org/books/university-physics-volume-3/pages/11-2-particle-conservation-laws Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_collisions_what_lee4",
+      "nodeId": "entity_collisions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A collision is an interaction between objects. Momentum is conserved in all collisions. Kinetic energy is kept only in an elastic collision. It sits under Conservation of Momentum.",
+        "Source: OpenStax University Physics Volume 1, 9.4 Types of Collisions. https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_noether_what_lee4",
+      "nodeId": "entity_noether",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Noether's Theorem connects conservation laws to symmetries. It sits under When a Conservation Law Holds.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_symmetry_violation_what_lee4",
+      "nodeId": "entity_symmetry_violation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Symmetry Violation is a case where a symmetry, and the conservation law tied to it, does not hold. It sits under When a Conservation Law Holds.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dark_energy_what_lee5",
+      "nodeId": "entity_dark_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dark energy is the component whose mass equivalent supplies about 68% of the critical density of the universe. It has not been detected in laboratories. Observations indicate the expansion of the universe is accelerating. Under it: Evidence for Dark Energy and Dark Energy Models. It sits under Frontiers.",
+        "Source: OpenStax Astronomy 2e, 29.5 What is the Universe Really Made Of? https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_gravity_what_lee5",
+      "nodeId": "entity_quantum_gravity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum Gravity is the search for a theory that joins quantum mechanics and gravity. Under it: Approaches to Quantum Gravity, Black Hole Information Paradox, and Hawking Radiation. It sits under Frontiers.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grand_unified_theories_what_lee5",
+      "nodeId": "entity_grand_unified_theories",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A grand unified theory attempts to describe the strong and electroweak interactions in terms of one force. It sits under Open Questions in Particle Physics.",
+        "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_matter_antimatter_asymmetry_what_lee5",
+      "nodeId": "entity_matter_antimatter_asymmetry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Matter\u2013Antimatter Asymmetry is the open question of why there is more matter than antimatter in the universe. It sits under Open Questions in Particle Physics.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_qg_approaches_what_lee5",
+      "nodeId": "entity_qg_approaches",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Approaches to Quantum Gravity is the node for the attempts to join gravity and the quantum. Under it: String Theory and Loop Quantum Gravity. It sits under Quantum Gravity.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_string_theory_what_lee5",
+      "nodeId": "entity_string_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "String theory is an attempt to unify gravity with the other three forces. Its main idea is that fundamental particles act like one-dimensional vibrating strings. It sits under Approaches to Quantum Gravity.",
+        "Source: OpenStax College Physics 2e, 34.3 Superstrings. https://openstax.org/books/college-physics-2e/pages/34-3-superstrings Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_loop_qg_what_lee5",
+      "nodeId": "entity_loop_qg",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Loop Quantum Gravity is one proposed approach to joining gravity and the quantum. It sits under Approaches to Quantum Gravity.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_black_hole_information_paradox_what_lee5",
+      "nodeId": "entity_black_hole_information_paradox",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Black Hole Information Paradox is the open question of what happens to information that falls into a black hole. It sits under Quantum Gravity.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hawking_radiation_what_lee5",
+      "nodeId": "entity_hawking_radiation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hawking Radiation is radiation predicted to be emitted by black holes due to quantum effects near the event horizon. It sits under Quantum Gravity.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hierarchy_problem_what_lee5",
+      "nodeId": "entity_hierarchy_problem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Hierarchy Problem is the open question of why the weak force is so much stronger than gravity. It sits under Open Questions in Particle Physics.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neutrino_mass_what_lee5",
+      "nodeId": "entity_neutrino_mass",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neutrino Mass is the open question of the mass of neutrinos and how it fits the Standard Model. It sits under Open Questions in Particle Physics.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supersymmetry_what_lee5",
+      "nodeId": "entity_supersymmetry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supersymmetry is a proposed symmetry that pairs each particle with a partner of different spin. It has not been observed. It sits under Open Questions in Particle Physics.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_de_models_what_lee5",
+      "nodeId": "entity_de_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dark Energy Models collects the proposed explanations of dark energy, whether a constant or something that changes. It sits under Dark Energy.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

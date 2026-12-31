@@ -1,0 +1,62 @@
+name: Rebuild notes
+on:
+  push:
+    paths:
+      - 'notes.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild note files
+        run: |
+          python3 - << 'PY'
+          import json
+          from pathlib import Path
+          notes = json.loads(Path('notes.json').read_text())
+          pages = notes.get('notes') or []
+          index = []
+          full = {}
+          for p in pages:
+              index.append({
+                  'id': p.get('id'),
+                  'nodeId': p.get('nodeId'),
+                  'title': p.get('title'),
+                  'label': p.get('label') or p.get('title'),
+                  'order': p.get('order', 0),
+              })
+              full[p.get('id')] = {
+                  'blocks': p.get('blocks') or [],
+                  'createdBy': p.get('createdBy'),
+                  'updatedBy': p.get('updatedBy'),
+                  'label': p.get('label') or p.get('title'),
+              }
+          Path('notes-index.json').write_text(json.dumps({'notes': index}, indent=2))
+          Path('notes-full.json').write_text(json.dumps(full))
+          print(f'rebuilt {len(index)} pages')
+          PY
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add notes-index.json notes-full.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "rebuild notes files"
+            git push
+          fi
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

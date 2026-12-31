@@ -11224,7 +11224,7 @@
     {
       "id": "entity_states_matter",
       "label": "States of Matter",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "Solid, liquid, gas, and plasma. Set by particle arrangement, shape, and volume. Temperature and pressure decide which state is stable.",
       "node_type": "concept",
       "confidence": 4,
@@ -11241,7 +11241,7 @@
     {
       "id": "entity_elements_compounds",
       "label": "Elements and Compounds",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "An element is one kind of atom. A compound is two or more elements chemically bonded in a fixed ratio.",
       "node_type": "concept",
       "confidence": 4,
@@ -11258,7 +11258,7 @@
     {
       "id": "entity_mixtures",
       "label": "Mixtures",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "Homogeneous mixtures are uniform (saltwater, air). Heterogeneous mixtures have visible parts (salad, granite).",
       "node_type": "concept",
       "confidence": 4,
@@ -11275,7 +11275,7 @@
     {
       "id": "entity_physical_vs_chemical",
       "label": "Physical vs Chemical Changes",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "Physical changes alter form but not identity (cutting, dissolving, melting). Chemical changes produce a new substance (rusting, burning, digestion).",
       "node_type": "concept",
       "confidence": 4,
@@ -11292,7 +11292,7 @@
     {
       "id": "entity_phase_changes",
       "label": "Phase Changes",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_interact",
       "description": "Matter moves between states by adding or removing energy. Melting, freezing, vaporization, condensation, sublimation, deposition.",
       "node_type": "concept",
       "confidence": 4,
@@ -11309,7 +11309,7 @@
     {
       "id": "entity_periodic_table",
       "label": "The Periodic Table",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "Elements arranged by atomic number so that properties repeat in a pattern. Rows are periods; columns are groups.",
       "node_type": "concept",
       "confidence": 4,
@@ -11479,7 +11479,7 @@
     {
       "id": "entity_endo_exo",
       "label": "Endothermic and Exothermic",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_interact",
       "description": "Endothermic: matter absorbs energy (ice melting, cooking an egg). Exothermic: matter releases energy (campfire, freezing water).",
       "node_type": "concept",
       "confidence": 4,
@@ -12652,7 +12652,7 @@
     {
       "id": "entity_chemical_bonding",
       "label": "Chemical Bonding",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "description": "How atoms join. Ionic, covalent, and metallic bonds. Chemistry already holds the course; this is the concept node.",
       "node_type": "concept",
       "confidence": 5,
@@ -13672,40 +13672,6 @@
       "verification_status": "verified",
       "structural_confidence": 0.8,
       "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_comm_tech",
-      "label": "Communication Technology",
-      "primary_parent": "pillar_ha_tech",
-      "description": "Communication as a technology. The theory of signals lives under Information.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_computing_tech",
-      "label": "Computing and Digital Technology",
-      "primary_parent": "pillar_ha_tech",
-      "description": "Computing is the Information & Computation region. This page points there. Hardware, software, the internet, and cybersecurity are the pieces you meet in daily life. The depth lives in Information.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "Computing is the Information & Computation region. This page points there. Hardware, software, the internet, and cybersecurity are the pieces you meet in daily life. The depth lives in Information.",
       "icon": "",
       "color": "",
       "tags": []
@@ -19238,7 +19204,7 @@
     {
       "id": "entity_telegraph",
       "label": "Telegraph and Telephone",
-      "primary_parent": "entity_comm_tech",
+      "primary_parent": "entity_communication",
       "description": "Sending a signal or a voice.",
       "node_type": "concept",
       "confidence": 5,
@@ -19255,7 +19221,7 @@
     {
       "id": "entity_radio_tv",
       "label": "Radio and Television",
-      "primary_parent": "entity_comm_tech",
+      "primary_parent": "entity_communication",
       "description": "Broadcast sound and image.",
       "node_type": "concept",
       "confidence": 5,
@@ -19272,7 +19238,7 @@
     {
       "id": "entity_fiber",
       "label": "Fiber Optics",
-      "primary_parent": "entity_comm_tech",
+      "primary_parent": "entity_communication",
       "description": "Light through glass for data.",
       "node_type": "concept",
       "confidence": 5,
@@ -19289,7 +19255,7 @@
     {
       "id": "entity_hardware",
       "label": "Hardware",
-      "primary_parent": "entity_computing_tech",
+      "primary_parent": "entity_computing",
       "description": "CPUs, GPUs, and memory. Cross-link to Information.",
       "node_type": "concept",
       "confidence": 5,
@@ -19306,7 +19272,7 @@
     {
       "id": "entity_software_os",
       "label": "Software and Operating Systems",
-      "primary_parent": "entity_computing_tech",
+      "primary_parent": "entity_computing",
       "description": "Cross-link to Software under Information.",
       "node_type": "concept",
       "confidence": 5,
@@ -19323,7 +19289,7 @@
     {
       "id": "entity_internet_cloud",
       "label": "Internet and Cloud Computing",
-      "primary_parent": "entity_computing_tech",
+      "primary_parent": "entity_computing",
       "description": "Networks and remote machines.",
       "node_type": "concept",
       "confidence": 5,
@@ -19340,7 +19306,7 @@
     {
       "id": "entity_cybersecurity",
       "label": "Cybersecurity",
-      "primary_parent": "entity_computing_tech",
+      "primary_parent": "entity_computing",
       "description": "Protecting systems.",
       "node_type": "concept",
       "confidence": 5,
@@ -28989,7 +28955,7 @@
       "id": "entity_chemical_reactions",
       "label": "Chemical Reactions",
       "node_type": "entity",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_interact",
       "parents": [
         "entity_chemistry"
       ],
@@ -30321,7 +30287,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_comm_tech",
+      "primary_parent": "entity_communication",
       "parents": [
         "entity_comm_tech"
       ],
@@ -32298,7 +32264,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_chemistry",
+      "primary_parent": "pillar_matter_class",
       "parents": [
         "entity_chemistry"
       ],
@@ -46045,16 +46011,6 @@
     },
     {
       "source": "pillar_ha_tech",
-      "target": "entity_comm_tech",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_ha_tech",
-      "target": "entity_computing_tech",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_ha_tech",
       "target": "entity_medical_tech",
       "relation_type": "contains"
     },
@@ -47586,41 +47542,6 @@
     {
       "source": "entity_transport_tech",
       "target": "entity_automobiles",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_comm_tech",
-      "target": "entity_telegraph",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_comm_tech",
-      "target": "entity_radio_tv",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_comm_tech",
-      "target": "entity_fiber",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing_tech",
-      "target": "entity_hardware",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing_tech",
-      "target": "entity_software_os",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing_tech",
-      "target": "entity_internet_cloud",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing_tech",
-      "target": "entity_cybersecurity",
       "relation_type": "contains"
     },
     {
@@ -50821,11 +50742,6 @@
     {
       "source": "entity_social_science",
       "target": "entity_archaeology",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_comm_tech",
-      "target": "entity_communication_satellites",
       "relation_type": "contains"
     },
     {

@@ -35947,6 +35947,1163 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_additive_manufacturing_what_wp3",
+      "nodeId": "entity_additive_manufacturing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Additive Manufacturing builds a part by adding material layer by layer. 3D printing is a method. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lean_manufacturing_what_wp3",
+      "nodeId": "entity_lean_manufacturing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lean Manufacturing reduces waste in production. Just-in-time and continuous improvement are methods. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_textile_manufacturing_what_wp3",
+      "nodeId": "entity_textile_manufacturing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Textile Manufacturing turns fibers into cloth and then into products. Spinning, weaving, and sewing are steps. It sits under Manufacturing.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_semiconductor_fabrication_what_wp3",
+      "nodeId": "entity_semiconductor_fabrication",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Semiconductor Fabrication makes integrated circuits on silicon wafers. Photolithography and etching are steps. It sits under Manufacturing.",
+        "Source: none yet; standard semiconductor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_urban_farming_what_wp3",
+      "nodeId": "entity_urban_farming",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Urban Farming grows food in cities. Rooftop gardens and vertical farms are methods. It sits under Agriculture and Food Production.",
+        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_urban_planning_what_wp3",
+      "nodeId": "entity_urban_planning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Urban Planning designs how a city uses its land. Zoning and transport networks are tools. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard planning reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dams_what_wp3",
+      "nodeId": "entity_dams",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dams hold back water for storage, flood control, or power. Concrete and earth are materials. It sits under Construction and Infrastructure.",
+        "Source: none yet; standard civil engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solar_power_what_wp3",
+      "nodeId": "entity_solar_power",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Solar Power converts sunlight into electricity. Photovoltaic panels and concentrating systems are methods. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wind_power_what_wp3",
+      "nodeId": "entity_wind_power",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wind Power converts the kinetic energy of wind into electricity. Turbines are the machines. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydropower_what_wp3",
+      "nodeId": "entity_hydropower",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydropower converts the energy of moving water into electricity. Dams and turbines are the path. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geothermal_power_what_wp3",
+      "nodeId": "entity_geothermal_power",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geothermal Power uses heat from inside the Earth. Steam from hot rock drives turbines. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydrogen_what_wp3",
+      "nodeId": "entity_hydrogen",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydrogen is a fuel that releases energy when it combines with oxygen. It can be made from water or natural gas. It sits under Energy Production.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electric_grid_what_wp3",
+      "nodeId": "entity_electric_grid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Electric Grid is the network that moves electricity from generators to users. Transmission lines and substations are parts. It sits under Energy Production.",
+        "Source: none yet; standard power engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hospitality_what_wp3",
+      "nodeId": "entity_hospitality",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hospitality and Tourism is the industry that provides lodging, food, and travel services. Hotels and restaurants are parts. It sits under Services and Trade.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_finance_banking_what_wp3",
+      "nodeId": "entity_finance_banking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Finance and Banking moves and stores money. Banks accept deposits and make loans. It sits under Services and Trade.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_consulting_legal_what_wp3",
+      "nodeId": "entity_consulting_legal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Consulting and Legal Services provide advice. Consultants advise on business. Lawyers advise on law. It sits under Services and Trade.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_import_export_what_wp3",
+      "nodeId": "entity_import_export",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Import and Export is the movement of goods across borders. Tariffs and customs are rules. It sits under Services and Trade.",
+        "Source: none yet; standard trade reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrical_service_what_wp3",
+      "nodeId": "entity_electrical_service",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrical Service is the supply of electricity to a building. The utility provides the power. The panel distributes it. It sits under Services and Trade.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_real_estate_what_wp3",
+      "nodeId": "entity_real_estate",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Real Estate is property in land and buildings. Buying, selling, and renting are the transactions. It sits under Services and Trade.",
+        "Source: none yet; standard real estate reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_unemployment_what_wp3",
+      "nodeId": "unemployment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Unemployment is the state of being without paid work while seeking it. The unemployment rate measures the share of the labor force that is unemployed. It sits under Labor and Employment.",
+        "Source: none yet; standard labor economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wages_what_wp4",
+      "nodeId": "entity_wages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wages and Compensation is the pay a worker receives for work. Wages are hourly. Salary is fixed. Benefits are non-cash. It sits under Labor and Employment.",
+        "Source: none yet; standard labor economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hiring_what_wp4",
+      "nodeId": "entity_hiring",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hiring and Recruitment is the process of finding and selecting workers. Posting a job and interviewing are steps. It sits under Labor and Employment.",
+        "Source: none yet; standard human resources reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_unions_what_wp4",
+      "nodeId": "entity_unions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Labor Unions and Collective Bargaining are organizations of workers that negotiate as a group. A contract sets wages and conditions. It sits under Labor and Employment.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_workplace_safety_what_wp4",
+      "nodeId": "entity_workplace_safety",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Workplace Safety is the set of rules and practices that reduce injury on the job. OSHA sets standards in the United States. It sits under Labor and Employment.",
+        "Source: none yet; standard safety reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gig_remote_what_wp4",
+      "nodeId": "entity_gig_remote",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gig and Remote Work is work done by the task or from a distance. A gig is a single job. Remote work is done away from a central workplace. It sits under Labor and Employment.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_side_hustles_what_wp4",
+      "nodeId": "entity_side_hustles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Side Hustles are paid work done in addition to a main job. Freelancing and small sales are examples. It sits under Labor and Employment.",
+        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_guilds_what_wp4",
+      "nodeId": "entity_guilds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Guilds and Apprenticeships are historical and modern forms of organized skilled training. A guild set standards. An apprenticeship trains a beginner. It sits under Division of Labor and Specialization.",
+        "Source: none yet; standard history of labor reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_assembly_lines_what_wp4",
+      "nodeId": "entity_assembly_lines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Assembly Lines are a method of production where each worker does one task as the product moves. It raises output. It sits under Division of Labor and Specialization.",
+        "Source: none yet; standard manufacturing history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cross_functional_what_wp4",
+      "nodeId": "entity_cross_functional",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cross-functional Teams are groups of people from different specialties who work on one task. It sits under Division of Labor and Specialization.",
+        "Source: none yet; standard management reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_outsourcing_what_wp4",
+      "nodeId": "entity_outsourcing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Outsourcing and Offshoring is the moving of work to another firm or country. Outsourcing is to another firm. Offshoring is to another country. It sits under Division of Labor and Specialization.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sourcing_what_wp4",
+      "nodeId": "entity_sourcing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sourcing and Procurement is the finding and buying of materials and services. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard supply chain reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_warehousing_what_wp4",
+      "nodeId": "entity_warehousing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Warehousing and Inventory is the storage of goods and the tracking of what is on hand. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard supply chain reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_freight_what_wp4",
+      "nodeId": "entity_freight",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Freight is the movement of goods in bulk. Trucks, trains, ships, and planes carry freight. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard logistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_customs_what_wp4",
+      "nodeId": "entity_customs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Customs and Tariffs are the rules and taxes on goods that cross a border. A tariff is a tax on imports. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard trade reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_last_mile_what_wp4",
+      "nodeId": "entity_last_mile",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Last-mile Delivery is the final step of moving a good from a distribution center to the customer. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard logistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_containerization_what_wp4",
+      "nodeId": "entity_containerization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Containerization is the use of standard containers to move goods. A container can go from ship to train to truck without being unpacked. It sits under Supply Chains and Logistics.",
+        "Source: none yet; standard logistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fiat_commodity_what_wp4",
+      "nodeId": "entity_fiat_commodity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fiat and Commodity Currencies are two kinds of money. Fiat money has value because a government says it does. Commodity money has value because it is made of something valuable. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard monetary economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_central_banking_what_wp4",
+      "nodeId": "entity_central_banking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Central Banking is the management of a country's money supply and interest rates. The Federal Reserve is the central bank of the United States. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard monetary economics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stock_bond_what_wp4",
+      "nodeId": "entity_stock_bond",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stock and Bond Markets are places where ownership shares and debt are bought and sold. A stock is a share of a company. A bond is a promise to repay. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_credit_debt_what_wp4",
+      "nodeId": "entity_credit_debt",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Credit and Debt is the lending and borrowing of money. Credit is the ability to borrow. Debt is what is owed. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crypto_what_wp4",
+      "nodeId": "entity_crypto",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cryptocurrencies are digital money secured by cryptography. Bitcoin is an example. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commodity_markets_what_wp4",
+      "nodeId": "entity_commodity_markets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Commodity Markets are places where raw materials are bought and sold. Oil, wheat, and metals are commodities. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_foreign_exchange_what_wp4",
+      "nodeId": "entity_foreign_exchange",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Foreign Exchange is the market for currencies. The exchange rate is the price of one currency in terms of another. It sits under Markets, Money and Exchange.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_accounting_what_wp4",
+      "nodeId": "accounting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Accounting is the recording and reporting of financial transactions. Balance sheets and income statements are reports. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard accounting reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_marketing_what_wp4",
+      "nodeId": "marketing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marketing is the set of activities that find customers and persuade them to buy. Research, advertising, and pricing are parts. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard marketing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_finance_what_wp4",
+      "nodeId": "finance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Finance is the management of money. It covers investment, lending, and risk. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard finance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_startups_what_wp4",
+      "nodeId": "entity_startups",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Startups and Venture Capital are new firms and the money that funds them. A startup is a new company. Venture capital is investment in exchange for ownership. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard entrepreneurship reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_small_business_what_wp4",
+      "nodeId": "entity_small_business",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Small Businesses are firms with few employees and limited revenue. They are the majority of firms in most economies. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sole_prop_what_wp4",
+      "nodeId": "entity_sole_prop",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sole Proprietorships and Partnerships are forms of business ownership. A sole proprietorship is owned by one person. A partnership is owned by two or more. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard business law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_business_models_what_wp4",
+      "nodeId": "entity_business_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Business Models are the ways a firm creates and captures value. Subscription, freemium, and marketplace are models. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard strategy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scaling_mergers_what_wp4",
+      "nodeId": "entity_scaling_mergers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Scaling and Mergers are ways a firm grows. Scaling is growing the same business. A merger is combining with another firm. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard strategy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bankruptcy_what_wp4",
+      "nodeId": "entity_bankruptcy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bankruptcy is a legal process for a firm or person that cannot pay its debts. It can restructure or liquidate. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard business law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_business_strategy_what_wp4",
+      "nodeId": "entity_business_strategy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Business Strategy is the set of choices a firm makes about where to compete and how to win. It sits under Entrepreneurship and Firms.",
+        "Source: none yet; standard strategy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_landfills_what_wp4",
+      "nodeId": "entity_landfills",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Landfills are sites where solid waste is buried. Liners and covers reduce leakage. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hazardous_waste_what_wp4",
+      "nodeId": "entity_hazardous_waste",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hazardous Waste is waste that is toxic, reactive, or flammable. It requires special handling. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_composting_what_wp4",
+      "nodeId": "entity_composting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Composting is the controlled decomposition of organic waste into a soil amendment. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wastewater_treatment_what_wp4",
+      "nodeId": "entity_wastewater_treatment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wastewater Treatment is the cleaning of used water before it is returned to the environment. Primary, secondary, and tertiary are stages. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_incineration_what_wp4",
+      "nodeId": "entity_incineration",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Incineration is the burning of waste to reduce its volume. Energy recovery is sometimes included. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_e_waste_what_wp4",
+      "nodeId": "entity_e_waste",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "E-Waste is discarded electronic equipment. It contains valuable metals and hazardous materials. It sits under Waste Management.",
+        "Source: none yet; standard environmental engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_perception_what_dl",
+      "nodeId": "entity_perception",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Perception is the process of organizing and interpreting sensory information. It turns raw sensation into a usable picture of the world. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_memory_what_dl",
+      "nodeId": "entity_memory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Memory is the system that stores and retrieves information. Encoding, storage, and retrieval are the stages. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_attention_what_dl",
+      "nodeId": "entity_attention",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Attention is the focusing of mental resources on one thing. Selective attention filters out the rest. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_learning_what_dl",
+      "nodeId": "entity_learning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Learning is a relatively permanent change in behavior that comes from experience. Classical and operant conditioning are forms. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reasoning_what_dl",
+      "nodeId": "entity_reasoning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reasoning is the process of drawing conclusions from premises. Deductive and inductive are the main forms. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_emotion_what_dl",
+      "nodeId": "entity_emotion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Emotion is a complex state that involves physiological arousal, expressive behavior, and conscious experience. Fear, joy, and anger are emotions. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_cognitive_biases_what_dl",
+      "nodeId": "cognitive_biases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cognitive Biases are systematic errors in thinking. Confirmation bias and availability bias are examples. It sits under Cognition & Mind.",
+        "Source: none yet; Kahneman, Thinking, Fast and Slow. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_dreams_what_dl",
+      "nodeId": "dreams",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dreams are the experiences that occur during sleep. REM sleep is the stage most associated with vivid dreams. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_learning_techniques_what_dl",
+      "nodeId": "learning_techniques",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Learning Techniques are methods that improve the retention and use of information. Spaced practice and retrieval practice are examples. It sits under Cognition & Mind.",
+        "Source: none yet; standard learning science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_decision_making_what_dl",
+      "nodeId": "entity_decision_making",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Decision-making is the process of choosing among alternatives. Expected value and heuristics are tools. It sits under Cognition & Mind.",
+        "Source: none yet; standard decision theory reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_emotional_reg_what_dl",
+      "nodeId": "entity_emotional_reg",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Emotional Regulation is the process of influencing which emotions one has and how one experiences them. It sits under Cognition & Mind.",
+        "Source: none yet; standard psychology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_problem_solving_what_dl",
+      "nodeId": "entity_problem_solving",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Problem-solving is the process of finding a way from a current state to a goal state. Algorithms and heuristics are methods. It sits under Cognition & Mind.",
+        "Source: none yet; standard cognitive psychology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_consciousness_what_dl",
+      "nodeId": "entity_consciousness",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Consciousness is the state of being aware of one's surroundings and one's own mental processes. It sits under Cognition & Mind.",
+        "Source: none yet; standard psychology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_personality_what_dl",
+      "nodeId": "entity_personality",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Personality is the characteristic pattern of thinking, feeling, and behaving that distinguishes one person from another. The Big Five is a model. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_motivation_what_dl",
+      "nodeId": "entity_motivation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Motivation is the process that initiates, guides, and maintains goal-oriented behavior. Intrinsic and extrinsic are types. It sits under Cognition & Mind.",
+        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_networks_what_inst",
+      "nodeId": "entity_networks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social Networks are the patterns of relationships among people. Ties and nodes are the parts. It sits under Social Structures.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_class_what_inst",
+      "nodeId": "entity_social_class",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social Class and Stratification is the ranking of people by wealth, income, or status. Upper, middle, and lower are common classes. It sits under Social Structures.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_caste_what_inst",
+      "nodeId": "entity_caste",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Caste Systems are hereditary rankings that limit mobility. Birth determines position. It sits under Social Structures.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_demographics_what_inst",
+      "nodeId": "entity_demographics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Demographics is the study of population size, structure, and change. Age, sex, and fertility are measures. It sits under Social Structures.",
+        "Source: none yet; standard demography reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kinship_what_inst",
+      "nodeId": "entity_kinship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Kinship and Family Units are the relationships based on blood, marriage, or adoption. Nuclear and extended are forms. It sits under Social Structures.",
+        "Source: none yet; standard anthropology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_mobility_what_inst",
+      "nodeId": "entity_social_mobility",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social Mobility is the movement of people between social positions. Upward and downward are directions. It sits under Social Structures.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_status_roles_what_inst",
+      "nodeId": "entity_status_roles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Status and Roles are the positions people hold and the behaviors expected of them. Ascribed and achieved are types of status. It sits under Social Structures.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_constitutions_what_inst",
+      "nodeId": "entity_constitutions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Constitutions are the basic laws that set the structure of a government and the rights of the people. It sits under Law and Legal Systems.",
+        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_courts_what_inst",
+      "nodeId": "entity_courts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Courts and Judges resolve disputes and interpret the law. Trial and appellate are levels. It sits under Law and Legal Systems.",
+        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_policing_what_inst",
+      "nodeId": "entity_policing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Policing and Law Enforcement is the work of maintaining order and investigating crime. It sits under Law and Legal Systems.",
+        "Source: none yet; standard criminal justice reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prisons_what_inst",
+      "nodeId": "entity_prisons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prisons and Rehabilitation are the institutions that hold people convicted of crimes and the programs that aim to change their behavior. It sits under Law and Legal Systems.",
+        "Source: none yet; standard criminal justice reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_contracts_what_inst",
+      "nodeId": "entity_contracts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Contracts are agreements that create legal obligations. Offer, acceptance, and consideration are the elements. It sits under Law and Legal Systems.",
+        "Source: none yet; standard contract law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_property_law_what_inst",
+      "nodeId": "entity_property_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Property Law governs the ownership and use of things. Real and personal property are categories. It sits under Law and Legal Systems.",
+        "Source: none yet; standard property law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_democracy_what_inst",
+      "nodeId": "entity_democracy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Democracy is a system of government in which the people hold power, either directly or through elected representatives. It sits under Political Systems.",
+        "Source: none yet; standard political science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_authoritarianism_what_inst",
+      "nodeId": "entity_authoritarianism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Authoritarianism is a system of government in which power is concentrated and not accountable to the people. It sits under Political Systems.",
+        "Source: none yet; standard political science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

@@ -13180,7 +13180,8 @@
         "It has a size, an insulation, and a rating. The size must carry the load for the length of the run. The insulation must match the location. The rating is the ampacity.",
         "A wire that is too small overheats. A wire with the wrong insulation fails in a wet or hot location.",
         "It is the path in a circuit.",
-        "Status: condensed. The detail pages cover the sizing, the types, and the jobs."
+        "Status: condensed. The detail pages cover the sizing, the types, and the jobs.",
+        "Status: folded into the Wire and ampacity umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13212,7 +13213,8 @@
         "It depends on the wire size, the insulation, the ambient temperature, and how many wires are bundled. It is the limit for the wire.",
         "A load that exceeds the ampacity overheats the wire. The breaker must be at or below the ampacity.",
         "It is the check for every wire.",
-        "Status: condensed. The detail pages cover the charts and the derating."
+        "Status: condensed. The detail pages cover the charts and the derating.",
+        "Status: folded into the Wire and ampacity umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13244,7 +13246,8 @@
         "More wires in a conduit, or higher ambient temperature, lowers the allowed current. The adjusted ampacity must still be above the load.",
         "A wire that is not derated in a hot or bundled location will overheat.",
         "It is a check on every circuit.",
-        "Status: condensed. The detail pages cover the tables and the location."
+        "Status: condensed. The detail pages cover the tables and the location.",
+        "Status: folded into the Wire and ampacity umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13291,7 +13294,8 @@
         "It protects the wire. It can be reset after the fault is fixed. It has a rating in amps. That rating must be at or below the ampacity of the wire.",
         "A breaker that is larger than the wire will not protect the wire. A breaker that trips under normal load is too small or the load is too large.",
         "It is the protection for a circuit.",
-        "Status: condensed. The detail pages cover the sizing, the types, and the jobs."
+        "Status: condensed. The detail pages cover the sizing, the types, and the jobs.",
+        "Status: folded into the Protection devices umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13339,7 +13343,8 @@
         "It protects the wire. It must be sized at or below the ampacity of the wire. It must be able to interrupt the available fault current.",
         "A protection device that is too large does not protect the wire. A device that cannot interrupt the fault current fails.",
         "It is the safety device for a circuit.",
-        "Status: condensed. The detail pages cover the breaker and the fuse."
+        "Status: condensed. The detail pages cover the breaker and the fuse.",
+        "Status: folded into the Protection devices umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13370,7 +13375,8 @@
         "It compares the current going out to the current coming back. If they differ by a few milliamps, it trips. It protects people in wet locations. It can protect outlets downstream of it.",
         "It does not replace an AFCI. An AFCI protects against arcs. A GFCI protects against ground faults.",
         "It is required where water and electricity can meet.",
-        "Status: condensed. The detail pages cover the locations and the jobs."
+        "Status: condensed. The detail pages cover the locations and the jobs.",
+        "Status: folded into the Protection devices umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -13450,7 +13456,8 @@
         "It must be sized at 125% of the load. The breaker and the wire must both be larger than the load.",
         "A continuous load on a breaker that is not sized at 125% will trip or overheat.",
         "It is a check on heaters, lighting, and EV chargers.",
-        "Status: condensed. The detail pages cover the calculation and the jobs."
+        "Status: condensed. The detail pages cover the calculation and the jobs.",
+        "Status: folded into the Wire and ampacity umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -14430,7 +14437,8 @@
         "It protects the wire. It has a rating. That rating must be at or below the ampacity of the wire. It is not resettable.",
         "A fuse that is larger than the wire does not protect the wire. A fuse that blows under normal load is too small.",
         "It is the protection for a circuit that uses a fuse.",
-        "Status: condensed. The detail pages cover the sizing and the types."
+        "Status: condensed. The detail pages cover the sizing and the types.",
+        "Status: folded into the Protection devices umbrella."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -33248,6 +33256,51 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Hunter"
+    },
+    {
+      "id": "note_entity_circuits_wire_and_ampacity",
+      "nodeId": "entity_circuits",
+      "title": "Wire and ampacity",
+      "label": "Wire and ampacity",
+      "blocks": [
+        "Wire carries current from the panel to the load. Ampacity is how much current the wire can carry without overheating.",
+        "The ampacity comes from the wire size, the insulation type, and the ambient temperature. Derating reduces the ampacity when the wire is in a hot place or when many wires are in the same raceway. A continuous load is one that runs for three hours or more and is limited to 80 percent of the breaker and wire rating.",
+        "The wire must be sized for the load after derating. The breaker must protect the wire. The neutral and ground must be sized correctly for the circuit.",
+        "Status: umbrella. The individual pages for wire, ampacity, derating, and continuous load are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 11
+    },
+    {
+      "id": "note_entity_circuits_panel_and_service",
+      "nodeId": "entity_circuits",
+      "title": "Panel and service",
+      "label": "Panel and service",
+      "blocks": [
+        "The panel is the box that distributes power. The service is the size of the power coming into the building.",
+        "The panel has a main disconnect, breakers for each circuit, a neutral bar, and a ground bar. The service size is calculated from the loads in the building. A load calculation adds the fixed loads and applies demand factors for the ones that will not all run at once.",
+        "The panel must be able to turn off every circuit. The service size must be large enough for the calculated load. The schedule on the door must match the breakers.",
+        "Status: umbrella. The individual pages for panel, meter, service size, load calculation, and demand factor are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 12
+    },
+    {
+      "id": "note_entity_circuits_connections_and_raceways",
+      "nodeId": "entity_circuits",
+      "title": "Connections and raceways",
+      "label": "Connections and raceways",
+      "blocks": [
+        "Connections join the wire to the device or the box. Raceways are the paths the wire runs in.",
+        "A connector holds the wire in the box. Conduit and raceway protect the wire and keep it organized. A bushing protects the wire where it leaves a box. Strain relief and cord grips keep flexible cord from pulling out.",
+        "The connection must be tight and rated for the wire. The raceway must be large enough for the wires inside. The cover must be weatherproof if it is outside.",
+        "Status: umbrella. The individual pages for connector, conduit, raceway, bushing, cable tie, cord grip, strain relief, and weatherproof cover are folded in here."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 13
     }
   ]
 }

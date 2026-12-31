@@ -153,6 +153,22 @@
       html += `<div id="group-children">${children.length ? children.map(c => { const n = pageCount(c); return nodeRow(c).replace("</div>", `${n ? `<span class="nb-count" title="Pages">${n}</span>` : ""}</div>`); }).join("") : `<div class="nb-empty">No further items</div>`}</div></div>`;
       const order = ["Parts", "Reference", "Jobs", "Process"];
       let any = false;
+      // Topic groups if present
+      const topicGroups = {};
+      pages.forEach(n => { if (n.group) { (topicGroups[n.group] = topicGroups[n.group] || []).push(n); } });
+      if (Object.keys(topicGroups).length) {
+        html += `<div class="nb-section" data-group-toggle="topics" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:16px; text-align:center; margin-right:6px; font-size:14px; line-height:1;">${openGroups.has("topics") ? "▾" : "▸"}</span> By topic <span class="nb-count">${Object.keys(topicGroups).length}</span></div>`;
+        html += `<div id="group-topics" style="${openGroups.has("topics") ? "" : "display:none;"}">`;
+        for (const [tg, items] of Object.entries(topicGroups).sort((a,b) => b[1].length - a[1].length)) {
+          const tgid = "topic-" + tg;
+          html += `<div class="nb-section" data-group-toggle="${tgid}" style="cursor:pointer; padding-left:12px;"><span class="group-arrow" style="display:inline-block; width:16px; text-align:center; margin-right:6px; font-size:14px; line-height:1;">${openGroups.has(tgid) ? "▾" : "▸"}</span> ${tg} <span class="nb-count">${items.length}</span></div>`;
+          html += `<div id="group-${tgid}" style="${openGroups.has(tgid) ? "" : "display:none;"}">`;
+          html += items.map(n => `<div class="nb-row" data-id="${n.id}" style="padding-left:24px;"><span class="mark">✎</span><span>${n.title || "Untitled"}</span></div>`).join("");
+          html += `</div>`;
+        }
+        html += `</div>`;
+        any = true;
+      }
       for (const name of order) {
         const items = groups[name];
         if (!items.length) continue;

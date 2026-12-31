@@ -5715,7 +5715,7 @@
     },
     {
       "id": "note_entity_os_what_this_is",
-      "nodeId": "entity_os",
+      "nodeId": "entity_operating_systems",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -5729,7 +5729,7 @@
     },
     {
       "id": "note_entity_os_the_order",
-      "nodeId": "entity_os",
+      "nodeId": "entity_operating_systems",
       "title": "The order",
       "label": "The order",
       "blocks": [

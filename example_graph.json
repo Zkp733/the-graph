@@ -5423,26 +5423,6 @@
       "tags": []
     },
     {
-      "id": "entity_generator",
-      "label": "Generator",
-      "node_type": "entity",
-      "primary_parent": "entity_power_electrical",
-      "parents": [
-        "entity_power_electrical",
-        "generators"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_space_heater",
       "label": "Space Heater",
       "node_type": "entity",
@@ -9920,23 +9900,6 @@
       "tags": []
     },
     {
-      "id": "digital_signals",
-      "label": "Digital Signals",
-      "node_type": "concept",
-      "primary_parent": "entity_signals_sampling",
-      "description": "Digital Signals. A basic part of electronics.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "frequency",
       "label": "Frequency",
       "node_type": "concept",
@@ -12379,26 +12342,6 @@
       "icon": "",
       "color": "",
       "tags": []
-    },
-    {
-      "id": "entity_os",
-      "label": "Operating Systems",
-      "primary_parent": "pillar_systems",
-      "description": "One home under Systems & Architecture. Cross-link to Software.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": [],
-      "parents": [
-        "entity_operating_systems"
-      ]
     },
     {
       "id": "entity_filesystems",
@@ -21811,7 +21754,7 @@
     {
       "id": "entity_containers",
       "label": "Virtualization and Containerization",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "description": "VMs and Docker.",
       "node_type": "concept",
       "confidence": 5,
@@ -22015,7 +21958,7 @@
     {
       "id": "entity_processes_threads",
       "label": "Processes and Threads",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "description": "A running program, and a line of work inside it.",
       "node_type": "concept",
       "confidence": 5,
@@ -22032,7 +21975,7 @@
     {
       "id": "entity_scheduling",
       "label": "CPU Scheduling",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "description": "Which process runs next.",
       "node_type": "concept",
       "confidence": 5,
@@ -22049,7 +21992,7 @@
     {
       "id": "entity_deadlocks",
       "label": "Deadlocks",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "description": "When processes wait on each other forever.",
       "node_type": "concept",
       "confidence": 5,
@@ -29124,7 +29067,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "parents": [
         "entity_os"
       ],
@@ -32141,25 +32084,6 @@
       "tags": []
     },
     {
-      "id": "entity_acids_and_bases",
-      "label": "Acids and Bases",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_chemical_reactions",
-      "parents": [
-        "entity_chemical_reactions"
-      ],
-      "entered_at": "2026-12-22T03:55:56Z",
-      "last_verified": "2026-12-22T03:55:56Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_redox_reactions",
       "label": "Redox Reactions",
       "node_type": "entity",
@@ -34236,7 +34160,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "parents": [
         "entity_os"
       ],
@@ -34255,7 +34179,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_os",
+      "primary_parent": "entity_operating_systems",
       "parents": [
         "entity_os"
       ],
@@ -42972,7 +42896,7 @@
         "region_info_comp",
         "entity_os"
       ],
-      "primary_parent": "region_info_comp"
+      "primary_parent": "pillar_systems"
     },
     {
       "id": "entity_to_sort",
@@ -42993,16 +42917,6 @@
       "description": "Acids, bases, pH, buffers, and titration."
     },
     {
-      "id": "entity_electrochemistry",
-      "label": "Electrochemistry",
-      "primary_parent": "entity_chemistry",
-      "parents": [
-        "entity_chemistry"
-      ],
-      "node_type": "entity",
-      "description": "Galvanic cells, electrolytic cells, and electrode potentials."
-    },
-    {
       "id": "entity_rf",
       "label": "RF and Oscillators",
       "primary_parent": "electric_fields",
@@ -43011,16 +42925,6 @@
       ],
       "node_type": "entity",
       "description": "RF and Oscillators. Split from Electric Fields."
-    },
-    {
-      "id": "entity_antennas",
-      "label": "Antennas",
-      "primary_parent": "electric_fields",
-      "parents": [
-        "electric_fields"
-      ],
-      "node_type": "entity",
-      "description": "Antennas. Split from Electric Fields."
     },
     {
       "id": "entity_digital_signals",
@@ -44135,11 +44039,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_power_electrical",
-      "target": "entity_generator",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_computing",
       "target": "entity_processor",
       "relation_type": "contains"
@@ -45121,11 +45020,6 @@
     },
     {
       "source": "entity_signals_sampling",
-      "target": "digital_signals",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_signals_sampling",
       "target": "frequency",
       "relation_type": "contains"
     },
@@ -45777,11 +45671,6 @@
     {
       "source": "pillar_systems",
       "target": "entity_memory_hierarchy",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_systems",
-      "target": "entity_os",
       "relation_type": "contains"
     },
     {
@@ -48370,21 +48259,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_os",
-      "target": "entity_processes_threads",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_os",
-      "target": "entity_scheduling",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_os",
-      "target": "entity_deadlocks",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_filesystems",
       "target": "entity_journaling",
       "relation_type": "contains"
@@ -50485,11 +50359,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_os",
-      "target": "entity_containers",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_secondary_storage",
       "target": "entity_raid",
       "relation_type": "contains"
@@ -50527,11 +50396,6 @@
     {
       "source": "entity_ai",
       "target": "entity_planning",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_os",
-      "target": "entity_i_o_and_device_drivers",
       "relation_type": "contains"
     },
     {
@@ -51901,11 +51765,6 @@
     },
     {
       "source": "entity_chemical_reactions",
-      "target": "entity_acids_and_bases",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemical_reactions",
       "target": "entity_redox_reactions",
       "relation_type": "contains"
     },
@@ -52437,16 +52296,6 @@
     {
       "source": "entity_distributed",
       "target": "entity_blockchain",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_os",
-      "target": "entity_kernel",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_os",
-      "target": "entity_system_calls",
       "relation_type": "contains"
     },
     {

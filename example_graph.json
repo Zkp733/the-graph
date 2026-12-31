@@ -1556,7 +1556,8 @@
       "description": "Chemical processes and substances that occur within living organisms.",
       "primary_parent": "entity_life_sciences",
       "parents": [
-        "region_living_systems"
+        "region_living_systems",
+        "entity_chemistry"
       ],
       "structural_confidence": 0.89,
       "tags": [
@@ -2317,7 +2318,8 @@
       "description": "Study of ionized gases and their behavior.",
       "primary_parent": "entity_light_matter",
       "parents": [
-        "entity_light_matter"
+        "entity_light_matter",
+        "entity_plasma"
       ],
       "structural_confidence": 0.83,
       "tags": [
@@ -4268,7 +4270,8 @@
       "description": "Power Supply. Named from the Anytype export. Not written yet.",
       "primary_parent": "entity_power_electrical",
       "parents": [
-        "entity_power_electrical"
+        "entity_power_electrical",
+        "entity_power_supplies"
       ],
       "entered_at": "2026-11-26T00:00:00Z",
       "last_verified": "2026-11-26T00:00:00Z",
@@ -5425,7 +5428,8 @@
       "node_type": "entity",
       "primary_parent": "entity_power_electrical",
       "parents": [
-        "entity_power_electrical"
+        "entity_power_electrical",
+        "generators"
       ],
       "description": "",
       "layer": "verified",
@@ -5482,7 +5486,8 @@
       "node_type": "entity",
       "primary_parent": "entity_power_electrical",
       "parents": [
-        "entity_power_electrical"
+        "entity_power_electrical",
+        "entity_electric_motors"
       ],
       "description": "",
       "layer": "verified",
@@ -7680,7 +7685,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_generator"
+      ]
     },
     {
       "id": "generac_ultra_15000",
@@ -12387,7 +12395,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_operating_systems"
+      ]
     },
     {
       "id": "entity_filesystems",
@@ -28675,7 +28686,8 @@
       "node_type": "entity",
       "primary_parent": "entity_states_matter",
       "parents": [
-        "entity_states_matter"
+        "entity_states_matter",
+        "entity_plasma_physics"
       ],
       "layer": "verified",
       "description": "",
@@ -30406,7 +30418,8 @@
       "description": "",
       "primary_parent": "entity_electronics",
       "parents": [
-        "entity_electronics"
+        "entity_electronics",
+        "entity_power_supply"
       ],
       "entered_at": "2026-12-21T05:13:28Z",
       "last_verified": "2026-12-21T05:13:28Z",
@@ -36068,7 +36081,8 @@
       "description": "",
       "primary_parent": "entity_machines",
       "parents": [
-        "entity_machines"
+        "entity_machines",
+        "entity_motor"
       ],
       "entered_at": "2026-12-22T04:04:50Z",
       "last_verified": "2026-12-22T04:04:50Z",
@@ -42955,7 +42969,8 @@
       "id": "entity_operating_systems",
       "label": "Operating Systems",
       "parents": [
-        "region_info_comp"
+        "region_info_comp",
+        "entity_os"
       ],
       "primary_parent": "region_info_comp"
     },

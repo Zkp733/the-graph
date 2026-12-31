@@ -18872,12 +18872,14 @@
       "label": "Superconductivity",
       "blocks": [
         "Superconductivity is zero resistance below a critical temperature. It is used in magnets and in sensors. It requires cooling.",
-        "Status: condensed."
+        "Status: condensed.",
+        "Note: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 277,
-      "group": "fields"
+      "group": "fields",
+      "content": "Superconductivity is zero resistance below a critical temperature. It is used in magnets and in sensors. It requires cooling.\n\nStatus: condensed.\n\nNote: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
     },
     {
       "id": "note_electric_fields_meissner_effect",
@@ -18914,12 +18916,14 @@
       "label": "Type I superconductor",
       "blocks": [
         "A type I superconductor has a sharp transition to the normal state. It is used in some applications. It has a low critical field.",
-        "Status: condensed."
+        "Status: condensed.",
+        "Note: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 280,
-      "group": "fields"
+      "group": "fields",
+      "content": "A type I superconductor has a sharp transition to the normal state. It is used in some applications. It has a low critical field.\n\nStatus: condensed.\n\nNote: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
     },
     {
       "id": "note_electric_fields_type_ii_superconductor",
@@ -18928,12 +18932,14 @@
       "label": "Type II superconductor",
       "blocks": [
         "A type II superconductor has a mixed state. It can carry current in a magnetic field. It is used in high-field magnets.",
-        "Status: condensed."
+        "Status: condensed.",
+        "Note: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 281,
-      "group": "fields"
+      "group": "fields",
+      "content": "A type II superconductor has a mixed state. It can carry current in a magnetic field. It is used in high-field magnets.\n\nStatus: condensed.\n\nNote: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
     },
     {
       "id": "note_electric_fields_flux_pinning",
@@ -19366,12 +19372,14 @@
       "label": "Superconducting transition",
       "blocks": [
         "Superconducting transition is the change from normal to superconducting state. It happens at the critical temperature. It is sharp.",
-        "Status: condensed."
+        "Status: condensed.",
+        "Note: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 312,
-      "group": "fields"
+      "group": "fields",
+      "content": "Superconducting transition is the change from normal to superconducting state. It happens at the critical temperature. It is sharp.\n\nStatus: condensed.\n\nNote: the Superconductivity node is entity_superconductivity under Exotic States of Matter. This page stays here as a cross-link."
     },
     {
       "id": "note_electric_fields_critical_current",
@@ -20018,7 +20026,7 @@
       "content": "Directivity is how focused an antenna beam is. It is the ratio of maximum to average radiation. It is a measure of focus.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a antennas branch when that branch is built. The page stays here until then."
     },
     {
-      "id": "note_electric_fields_gain",
+      "id": "note_electric_fields_gain_1",
       "nodeId": "electric_fields",
       "title": "Gain",
       "label": "Gain",
@@ -21083,7 +21091,7 @@
       "group": "components"
     },
     {
-      "id": "note_electric_fields_waveguide",
+      "id": "note_electric_fields_waveguide_1",
       "nodeId": "electric_fields",
       "title": "Waveguide",
       "label": "Waveguide",
@@ -23703,7 +23711,7 @@
       "content": "Crest factor is another name for PAPR. It is the ratio of peak to RMS. It is a signal property.\n\nSource: standard reference. Last checked: 2026-12-27.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a digital branch when that branch is built. The page stays here until then."
     },
     {
-      "id": "note_electric_fields_clipping",
+      "id": "note_electric_fields_clipping_1",
       "nodeId": "electric_fields",
       "title": "Clipping",
       "label": "Clipping",
@@ -31726,7 +31734,7 @@
       "updatedBy": "Lee"
     },
     {
-      "id": "note_entity_doppler_effect_2077",
+      "id": "note_entity_doppler_effect_2077_1",
       "nodeId": "entity_doppler_effect",
       "title": "Outcome: age of the universe",
       "label": "Outcome: age of the universe",

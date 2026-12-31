@@ -2016,9 +2016,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Physics of solids and liquids, including superconductivity and magnetism. Home for condensed matter. Cross-link from Classification under Matter & Energy.",
-      "primary_parent": "entity_light_matter",
+      "primary_parent": "entity_physics",
       "parents": [
-        "entity_light_matter"
+        "entity_physics"
       ],
       "structural_confidence": 0.84,
       "tags": [
@@ -2126,7 +2126,7 @@
       "description": "Relativity restricted to inertial frames and the constancy of the speed of light.",
       "primary_parent": "entity_relativity",
       "parents": [
-        "entity_relativity_chaos"
+        "entity_relativity"
       ],
       "structural_confidence": 0.86,
       "tags": [
@@ -2147,7 +2147,7 @@
       "description": "Einstein\u2019s theory of gravitation as the curvature of spacetime.",
       "primary_parent": "entity_relativity",
       "parents": [
-        "entity_relativity_chaos"
+        "entity_relativity"
       ],
       "structural_confidence": 0.86,
       "tags": [
@@ -2294,10 +2294,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Study of ionized gases and their behavior.",
-      "primary_parent": "entity_light_matter",
+      "primary_parent": "entity_physics",
       "parents": [
-        "entity_light_matter",
-        "entity_plasma"
+        "entity_physics"
       ],
       "structural_confidence": 0.83,
       "tags": [
@@ -11098,7 +11097,7 @@
     {
       "id": "entity_polarization",
       "label": "Polarization",
-      "primary_parent": "entity_waves_matter",
+      "primary_parent": "entity_optics",
       "description": "The orientation of the oscillation in a transverse wave. Holds linear, circular, and elliptical polarization and how filters select it.",
       "node_type": "concept",
       "confidence": 4,
@@ -19945,7 +19944,7 @@
     {
       "id": "entity_reflection",
       "label": "Reflection",
-      "primary_parent": "entity_light_matter",
+      "primary_parent": "entity_optics",
       "description": "Light bouncing off a surface.",
       "node_type": "concept",
       "confidence": 5,
@@ -19962,7 +19961,7 @@
     {
       "id": "entity_refraction",
       "label": "Refraction",
-      "primary_parent": "entity_light_matter",
+      "primary_parent": "entity_optics",
       "description": "Light bending as it enters a new medium.",
       "node_type": "concept",
       "confidence": 5,
@@ -32037,9 +32036,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_chemical_reactions",
+      "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_chemical_reactions"
+        "entity_chemistry"
       ],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
@@ -32056,9 +32055,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_chemical_reactions",
+      "primary_parent": "entity_chemistry",
       "parents": [
-        "entity_chemical_reactions"
+        "entity_chemistry"
       ],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
@@ -42741,9 +42740,9 @@
       "id": "entity_nikola_tesla",
       "label": "Nikola Tesla",
       "parents": [
-        "entity_electromagnetism"
+        "entity_inventors"
       ],
-      "primary_parent": "entity_electromagnetism"
+      "primary_parent": "entity_inventors"
     },
     {
       "id": "entity_signal_processing",
@@ -42791,9 +42790,9 @@
     {
       "id": "entity_rf",
       "label": "RF and Oscillators",
-      "primary_parent": "electric_fields",
+      "primary_parent": "entity_electronics",
       "parents": [
-        "electric_fields"
+        "entity_electronics"
       ],
       "node_type": "entity",
       "description": "RF and Oscillators. Split from Electric Fields."
@@ -42801,9 +42800,9 @@
     {
       "id": "entity_digital_signals",
       "label": "Digital Signals",
-      "primary_parent": "electric_fields",
+      "primary_parent": "entity_electronics",
       "parents": [
-        "electric_fields"
+        "entity_electronics"
       ],
       "node_type": "entity",
       "description": "Digital Signals. Split from Electric Fields."
@@ -42811,9 +42810,9 @@
     {
       "id": "entity_em_comms",
       "label": "Electromagnetic Communications",
-      "primary_parent": "electric_fields",
+      "primary_parent": "entity_communication",
       "parents": [
-        "electric_fields"
+        "entity_communication"
       ],
       "node_type": "entity",
       "description": "Electromagnetic Communications. Split from Electric Fields."
@@ -42821,9 +42820,9 @@
     {
       "id": "entity_em_systems",
       "label": "System Reliability",
-      "primary_parent": "electric_fields",
+      "primary_parent": "entity_eng_process",
       "parents": [
-        "electric_fields"
+        "entity_eng_process"
       ],
       "node_type": "entity",
       "description": "System Reliability. Split from Electric Fields."
@@ -42831,9 +42830,9 @@
     {
       "id": "entity_control_theory",
       "label": "Control Theory",
-      "primary_parent": "electric_fields",
+      "primary_parent": "pillar_methods",
       "parents": [
-        "electric_fields"
+        "pillar_methods"
       ],
       "node_type": "entity",
       "description": "Control Theory. Split from Electric Fields."
@@ -42841,9 +42840,9 @@
     {
       "id": "entity_em_security",
       "label": "Electromagnetic Security",
-      "primary_parent": "electric_fields",
+      "primary_parent": "entity_electronics",
       "parents": [
-        "electric_fields"
+        "entity_electronics"
       ],
       "node_type": "entity",
       "description": "Electromagnetic Security. Split from Electric Fields."
@@ -43321,7 +43320,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_physics",
       "target": "entity_condensed_matter",
       "relation_type": "contains"
     },
@@ -43386,7 +43385,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_physics",
       "target": "entity_plasma_physics",
       "relation_type": "contains"
     },
@@ -45781,7 +45780,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_waves_matter",
+      "source": "entity_optics",
       "target": "entity_polarization",
       "relation_type": "contains"
     },
@@ -48376,12 +48375,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_optics",
       "target": "entity_reflection",
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_optics",
       "target": "entity_refraction",
       "relation_type": "contains"
     },
@@ -51811,12 +51810,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemical_reactions",
+      "source": "entity_chemistry",
       "target": "entity_catalysis",
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemical_reactions",
+      "source": "entity_chemistry",
       "target": "entity_stoichiometry",
       "relation_type": "contains"
     },
@@ -54631,7 +54630,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_electromagnetism",
+      "source": "entity_inventors",
       "target": "entity_nikola_tesla",
       "relation_type": "contains"
     },
@@ -54661,32 +54660,32 @@
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_rf",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_digital_signals",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_communication",
       "target": "entity_em_comms",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_eng_process",
       "target": "entity_em_systems",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "pillar_methods",
       "target": "entity_control_theory",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_em_security",
       "relation_type": "contains"
     }
@@ -55163,7 +55162,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_physics",
       "target": "entity_condensed_matter",
       "relation_type": "contains"
     },
@@ -55228,7 +55227,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_physics",
       "target": "entity_plasma_physics",
       "relation_type": "contains"
     },
@@ -57623,7 +57622,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_waves_matter",
+      "source": "entity_optics",
       "target": "entity_polarization",
       "relation_type": "contains"
     },
@@ -60218,12 +60217,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_optics",
       "target": "entity_reflection",
       "relation_type": "contains"
     },
     {
-      "source": "entity_light_matter",
+      "source": "entity_optics",
       "target": "entity_refraction",
       "relation_type": "contains"
     },
@@ -63653,12 +63652,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemical_reactions",
+      "source": "entity_chemistry",
       "target": "entity_catalysis",
       "relation_type": "contains"
     },
     {
-      "source": "entity_chemical_reactions",
+      "source": "entity_chemistry",
       "target": "entity_stoichiometry",
       "relation_type": "contains"
     },
@@ -66473,7 +66472,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_electromagnetism",
+      "source": "entity_inventors",
       "target": "entity_nikola_tesla",
       "relation_type": "contains"
     },
@@ -66503,32 +66502,32 @@
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_rf",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_digital_signals",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_communication",
       "target": "entity_em_comms",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_eng_process",
       "target": "entity_em_systems",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "pillar_methods",
       "target": "entity_control_theory",
       "relation_type": "contains"
     },
     {
-      "source": "electric_fields",
+      "source": "entity_electronics",
       "target": "entity_em_security",
       "relation_type": "contains"
     }

@@ -35,8 +35,8 @@
     {
       "id": "note_cm_overview",
       "nodeId": "entity_mechanics",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -402,8 +402,8 @@
     {
       "id": "note_fd_what",
       "nodeId": "entity_fluid_dynamics",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -458,8 +458,8 @@
     {
       "id": "note_th_what",
       "nodeId": "entity_thermodynamics_2",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -514,8 +514,8 @@
     {
       "id": "note_op_what",
       "nodeId": "entity_optics",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -570,8 +570,8 @@
     {
       "id": "note_em_what",
       "nodeId": "entity_electromagnetism",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -626,8 +626,8 @@
     {
       "id": "note_el_what",
       "nodeId": "entity_electronics",
-      "title": "What this branch is",
-      "label": "What this branch is",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1,
@@ -1116,22 +1116,24 @@
     {
       "id": "note_entity_thermodynamic_laws_76",
       "nodeId": "entity_thermodynamic_laws",
-      "title": "The four laws",
+      "title": "Previous",
       "blocks": [
         "Zeroth: temperature exists and can be measured. First: energy is conserved. Second: entropy increases. Third: absolute zero is unreachable."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok"
+      "updatedBy": "Grok",
+      "label": "Previous"
     },
     {
       "id": "note_entity_entropy_77",
       "nodeId": "entity_entropy",
-      "title": "What entropy is",
+      "title": "Previous",
       "blocks": [
         "Entropy measures disorder. It increases in isolated systems. This is why heat flows from hot to cold, and why you cannot unbreak an egg."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok"
+      "updatedBy": "Grok",
+      "label": "Previous"
     },
     {
       "id": "note_entity_proteins_78",
@@ -1442,8 +1444,8 @@
     {
       "id": "note_class_full",
       "nodeId": "pillar_matter_class",
-      "title": "How to read this branch",
-      "label": "How to read this branch",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1,
@@ -1463,8 +1465,8 @@
     {
       "id": "note_energy_full",
       "nodeId": "pillar_forms_energy",
-      "title": "How to read this branch",
-      "label": "How to read this branch",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1,
@@ -1483,8 +1485,8 @@
     {
       "id": "note_interact_full",
       "nodeId": "pillar_interact",
-      "title": "How to read this branch",
-      "label": "How to read this branch",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1,
@@ -1506,8 +1508,8 @@
     {
       "id": "note_info_foundations",
       "nodeId": "pillar_info_foundations",
-      "title": "How to read this branch",
-      "label": "How to read this branch",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -1522,8 +1524,8 @@
     {
       "id": "note_cons_full",
       "nodeId": "pillar_conservation",
-      "title": "How to read this branch",
-      "label": "How to read this branch",
+      "title": "Previous",
+      "label": "Previous",
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 0,
@@ -2829,21 +2831,6 @@
       "createdBy": "Grok",
       "updatedBy": "Grok",
       "order": 1
-    },
-    {
-      "id": "note_entity_energy_what_this_is",
-      "nodeId": "pillar_forms_energy",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "This pillar answers: what is energy, and what kinds are there?",
-        "Under it: kinetic, potential, thermal, mechanical, electrical, radiant, nuclear, sound, biological, and cosmic, plus energy transfer and units.",
-        "Energy Systems moved to Human Activity (Work & Production), because that is how energy is used, not what energy is.",
-        "Source: layout pass. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Grok",
-      "updatedBy": "Grok",
-      "order": 0
     },
     {
       "id": "note_entity_energy_the_order",
@@ -25691,7 +25678,7 @@
     },
     {
       "id": "note_pillar_matter_class_x_ray_crystallography",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_analytical_chemistry",
       "title": "X-ray crystallography",
       "label": "X-ray crystallography",
       "blocks": [
@@ -26508,7 +26495,7 @@
     },
     {
       "id": "note_pillar_matter_class_phase_diagram",
-      "nodeId": "entity_acids_bases",
+      "nodeId": "entity_phase_changes",
       "title": "Phase diagram",
       "label": "Phase diagram",
       "blocks": [
@@ -30589,21 +30576,6 @@
       "order": 2
     },
     {
-      "id": "note_entity_physical_vs_chemical_what",
-      "nodeId": "pillar_interact",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "This pillar answers: how do matter and energy act on each other, and how do things change?",
-        "Under it: Physics (forces, motion, fields, waves), Chemistry (how substances change, including chemical reactions and acids and bases), Phase Changes, and Complex Systems.",
-        "Physical vs chemical change lives here as pages, because it is a comparison, not a kind of stuff.",
-        "Source: layout pass. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_pillar_matter_class_density_2",
       "nodeId": "pillar_matter_class",
       "title": "Density",
@@ -31268,6 +31240,760 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_materials_branch_what_lee",
+      "nodeId": "entity_materials_branch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Materials is the node that sorts substances by the kinds of material they are and by the properties used to describe them. Under it: Nanotechnology, Metals, Ceramics, Composites, Semiconductors, Glass, Biomaterials, Crystal Structure, Corrosion, and Mechanical Properties. It sits under Classification & Properties of Matter because it answers how we sort substances by what they are made of and how they behave.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_states_matter_what_lee",
+      "nodeId": "entity_states_matter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "States of matter are the forms a substance can take; OpenStax names solid, liquid, and gas, plus plasma, a gaseous state that contains appreciable numbers of electrically charged particles. Under it: Gases, Liquids, Solids, Plasma, Liquid Crystals, Supercritical Fluids, and Exotic States of Matter. It sits under Classification & Properties of Matter because it answers what form a substance is in.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_allotropes_what_lee",
+      "nodeId": "entity_allotropes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Allotropes are different structural forms of the same element, such as diamond and graphite, the two most common allotropes of carbon. It is a leaf with no nodes under it, and it sits under Elements and Compounds because allotropes are forms of an element.",
+        "Source: OpenStax Chemistry 2e, 10.5 The Solid State of Matter. https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atomic_nucleus_what_lee",
+      "nodeId": "entity_atomic_nucleus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The nucleus is the very small center of an atom, composed of positively charged protons and uncharged neutrons, and it holds most of the atom's mass. Under it: Protons and Neutrons. It sits under Atomic Structure because the nucleus is one of the two main parts of an atom.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_colloids_what_lee",
+      "nodeId": "entity_colloids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Colloids, or colloidal dispersions, are mixtures whose properties fall between those of suspensions and solutions. Their particles are larger than most simple molecules but small enough that they do not settle out on standing, and they scatter light (the Tyndall effect). It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
+        "Source: OpenStax Chemistry 2e, 11.5 Colloids. https://openstax.org/books/chemistry-2e/pages/11-5-colloids Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_compounds_what_lee",
+      "nodeId": "entity_compounds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Compounds are pure substances made of two or more elements, and they can be broken down by chemical changes into elements, other compounds, or both. It is a leaf with no nodes under it, and it sits under Elements and Compounds because compounds are one of the two kinds of pure substance.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_corrosion_what_lee",
+      "nodeId": "entity_corrosion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Corrosion is usually defined as the degradation of metals by a naturally occurring electrochemical process; rust on iron is an example. It is a leaf with no nodes under it, and it sits under Materials because corrosion is how materials, especially metals, break down.",
+        "Source: OpenStax Chemistry 2e, 17.6 Corrosion. https://openstax.org/books/chemistry-2e/pages/17-6-corrosion Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crystal_structure_what_lee",
+      "nodeId": "entity_crystal_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Crystal structure is the arrangement of atoms and ions in a crystalline solid, where the particles are arranged in a definite repeating pattern. It is a leaf with no nodes under it, and it sits under Materials because crystal structure helps explain the properties of materials.",
+        "Source: OpenStax Chemistry 2e, 10.6 Lattice Structures in Crystalline Solids. https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electron_shells_and_orbitals_what_lee",
+      "nodeId": "entity_electron_shells_and_orbitals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An atomic orbital is a region in an atom where an electron is most likely to be found, and orbitals are grouped into shells. Under it: Electrons. It sits under Atomic Structure because shells and orbitals describe where the electrons of an atom are.",
+        "Source: OpenStax Chemistry 2e, 6.3 Development of Quantum Theory. https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_elements_what_lee",
+      "nodeId": "entity_elements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Elements are pure substances that cannot be broken down into simpler substances by chemical changes. It is a leaf with no nodes under it, and it sits under Elements and Compounds because elements are one of the two kinds of pure substance.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_glass_what_lee",
+      "nodeId": "entity_glass",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Glasses are amorphous solids, also called noncrystalline solids, whose particles lack an ordered internal structure and are randomly arranged. It is a leaf with no nodes under it, and it sits under Materials as one class of materials.",
+        "Source: OpenStax Chemistry 2e, 10.5 The Solid State of Matter. https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_isotopes_what_lee",
+      "nodeId": "entity_isotopes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Isotopes are atoms with the same number of protons but different numbers of neutrons, so they differ in mass but are chemically identical. It is a leaf with no nodes under it, and it sits under Atomic Structure because isotopes are versions of an atom that differ in the nucleus.",
+        "Source: OpenStax Chemistry 2e, 2.2 Evolution of Atomic Theory. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mechanical_properties_what_lee",
+      "nodeId": "entity_mechanical_properties",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mechanical properties describe how a material responds to forces; stress is generally defined as force per unit area, and strain describes the resulting deformation. It is a leaf with no nodes under it, and it sits under Materials because mechanical properties are one way materials are described and compared.",
+        "Source: OpenStax University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus. https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metals_what_lee",
+      "nodeId": "entity_metals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metals are elements that are shiny, malleable, and good conductors of heat and electricity. Under it: Alloys. It sits under Materials because metals are one of the main classes of materials.",
+        "Source: OpenStax Chemistry 2e, 2.5 The Periodic Table. https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_semiconductors_mat_what_lee",
+      "nodeId": "entity_semiconductors_mat",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Semiconductors are materials that conduct electricity less well than metals; OpenStax describes the metalloids as semiconductors because their electrons are more tightly bound to their nuclei than those of metallic conductors. It is a leaf with no nodes under it, and it sits under Materials as one class of materials.",
+        "Source: OpenStax Chemistry 2e, 18.3 Structure and General Properties of the Metalloids. https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_separation_of_mixtures_what_lee",
+      "nodeId": "entity_separation_of_mixtures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A mixture is made of two or more types of matter that can be separated by physical changes, such as evaporation. It is a leaf with no nodes under it, and it sits under Mixtures because separation is how the parts of a mixture are taken apart.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solutions_what_lee",
+      "nodeId": "entity_solutions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A solution is a homogeneous mixture of two or more substances, with a uniform composition throughout. The component present in greater concentration is the solvent, and the others are solutes. It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
+        "Source: OpenStax Chemistry 2e, 11.1 The Dissolution Process. https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_suspensions_what_lee",
+      "nodeId": "entity_suspensions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Suspensions are heterogeneous mixtures of relatively large particles that are visible, or can be seen with a magnifying glass. They are cloudy, and the suspended particles settle out after mixing; mud and water is an example. It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
+        "Source: OpenStax Chemistry 2e, 11.5 Colloids. https://openstax.org/books/chemistry-2e/pages/11-5-colloids Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alloys_mat_what_lee",
+      "nodeId": "entity_alloys_mat",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An alloy is a mixture of metals; many alloys are solid solutions of one metal dissolved in another, such as US five-cent coins, which contain nickel dissolved in copper. It is a leaf with no nodes under it, and it sits under Metals because alloys are made from metals.",
+        "Source: OpenStax Chemistry 2e, 11.1 The Dissolution Process. https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrons_what_lee",
+      "nodeId": "entity_electrons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An electron is a negatively charged particle; electrons occupy almost all of an atom's volume, surrounding the nucleus. It is a leaf with no nodes under it, and it sits under Electron Shells and Orbitals because shells and orbitals describe where an atom's electrons are.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neutrons_what_lee",
+      "nodeId": "entity_neutrons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A neutron is an uncharged particle in the nucleus; protons and neutrons are much heavier than electrons, and the nucleus contains most of an atom's mass. It is a leaf with no nodes under it, and it sits under Atomic Nucleus because neutrons are one of the two kinds of particle in the nucleus.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protons_what_lee",
+      "nodeId": "entity_protons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A proton is a positively charged particle in the nucleus; protons and neutrons are much heavier than electrons, and the nucleus contains most of an atom's mass. It is a leaf with no nodes under it, and it sits under Atomic Nucleus because protons are one of the two kinds of particle in the nucleus.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_superconductivity_what_lee",
+      "nodeId": "entity_superconductivity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Superconductivity is the phenomenon in which a material enters a phase where its resistance is zero, which happens below a critical temperature. It is a leaf with no nodes under it, and it sits under Exotic States of Matter because a superconductor is a distinct state of matter.",
+        "Source: OpenStax University Physics Volume 2, 9.6 Superconductors. https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_higgs_boson_what_lee",
+      "nodeId": "entity_higgs_boson",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Higgs boson is a special particle: when it interacts with other particles, it endows them not with force but with mass. It is a leaf with no nodes under it, and it sits under Bosons because the Higgs boson is a boson.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gauge_bosons_what_lee",
+      "nodeId": "entity_gauge_bosons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In the Standard Model, particle interactions occur through the exchange of bosons, the force carriers; for example, the electrostatic force is communicated between charged particles by photons. It is a leaf with no nodes under it, and it sits under Bosons because gauge bosons are the bosons that carry forces.",
+        "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neutrinos_what_lee",
+      "nodeId": "entity_neutrinos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neutrinos are not affected by the strong nuclear force, and there are three kinds, the electron, muon, and tau neutrinos. It is a leaf with no nodes under it, and it sits under Leptons because neutrinos are the uncharged leptons.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_charged_leptons_what_lee",
+      "nodeId": "entity_charged_leptons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The leptons are arranged into two families: the electron, muon, and tau, and the electron neutrino, muon neutrino, and tau neutrino; the muon and tau are heavier than the electron but otherwise similar to it. It is a leaf with no nodes under it, and it sits under Leptons because the electron, muon, and tau are the charged leptons.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_degenerate_matter_what_lee",
+      "nodeId": "entity_degenerate_matter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In a massive star, when nuclear reactions stop, the core is supported by degenerate electrons, just as a white dwarf is. It is a leaf with no nodes under it, and it sits under Exotic States of Matter because degenerate matter is a state found in dense stellar cores.",
+        "Source: OpenStax Astronomy 2e, 23.2 Evolution of Massive Stars: An Explosive Finish. https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_complex_systems_what_lee2",
+      "nodeId": "entity_complex_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Complex Systems is the node for how many interacting parts behave together. Under it: Emergence, Self-Organization, Network Science, and Nonlinear Dynamics. It sits under How Matter & Energy Interact because it is about how parts interact.",
+        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_melting_and_freezing_what_lee2",
+      "nodeId": "entity_melting_and_freezing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Melting is the change of a solid to a liquid, and freezing is the reverse. The temperature at which solid and liquid are in equilibrium is the melting point. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_phase_diagrams_what_lee2",
+      "nodeId": "entity_phase_diagrams",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A phase diagram plots pressure versus temperature for the phase-transition equilibria of a substance. It shows which states exist under given conditions. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.4 Phase Diagrams. https://openstax.org/books/chemistry-2e/pages/10-4-phase-diagrams Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sublimation_and_deposition_what_lee2",
+      "nodeId": "entity_sublimation_and_deposition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sublimation is a solid changing directly to a gas. Deposition is the reverse. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vaporization_and_condensation_what_lee2",
+      "nodeId": "entity_vaporization_and_condensation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vaporization is a liquid changing to a gas. Condensation is the reverse, and it releases heat. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_acids_bases_what_lee2",
+      "nodeId": "entity_acids_bases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In the Br\u00f8nsted-Lowry description, an acid donates a proton and a base accepts one. In the Lewis model, a Lewis acid accepts an electron pair and a Lewis base donates one. It sits under Chemical Reactions.",
+        "Source: OpenStax Chemistry 2e, 14.1 Br\u00f8nsted-Lowry Acids and Bases. https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_combustion_what_lee2",
+      "nodeId": "entity_combustion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Combustion is a redox reaction in which a fuel and an oxidant react vigorously and produce heat, and often light. It sits under Chemical Reactions.",
+        "Source: OpenStax Chemistry 2e, 4.2 Classifying Chemical Reactions. https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_redox_reactions_what_lee2",
+      "nodeId": "entity_redox_reactions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A redox reaction involves changes in oxidation number for one or more of the elements involved. It sits under Chemical Reactions.",
+        "Source: OpenStax Chemistry 2e, 17.1 Review of Redox Chemistry. https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_precipitation_reactions_what_lee2",
+      "nodeId": "entity_precipitation_reactions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A precipitation reaction is one in which dissolved substances react to form one or more solid products. It sits under Chemical Reactions.",
+        "Source: OpenStax Chemistry 2e, 4.2 Classifying Chemical Reactions. https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_equilibrium_what_lee2",
+      "nodeId": "entity_chemical_equilibrium",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A system is at equilibrium when the rates of the forward and reverse reactions are equal and concentrations stay constant. It sits under Physical Chemistry.",
+        "Source: OpenStax Chemistry 2e, 13.1 Chemical Equilibria. https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_kinetics_what_lee2",
+      "nodeId": "entity_chemical_kinetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reaction rates measure how reactant or product amounts change with time. It sits under Physical Chemistry.",
+        "Source: OpenStax Chemistry 2e, 12.1 Chemical Reaction Rates. https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrochemistry_what_lee2",
+      "nodeId": "entity_electrochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrochemistry deals with redox chemistry. A device in which a spontaneous redox reaction takes place is a galvanic cell. It sits under Physical Chemistry.",
+        "Source: OpenStax Chemistry 2e, 17 Introduction. https://openstax.org/books/chemistry-2e/pages/17-introduction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gravity_what_lee2",
+      "nodeId": "entity_gravity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gravity is the attractive force between masses. Newton described it as a force; Einstein described it as the curving of spacetime. It sits under Fundamental Forces.",
+        "Source: OpenStax University Physics Volume 1, 13.1 Newton's Law of Universal Gravitation. https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_strong_force_what_lee2",
+      "nodeId": "entity_strong_force",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The strong nuclear force binds protons and neutrons in the nucleus. It acts only over very short distances. It sits under Fundamental Forces.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_weak_force_what_lee2",
+      "nodeId": "entity_weak_force",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The weak nuclear force acts over very short distances and shows up in particle decays and neutrino interactions. It sits under Fundamental Forces.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_entropy_what_lee2",
+      "nodeId": "entity_entropy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Entropy is the thermodynamic variable used to state the second law. On a microscopic scale it relates to how disordered a system is. It sits under Thermodynamics.",
+        "Source: OpenStax University Physics Volume 2, 4.6 Entropy. https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fluid_dynamics_what_lee2",
+      "nodeId": "entity_fluid_dynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fluid dynamics is the study of fluids in motion. Under it: Aerodynamics. It sits under Mechanics.",
+        "Source: OpenStax University Physics Volume 1, 14.5 Fluid Dynamics. https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_optics_what_lee2",
+      "nodeId": "entity_optics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Optics studies how light behaves when it meets matter. The law of reflection and the law of refraction govern how light changes direction. It sits under Light & Matter.",
+        "Source: OpenStax University Physics Volume 3, 1.1 The Propagation of Light. https://openstax.org/books/university-physics-volume-3/pages/1-1-the-propagation-of-light Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_general_relativity_what_lee2",
+      "nodeId": "entity_general_relativity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "General relativity, put forward by Einstein in 1916, describes gravity as the warping of spacetime by mass and energy. It sits under Relativity.",
+        "Source: OpenStax Astronomy 2e, 24.1 Introducing General Relativity. https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_relativity_special_what_lee2",
+      "nodeId": "entity_relativity_special",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Special relativity reconciles earlier difficulties in physics and introduced new ideas about time and space that have been confirmed experimentally. It sits under Relativity.",
+        "Source: OpenStax University Physics Volume 3, 5.1 Invariance of Physical Laws. https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_reactions_what_lee2",
+      "nodeId": "entity_nuclear_reactions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear reactions change nuclei. Fission splits a nucleus; fusion combines lighter nuclei into heavier ones. Under it: Nuclear Fission, Nuclear Fusion, Nucleosynthesis. It sits under Nuclear Physics.",
+        "Source: OpenStax University Physics Volume 3, 10.5 Fission. https://openstax.org/books/university-physics-volume-3/pages/10-5-fission Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_standard_model_what_lee2",
+      "nodeId": "entity_standard_model",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Standard Model is the current model of particle interactions through the electromagnetic, weak, and strong forces. Interactions occur through the exchange of bosons. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wave_particle_duality_what_lee2",
+      "nodeId": "entity_wave_particle_duality",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wave-particle duality is the fact that under some conditions a particle acts as a particle, and under others it acts as a wave. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 6.6 Wave-Particle Duality. https://openstax.org/books/university-physics-volume-3/pages/6-6-wave-particle-duality Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_uncertainty_principle_what_lee2",
+      "nodeId": "entity_uncertainty_principle",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heisenberg's uncertainty principle is a key principle in quantum theory. Versions exist for other quantities, such as energy and time. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 7.2 The Heisenberg Uncertainty Principle. https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photoelectric_effect_what_lee2",
+      "nodeId": "entity_photoelectric_effect",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "When a metal surface is exposed to radiation above a threshold frequency, it emits electrons. This is the photoelectric effect. It sits under Light & Matter.",
+        "Source: OpenStax University Physics Volume 3, 6.2 Photoelectric Effect. https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_functional_groups_what_lee2",
+      "nodeId": "entity_functional_groups",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A functional group is the part of a molecule that imparts a specific chemical reactivity. Organic compounds are classified by their functional groups. It sits under Organic Chemistry.",
+        "Source: OpenStax Chemistry 2e, 20.1 Hydrocarbons. https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydrocarbons_what_lee2",
+      "nodeId": "entity_hydrocarbons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydrocarbons are the simplest organic compounds. They contain only carbon and hydrogen. It sits under Organic Chemistry.",
+        "Source: OpenStax Chemistry 2e, 20.1 Hydrocarbons. https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radioactive_decay_what_lee2",
+      "nodeId": "entity_radioactive_decay",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radioactive decay is the spontaneous change of an unstable nuclide into another. It sits under Nuclear Chemistry.",
+        "Source: OpenStax Chemistry 2e, 21.3 Radioactive Decay. https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_fission_what_lee2",
+      "nodeId": "entity_nuclear_fission",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fission is the splitting of a nucleus. It sits under Nuclear Reactions.",
+        "Source: OpenStax University Physics Volume 3, 10.5 Fission. https://openstax.org/books/university-physics-volume-3/pages/10-5-fission Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_fusion_what_lee2",
+      "nodeId": "entity_nuclear_fusion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fusion is the combining of lighter nuclei to make heavier nuclei. It sits under Nuclear Reactions.",
+        "Source: OpenStax University Physics Volume 3, 10.6 Nuclear Fusion. https://openstax.org/books/university-physics-volume-3/pages/10-6-nuclear-fusion Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
       "order": 1
     }
   ]

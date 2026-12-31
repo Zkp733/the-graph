@@ -294,11 +294,12 @@
       matchScores.clear();
       if (!searchTerm.trim()) return;
       const term = searchTerm.toLowerCase();
-      const matches = fullData.nodes.filter(n =>
+      const labelHits = fullData.nodes.filter(n => n.label && n.label.toLowerCase().includes(term));
+      const hits = labelHits.length >= 8 ? labelHits : fullData.nodes.filter(n =>
         (n.label && n.label.toLowerCase().includes(term)) ||
         (n.description && n.description.toLowerCase().includes(term))
       );
-      matches.forEach(m => matchScores.set(m.id, (matchScores.get(m.id) || 0) + 3));
+      hits.slice(0, 40).forEach(m => matchScores.set(m.id, (matchScores.get(m.id) || 0) + 3));
 
       // Walk upward and accumulate scores on ancestors
       function addToAncestors(id, amount, depth = 0) {

@@ -12964,20 +12964,6 @@
       "order": 4
     },
     {
-      "id": "note_entity_circuits_what_this_is_panel",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: panel",
-      "label": "What this is: panel",
-      "blocks": [
-        "A panel is the box that distributes power to the circuits in a building.",
-        "Status: folded into the Panel and service umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 5
-    },
-    {
       "id": "note_entity_circuits_what_a_panel_must_do",
       "nodeId": "entity_building_circuits",
       "title": "What a panel must do",
@@ -13027,62 +13013,6 @@
       "order": 8
     },
     {
-      "id": "note_entity_circuits_what_this_is_meter",
-      "nodeId": "entity_circuits",
-      "title": "What this is: meter",
-      "label": "What this is: meter",
-      "blocks": [
-        "A meter measures the power the utility delivers.",
-        "Status: folded into the Panel and service umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 11
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_service_size",
-      "nodeId": "entity_circuits",
-      "title": "What this is: service size",
-      "label": "What this is: service size",
-      "blocks": [
-        "The service size is the amperage of the main service.",
-        "Status: folded into the Panel and service umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 12
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_load_calculation",
-      "nodeId": "entity_circuits",
-      "title": "What this is: load calculation",
-      "label": "What this is: load calculation",
-      "blocks": [
-        "A load calculation is the sum of the loads a service or a generator must carry.",
-        "Status: folded into the Panel and service umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 13
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_demand_factor",
-      "nodeId": "entity_circuits",
-      "title": "What this is: demand factor",
-      "label": "What this is: demand factor",
-      "blocks": [
-        "A demand factor is the reduction applied to a load because not every load runs at once.",
-        "Status: folded into the Panel and service umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 14
-    },
-    {
       "id": "note_entity_circuits_80",
       "nodeId": "entity_circuits",
       "title": "What a circuit is",
@@ -13129,48 +13059,6 @@
       "order": 17
     },
     {
-      "id": "note_entity_circuits_what_this_is_branch_circuit",
-      "nodeId": "entity_circuits",
-      "title": "What this is: branch circuit",
-      "label": "What this is: branch circuit",
-      "blocks": [
-        "A branch circuit is the circuit from the panel to the outlets or the devices.",
-        "Status: folded into the Basic circuits umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 18
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_feeder",
-      "nodeId": "entity_circuits",
-      "title": "What this is: feeder",
-      "label": "What this is: feeder",
-      "blocks": [
-        "A feeder is the wire that carries power from one panel to another.",
-        "Status: folded into the Basic circuits umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 19
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_wire",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: wire",
-      "label": "What this is: wire",
-      "blocks": [
-        "Wire is the conductor that carries current from the panel to the load.",
-        "Status: folded into the Wire and ampacity umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 21
-    },
-    {
       "id": "note_entity_circuits_wire_and_sizing",
       "nodeId": "entity_circuits",
       "title": "Wire and sizing",
@@ -13187,20 +13075,6 @@
       "order": 22
     },
     {
-      "id": "note_entity_circuits_what_this_is_ampacity",
-      "nodeId": "entity_circuits",
-      "title": "What this is: ampacity",
-      "label": "What this is: ampacity",
-      "blocks": [
-        "Ampacity is the current a wire can carry without overheating.",
-        "Status: folded into the Wire and ampacity umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 23
-    },
-    {
       "id": "note_entity_circuits_voltage_drop",
       "nodeId": "entity_circuits",
       "title": "Voltage drop",
@@ -13215,20 +13089,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 25
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_derating",
-      "nodeId": "entity_circuits",
-      "title": "What this is: derating",
-      "label": "What this is: derating",
-      "blocks": [
-        "Derating is the reduction of a wire or a breaker rating for heat or for bundling.",
-        "Status: folded into the Wire and ampacity umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 26
     },
     {
       "id": "note_entity_circuits_connectors",
@@ -13260,20 +13120,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 29
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_breaker",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: breaker",
-      "label": "What this is: breaker",
-      "blocks": [
-        "A breaker is a switch that opens when the current is too high.",
-        "Status: folded into the Protection devices umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 30
     },
     {
       "id": "note_entity_circuits_what_a_breaker_must_do",
@@ -13308,20 +13154,6 @@
       "order": 32
     },
     {
-      "id": "note_entity_circuits_what_this_is_overcurrent_protection",
-      "nodeId": "entity_circuits",
-      "title": "What this is: overcurrent protection",
-      "label": "What this is: overcurrent protection",
-      "blocks": [
-        "Overcurrent protection is the breaker or the fuse that opens when the current is too high.",
-        "Status: folded into the Protection devices umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 33
-    },
-    {
       "id": "note_entity_circuits_protection_devices",
       "nodeId": "entity_circuits",
       "title": "Protection devices",
@@ -13335,20 +13167,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 34
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_gfci",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: GFCI",
-      "label": "What this is: GFCI",
-      "blocks": [
-        "A GFCI is a device that opens when current leaves the intended path.",
-        "Status: folded into the Protection devices umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 35
     },
     {
       "id": "note_entity_circuits_gfci",
@@ -13415,20 +13233,6 @@
       "order": 40
     },
     {
-      "id": "note_entity_circuits_what_this_is_continuous_load",
-      "nodeId": "entity_circuits",
-      "title": "What this is: continuous load",
-      "label": "What this is: continuous load",
-      "blocks": [
-        "A continuous load is a load that runs for three hours or more.",
-        "Status: folded into the Wire and ampacity umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 41
-    },
-    {
       "id": "note_entity_circuits_dedicated_circuits",
       "nodeId": "entity_circuits",
       "title": "Dedicated circuits",
@@ -13445,20 +13249,6 @@
       "order": 43
     },
     {
-      "id": "note_entity_circuits_what_this_is_neutral",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: neutral",
-      "label": "What this is: neutral",
-      "blocks": [
-        "Neutral is the return path for current.",
-        "Status: folded into the Grounding and bonding umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 44
-    },
-    {
       "id": "note_entity_circuits_neutral_and_ground",
       "nodeId": "entity_circuits",
       "title": "Neutral and ground",
@@ -13473,20 +13263,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 45
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_ground",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: ground",
-      "label": "What this is: ground",
-      "blocks": [
-        "Ground is the safety path and the reference.",
-        "Status: folded into the Grounding and bonding umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 46
     },
     {
       "id": "note_entity_circuits_ground_and_bonding",
@@ -13520,20 +13296,6 @@
       "order": 48
     },
     {
-      "id": "note_entity_circuits_what_this_is_bonding",
-      "nodeId": "entity_circuits",
-      "title": "What this is: bonding",
-      "label": "What this is: bonding",
-      "blocks": [
-        "Bonding is the connection of metal parts so they stay at the same potential.",
-        "Status: folded into the Grounding and bonding umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 49
-    },
-    {
       "id": "note_entity_circuits_boxes",
       "nodeId": "entity_building_circuits",
       "title": "Boxes",
@@ -13547,20 +13309,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 50
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_outlet",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: outlet",
-      "label": "What this is: outlet",
-      "blocks": [
-        "An outlet is the point where a load connects to a circuit.",
-        "Status: folded into the Basic circuits umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 51
     },
     {
       "id": "note_entity_circuits_outlet_types",
@@ -13610,34 +13358,6 @@
       "order": 54
     },
     {
-      "id": "note_entity_circuits_what_this_is_conduit",
-      "nodeId": "entity_building_circuits",
-      "title": "What this is: conduit",
-      "label": "What this is: conduit",
-      "blocks": [
-        "Conduit is the pipe that protects wire.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 55
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_raceway",
-      "nodeId": "entity_circuits",
-      "title": "What this is: raceway",
-      "label": "What this is: raceway",
-      "blocks": [
-        "A raceway is a channel that holds and protects wire.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 56
-    },
-    {
       "id": "note_entity_circuits_conduit_fill",
       "nodeId": "entity_circuits",
       "title": "Conduit fill",
@@ -13668,20 +13388,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 58
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_weatherproof_cover",
-      "nodeId": "entity_circuits",
-      "title": "What this is: weatherproof cover",
-      "label": "What this is: weatherproof cover",
-      "blocks": [
-        "A weatherproof cover keeps water out of an outdoor outlet or switch.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 59
     },
     {
       "id": "note_entity_circuits_job:_run_a_new_circuit",
@@ -14124,160 +13830,6 @@
       "order": 59
     },
     {
-      "id": "note_entity_circuits_what_this_is_short_circuit",
-      "nodeId": "entity_circuits",
-      "title": "What this is: short circuit",
-      "label": "What this is: short circuit",
-      "blocks": [
-        "A short circuit is a path with almost no resistance.",
-        "Status: folded into the Fault current and coordination umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 88
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_fault_current",
-      "nodeId": "entity_circuits",
-      "title": "What this is: fault current",
-      "label": "What this is: fault current",
-      "blocks": [
-        "Fault current is the current that flows during a short.",
-        "Status: folded into the Fault current and coordination umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 89
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_available_fault_current",
-      "nodeId": "entity_circuits",
-      "title": "What this is: available fault current",
-      "label": "What this is: available fault current",
-      "blocks": [
-        "Available fault current is the maximum current the utility can deliver to a short.",
-        "Status: folded into the Fault current and coordination umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 90
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_selective_coordination",
-      "nodeId": "entity_circuits",
-      "title": "What this is: selective coordination",
-      "label": "What this is: selective coordination",
-      "blocks": [
-        "Selective coordination is the arrangement of breakers so the one closest to the fault opens first.",
-        "Status: folded into the Fault current and coordination umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 91
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_multi-wire_branch_circuit",
-      "nodeId": "entity_circuits",
-      "title": "What this is: multi-wire branch circuit",
-      "label": "What this is: multi-wire branch circuit",
-      "blocks": [
-        "A multi-wire branch circuit is two circuits that share a neutral.",
-        "Status: folded into the Basic circuits umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 92
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_handle_tie",
-      "nodeId": "entity_circuits",
-      "title": "What this is: handle tie",
-      "label": "What this is: handle tie",
-      "blocks": [
-        "A handle tie connects two breakers so they open together.",
-        "Status: folded into the Breaker variants umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 93
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_common_trip",
-      "nodeId": "entity_circuits",
-      "title": "What this is: common trip",
-      "label": "What this is: common trip",
-      "blocks": [
-        "A common trip is a breaker that opens both poles when either pole sees a fault.",
-        "Status: folded into the Breaker variants umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 94
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_tandem_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: tandem breaker",
-      "label": "What this is: tandem breaker",
-      "blocks": [
-        "A tandem breaker is two breakers in one slot.",
-        "Status: folded into the Breaker variants umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 95
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_quad_breaker",
-      "nodeId": "entity_circuits",
-      "title": "What this is: quad breaker",
-      "label": "What this is: quad breaker",
-      "blocks": [
-        "A quad breaker is four poles in two slots.",
-        "Status: folded into the Breaker variants umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 96
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_breaker_lockout",
-      "nodeId": "entity_circuits",
-      "title": "What this is: breaker lockout",
-      "label": "What this is: breaker lockout",
-      "blocks": [
-        "A breaker lockout is a device that keeps a breaker off.",
-        "Status: folded into the Breaker variants umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 97
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_torque",
-      "nodeId": "entity_circuits",
-      "title": "What this is: torque",
-      "label": "What this is: torque",
-      "blocks": [
-        "Torque is the tightness of a connection.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 98
-    },
-    {
       "id": "note_entity_circuits_breakers_and_sensors",
       "nodeId": "entity_circuits",
       "title": "Breakers and sensors",
@@ -14339,118 +13891,6 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1000
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_switch",
-      "nodeId": "entity_circuits",
-      "title": "What this is: switch",
-      "label": "What this is: switch",
-      "blocks": [
-        "A switch opens and closes a circuit.",
-        "Status: folded into the Basic circuits umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 51
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_fuse",
-      "nodeId": "entity_circuits",
-      "title": "What this is: fuse",
-      "label": "What this is: fuse",
-      "blocks": [
-        "A fuse opens when the current is too high and must be replaced.",
-        "Status: folded into the Protection devices umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 34
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_bushing",
-      "nodeId": "entity_circuits",
-      "title": "What this is: bushing",
-      "label": "What this is: bushing",
-      "blocks": [
-        "A bushing protects a wire where it enters a box or a panel.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 58
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_connector",
-      "nodeId": "entity_circuits",
-      "title": "What this is: connector",
-      "label": "What this is: connector",
-      "blocks": [
-        "A connector joins two wires or a wire to a device.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 28
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_strain_relief",
-      "nodeId": "entity_circuits",
-      "title": "What this is: strain relief",
-      "label": "What this is: strain relief",
-      "blocks": [
-        "A strain relief holds a cable so the connection is not pulled.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 55
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_cord_grip",
-      "nodeId": "entity_circuits",
-      "title": "What this is: cord grip",
-      "label": "What this is: cord grip",
-      "blocks": [
-        "A cord grip is another name for a strain relief.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 56
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_cable_tie",
-      "nodeId": "entity_circuits",
-      "title": "What this is: cable tie",
-      "label": "What this is: cable tie",
-      "blocks": [
-        "A cable tie holds wires together.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 57
-    },
-    {
-      "id": "note_entity_circuits_what_this_is_brace",
-      "nodeId": "entity_circuits",
-      "title": "What this is: brace",
-      "label": "What this is: brace",
-      "blocks": [
-        "A brace holds a fan box between joists.",
-        "Status: folded into the Connections and raceways umbrella.",
-        "See the umbrella page for the full detail."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 54
     },
     {
       "id": "note_entity_circuits_wire_size_table",

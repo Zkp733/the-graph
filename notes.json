@@ -22196,7 +22196,7 @@
     },
     {
       "id": "note_pillar_matter_class_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Mixtures",
       "label": "Mixtures",
       "blocks": [
@@ -22212,7 +22212,7 @@
     },
     {
       "id": "note_pillar_matter_class_homogeneous_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Homogeneous mixtures",
       "label": "Homogeneous mixtures",
       "blocks": [
@@ -22228,7 +22228,7 @@
     },
     {
       "id": "note_pillar_matter_class_heterogeneous_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Heterogeneous mixtures",
       "label": "Heterogeneous mixtures",
       "blocks": [
@@ -22244,7 +22244,7 @@
     },
     {
       "id": "note_pillar_matter_class_states_of_matter",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_states_matter",
       "title": "States of matter",
       "label": "States of matter",
       "blocks": [
@@ -22276,7 +22276,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_properties",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_physical_vs_chemical",
       "title": "Chemical properties",
       "label": "Chemical properties",
       "blocks": [
@@ -22308,7 +22308,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_changes",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_physical_vs_chemical",
       "title": "Chemical changes",
       "label": "Chemical changes",
       "blocks": [
@@ -30568,6 +30568,46 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 5
+    },
+    {
+      "id": "note_entity_physical_vs_chemical_physical_changes",
+      "nodeId": "entity_physical_vs_chemical",
+      "title": "Physical changes",
+      "label": "Physical changes",
+      "blocks": [
+        "A physical change alters form or state without creating a new substance. Cutting, dissolving, melting, and boiling are physical changes. The identity of the matter stays the same.",
+        "Source: synthesized. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_physical_vs_chemical_what",
+      "nodeId": "entity_physical_vs_chemical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A physical change keeps the same substance. A chemical change makes a new substance. Properties follow the same split: physical properties are observed without changing identity; chemical properties show up when a new substance forms.",
+        "Use this node when the question is whether something only changed form or whether it became something else.",
+        "Source: synthesized from existing pages. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_pillar_matter_class_density",
+      "nodeId": "pillar_matter_class",
+      "title": "Density",
+      "label": "Density",
+      "blocks": [
+        "Density is mass per volume. It tells you how much stuff is in a given space. It is a physical property used to identify materials and to predict whether something floats.",
+        "It stays a page here until it has its own children or a deeper treatment. Source: synthesized. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 20
     }
   ]
 }

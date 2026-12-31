@@ -32259,25 +32259,6 @@
       "tags": []
     },
     {
-      "id": "entity_density",
-      "label": "Density",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "pillar_matter_class",
-      "parents": [
-        "entity_chemistry"
-      ],
-      "entered_at": "2026-12-22T03:55:56Z",
-      "last_verified": "2026-12-22T03:55:56Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_liquid_crystals",
       "label": "Liquid Crystals",
       "node_type": "entity",
@@ -54737,11 +54718,6 @@
     {
       "source": "entity_chemistry",
       "target": "entity_env_chem",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_chemistry",
-      "target": "entity_density",
       "relation_type": "contains"
     },
     {

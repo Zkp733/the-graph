@@ -2887,28 +2887,6 @@
       "color": ""
     },
     {
-      "id": "entity_energy_systems",
-      "label": "Energy Systems",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Systems for the production, conversion, and distribution of energy.",
-      "primary_parent": "pillar_ha_work",
-      "parents": [
-        "entity_energy"
-      ],
-      "structural_confidence": 0.8,
-      "tags": [
-        "energy",
-        "engineering"
-      ],
-      "entered_at": "2026-11-07T21:05:02Z",
-      "last_verified": "2026-11-07T21:05:02Z",
-      "verification_status": "verified",
-      "overview": "Systems for the production, conversion, and distribution of energy.",
-      "icon": "",
-      "color": ""
-    },
-    {
       "id": "entity_marine_biology",
       "label": "Marine Biology",
       "node_type": "entity",
@@ -5324,25 +5302,6 @@
       "tags": []
     },
     {
-      "id": "entity_washer_dryer",
-      "label": "Washer Dryer",
-      "node_type": "entity",
-      "primary_parent": "entity_appliances",
-      "parents": [
-        "entity_appliances"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_speakers",
       "label": "Speakers",
       "node_type": "entity",
@@ -6248,44 +6207,6 @@
       "primary_parent": "entity_rooms",
       "parents": [
         "entity_rooms"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_utilities",
-      "label": "Utilities",
-      "node_type": "entity",
-      "primary_parent": "entity_household_utilities",
-      "parents": [
-        "entity_household_utilities"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_home_improvement",
-      "label": "Home Improvement",
-      "node_type": "entity",
-      "primary_parent": "entity_home_diy",
-      "parents": [
-        "entity_home_diy"
       ],
       "description": "",
       "layer": "verified",
@@ -10420,7 +10341,7 @@
     },
     {
       "id": "finance",
-      "label": "Finance",
+      "label": "Corporate Finance",
       "node_type": "concept",
       "primary_parent": "entity_firms",
       "description": "Finance. A part of business and economics.",
@@ -12625,23 +12546,6 @@
       "tags": []
     },
     {
-      "id": "entity_energy_sources",
-      "label": "Energy Sources",
-      "primary_parent": "pillar_ha_work",
-      "description": "Where usable energy comes from. Solar, nuclear, and fossil. Nuclear Energy is the concept; this is the sources list.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_spacetime",
       "label": "Space-time",
       "primary_parent": "entity_relativity",
@@ -12882,7 +12786,7 @@
     {
       "id": "entity_division_labor",
       "label": "Division of Labor and Specialization",
-      "primary_parent": "pillar_ha_work",
+      "primary_parent": "entity_labor",
       "description": "Splitting work so each part is done by someone practiced at it.",
       "node_type": "concept",
       "confidence": 5,
@@ -12916,7 +12820,7 @@
     {
       "id": "entity_markets_money",
       "label": "Markets, Money and Exchange",
-      "primary_parent": "pillar_ha_work",
+      "primary_parent": "entity_economy",
       "description": "How value is priced and transferred. The organized rules around it are Economic Institutions, under Institutions & Governance.",
       "node_type": "concept",
       "confidence": 5,
@@ -14436,7 +14340,7 @@
     {
       "id": "entity_recycling",
       "label": "Recycling and Salvage",
-      "primary_parent": "entity_extraction",
+      "primary_parent": "entity_waste_management",
       "description": "Recovering material from what was used.",
       "node_type": "concept",
       "confidence": 5,
@@ -15271,23 +15175,6 @@
       "label": "Fashion Trends",
       "primary_parent": "entity_clothing",
       "description": "What is worn because it is current.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_accessories",
-      "label": "Accessories",
-      "primary_parent": "entity_clothing",
-      "description": "Things worn with clothing.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -19536,7 +19423,7 @@
     {
       "id": "entity_qa_standards",
       "label": "Manufacturing and QA Standards",
-      "primary_parent": "entity_manufacturing",
+      "primary_parent": "entity_quality_control",
       "description": "How a thing is made and checked.",
       "node_type": "concept",
       "confidence": 5,
@@ -28138,7 +28025,7 @@
     {
       "id": "entity_electrical_service",
       "label": "Electrical Service",
-      "primary_parent": "entity_services_trade",
+      "primary_parent": "entity_power_electrical",
       "description": "The job of getting power to a building and using it safely. It sits under Power & Electrical. The physics of current is Electrical Energy, in Matter & Energy. Codes and inspection are the check. A house, a panel, a generator, and solar are the cases that hang on the steps. This page is how those connect for the job.",
       "node_type": "concept",
       "confidence": 5,
@@ -36111,25 +35998,6 @@
       "tags": []
     },
     {
-      "id": "entity_business_cycles",
-      "label": "Business Cycles",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_economy",
-      "parents": [
-        "entity_economy"
-      ],
-      "entered_at": "2026-12-22T04:04:50Z",
-      "last_verified": "2026-12-22T04:04:50Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_economic_systems",
       "label": "Economic Systems",
       "node_type": "entity",
@@ -36173,7 +36041,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_energy_production",
+      "primary_parent": "entity_renewables",
       "parents": [
         "entity_energy_production"
       ],
@@ -36192,7 +36060,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_energy_production",
+      "primary_parent": "entity_renewables",
       "parents": [
         "entity_energy_production"
       ],
@@ -36211,7 +36079,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_energy_production",
+      "primary_parent": "entity_renewables",
       "parents": [
         "entity_energy_production"
       ],
@@ -36230,7 +36098,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_energy_production",
+      "primary_parent": "entity_renewables",
       "parents": [
         "entity_energy_production"
       ],
@@ -36246,25 +36114,6 @@
     {
       "id": "entity_hydrogen",
       "label": "Hydrogen",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_energy_production",
-      "parents": [
-        "entity_energy_production"
-      ],
-      "entered_at": "2026-12-22T04:04:50Z",
-      "last_verified": "2026-12-22T04:04:50Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_electric_grid",
-      "label": "Electric Grid",
       "node_type": "entity",
       "layer": "verified",
       "description": "",
@@ -42839,6 +42688,31 @@
       ],
       "node_type": "entity",
       "description": "Electromagnetic Security. Split from Electric Fields."
+    },
+    {
+      "id": "entity_lighting",
+      "label": "Lighting",
+      "primary_parent": "entity_interior_design"
+    },
+    {
+      "id": "entity_color_schemes",
+      "label": "Color Schemes",
+      "primary_parent": "entity_interior_design"
+    },
+    {
+      "id": "entity_flooring",
+      "label": "Flooring",
+      "primary_parent": "entity_interior_design"
+    },
+    {
+      "id": "entity_window_treatments",
+      "label": "Window Treatments",
+      "primary_parent": "entity_interior_design"
+    },
+    {
+      "id": "entity_decor",
+      "label": "Decor",
+      "primary_parent": "entity_interior_design"
     }
   ],
   "edges": [
@@ -43518,11 +43392,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_ha_work",
-      "target": "entity_energy_systems",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_life_sciences",
       "target": "entity_marine_biology",
       "relation_type": "contains"
@@ -44148,11 +44017,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_appliances",
-      "target": "entity_washer_dryer",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_communication",
       "target": "entity_speakers",
       "relation_type": "contains"
@@ -44375,16 +44239,6 @@
     {
       "source": "entity_rooms",
       "target": "entity_basement",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_household_utilities",
-      "target": "entity_utilities",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_home_diy",
-      "target": "entity_home_improvement",
       "relation_type": "contains"
     },
     {
@@ -46223,11 +46077,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_ha_work",
-      "target": "entity_energy_sources",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_relativity",
       "target": "entity_spacetime",
       "relation_type": "contains"
@@ -46995,11 +46844,6 @@
     {
       "source": "entity_clothing",
       "target": "entity_fashion",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_clothing",
-      "target": "entity_accessories",
       "relation_type": "contains"
     },
     {
@@ -52915,11 +52759,6 @@
     {
       "source": "entity_energy_production",
       "target": "entity_hydrogen",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_energy_production",
-      "target": "entity_electric_grid",
       "relation_type": "contains"
     },
     {

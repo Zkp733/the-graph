@@ -2652,9 +2652,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Literature and Storytelling is the trunk under Culture & Meaning for written and told stories. It is the place you open when the job is a story, a poem, a play, or how one is built.",
-        "Open Novels for long fiction. Open Poetry for verse. Open Drama for plays. Open Narrative Structure for how a story is put together.",
-        "Culture owns the field. This owns the forms the stories take."
+        "Literature is written works that are valued for their artistic quality. Fiction, poetry, and drama are forms. It sits under Arts.",
+        "Source: none yet; standard literature reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -5801,9 +5800,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Music and Performance is the trunk under Culture & Meaning for organized sound and movement. It is the place you open when the job is a genre, an instrument, or a dance.",
-        "Open Genres for the style. Open Instruments for the tool. Open Dance for the movement.",
-        "Culture owns the meaning. This owns the performance."
+        "Music is the art of organizing sound. Melody, harmony, and rhythm are elements. It sits under Arts.",
+        "Source: none yet; standard music reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -37519,6 +37517,2515 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mental_health_what_lee_dl",
+      "nodeId": "entity_mental_health",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mental health is the level of psychological well-being or an absence of mental illness. Stress is not always bad. It sits under Health, Hygiene and Sleep.",
+        "Source: OpenStax College Success, 11.4 Taking Care of Your Mental Health. https://openstax.org/books/college-success/pages/11-4-taking-care-of-your-mental-health Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_circadian_what_lee_dl",
+      "nodeId": "entity_circadian",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Circadian rhythms describe rhythms with a period of about 24 hours. The best known is the daily rhythm of sleeping and wakefulness. It sits under Health, Hygiene and Sleep.",
+        "Source: OpenStax Introduction to Behavioral Neuroscience, 15.1 What Are Circadian Rhythms? https://openstax.org/books/introduction-behavioral-neuroscience/pages/15-1-what-are-circadian-rhythms Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_substance_use_what_lee_dl",
+      "nodeId": "entity_substance_use",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Some people use drugs and other substances that result in altered states of consciousness. A person with a substance use disorder often uses more than intended and continues despite adverse consequences. It sits under Health, Hygiene and Sleep.",
+        "Source: OpenStax Psychology 2e, 4.5 Substance Use and Abuse. https://openstax.org/books/psychology-2e/pages/4-5-substance-use-and-abuse Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aging_2_what_lee_dl",
+      "nodeId": "entity_aging_2",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aging is a lifelong process and entails maturation and change on physical, psychological, and social levels. It sits under Health, Hygiene and Sleep.",
+        "Source: OpenStax Introduction to Sociology 3e, 13.2 The Process of Aging. https://openstax.org/books/introduction-sociology-3e/pages/13-2-the-process-of-aging Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_first_aid_what_lee_dl",
+      "nodeId": "entity_first_aid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "First aid is the care you give right away for an injury or sudden illness before medical help arrives. CPR and an AED are tools. It sits under Health, Hygiene and Sleep.",
+        "Source: MedlinePlus, First Aid. https://medlineplus.gov/firstaid.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_family_dynamics_what_lee_dl",
+      "nodeId": "entity_family_dynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Family dynamics play a major role in the health outcomes of all family members. Healthy relationships lead to positive outcomes. It sits under Relationships and Social Interaction.",
+        "Source: OpenStax Fundamentals of Nursing, 37.3 Family Dynamics Influence on Health Outcomes. https://openstax.org/books/fundamentals-nursing/pages/37-3-family-dynamics-influence-on-health-outcomes Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_friendships_what_lee_dl",
+      "nodeId": "entity_friendships",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Friendship is a relationship of mutual affection between people. It is stronger than an acquaintance. It sits under Relationships and Social Interaction.",
+        "Source: Wikipedia, Friendship. https://en.wikipedia.org/wiki/Friendship Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_romantic_what_lee_dl",
+      "nodeId": "entity_romantic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An intimate relationship involves emotional or physical closeness. Intimate relationships are interdependent. It sits under Relationships and Social Interaction.",
+        "Source: Wikipedia, Intimate relationship. https://en.wikipedia.org/wiki/Intimate_relationship Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parenting_what_lee_dl",
+      "nodeId": "entity_parenting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Parenting promotes and supports the physical, cognitive, social, emotional, and educational development from infancy to adulthood. It sits under Relationships and Social Interaction.",
+        "Source: Wikipedia, Parenting. https://en.wikipedia.org/wiki/Parenting Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_conflict_res_what_lee_dl",
+      "nodeId": "entity_conflict_res",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conflict is the process by which individuals or groups react to other entities that have frustrated their plans or goals. People often grow and learn from conflict. It sits under Relationships and Social Interaction.",
+        "Source: OpenStax Organizational Behavior, 14.1 Conflict in Organizations. https://openstax.org/books/organizational-behavior/pages/14-1-conflict-in-organizations-basic-considerations Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_etiquette_what_lee_dl",
+      "nodeId": "entity_etiquette",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Etiquette is a set of norms of personal behavior in polite society. It is usually an ethical code of expected and accepted social behaviors. It sits under Relationships and Social Interaction.",
+        "Source: Wikipedia, Etiquette. https://en.wikipedia.org/wiki/Etiquette Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grief_and_loss_what_lee_dl",
+      "nodeId": "entity_grief_and_loss",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grief is the internal, emotional reaction to loss. Mourning is the outward, behavioral manifestation of grief. It sits under Relationships and Social Interaction.",
+        "Source: OpenStax Lifespan Development, 17.3 Coping with Death. https://openstax.org/books/lifespan-development/pages/17-3-coping-with-death Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dating_what_lee_dl",
+      "nodeId": "entity_dating",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dating is an activity involving spending time with other individuals, usually through planned social encounters, with the intention of getting to know each other. It sits under Relationships and Social Interaction.",
+        "Source: Wikipedia, Dating. https://en.wikipedia.org/wiki/Dating Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_marriage_what_lee_dl",
+      "nodeId": "entity_marriage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marriage is a legally recognized social contract between two people, traditionally based on a sexual relationship and implying a permanence of the union. It sits under Relationships and Social Interaction.",
+        "Source: OpenStax Introduction to Sociology 3e, 14.1 What Is Marriage? What Is a Family? https://openstax.org/books/introduction-sociology-3e/pages/14-1-what-is-marriage-what-is-a-family Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_conversation_what_lee_dl",
+      "nodeId": "entity_conversation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conversation is interactive communication between two or more people. The development of conversational skills is an important part of socialization. It sits under Communication and Language Use.",
+        "Source: Wikipedia, Conversation. https://en.wikipedia.org/wiki/Conversation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_active_listening_what_lee_dl",
+      "nodeId": "entity_active_listening",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Listening is the ability to thoughtfully receive and interpret messages. Active listening is giving full attention and providing thoughtful input. It sits under Communication and Language Use.",
+        "Source: OpenStax Fundamentals of Nursing, 2.1 Types of Communication. https://openstax.org/books/fundamentals-nursing/pages/2-1-types-of-communication Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nonverbal_what_lee_dl",
+      "nodeId": "entity_nonverbal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nonverbal communication is symbolic and is learned through one's culture. Body language is the way people express their inner feelings subconsciously through physical actions. It sits under Communication and Language Use.",
+        "Source: OpenStax Introduction to Sociology 3e, 3.2 Elements of Culture. https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_messaging_what_lee_dl",
+      "nodeId": "entity_messaging",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Text messaging is the act of composing and sending electronic messages between two or more users of compatible devices. It sits under Communication and Language Use.",
+        "Source: Wikipedia, Text messaging. https://en.wikipedia.org/wiki/Text_messaging Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_public_speaking_what_lee_dl",
+      "nodeId": "entity_public_speaking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public speaking is the delivery of a speech to a live audience. The goal may be to educate, teach, or influence. It sits under Communication and Language Use.",
+        "Source: Wikipedia, Public speaking. https://en.wikipedia.org/wiki/Public_speaking Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_time_mgmt_what_lee_dl",
+      "nodeId": "entity_time_mgmt",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Time management is the process of planning and exercising conscious control of time spent on specific activities. It sits under Habits and Routines.",
+        "Source: OpenStax College Success, 3.4 How to Manage Time. https://openstax.org/books/college-success/pages/3-4-how-to-manage-time Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_productivity_what_lee_dl",
+      "nodeId": "entity_productivity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Getting Things Done is a personal productivity system developed by David Allen. It is described as a time management system. It sits under Habits and Routines.",
+        "Source: Wikipedia, Getting Things Done. https://en.wikipedia.org/wiki/Getting_Things_Done Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_habit_formation_what_lee_dl",
+      "nodeId": "entity_habit_formation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A habit is the experienced bond or connection between stimulus and response. Behavioral self-management is the process of modifying one's own behavior. It sits under Habits and Routines.",
+        "Source: OpenStax Organizational Behavior, 4.1 Basic Models of Learning. https://openstax.org/books/organizational-behavior/pages/4-1-basic-models-of-learning Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hobbies_what_lee_dl",
+      "nodeId": "entity_hobbies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A hobby is a regular activity that is done for enjoyment, typically during one's leisure time. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Hobby. https://en.wikipedia.org/wiki/Hobby Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_games_what_lee_dl",
+      "nodeId": "entity_games",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A board game is a tabletop game that involves game pieces placed and moved on a game board. A video game is an electronic game that involves interaction with a user interface. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Board game. https://en.wikipedia.org/wiki/Board_game Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_outdoor_rec_what_lee_dl",
+      "nodeId": "entity_outdoor_rec",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Outdoor recreation refers to recreation done outside, most commonly in natural settings. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Outdoor recreation. https://en.wikipedia.org/wiki/Outdoor_recreation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_travel_what_lee_dl",
+      "nodeId": "entity_travel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tourism is travel for pleasure, and the commercial activity of providing and supporting such travel. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Tourism. https://en.wikipedia.org/wiki/Tourism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reading_what_lee_dl",
+      "nodeId": "entity_reading",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reading is good for you. Educational researchers claim that reading improves everything from grades to vocabulary. It sits under Leisure, Play and Recreation.",
+        "Source: OpenStax College Success, 5.1 The Nature and Types of Reading. https://openstax.org/books/college-success/pages/5-1-the-nature-and-types-of-reading Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gardening_what_lee_dl",
+      "nodeId": "entity_gardening",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gardening is the process of growing plants for their vegetables, fruits, flowers, herbs, or ornamental purposes. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Gardening. https://en.wikipedia.org/wiki/Gardening Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_collecting_what_lee_dl",
+      "nodeId": "entity_collecting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Collecting includes seeking, locating, acquiring, organizing, cataloging, displaying, storing, and maintaining items that are of interest to an individual collector. It sits under Leisure, Play and Recreation.",
+        "Source: Wikipedia, Collecting. https://en.wikipedia.org/wiki/Collecting Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_walking_cycling_what_lee_dl",
+      "nodeId": "entity_walking_cycling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Walking is one of the main gaits of terrestrial locomotion. Cycling is the activity of riding a bicycle. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Walking. https://en.wikipedia.org/wiki/Walking Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_personal_vehicles_what_lee_dl",
+      "nodeId": "entity_personal_vehicles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Driving is the controlled operation and movement of a land vehicle. Drivers are required to follow the established road and traffic laws. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Driving. https://en.wikipedia.org/wiki/Driving Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_public_transit_what_lee_dl",
+      "nodeId": "entity_public_transit",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public transport refers to forms of transport made available for use by the general public. It typically operates on fixed routes and schedules. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Public transport. https://en.wikipedia.org/wiki/Public_transport Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rideshare_what_lee_dl",
+      "nodeId": "entity_rideshare",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A ridesharing company matches passengers with drivers of vehicles for hire that cannot legally be hailed from the street. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Ridesharing company. https://en.wikipedia.org/wiki/Ridesharing_company Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commuting_what_lee_dl",
+      "nodeId": "entity_commuting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Commuting is periodically recurring travel between a place of residence and a place of work or study. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Commuting. https://en.wikipedia.org/wiki/Commuting Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_air_travel_what_lee_dl",
+      "nodeId": "entity_air_travel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Air travel is a form of travel in vehicles such as airplanes, helicopters, and gliders. It sits under Transportation and Mobility.",
+        "Source: Wikipedia, Air travel. https://en.wikipedia.org/wiki/Air_travel Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_budgeting_what_lee_dl",
+      "nodeId": "entity_budgeting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A budget is a specific financial plan for a specified time. Budgets have three elements: income, saving and investing, and expenses. It sits under Consumption and Personal Finance.",
+        "Source: OpenStax College Success, 10.2 Savings, Expenses, and Budgeting. https://openstax.org/books/college-success/pages/10-2-savings-expenses-and-budgeting Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_shopping_what_lee_dl",
+      "nodeId": "entity_shopping",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Behind the visible act of making a purchase lies a decision process that takes place before, during, and after the purchase. It sits under Consumption and Personal Finance.",
+        "Source: OpenStax Principles of Marketing, 3.3 The Consumer Purchasing Decision Process. https://openstax.org/books/principles-marketing/pages/3-3-the-consumer-purchasing-decision-process Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_investing_what_lee_dl",
+      "nodeId": "entity_investing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Investing is when you put your money into assets such as stocks or bonds with the expectation of making a return over time. It sits under Consumption and Personal Finance.",
+        "Source: Investor.gov, Introduction to Investing. https://www.investor.gov/introduction-investing Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_debt_mgmt_what_lee_dl",
+      "nodeId": "entity_debt_mgmt",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "When you take out a loan, you take on an obligation to pay the money back, with interest, through a monthly payment. It sits under Consumption and Personal Finance.",
+        "Source: OpenStax College Success, 10.4 Credit Cards and Other Debt. https://openstax.org/books/college-success/pages/10-4-credit-cards-and-other-debt Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_insurance_what_lee_dl",
+      "nodeId": "entity_insurance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Insurance policies constitute a form of contract between insurers and the insured. Purchasers pay premiums. Claims are requests for compensation for covered losses. It sits under Consumption and Personal Finance.",
+        "Source: OpenStax Business Ethics, 9.3 The Insurance Industry. https://openstax.org/books/business-ethics/pages/9-3-the-insurance-industry Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_personal_taxes_what_lee_dl",
+      "nodeId": "entity_personal_taxes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A tax is a mandatory financial charge or levy imposed on an individual or legal entity by a governmental organization. The personal income tax is the largest single source of federal government revenue. It sits under Consumption and Personal Finance.",
+        "Source: OpenStax Principles of Economics 3e, 30.2 Taxation. https://openstax.org/books/principles-economics-3e/pages/30-2-taxation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_writing_systems_what_cult",
+      "nodeId": "entity_writing_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Writing Systems are the ways a language is recorded. Alphabets, syllabaries, and logographies are types. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_translation_what_cult",
+      "nodeId": "entity_translation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Translation is the conversion of text or speech from one language into another. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_linguistics_what_cult",
+      "nodeId": "entity_linguistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Linguistics is the study of language. Phonetics, phonology, morphology, syntax, and semantics are branches. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rhetoric_what_cult",
+      "nodeId": "entity_rhetoric",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rhetoric is the art of persuasion. Ethos, pathos, and logos are appeals. It sits under Language and Writing.",
+        "Source: none yet; standard rhetoric reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dialects_what_cult",
+      "nodeId": "entity_dialects",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dialects and Slang are varieties of a language. A dialect is a regional or social variety. Slang is informal vocabulary. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_language_families_what_cult",
+      "nodeId": "entity_language_families",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Language Families are groups of languages that share a common ancestor. Indo-European is a family. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sign_languages_what_cult",
+      "nodeId": "entity_sign_languages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sign Languages are languages that use hand shapes, movement, and facial expression. American Sign Language is an example. It sits under Language and Writing.",
+        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_world_religions_what_cult",
+      "nodeId": "entity_world_religions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Major World Religions are the faiths with the largest numbers of adherents. Christianity, Islam, Hinduism, and Buddhism are among them. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_indigenous_belief_what_cult",
+      "nodeId": "entity_indigenous_belief",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Indigenous Belief Systems are the spiritual traditions of native peoples. They are often tied to place and oral tradition. It sits under Religion and Spirituality.",
+        "Source: none yet; standard anthropology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mysticism_what_cult",
+      "nodeId": "entity_mysticism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mysticism and Meditation are practices aimed at direct experience of the sacred or the mind. Meditation is a common method. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_theology_what_cult",
+      "nodeId": "entity_theology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Theology is the study of the nature of the divine. It is usually done from within a faith. It sits under Religion and Spirituality.",
+        "Source: none yet; standard theology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sacred_texts_what_cult",
+      "nodeId": "entity_sacred_texts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sacred Texts are the writings that a religion holds as authoritative. The Bible, the Quran, and the Vedas are examples. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_christianity_what_cult",
+      "nodeId": "entity_christianity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Christianity is a monotheistic religion based on the life and teachings of Jesus. It is the largest religion by number of adherents. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_islam_what_cult",
+      "nodeId": "entity_islam",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Islam is a monotheistic religion based on the teachings of Muhammad. The Quran is its sacred text. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hinduism_what_cult",
+      "nodeId": "entity_hinduism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hinduism is a diverse set of traditions that originated in the Indian subcontinent. The Vedas are among its sacred texts. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_buddhism_what_cult",
+      "nodeId": "entity_buddhism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Buddhism is a tradition based on the teachings of Siddhartha Gautama. The Four Noble Truths are central. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_judaism_what_cult",
+      "nodeId": "entity_judaism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Judaism is a monotheistic religion that originated with the ancient Israelites. The Torah is its central text. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sikhism_what_cult",
+      "nodeId": "entity_sikhism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sikhism is a monotheistic religion that originated in the Punjab region. The Guru Granth Sahib is its sacred text. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_visual_arts_what_cult",
+      "nodeId": "entity_visual_arts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Visual Arts are art forms that are primarily seen. Painting, sculpture, and photography are visual arts. It sits under Arts.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_performing_arts_what_cult",
+      "nodeId": "entity_performing_arts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Performing Arts are art forms that are primarily experienced in time. Theater, dance, and music are performing arts. It sits under Arts.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_film_what_cult",
+      "nodeId": "entity_film",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Film is the art of moving pictures. Narrative and documentary are forms. It sits under Arts.",
+        "Source: none yet; standard film studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_architecture_what_cult",
+      "nodeId": "entity_architecture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Architecture is the art and science of designing buildings. Form, function, and structure are concerns. It sits under Arts.",
+        "Source: none yet; standard architecture reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_design_what_cult",
+      "nodeId": "entity_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Design is the process of planning the form and function of an object or system. Graphic, industrial, and interior are fields. It sits under Arts.",
+        "Source: none yet; standard design reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_calligraphy_what_cult2",
+      "nodeId": "entity_calligraphy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Calligraphy and Typography are the arts of writing. Calligraphy is hand lettering. Typography is the design of type. It sits under Language and Writing.",
+        "Source: none yet; standard design reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_afterlife_what_cult2",
+      "nodeId": "entity_afterlife",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Afterlife Beliefs are ideas about what happens after death. Heaven, reincarnation, and annihilation are examples. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_taoism_what_cult2",
+      "nodeId": "entity_taoism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Taoism is a tradition that originated in China. The Tao Te Ching is a central text. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_new_religious_movements_what_cult2",
+      "nodeId": "entity_new_religious_movements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "New Religious Movements are religious groups that have emerged in the modern period. They are often distinct from established traditions. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atheism_and_agnosticism_what_cult2",
+      "nodeId": "entity_atheism_and_agnosticism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atheism is the absence of belief in a god or gods. Agnosticism is the position that the existence of a god is unknown or unknowable. It sits under Religion and Spirituality.",
+        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metaphysics_what_cult2",
+      "nodeId": "entity_metaphysics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metaphysics is the field of philosophy concerned with identifying that which is real. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, Introduction to Chapter 6: Metaphysics. https://openstax.org/books/introduction-philosophy/pages/6-introduction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_epistemology_what_cult2",
+      "nodeId": "entity_epistemology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Epistemology is the study of knowledge. It focuses on what knowledge is as well as what types of knowledge there are. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, 7.1 What Epistemology Studies. https://openstax.org/books/introduction-philosophy/pages/7-1-what-epistemology-studies Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_moral_frameworks_what_cult2",
+      "nodeId": "entity_moral_frameworks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Normative ethics focuses on establishing norms and standards of moral conduct. Consequentialism, deontology, and virtue ethics are frameworks. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, Introduction to Chapter 9: Normative Moral Theory. https://openstax.org/books/introduction-philosophy/pages/9-introduction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_political_phil_what_cult2",
+      "nodeId": "entity_political_phil",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Political philosophy looks at how society determines governance. Justice, citizenship, and authority are core concepts. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, Introduction to Chapter 11: Political Philosophy. https://openstax.org/books/introduction-philosophy/pages/11-introduction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_existentialism_what_cult2",
+      "nodeId": "entity_existentialism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Existentialism is the philosophical focus on the human situation, including discussions of human freedom and the making of meaning. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, 12.3 Continental Philosophy's Challenge to Enlightenment Theories. https://openstax.org/books/introduction-philosophy/pages/12-3-continental-philosophys-challenge-to-enlightenment-theories Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philosophy_of_mind_what_cult2",
+      "nodeId": "entity_philosophy_of_mind",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophy of mind is a branch of philosophy that deals with the nature of the mind and its relation to the body. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Philosophy of mind. https://en.wikipedia.org/wiki/Philosophy_of_mind Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philosophy_of_science_what_cult2",
+      "nodeId": "entity_philosophy_of_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophy of science is the branch of philosophy concerned with the foundations, methods, and implications of science. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Philosophy of science. https://en.wikipedia.org/wiki/Philosophy_of_science Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_applied_ethics_what_cult2",
+      "nodeId": "entity_applied_ethics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Applied ethics is the reflection on whether a given action is right or wrong. It applies ethical principles to specific situations. It sits under Philosophy and Ethics.",
+        "Source: OpenStax Introduction to Philosophy, Introduction to Chapter 10: Applied Ethics. https://openstax.org/books/introduction-philosophy/pages/10-introduction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_painting_what_cult2",
+      "nodeId": "entity_painting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Painting and Drawing are visual arts that use pigment or line on a surface. Oil, watercolor, and charcoal are media. It sits under Art and Aesthetics.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sculpture_what_cult2",
+      "nodeId": "entity_sculpture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sculpture is the art of making three-dimensional forms. Carving, modeling, and casting are methods. It sits under Art and Aesthetics.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photography_what_cult2",
+      "nodeId": "entity_photography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Photography is the art and practice of creating images by recording light. Film and digital are media. It sits under Art and Aesthetics.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_design_principles_what_cult2",
+      "nodeId": "entity_design_principles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Design Principles are the guidelines that shape the composition of a work. Balance, contrast, and hierarchy are principles. It sits under Art and Aesthetics.",
+        "Source: none yet; standard design reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_museums_what_cult2",
+      "nodeId": "entity_museums",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Museums and Art Movements are institutions that collect and display art, and the styles that group works. Impressionism and Cubism are movements. It sits under Art and Aesthetics.",
+        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_graphic_design_what_cult2",
+      "nodeId": "entity_graphic_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Graphic Design is the art of visual communication. Typography, image, and layout are tools. It sits under Art and Aesthetics.",
+        "Source: none yet; standard design reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crafts_what_cult2",
+      "nodeId": "entity_crafts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Crafts are practices that make objects by hand. Pottery, weaving, and woodworking are crafts. It sits under Art and Aesthetics.",
+        "Source: none yet; standard craft reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genres_what_cult2",
+      "nodeId": "entity_genres",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Musical Genres and Theory are the categories of music and the study of its structure. Classical, jazz, and popular are genres. It sits under Music and Performance.",
+        "Source: none yet; standard music reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_instruments_what_cult2",
+      "nodeId": "entity_instruments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Instruments and Vocals are the means of making music. String, wind, and percussion are instrument families. It sits under Music and Performance.",
+        "Source: none yet; standard music reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dance_what_cult2",
+      "nodeId": "entity_dance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dance is the art of moving the body to rhythm. Ballet, modern, and folk are forms. It sits under Music and Performance.",
+        "Source: none yet; standard dance reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_theater_what_cult2",
+      "nodeId": "entity_theater",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Theater is the art of performing a story on a stage. Tragedy and comedy are forms. It sits under Music and Performance.",
+        "Source: none yet; standard theater reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_poetry_what_cult2",
+      "nodeId": "entity_poetry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Poetry is a form of literature that uses concentrated language and often rhythm. Lyric and narrative are forms. It sits under Literature.",
+        "Source: none yet; standard literature reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philosophy_of_religion_what_lee_cult",
+      "nodeId": "entity_philosophy_of_religion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophy of religion is the philosophical examination of the themes and concepts involved in religious traditions. It also includes the assessment of alternative worldviews. It sits under Philosophy and Ethics.",
+        "Source: Stanford Encyclopedia of Philosophy, Philosophy of Religion. https://plato.stanford.edu/entries/philosophy-religion/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_creation_myths_what_lee_cult",
+      "nodeId": "entity_creation_myths",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In anthropology, myth is a well-known story that explains primary principles, beliefs, and values outside of chronological time. Creation and origin myths are among the best-known. It sits under Myth, Ritual and Tradition.",
+        "Source: OpenStax Introduction to Anthropology, 13.3 Myth and Religious Doctrine. https://openstax.org/books/introduction-anthropology/pages/13-3-myth-and-religious-doctrine Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rites_what_lee_cult",
+      "nodeId": "entity_rites",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rites of passage mark social transformations in people's lives and establish a change in social status. Separation, transition, and incorporation are the stages. It sits under Myth, Ritual and Tradition.",
+        "Source: OpenStax Introduction to Anthropology, 13.4 Rituals of Transition and Conformity. https://openstax.org/books/introduction-anthropology/pages/13-4-rituals-of-transition-and-conformity Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_subcultures_what_lee_cult",
+      "nodeId": "entity_subcultures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A subculture is a smaller cultural group within a larger culture. People of a subculture are part of the larger culture but also share a specific identity. It sits under Identity.",
+        "Source: OpenStax Introduction to Sociology 3e, 3.3 High, Low, Pop, Sub, Counter-culture and Cultural Change. https://openstax.org/books/introduction-sociology-3e/pages/3-3-high-low-pop-sub-counter-culture-and-cultural-change Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gender_norms_what_lee_cult",
+      "nodeId": "entity_gender_norms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gender refers to behaviors, personal traits, and social positions that society attributes to being female or male. A gender role is a social norm deemed appropriate for individuals based on their gender. It sits under Identity.",
+        "Source: OpenStax Introduction to Sociology 3e, 12.1 Sex, Gender, Identity, and Expression. https://openstax.org/books/introduction-sociology-3e/pages/12-1-sex-gender-identity-and-expression Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ethnicity_and_race_what_lee_cult",
+      "nodeId": "entity_ethnicity_and_race",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Race is a grouping of humankind based on shared physical or social qualities. Ethnicity is based on shared culture, including shared language, religion, and traditions. It sits under Identity.",
+        "Source: OpenStax Introduction to Sociology 3e, 11.1 Racial, Ethnic, and Minority Groups. https://openstax.org/books/introduction-sociology-3e/pages/11-1-racial-ethnic-and-minority-groups Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_moral_codes_what_lee_cult",
+      "nodeId": "entity_moral_codes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Values are ideals, or principles and standards members of a culture hold in high regard. They shape a society by suggesting what is good and bad. It sits under Values and Norms.",
+        "Source: OpenStax Introduction to Sociology 3e, 3.2 Elements of Culture. https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_taboos_what_lee_cult",
+      "nodeId": "entity_taboos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A taboo is a social group's ban, prohibition, or avoidance of something. Norms are behaviors that reflect compliance with what cultures have defined as good and right. It sits under Values and Norms.",
+        "Source: OpenStax Introduction to Sociology 3e, 3.2 Elements of Culture. https://openstax.org/books/introduction-sociology-3e/pages/3-2-elements-of-culture Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_media_what_lee_cult",
+      "nodeId": "entity_social_media",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social media is a set of applications or web platforms that allow users to immediately communicate with one another. It sits under Media and Popular Culture.",
+        "Source: OpenStax American Government 4e, 8.1 What Is the Media? https://openstax.org/books/american-government-4e/pages/8-1-what-is-the-media Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_advertising_what_lee_cult",
+      "nodeId": "entity_advertising",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Traditional advertising is any paid form of nonpersonal presentation by an identified sponsor. It sits under Media and Popular Culture.",
+        "Source: OpenStax Introduction to Business, 12.6 The Huge Impact of Advertising. https://openstax.org/books/introduction-business/pages/12-6-the-huge-impact-of-advertising Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_research_ethics_what_lee_cult",
+      "nodeId": "entity_research_ethics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conducting a study comes with a tremendous amount of responsibility. Sociologists must consider their ethical obligation to avoid harming human subjects. It sits under Science as a Cultural Practice.",
+        "Source: OpenStax Introduction to Sociology 3e, 2.3 Ethical Concerns. https://openstax.org/books/introduction-sociology-3e/pages/2-3-ethical-concerns Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sci_revolutions_what_lee_cult",
+      "nodeId": "entity_sci_revolutions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The topic of scientific revolutions has been philosophically important since Thomas Kuhn's account. Most analysts agree that there have been transformative scientific developments. It sits under Science as a Cultural Practice.",
+        "Source: Stanford Encyclopedia of Philosophy, Scientific Revolutions. https://plato.stanford.edu/entries/scientific-revolutions/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philosophy_of_language_what_lee_cult2",
+      "nodeId": "entity_philosophy_of_language",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophy of language is the study of the nature of language. It investigates the relationship between language, language users, and the world. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Philosophy of language. https://en.wikipedia.org/wiki/Philosophy_of_language Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_opera_what_lee_cult2",
+      "nodeId": "entity_opera",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Opera is a form of Western theatre in which music is a fundamental component and dramatic roles are taken by singers. It sits under Music and Performance.",
+        "Source: Wikipedia, Opera. https://en.wikipedia.org/wiki/Opera Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_concerts_what_lee_cult2",
+      "nodeId": "entity_concerts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A concert is a live performance of music in front of an audience. It sits under Music and Performance.",
+        "Source: Wikipedia, Concert. https://en.wikipedia.org/wiki/Concert Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comedy_what_lee_cult2",
+      "nodeId": "entity_comedy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Comedy is a genre of dramatic works intended to be humorous or amusing. It sits under Music and Performance.",
+        "Source: Wikipedia, Comedy. https://en.wikipedia.org/wiki/Comedy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_novels_what_lee_cult2",
+      "nodeId": "entity_novels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A novel is an extended work of narrative fiction usually written in prose. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Novel. https://en.wikipedia.org/wiki/Novel Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_drama_what_lee_cult2",
+      "nodeId": "entity_drama",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Drama is the specific mode of fiction represented in performance. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Drama. https://en.wikipedia.org/wiki/Drama Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_narrative_what_lee_cult2",
+      "nodeId": "entity_narrative",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A narrative is any account of a series of related events or experiences. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Narrative. https://en.wikipedia.org/wiki/Narrative Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lit_crit_what_lee_cult2",
+      "nodeId": "entity_lit_crit",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Literary criticism is the study, evaluation, and interpretation of literature. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Literary criticism. https://en.wikipedia.org/wiki/Literary_criticism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_essays_what_lee_cult2",
+      "nodeId": "entity_essays",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An essay is a piece of writing that gives the author's own argument. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Essay. https://en.wikipedia.org/wiki/Essay Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fantasy_what_lee_cult2",
+      "nodeId": "entity_fantasy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fantasy is a genre of speculative fiction that involves supernatural or magical elements. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Fantasy. https://en.wikipedia.org/wiki/Fantasy Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mystery_and_crime_what_lee_cult2",
+      "nodeId": "entity_mystery_and_crime",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mystery is a fiction genre where the nature of an event remains mysterious until the end. Crime fiction centres on criminal acts and their investigation. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Mystery fiction. https://en.wikipedia.org/wiki/Mystery_fiction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_horror_what_lee_cult2",
+      "nodeId": "entity_horror",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Horror is a genre of speculative fiction that is intended to disturb, frighten, or scare. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Horror fiction. https://en.wikipedia.org/wiki/Horror_fiction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_romance_what_lee_cult2",
+      "nodeId": "entity_romance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Romance is the genre of narrative fiction whose works focus on the budding emotional and loving relationship between characters. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Romance novel. https://en.wikipedia.org/wiki/Romance_novel Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_historical_fiction_what_lee_cult2",
+      "nodeId": "entity_historical_fiction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Historical fiction is a literary genre in which a fictitious plot takes place in the setting of particular real historical events. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Historical fiction. https://en.wikipedia.org/wiki/Historical_fiction Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_children_s_literature_what_lee_cult2",
+      "nodeId": "entity_children_s_literature",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Children's literature includes stories, books, magazines, and poems that are created for children. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Children's literature. https://en.wikipedia.org/wiki/Children's_literature Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comics_and_graphic_novels_what_lee_cult2",
+      "nodeId": "entity_comics_and_graphic_novels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Comics is a medium used to express ideas with images, often combined with text. A graphic novel is a self-contained, book-length form of sequential art. It sits under Literature and Storytelling.",
+        "Source: Wikipedia, Comics. https://en.wikipedia.org/wiki/Comics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_folklore_what_lee_cult2",
+      "nodeId": "entity_folklore",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Folklore is the body of expressive culture shared by a particular group of people. It includes oral traditions such as tales, legends, and proverbs. It sits under Myth, Ritual and Tradition.",
+        "Source: Wikipedia, Folklore. https://en.wikipedia.org/wiki/Folklore Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_holidays_what_lee_cult2",
+      "nodeId": "entity_holidays",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A holiday is a day or period of time set aside for festivals or recreation. A festival is an event celebrated by a community. It sits under Myth, Ritual and Tradition.",
+        "Source: Wikipedia, Holiday. https://en.wikipedia.org/wiki/Holiday Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_superstitions_what_lee_cult2",
+      "nodeId": "entity_superstitions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A superstition is any belief or practice considered by non-practitioners to be irrational or supernatural. It sits under Myth, Ritual and Tradition.",
+        "Source: Wikipedia, Superstition. https://en.wikipedia.org/wiki/Superstition Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_oral_histories_what_lee_cult2",
+      "nodeId": "entity_oral_histories",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Oral history is the collection and study of historical information from people by using planned interviews. It sits under Myth, Ritual and Tradition.",
+        "Source: Wikipedia, Oral history. https://en.wikipedia.org/wiki/Oral_history Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ancestral_what_lee_cult2",
+      "nodeId": "entity_ancestral",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A tradition is a system of beliefs or behaviors passed down within a group with symbolic meaning. It sits under Myth, Ritual and Tradition.",
+        "Source: Wikipedia, Tradition. https://en.wikipedia.org/wiki/Tradition Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cultural_heritage_what_lee_cult2",
+      "nodeId": "entity_cultural_heritage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cultural heritage is the tangible and intangible legacy of a group or society that is inherited from past generations. It sits under Identity.",
+        "Source: Wikipedia, Cultural heritage. https://en.wikipedia.org/wiki/Cultural_heritage Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nationalism_what_lee_cult2",
+      "nodeId": "entity_nationalism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nationalism is an ideology or movement that holds that the nation should be congruent with the state. It sits under Identity.",
+        "Source: Wikipedia, Nationalism. https://en.wikipedia.org/wiki/Nationalism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sexual_orientation_what_lee_cult2",
+      "nodeId": "entity_sexual_orientation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sexual orientation is an enduring personal pattern of romantic or sexual attraction. It sits under Identity.",
+        "Source: Wikipedia, Sexual orientation. https://en.wikipedia.org/wiki/Sexual_orientation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_disability_what_lee_cult2",
+      "nodeId": "entity_disability",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Disability is the experience of any condition that makes it more difficult for a person to do certain activities or have equitable access. It sits under Identity.",
+        "Source: Wikipedia, Disability. https://en.wikipedia.org/wiki/Disability Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_historiography_what_lee_cult2",
+      "nodeId": "entity_historiography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Historiography is the study of the methods used by historians in developing history as an academic discipline. It sits under History and Collective Memory.",
+        "Source: Wikipedia, Historiography. https://en.wikipedia.org/wiki/Historiography Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monuments_what_lee_cult2",
+      "nodeId": "entity_monuments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A monument is a type of structure created to commemorate a person or event. A memorial is an object or place which serves as a focus for memory. It sits under History and Collective Memory.",
+        "Source: Wikipedia, Monument. https://en.wikipedia.org/wiki/Monument Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_archives_what_lee_cult2",
+      "nodeId": "entity_archives",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An archive is an accumulation of historical records or materials, or the physical facility in which they are located. It sits under History and Collective Memory.",
+        "Source: Wikipedia, Archive. https://en.wikipedia.org/wiki/Archive Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trauma_nostalgia_what_lee_cult2",
+      "nodeId": "entity_trauma_nostalgia",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Historical trauma refers to the cumulative emotional harm of an individual or generation caused by a traumatic experience. Nostalgia is a bittersweet longing for the past. It sits under History and Collective Memory.",
+        "Source: Wikipedia, Historical trauma. https://en.wikipedia.org/wiki/Historical_trauma Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_historical_eras_what_lee_cult2",
+      "nodeId": "entity_historical_eras",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Periodization is the process of categorizing the past into discrete, named blocks of time. It sits under History and Collective Memory.",
+        "Source: Wikipedia, Periodization. https://en.wikipedia.org/wiki/Periodization Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_film_tv_what_lee_cult2",
+      "nodeId": "entity_film_tv",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A film is a work of visual art that simulates experiences through moving images. Television is a telecommunication medium for broadcasting moving images and sound. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Film. https://en.wikipedia.org/wiki/Film Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_journalism_what_lee_cult2",
+      "nodeId": "entity_journalism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Journalism is the production and distribution of reports on events, facts, ideas, and people that constitute the news. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Journalism. https://en.wikipedia.org/wiki/Journalism Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_memes_what_lee_cult2",
+      "nodeId": "entity_memes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An internet meme is a cultural item that spreads across the internet. Internet culture is culture developed among frequent users of the internet. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Internet meme. https://en.wikipedia.org/wiki/Internet_meme Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_celebrity_what_lee_cult2",
+      "nodeId": "entity_celebrity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Celebrity is a condition of fame and broad public recognition. A fandom is a subculture composed of fans who share a common interest. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Celebrity. https://en.wikipedia.org/wiki/Celebrity Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radio_and_podcasts_what_lee_cult2",
+      "nodeId": "entity_radio_and_podcasts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radio is the technology of communicating using radio waves. A podcast is a program made available in digital format for download. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Radio. https://en.wikipedia.org/wiki/Radio Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_video_games_what_lee_cult2",
+      "nodeId": "entity_video_games",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A video game is an electronic game that involves interaction with a user interface to generate visual feedback. It sits under Media and Popular Culture.",
+        "Source: Wikipedia, Video game. https://en.wikipedia.org/wiki/Video_game Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_science_what_lee_cult2",
+      "nodeId": "entity_social_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social science is one of the branches of science, devoted to the study of societies and the relationships among members within those societies. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, Social science. https://en.wikipedia.org/wiki/Social_science Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_peer_review_culture_what_lee_cult2",
+      "nodeId": "entity_peer_review_culture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Peer review is the evaluation of work by one or more people with similar competencies as the producers of the work. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, Peer review. https://en.wikipedia.org/wiki/Peer_review Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_public_trust_what_lee_cult2",
+      "nodeId": "entity_public_trust",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public awareness of science encompasses all aspects of the awareness, attitudes, behaviors, and opinions that comprise the relations between the general public and scientific knowledge. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, Public awareness of science. https://en.wikipedia.org/wiki/Public_awareness_of_science Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sci_comm_what_lee_cult2",
+      "nodeId": "entity_sci_comm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Science communication encompasses activities that connect science and society through media or public speaking events aimed outside the scientific community. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, Science communication. https://en.wikipedia.org/wiki/Science_communication Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_history_of_science_what_lee_cult2",
+      "nodeId": "entity_history_of_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The history of science covers the development of science from ancient times to the present. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, History of science. https://en.wikipedia.org/wiki/History_of_science Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_citizen_science_what_lee_cult2",
+      "nodeId": "entity_citizen_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Citizen science is research conducted with the participation of the general public. It sits under Science as a Cultural Practice.",
+        "Source: Wikipedia, Citizen science. https://en.wikipedia.org/wiki/Citizen_science Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_industrial_revolution_what_tech",
+      "nodeId": "entity_industrial_revolution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Industrial Revolution was a period of major industrialization that began in the late 1700s. Mechanization, steam power, and factories were central. It sits under Technology & Society.",
+        "Source: none yet; standard history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_automation_what_tech",
+      "nodeId": "entity_automation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Automation is the use of technology to perform tasks with reduced human intervention. It sits under Technology & Society.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ethics_of_technology_what_tech",
+      "nodeId": "entity_ethics_of_technology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ethics of Technology is the study of the moral issues raised by technology. It sits under Technology & Society.",
+        "Source: none yet; standard ethics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_digital_divide_what_tech",
+      "nodeId": "entity_digital_divide",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Digital Divide is the gap between those who have access to digital technology and those who do not. It sits under Technology & Society.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_privacy_surveillance_what_tech",
+      "nodeId": "entity_privacy_surveillance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Privacy and Surveillance are concerns about the collection and use of personal information. It sits under Technology & Society.",
+        "Source: none yet; standard technology ethics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tech_adoption_what_tech",
+      "nodeId": "entity_tech_adoption",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cultural Adoption is the process by which a technology is taken up by a society. It sits under Technology & Society.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_obsolescence_what_tech",
+      "nodeId": "entity_obsolescence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Planned Obsolescence is the practice of designing products with a limited useful life. It sits under Technology & Society.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_environmental_impact_of_technology_what_tech",
+      "nodeId": "entity_environmental_impact_of_technology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Environmental Impact of Technology is the effect of technology on the natural world. It sits under Technology & Society.",
+        "Source: none yet; standard environmental science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_technology_regulation_what_tech",
+      "nodeId": "entity_technology_regulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Technology Regulation is the set of rules that govern the development and use of technology. It sits under Technology & Society.",
+        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_circuits_what_tech",
+      "nodeId": "entity_circuits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Circuits are paths through which electric current can flow. Series and parallel are types. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_components_what_tech",
+      "nodeId": "entity_components",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Components are the parts that make up an electronic circuit. Resistors, capacitors, and transistors are components. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_integrated_circuits_what_tech",
+      "nodeId": "entity_integrated_circuits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Integrated Circuits are electronic circuits fabricated on a single chip. They contain many components. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_power_supplies_what_tech",
+      "nodeId": "entity_power_supplies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Power Supplies are devices that provide electrical power to a circuit. Linear and switching are types. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rf_what_tech",
+      "nodeId": "entity_rf",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "RF and Oscillators deal with radio frequency signals and circuits that generate periodic signals. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_digital_signals_what_tech",
+      "nodeId": "entity_digital_signals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Digital Signals are signals that represent data as discrete values. Binary is the common form. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_em_security_what_tech",
+      "nodeId": "entity_em_security",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electromagnetic Security is the protection of systems from electromagnetic interference and eavesdropping. It sits under Electronics.",
+        "Source: none yet; standard security reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alternator_what_tech",
+      "nodeId": "entity_alternator",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Alternator is a device that converts mechanical energy into electrical energy. It is used in vehicles. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lightning_rod_what_tech",
+      "nodeId": "entity_lightning_rod",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Lightning Rod is a device that protects a structure from lightning by providing a path to ground. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lightbulb_what_tech",
+      "nodeId": "entity_lightbulb",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Lightbulb is a device that produces light from electricity. Incandescent, fluorescent, and LED are types. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_steam_turbine_what_tech",
+      "nodeId": "entity_steam_turbine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Steam Turbine is a device that converts the energy of steam into mechanical work. It is used in power plants. It sits under Power & Electrical.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_power_supply_what_tech",
+      "nodeId": "entity_power_supply",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Power Supply is a device that provides electrical power. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_windmills_what_tech",
+      "nodeId": "entity_windmills",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Windmills are devices that convert wind energy into mechanical work. It sits under Power & Electrical.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_voltaic_pile_what_tech",
+      "nodeId": "entity_voltaic_pile",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Voltaic Pile was the first electrical battery. It was invented by Alessandro Volta. It sits under Power & Electrical.",
+        "Source: none yet; standard history of science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_battery_what_tech",
+      "nodeId": "entity_battery",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Battery is a device that stores chemical energy and converts it to electrical energy. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_steam_engine_what_tech",
+      "nodeId": "entity_steam_engine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Steam Engine is a device that converts the energy of steam into mechanical work. It was central to the Industrial Revolution. It sits under Power & Electrical.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transistor_what_tech2",
+      "nodeId": "entity_transistor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Transistor is a semiconductor device that can amplify or switch electronic signals. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_resistor_what_tech2",
+      "nodeId": "entity_resistor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Resistor is a component that limits the flow of electric current. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_capacitor_what_tech2",
+      "nodeId": "entity_capacitor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Capacitor is a component that stores electrical energy in an electric field. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diode_what_tech2",
+      "nodeId": "entity_diode",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Diode is a component that allows current to flow in one direction only. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inductor_what_tech2",
+      "nodeId": "entity_inductor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Inductor is a component that stores energy in a magnetic field. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_microcontroller_what_tech2",
+      "nodeId": "entity_microcontroller",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Microcontroller is a small computer on a single chip. It is used in embedded systems. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sensor_what_tech2",
+      "nodeId": "entity_sensor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Sensor is a device that detects a physical quantity and converts it into a signal. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_actuator_what_tech2",
+      "nodeId": "entity_actuator",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Actuator is a device that converts a signal into physical motion. It sits under Electronics.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transformer_what_tech2",
+      "nodeId": "entity_transformer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Transformer is a device that transfers electrical energy between circuits through electromagnetic induction. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_generator_what_tech2",
+      "nodeId": "entity_generator",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Generator is a device that converts mechanical energy into electrical energy. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_motor_what_tech2",
+      "nodeId": "entity_motor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Motor is a device that converts electrical energy into mechanical energy. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fuse_what_tech2",
+      "nodeId": "entity_fuse",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Fuse is a safety device that breaks a circuit when current exceeds a limit. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_breaker_what_tech2",
+      "nodeId": "entity_breaker",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Circuit Breaker is a switch that automatically interrupts a circuit when current exceeds a limit. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grounding_what_tech2",
+      "nodeId": "entity_grounding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grounding is the connection of an electrical circuit to the earth. It provides a path for fault current. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wiring_what_tech2",
+      "nodeId": "entity_wiring",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wiring is the installation of conductors to carry electrical current. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solar_panel_what_tech2",
+      "nodeId": "entity_solar_panel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Solar Panel is a device that converts sunlight into electricity. It sits under Renewables.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wind_turbine_what_tech2",
+      "nodeId": "entity_wind_turbine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Wind Turbine is a device that converts wind energy into electricity. It sits under Renewables.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydroelectric_what_tech2",
+      "nodeId": "entity_hydroelectric",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydroelectric power is electricity generated from flowing water. It sits under Renewables.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geothermal_what_tech2",
+      "nodeId": "entity_geothermal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geothermal power is electricity generated from heat within the earth. It sits under Renewables.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_reactor_what_tech2",
+      "nodeId": "entity_nuclear_reactor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Nuclear Reactor is a device that sustains a controlled nuclear chain reaction. It sits under Nuclear Power.",
+        "Source: none yet; standard nuclear engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fossil_fuel_plant_what_tech2",
+      "nodeId": "entity_fossil_fuel_plant",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Fossil Fuel Plant is a power plant that burns coal, oil, or gas to generate electricity. It sits under Fossil Fuels.",
+        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computer_what_tech2",
+      "nodeId": "entity_computer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Computer is a device that processes data according to instructions. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_what_tech2",
+      "nodeId": "entity_software",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Software is the set of instructions that tell a computer what to do. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_internet_what_tech2",
+      "nodeId": "entity_internet",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Internet is a global network of computers. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_smartphone_what_tech2",
+      "nodeId": "entity_smartphone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Smartphone is a mobile phone with advanced computing capabilities. It sits under Communication.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
       "order": 1
     }
   ]

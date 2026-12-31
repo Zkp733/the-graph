@@ -32580,6 +32580,708 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_bits_what_found",
+      "nodeId": "entity_bits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bits and Binary Representation is how data is stored as 0s and 1s. A bit is one binary digit. A byte is eight bits. It sits under Foundations of Information.",
+        "Source: none yet; standard computing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_info_entropy_what_found",
+      "nodeId": "entity_info_entropy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Entropy (information) measures uncertainty in a message. Shannon entropy is the average information in a source. It is distinct from thermodynamic entropy. It sits under Foundations of Information.",
+        "Source: none yet; Shannon, A Mathematical Theory of Communication. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_number_systems_what_found",
+      "nodeId": "entity_number_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Number Systems are ways of writing numbers, such as binary, octal, decimal, and hexadecimal. Binary is the system computers use. It sits under Foundations of Information.",
+        "Source: none yet; standard computing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_boolean_what_found",
+      "nodeId": "entity_boolean",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Boolean Logic is the algebra of true and false. AND, OR, and NOT are the basic operations. It sits under Foundations of Information.",
+        "Source: none yet; standard computing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_signal_processing_what_found",
+      "nodeId": "entity_signal_processing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Signal Processing is the field of analyzing, modifying, and synthesizing signals. It covers filtering, sampling, and transforms. It sits under Foundations of Information.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_finite_automata_what_models",
+      "nodeId": "entity_finite_automata",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A finite automaton is a machine with a finite set of states that reads an input string and accepts or rejects it. It is the model for regular languages. It sits under Models of Computation.",
+        "Source: none yet; standard automata theory. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_regular_languages_what_models",
+      "nodeId": "entity_regular_languages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A regular language is a language that a finite automaton can recognize. Regular expressions describe the same set. It sits under Models of Computation.",
+        "Source: none yet; standard automata theory. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pushdown_what_models",
+      "nodeId": "entity_pushdown",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A pushdown automaton is a finite automaton with a stack. It recognizes context-free languages. It sits under Models of Computation.",
+        "Source: none yet; standard automata theory. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_turing_what_models",
+      "nodeId": "entity_turing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Turing machine is an abstract machine that reads and writes symbols on an infinite tape. It defines what is computable. It sits under Models of Computation.",
+        "Source: none yet; Turing, On Computable Numbers. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lambda_what_models",
+      "nodeId": "entity_lambda",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lambda calculus is a formal system for expressing computation with function application and abstraction. It is equivalent in power to Turing machines. It sits under Models of Computation.",
+        "Source: none yet; Church, The Calculi of Lambda-Conversion. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_church_turing_what_models",
+      "nodeId": "entity_church_turing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Church\u2013Turing thesis says that anything computable by an effective procedure can be computed by a Turing machine. It is a claim about the nature of computation, not a machine. It sits under Models of Computation.",
+        "Source: none yet; Church and Turing. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cellular_automata_what_models",
+      "nodeId": "entity_cellular_automata",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A cellular automaton is a grid in which each cell has a state and changes according to rules. These cells are units of the grid, not living cells. It sits under Models of Computation.",
+        "Source: Daniel Shiffman, The Nature of Code, 7. Cellular Automata. https://natureofcode.com/cellular-automata/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_abstract_machines_what_models",
+      "nodeId": "entity_abstract_machines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An abstract machine is a model of computation that ignores physical hardware. Finite automata, pushdown automata, and Turing machines are abstract machines. It sits under Models of Computation.",
+        "Source: none yet; standard automata theory. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_state_transitions_what_models",
+      "nodeId": "entity_state_transitions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A state transition system is a set of states and the transitions between them. It is the general idea behind automata. It sits under Models of Computation.",
+        "Source: none yet; standard formal methods. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_arrays_lists_what_models",
+      "nodeId": "entity_arrays_lists",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An array stores elements in contiguous memory by index. A linked list stores elements in nodes that point to the next. Both are sequences. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard data structures. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stacks_queues_what_models",
+      "nodeId": "entity_stacks_queues",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A stack is last-in, first-out. A queue is first-in, first-out. Both restrict how elements are added and removed. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard data structures. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hash_what_models",
+      "nodeId": "entity_hash",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A hash table maps keys to values by a hash function. Average lookup is constant time. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard data structures. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_graphs_ds_what_models",
+      "nodeId": "entity_graphs_ds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A graph is a set of vertices connected by edges. It models networks, paths, and relationships. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard data structures. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_searching_what_models",
+      "nodeId": "entity_searching",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Searching algorithms find an element in a collection. Linear search checks each item. Binary search halves a sorted list. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard algorithms. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_recursion_what_models",
+      "nodeId": "entity_recursion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Recursion is a technique where a function calls itself on a smaller input. It is used in divide-and-conquer and tree traversal. It sits under Algorithms & Data Structures.",
+        "Source: none yet; standard algorithms. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_information_theory_what_lee6",
+      "nodeId": "entity_information_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Information theory grew from the problem of communication: reproducing at one point a message selected at another. Under it: Cryptography, Encoding, Compression, Error Correction, Shannon's Communication Model, Mutual Information, Channel Capacity. It sits under Data & Representation.",
+        "Source: Shannon, A Mathematical Theory of Communication (1948). https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_primitive_types_what_lee6",
+      "nodeId": "entity_primitive_types",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A data type is the format a language uses to represent data. Typical types are integer, floating-point, and string. It sits under Data & Representation.",
+        "Source: OpenStax Introduction to Python Programming, 1.5 Number Basics. https://openstax.org/books/introduction-python-programming/pages/1-5-number-basics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ascii_unicode_what_lee6",
+      "nodeId": "entity_ascii_unicode",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "ASCII gives each keyboard character a unique binary code. Unicode covers all written languages and includes ASCII as its first 128 codes. It sits under Data & Representation.",
+        "Source: OpenStax Introduction to Computer Science, 5.3 Machine-Level Information Representation. https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_serialization_what_lee6",
+      "nodeId": "entity_serialization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Serialization puts structured data into a form that can be stored or sent. JSON is human-readable text. XML organizes data with tags. Protocol Buffers are a compact binary form. It sits under Data & Representation.",
+        "Source: OpenStax Foundations of Information Systems, 3.1. https://openstax.org/books/foundations-information-systems/pages/3-1-data-types-database-management-systems-and-tools-for-managing-data Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_endianness_what_lee6",
+      "nodeId": "entity_endianness",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Endianness is byte order. Big-endian stores the most significant byte at the lowest address. Little-endian is the opposite. It sits under Bits and Binary Representation.",
+        "Source: Northern Illinois University CSCI 480, Endianness. https://faculty.cs.niu.edu/~hutchins/csci480/endianness.htm Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_twos_complement_what_lee6",
+      "nodeId": "entity_twos_complement",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Two's complement is the standard way computers store signed integers. A number whose leftmost bit is 1 is negative. It sits under Bits and Binary Representation.",
+        "Source: OpenStax Introduction to Computer Science, 5.3. https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_floating_point_what_lee6",
+      "nodeId": "entity_floating_point",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A floating-point number stores a real number as a sign bit, an exponent, and a fraction. IEEE 754 is the standard. It sits under Bits and Binary Representation.",
+        "Source: OpenStax Introduction to Computer Science, 5.3. https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bitwise_what_lee6",
+      "nodeId": "entity_bitwise",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bitwise operations work directly on bits: AND, OR, NOT, XOR, and shifts. It sits under Bits and Binary Representation.",
+        "Source: Stanford CS107 Lecture 3, Bits and Bytes. https://web.stanford.edu/class/archive/cs/cs107/cs107.1212/lectures/3/Lecture3.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cross_entropy_what_lee6",
+      "nodeId": "entity_cross_entropy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cross-entropy measures how surprised a model is by the outcome that actually occurred. It sits under Entropy (information).",
+        "Source: Dive into Deep Learning, 25.1. https://d2l.ai/chapter_mdl-information-theory/mdl-information-theory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_data_compression_what_lee6",
+      "nodeId": "entity_data_compression",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Data compression represents information with fewer bits. Lossless lets the original be recovered exactly. Lossy produces an approximation. It sits under Entropy (information).",
+        "Source: LibreTexts, Information and Entropy (Penfield), 3: Compression. https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Information_and_Entropy_(Penfield)/03%3A_Compression Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kullback_leibler_divergence_what_lee6",
+      "nodeId": "entity_kullback_leibler_divergence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Kullback\u2013Leibler divergence measures how badly a model distribution misrepresents a true distribution. It sits under Entropy (information).",
+        "Source: Dive into Deep Learning, 25.1. https://d2l.ai/chapter_mdl-information-theory/mdl-information-theory.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parity_what_lee6",
+      "nodeId": "entity_parity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A parity bit is an extra bit stored with each data item so the total number of 1 bits is odd or even. A mismatch shows an error. It sits under Error Detection and Correction.",
+        "Source: Gordon College CS 311, Error Detecting and Correcting Codes. https://www.math-cs.gordon.edu/courses/cs311/lectures-2003/error_correcting_codes.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_checksums_what_lee6",
+      "nodeId": "entity_checksums",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A checksum is an error check that uses a summing algorithm. A cyclic redundancy check (CRC) uses more powerful mathematics. It sits under Error Detection and Correction.",
+        "Source: LibreTexts, Computer Networks (Peterson and Davie), 2.4 Error Detection. https://eng.libretexts.org/Bookshelves/Computer_Science/Networks/Computer_Networks_-_A_Systems_Approach_(Peterson_and_Davie)/02%3A_Direct_Connections/2.04%3A_Error_Detection Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hamming_what_lee6",
+      "nodeId": "entity_hamming",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hamming codes are single-error-correcting codes that use parity bits efficiently. The (7,4) code uses 3 parity bits to protect 4 data bits. It sits under Error Detection and Correction.",
+        "Source: LibreTexts, Digital Communication Systems, 5.7 Hamming Codes. https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Digital_Communication_Systems/05%3A_Coping_with_Bit_Errors_using_Error_Correction_Codes/5.08%3A_Hamming_Codes Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_symmetric_what_lee6",
+      "nodeId": "entity_symmetric",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Symmetric encryption uses one key for both encrypting and decrypting. The key is kept secret. It sits under Cryptography Basics.",
+        "Source: NIST CSRC Glossary, symmetric key. https://csrc.nist.gov/glossary/term/symmetric_key Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_asymmetric_what_lee6",
+      "nodeId": "entity_asymmetric",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Public-key encryption uses two related keys, a public key and a private key. Determining the private key from the public key is computationally infeasible. It sits under Cryptography Basics.",
+        "Source: NIST CSRC Glossary, asymmetric-key algorithm. https://csrc.nist.gov/glossary/term/asymmetric_key_algorithm Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hash_functions_what_lee6",
+      "nodeId": "entity_hash_functions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A cryptographic hash function maps a bit string of any length to a fixed length. Approved hash functions are one-way and collision-resistant. It sits under Cryptography Basics.",
+        "Source: NIST CSRC Glossary, hash function. https://csrc.nist.gov/glossary/term/hash_function Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nyquist_what_lee6",
+      "nodeId": "entity_nyquist",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Nyquist\u2013Shannon sampling theorem says a signal with no frequency above f_max can be reconstructed from samples if the sampling rate is greater than 2 f_max. It sits under Signals and Sampling.",
+        "Source: CMU 15-322, 7.1 The Nyquist-Shannon sampling theorem. https://www.cs.cmu.edu/~15322/book/ch07/01.html Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fourier_what_lee6",
+      "nodeId": "entity_fourier",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Fourier transform moves between a signal's description in time and its description by frequency content. It sits under Signals and Sampling.",
+        "Source: LibreTexts, Signals and Systems (Baraniuk et al.), 8: Continuous Time Fourier Transform. https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)/08%3A_Continuous_Time_Fourier_Transform_(CTFT) Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantization_what_lee6",
+      "nodeId": "entity_quantization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantization converts sampled analog values into digital form. It distorts the signal. More bits reduce the distortion but do not remove it. It sits under Signals and Sampling.",
+        "Source: LibreTexts, Electrical Engineering (Johnson), 5.4 Amplitude Quantization. https://eng.libretexts.org/@api/deki/pages/1623/pdf/5.4%3A+Amplitude+Quantization.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_filesystems_what_sys",
+      "nodeId": "entity_filesystems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A file system organizes how data is stored and retrieved on a storage device. It tracks files, directories, and free space. It sits under Operating Systems.",
+        "Source: none yet; standard operating systems reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telecommunications_what_sys",
+      "nodeId": "entity_telecommunications",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Telecommunications is the transmission of information over a distance by electronic means. It covers voice, data, and video networks. It sits under Systems & Architecture.",
+        "Source: none yet; standard networking reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_security_what_sys",
+      "nodeId": "entity_security",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Security is the protection of systems and data from unauthorized access or change. It covers authentication, encryption, and access control. It sits under Systems & Architecture.",
+        "Source: none yet; standard security reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_evolutionary_what_int",
+      "nodeId": "entity_evolutionary",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genetic algorithms evolve a population of possible solutions over generations. At each generation the algorithm selects parents, produces new candidates through crossover and mutation, and evaluates how well they fit. It sits under Intelligent & Biological Computation.",
+        "Source: Daniel Shiffman, The Nature of Code, 9. Evolutionary Computing. https://natureofcode.com/genetic-algorithms/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dna_computing_what_int",
+      "nodeId": "entity_dna_computing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Molecular computing uses molecules to represent information and molecular processes to process that information. DNA is the most studied molecule used for it. It sits under Intelligent & Biological Computation.",
+        "Source: B. J. MacLennan, University of Tennessee, Unconventional Computation, Chapter IV Molecular Computation. https://web.eecs.utk.edu/~bmaclenn/Classes/494-594-UC-F19/handouts/UC-IVA.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bioinformatics_what_int",
+      "nodeId": "entity_bioinformatics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bioinformatics combines biology, computer science, mathematics, and statistics to analyze and interpret biological data, including the sequences, structures, and functions of DNA, RNA, and proteins. It sits under Intelligent & Biological Computation.",
+        "Source: LibreTexts, Biotechnology (West Los Angeles College), 5.1 Introduction to Bioinformatics. https://bio.libretexts.org/Courses/West_Los_Angeles_College/Biotechnology/05%253A_Bioinformatics-_Genomics_and_Proteomics/5.01%253A_Introduction_to_Bioinformatics Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genetic_programming_what_lee7",
+      "nodeId": "entity_genetic_programming",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genetic programming searches for computer programs that perform a given task. Each program is usually represented as a tree. It sits under Evolutionary and Genetic Algorithms.",
+        "Source: Michael Herrmann, University of Edinburgh, Natural Computing 4. Genetic Programming. https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/nat-dl/2024/lect04p.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dna_storage_what_lee7",
+      "nodeId": "entity_dna_storage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "DNA data storage converts a binary file into a sequence written with DNA's four symbols, then splits that sequence into smaller fragments with error correction. It sits under DNA and Molecular Computing.",
+        "Source: Aalto University, NBE-E4150 DNA Nanotechnology, Lecture 9 DNA computing. https://mycourses.aalto.fi/pluginfile.php/2162618/mod_folder/content/0/Lecture%209.%20DNA%20computing.pdf Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_game_of_life_what_lee7",
+      "nodeId": "entity_game_of_life",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conway's Game of Life is played on a two-dimensional grid whose cells are either alive or dead. A living cell dies if it has one or fewer living neighbors or four or more. It sits under Cellular Automata.",
+        "Source: Daniel Shiffman, The Nature of Code, 7. Cellular Automata. https://natureofcode.com/cellular-automata/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wolfram_what_lee7",
+      "nodeId": "entity_wolfram",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wolfram's elementary automata use a single line of cells, each either 0 or 1. A fixed set of rules decides each cell's next state from that cell and its neighbors. It sits under Cellular Automata.",
+        "Source: Daniel Shiffman, The Nature of Code, 7. Cellular Automata. https://natureofcode.com/cellular-automata/ Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sequence_alignment_what_lee7",
+      "nodeId": "entity_sequence_alignment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sequence alignment compares two or more genetic strands to find what they have in common. A global alignment tries to align entire strands. A local alignment looks for similar regions. It sits under Bioinformatics.",
+        "Source: LibreTexts, Computational Biology (Kellis et al.), 2.2 Aligning Sequences. https://bio.libretexts.org/Bookshelves/Computational_Biology/Book%3A_Computational_Biology_-_Genomes_Networks_and_Evolution_(Kellis_et_al.)/02%3A_Sequence_Alignment_and_Dynamic_Programming/2.02%3A_Aligning_Sequences Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_phylogenetics_what_lee7",
+      "nodeId": "entity_phylogenetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A phylogenetic tree is a diagram of the proposed evolutionary relationships among organisms. Scientists treat each such tree as a hypothesis about the past. It sits under Bioinformatics.",
+        "Source: OpenStax Biology 2e, 20.1 Organizing Life on Earth. https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genome_assembly_what_lee7",
+      "nodeId": "entity_genome_assembly",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genome assembly puts sequenced pieces of DNA back together by finding where their ends overlap, producing longer contiguous sequences called contigs. It sits under Bioinformatics.",
+        "Source: OpenStax Biology 2e, 17.3 Whole-Genome Sequencing. https://openstax.org/books/biology-2e/pages/17-3-whole-genome-sequencing Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protein_folding_what_lee7",
+      "nodeId": "entity_protein_folding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A protein starts as a chain of amino acids. Computational methods try to predict a protein's three-dimensional shape from its sequence. It sits under Bioinformatics.",
+        "Source: OpenStax Biology 2e, 3.4 Proteins. https://openstax.org/books/biology-2e/pages/3-4-proteins Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

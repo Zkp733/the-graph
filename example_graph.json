@@ -12270,7 +12270,7 @@
     {
       "id": "entity_filesystems",
       "label": "File Systems",
-      "primary_parent": "pillar_systems",
+      "primary_parent": "entity_operating_systems",
       "description": "How files are named, stored, and found on disk.",
       "node_type": "concept",
       "confidence": 5,
@@ -12508,7 +12508,7 @@
     {
       "id": "entity_cellular_automata",
       "label": "Cellular Automata",
-      "primary_parent": "pillar_intelligent",
+      "primary_parent": "pillar_models_comp",
       "description": "Simple local rules that produce complex patterns.",
       "node_type": "concept",
       "confidence": 5,
@@ -28958,9 +28958,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_operating_systems",
-      "parents": [
-        "entity_os"
-      ],
+      "parents": [],
       "entered_at": "2026-12-21T04:40:51Z",
       "last_verified": "2026-12-21T04:40:51Z",
       "verification_status": "verified",
@@ -34032,9 +34030,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_operating_systems",
-      "parents": [
-        "entity_os"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T04:00:09Z",
       "last_verified": "2026-12-22T04:00:09Z",
       "verification_status": "verified",
@@ -34051,9 +34047,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_operating_systems",
-      "parents": [
-        "entity_os"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T04:00:09Z",
       "last_verified": "2026-12-22T04:00:09Z",
       "verification_status": "verified",
@@ -42748,24 +42742,23 @@
       "id": "entity_signal_processing",
       "label": "Signal Processing",
       "parents": [
-        "region_info_comp"
+        "pillar_info_foundations"
       ],
-      "primary_parent": "region_info_comp"
+      "primary_parent": "pillar_info_foundations"
     },
     {
       "id": "entity_security",
       "label": "Security",
       "parents": [
-        "region_info_comp"
+        "pillar_systems"
       ],
-      "primary_parent": "region_info_comp"
+      "primary_parent": "pillar_systems"
     },
     {
       "id": "entity_operating_systems",
       "label": "Operating Systems",
       "parents": [
-        "region_info_comp",
-        "entity_os"
+        "region_info_comp"
       ],
       "primary_parent": "pillar_systems"
     },
@@ -46125,7 +46118,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_systems",
+      "source": "entity_operating_systems",
       "target": "entity_filesystems",
       "relation_type": "contains"
     },
@@ -46195,7 +46188,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_intelligent",
+      "source": "pillar_models_comp",
       "target": "entity_cellular_automata",
       "relation_type": "contains"
     },
@@ -54635,12 +54628,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "region_info_comp",
+      "source": "pillar_info_foundations",
       "target": "entity_signal_processing",
       "relation_type": "contains"
     },
     {
-      "source": "region_info_comp",
+      "source": "pillar_systems",
       "target": "entity_security",
       "relation_type": "contains"
     },
@@ -57967,7 +57960,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_systems",
+      "source": "entity_operating_systems",
       "target": "entity_filesystems",
       "relation_type": "contains"
     },
@@ -58037,7 +58030,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_intelligent",
+      "source": "pillar_models_comp",
       "target": "entity_cellular_automata",
       "relation_type": "contains"
     },
@@ -66477,12 +66470,12 @@
       "relation_type": "contains"
     },
     {
-      "source": "region_info_comp",
+      "source": "pillar_info_foundations",
       "target": "entity_signal_processing",
       "relation_type": "contains"
     },
     {
-      "source": "region_info_comp",
+      "source": "pillar_systems",
       "target": "entity_security",
       "relation_type": "contains"
     },

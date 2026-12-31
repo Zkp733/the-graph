@@ -1,0 +1,56 @@
+name: Validate graph
+on:
+  push:
+    paths:
+      - 'example_graph.json'
+      - 'notes.json'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check graph
+        run: |
+          python3 - << 'PY'
+          import json
+          from pathlib import Path
+          
+          graph = json.loads(Path('example_graph.json').read_text())
+          notes = json.loads(Path('notes.json').read_text())
+          
+          nodes = graph.get('nodes') or []
+          edges = graph.get('edges') or []
+          pages = notes.get('notes') or []
+          
+          ids = [n.get('id') for n in nodes]
+          id_set = set(ids)
+          
+          # Duplicate IDs
+          from collections import Counter
+          dup_ids = [k for k, v in Counter(ids).items() if v > 1]
+          if dup_ids:
+              print(f'ERROR: Duplicate node IDs: {dup_ids}')
+              exit(1)
+          
+          # Missing parents
+          missing = []
+          for n in nodes:
+              pp = n.get('primary_parent')
+              if pp and pp not in id_set and pp != 'guide_start':
+                  missing.append(f"{n.get('id')} -> {pp}")
+          if missing:
+              print(f'ERROR: Missing parents: {missing[:10]}')
+              exit(1)
+          
+          # Verified without source (warning)
+          verified_no_source = 0
+          for p in pages:
+              blocks = p.get('blocks') or []
+              text = ' '.join(str(b) for b in blocks).lower()
+              if 'source:' not in text and 'status: condensed' in text:
+                  verified_no_source += 1
+          if verified_no_source:
+              print(f'WARNING: {verified_no_source} pages marked condensed but no source line')
+          
+          print(f'OK: {len(nodes)} nodes, {len(edges)} edges, {len(pages)} pages')
+          PY

@@ -1651,10 +1651,10 @@
       "order": 0,
       "blocks": [
         "Matter is what a thing is made of. Energy is what it takes to move it, heat it, or change it. This region holds both, and the rules that join them.",
-        "You see it everywhere a thing has weight, takes up space, gets hot, moves, or runs on power. A cup of water. A battery. A falling object. A light. The question this region answers is: what is it made of, and what can change it?",
-        "Five pillars. Classification says what kind of stuff it is. Forms of Energy says what kind of energy is in play. How Matter & Energy Interact is the physics of the change. Conservation Laws says what cannot be created or destroyed. Frontiers is what is still open.",
-        "Start with Classification if you are asking what something is made of. Start with Forms of Energy if you are asking what is powering a change. Start with Interact if you are asking how the change happens. The laws are the check. Frontiers is for what the laws do not yet settle.",
-        "This region does not hold living things, places, or methods. Those are other regions. A cross-link in the about text is enough. Do not look for a second copy here."
+        "You meet it whenever something has mass, takes up space, gets hot, moves, or runs on power. A cup of water. A battery. A falling object. A light. The question this region answers is: what is it made of, what energy is in play, how does the change happen, and what cannot be created or destroyed.",
+        "Five pillars. Classification & Properties of Matter holds what the stuff is (states, elements, mixtures, bonding, the periodic table, chemistry branches, materials). Forms of Energy holds the kinds of energy (kinetic, potential, thermal, electrical, chemical, nuclear, radiant) and how one becomes another, plus work, power, heat transfer, and efficiency. How Matter & Energy Interact holds the mechanisms (physics, phase changes, chemical reactions, endothermic and exothermic). Conservation Laws holds the checks (energy, momentum, charge, mass). Frontiers holds what is still open.",
+        "Start with Classification if you are asking what something is made of. Start with Forms of Energy if you are asking what is powering a change. Start with Interact if you are asking how the change happens. Use Conservation Laws as the check on any account of a change.",
+        "This region does not hold living things, places, or methods. Those are other regions. A cross-link is enough."
       ],
       "content": "Matter is what a thing is made of. Energy is what it takes to move it, heat it, or change it. This region holds both, and the rules that join them.\n\nYou see it everywhere a thing has weight, takes up space, gets hot, moves, or runs on power. A cup of water. A battery. A falling object. A light. The question this region answers is: what is it made of, and what can change it?\n\nFive pillars. Classification says what kind of stuff it is. Forms of Energy says what kind of energy is in play. How Matter & Energy Interact is the physics of the change. Conservation Laws says what cannot be created or destroyed. Frontiers is what is still open.\n\nStart with Classification if you are asking what something is made of. Start with Forms of Energy if you are asking what is powering a change. Start with Interact if you are asking how the change happens. The laws are the check. Frontiers is for what the laws do not yet settle.\n\nThis region does not hold living things, places, or methods. Those are other regions. A cross-link in the about text is enough. Do not look for a second copy here."
     },
@@ -1667,10 +1667,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar answers what something is made of, and which properties follow from that. A property is something you can observe or measure: mass, state, conductivity, hardness.",
-        "You use it when you choose a material for a job, read what is in a product, or sort a substance. Is it a metal, a gas, a mixture? Does it conduct? Will it melt? Those questions land here.",
-        "Chemistry is the reactions and the compounds. Materials is the stuff you build with. Fundamental Particles and Subatomic Structure are what the stuff is made of underneath. Exotic States are the ones you do not meet in a kitchen.",
-        "A named material or a single compound stays on a page until it has enough of its own to teach. The split is the kind, not the example."
+        "This pillar holds what matter is and how you tell one kind from another.",
+        "Under it: States of Matter, Elements and Compounds, Mixtures, Physical vs Chemical Changes, The Periodic Table, Chemical Bonding, Density, Chemistry (Organic, Inorganic, Physical, Analytical, Nuclear, and the other branches), Materials, Fundamental Particles, and Exotic States of Matter.",
+        "You use it when you pick a material, read a label, or ask what something is made of. Start with States of Matter or Elements and Compounds if the question is basic. Go to Chemistry when you need the branches of the field.",
+        "Source: synthesized from current children and pages. Last checked: 2026-12-31."
       ],
       "content": "This pillar answers what something is made of, and which properties follow from that. A property is something you can observe or measure: mass, state, conductivity, hardness.\n\nYou use it when you choose a material for a job, read what is in a product, or sort a substance. Is it a metal, a gas, a mixture? Does it conduct? Will it melt? Those questions land here.\n\nChemistry is the reactions and the compounds. Materials is the stuff you build with. Fundamental Particles and Subatomic Structure are what the stuff is made of underneath. Exotic States are the ones you do not meet in a kitchen.\n\nA named material or a single compound stays on a page until it has enough of its own to teach. The split is the kind, not the example.",
       "group": "course"
@@ -1684,10 +1684,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "Energy is the capacity to move something or change it. This pillar holds the kinds: kinetic, potential, thermal, electrical, chemical, nuclear, and the rest.",
-        "You see it when a thing falls, a battery runs down, food is burned, a wire carries current, or the sun heats a surface. The question is which kind is in play, and what it turns into.",
-        "Heat, work, and power are not kinds of energy. Heat and work are ways energy moves. Power is how fast. They live on the Energy page, not as their own nodes.",
-        "Start here when the question is what is powering the change. Go to How Matter & Energy Interact when the question is the mechanism."
+        "This pillar holds the kinds of energy and how one kind becomes another.",
+        "The main kinds under it: kinetic, potential (gravitational and elastic), thermal, mechanical, electrical, radiant, chemical, and nuclear. Also work, power, efficiency, energy loss, and heat transfer (conduction, convection, radiation).",
+        "You use it when something moves, heats, lights, or stores power. The pages also cover the units (joule, calorie, watt, kilowatt-hour, BTU) and machines that turn heat into work (heat engine, Carnot, refrigerator, heat pump).",
+        "Source: synthesized from current pages. Last checked: 2026-12-31."
       ],
       "content": "Energy is the capacity to move something or change it. This pillar holds the kinds: kinetic, potential, thermal, electrical, chemical, nuclear, and the rest.\n\nYou see it when a thing falls, a battery runs down, food is burned, a wire carries current, or the sun heats a surface. The question is which kind is in play, and what it turns into.\n\nHeat, work, and power are not kinds of energy. Heat and work are ways energy moves. Power is how fast. They live on the Energy page, not as their own nodes.\n\nStart here when the question is what is powering the change. Go to How Matter & Energy Interact when the question is the mechanism.",
       "group": "course"
@@ -1701,10 +1701,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "This pillar is the mechanism. Classification says what it is. Forms of Energy says which energy. This one says how the change actually happens.",
-        "You use it when you are building, troubleshooting, or predicting. Why does the object fall. Why does the pan heat. Why does the motor turn. Why does a small push sometimes do nothing and sometimes run away.",
-        "Physics holds the established mechanisms: forces, fields, waves, classical, quantum, light, relativity. Complex Systems holds what only shows up in the whole: emergence, self-organization, networks, nonlinear change.",
-        "A formula or a worked example belongs on the page of the mechanism, not as its own node."
+        "This pillar holds how matter and energy act on each other.",
+        "Under it: Physics (the main mechanism home), Phase Changes, Chemical Reactions, Endothermic and Exothermic, and Complex Systems.",
+        "You use it when you need the how: why it falls, why it heats, why a reaction runs, why a phase changes. Phase changes and chemical reactions sit here because they are matter changing under energy.",
+        "Source: synthesized from current children. Last checked: 2026-12-31."
       ],
       "content": "This pillar is the mechanism. Classification says what it is. Forms of Energy says which energy. This one says how the change actually happens.\n\nYou use it when you are building, troubleshooting, or predicting. Why does the object fall. Why does the pan heat. Why does the motor turn. Why does a small push sometimes do nothing and sometimes run away.\n\nPhysics holds the established mechanisms: forces, fields, waves, classical, quantum, light, relativity. Complex Systems holds what only shows up in the whole: emergence, self-organization, networks, nonlinear change.\n\nA formula or a worked example belongs on the page of the mechanism, not as its own node."
     },
@@ -1717,10 +1717,10 @@
       "updatedBy": "Grok",
       "order": 0,
       "blocks": [
-        "A conservation law says a quantity stays the same through a change, inside the system you defined. Mass, energy, momentum, angular momentum, charge. Mass\u2013energy is its own claim, not a restatement of energy.",
-        "You use it to check an account. A battery that seems to make energy from nothing is wrong, or you missed an input. A collision where momentum does not add up is the same. The law is the audit.",
-        "These are leaves. The law is the split. The conditions and the worked cases live on the page. When a Conservation Law Holds says when the audit applies.",
-        "Reversible and irreversible processes, and open, closed, and isolated systems, live under Thermodynamics. They are about systems, not about one law."
+        "This pillar holds what cannot be created or destroyed in a closed change.",
+        "Under it: Conservation of Energy, Conservation of Momentum, Conservation of Angular Momentum, Conservation of Charge, Conservation of Baryon and Lepton Number, and When a Conservation Law Holds.",
+        "You use it as a check. If the books do not balance, the account of the change is wrong or incomplete. Pages also cover the laws of thermodynamics (zeroth through third) and the temperature scales.",
+        "Source: synthesized from current children and pages. Last checked: 2026-12-31."
       ],
       "content": "A conservation law says a quantity stays the same through a change, inside the system you defined. Mass, energy, momentum, angular momentum, charge. Mass\u2013energy is its own claim, not a restatement of energy.\n\nYou use it to check an account. A battery that seems to make energy from nothing is wrong, or you missed an input. A collision where momentum does not add up is the same. The law is the audit.\n\nThese are leaves. The law is the split. The conditions and the worked cases live on the page. When a Conservation Law Holds says when the audit applies.\n\nReversible and irreversible processes, and open, closed, and isolated systems, live under Thermodynamics. They are about systems, not about one law."
     },
@@ -21722,8 +21722,9 @@
       "title": "The order",
       "label": "The order",
       "blocks": [
-        "The order to learn this region. Start with Classification & Properties of Matter. Then Forms of Energy. Then How Matter & Energy Interact. Then Conservation Laws. This is the default order. It is not a law.",
-        "Source: none yet. Last checked: 2026-12-31.",
+        "The order to learn this region. Start with Classification & Properties of Matter so you know what the stuff is. Then Forms of Energy so you know what can drive a change. Then How Matter & Energy Interact so you see the mechanism. Then Conservation Laws so you can check any account of a change. Frontiers last, because those are still open.",
+        "This is the default order. It is not a law. It changes when the job changes. If you are sizing a heater you may start at Forms of Energy. If you are checking a reaction you may start at Conservation Laws.",
+        "Source: synthesized from the current branches and pages. Last checked: 2026-12-31.",
         "Status: condensed."
       ],
       "createdBy": "Hunter",
@@ -21737,9 +21738,12 @@
       "title": "The pieces",
       "label": "The pieces",
       "blocks": [
-        "The pieces of this region. Classification & Properties of Matter covers what matter is. Forms of Energy covers what energy is. How Matter & Energy Interact covers how they change. Conservation Laws covers the rules.",
-        "Source: none yet. Last checked: 2026-12-31.",
-        "Status: condensed."
+        "The pieces of this region, from what is actually under it.",
+        "Classification & Properties of Matter: States of Matter, Elements and Compounds, Mixtures, Physical vs Chemical Changes, The Periodic Table, Chemical Bonding, Density, Chemistry (and its branches), Materials, Fundamental Particles, Exotic States of Matter.",
+        "Forms of Energy: the Energy node plus pages for kinetic, potential, thermal, mechanical, electrical, radiant, chemical, gravitational, elastic, nuclear, plus work, power, efficiency, heat transfer (conduction, convection, radiation), and the units (joule, calorie, watt, kilowatt-hour).",
+        "How Matter & Energy Interact: Physics, Phase Changes, Chemical Reactions, Endothermic and Exothermic, Complex Systems.",
+        "Conservation Laws: Conservation of Energy, Momentum, Angular Momentum, Charge, Baryon and Lepton Number, and When a Conservation Law Holds. Pages also cover the laws of thermodynamics.",
+        "Frontiers: Dark Energy, Quantum Gravity, Open Questions in Particle Physics."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -22098,9 +22102,11 @@
       "title": "The pieces",
       "label": "The pieces",
       "blocks": [
-        "The pieces of this branch. Chemistry covers composition and reactions. Materials covers bulk matter. Fundamental Particles covers the smallest parts. Exotic States covers unusual forms.",
-        "Source: none yet. Last checked: 2026-12-31.",
-        "Status: condensed."
+        "The pieces under Classification & Properties of Matter.",
+        "Core: States of Matter, Elements and Compounds, Mixtures, Physical vs Chemical Changes, The Periodic Table, Chemical Bonding, Density.",
+        "Field: Chemistry and its branches (Inorganic, Organic, Nuclear, Analytical, Physical, Theoretical, Medicinal, Polymer, Environmental, Computational).",
+        "Also: Materials, Fundamental Particles, Exotic States of Matter.",
+        "Pages on this node cover classification of matter, physical and chemical properties, and the branches of chemistry."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -27971,9 +27977,12 @@
       "title": "The pieces",
       "label": "The pieces",
       "blocks": [
-        "The pieces of this branch. Kinetic energy is energy of motion. Potential energy is stored energy. Each form has subtypes. Energy transforms between forms.",
-        "Source: none yet. Last checked: 2026-12-31.",
-        "Status: condensed."
+        "The pieces under Forms of Energy.",
+        "Kinds: kinetic, potential, thermal, mechanical, electrical, radiant, chemical, gravitational, elastic, nuclear.",
+        "Change: energy transformation, work, power, efficiency, energy loss, heat, temperature.",
+        "Transfer: conduction, convection, radiation, specific heat, latent heat.",
+        "Units and machines: joule, calorie, watt, kilowatt-hour, BTU, heat engine, Carnot engine, refrigerator, heat pump.",
+        "Also pages on power factor, real/reactive/apparent power, and power quality."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -30511,6 +30520,54 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 35
+    },
+    {
+      "id": "note_pillar_interact_the_pieces",
+      "nodeId": "pillar_interact",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "The pieces under How Matter & Energy Interact.",
+        "Physics: the main home for forces, motion, fields, and the mechanisms of change.",
+        "Changes of matter: Phase Changes, Chemical Reactions, Endothermic and Exothermic.",
+        "Also: Complex Systems.",
+        "Pages on this node cover phase changes and heat transfer.",
+        "Source: synthesized from current children. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_pillar_conservation_the_pieces",
+      "nodeId": "pillar_conservation",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "The pieces under Conservation Laws.",
+        "Conserved quantities: Energy, Momentum, Angular Momentum, Charge, Baryon and Lepton Number.",
+        "Also: When a Conservation Law Holds.",
+        "Pages cover Conservation of Mass, the four laws of thermodynamics, absolute zero, and the temperature scales (Kelvin, Celsius, Fahrenheit).",
+        "Source: synthesized from current children and pages. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
+    },
+    {
+      "id": "note_entity_frontiers_the_pieces",
+      "nodeId": "entity_frontiers",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "The pieces under Frontiers.",
+        "Dark Energy, Quantum Gravity, Open Questions in Particle Physics.",
+        "These are still open. Treat them as questions, not settled accounts.",
+        "Source: synthesized from current children. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 5
     }
   ]
 }

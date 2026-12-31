@@ -30733,6 +30733,542 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_inorganic_chemistry_what",
+      "nodeId": "entity_inorganic_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inorganic chemistry studies compounds that are not based on carbon-hydrogen bonds. It includes main-group, transition-metal, coordination, and organometallic compounds.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_organic_chemistry_what",
+      "nodeId": "entity_organic_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Organic chemistry studies compounds based on carbon, especially those with carbon-hydrogen bonds. Under it: hydrocarbons, functional groups, and stereochemistry.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_chemistry_what",
+      "nodeId": "entity_nuclear_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear chemistry studies changes in the nucleus: radioactive decay, fission, and fusion. Alpha decay lives here.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_analytical_chemistry_what",
+      "nodeId": "entity_analytical_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Analytical chemistry is how we identify what is in a sample and how much. Chromatography lives here.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_physical_chemistry_what",
+      "nodeId": "entity_physical_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Physical chemistry applies physics to chemical systems. Under it: kinetics, equilibrium, and electrochemistry.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_theoretical_chem_what",
+      "nodeId": "entity_theoretical_chem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Theoretical chemistry uses models and calculation to explain or predict chemical behavior.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_medicinal_chem_what",
+      "nodeId": "entity_medicinal_chem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Medicinal chemistry designs and studies compounds for use as drugs.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_polymer_chem_what",
+      "nodeId": "entity_polymer_chem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Polymer chemistry studies large molecules made of repeating units, and how they are made and behave.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_env_chem_what",
+      "nodeId": "entity_env_chem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Environmental chemistry studies chemical processes in air, water, and soil, and how human activity changes them.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computational_chemistry_what",
+      "nodeId": "entity_computational_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computational chemistry uses computers to model molecules and reactions.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fundamental_forces_what",
+      "nodeId": "entity_fundamental_forces",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The fundamental forces are gravity, electromagnetism, the strong nuclear force, and the weak nuclear force. They govern how particles interact.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_waves_matter_what",
+      "nodeId": "entity_waves_matter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Waves and matter covers how waves travel through or interact with matter: sound, interference, and related behavior.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_light_matter_what",
+      "nodeId": "entity_light_matter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Light and matter covers how light interacts with materials: reflection, refraction, absorption, and emission.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_particles_what",
+      "nodeId": "entity_quantum_particles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum and particles covers the quantum description of matter and the particles that make it up.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_relativity_chaos_what",
+      "nodeId": "entity_relativity_chaos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Relativity and chaos covers Special and General Relativity, and systems whose behavior is sensitive to starting conditions.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fields_quantum_what",
+      "nodeId": "entity_fields_quantum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fields and quantum is the overlap of field descriptions and quantum behavior. It is thin; most content lives under Quantum & Particles.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gases_what",
+      "nodeId": "entity_gases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A gas has no fixed shape or volume. Particles are far apart and move freely.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_liquids_what",
+      "nodeId": "entity_liquids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A liquid has a fixed volume but no fixed shape. Particles are close but can move past each other.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solids_what",
+      "nodeId": "entity_solids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A solid has a fixed shape and volume. Particles are locked in place and only vibrate.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plasma_what",
+      "nodeId": "entity_plasma",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plasma is an ionized gas. It conducts electricity and responds to magnetic fields. It is the state; plasma physics is the field that studies it.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_liquid_crystals_what",
+      "nodeId": "entity_liquid_crystals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Liquid crystals flow like a liquid but have some order like a solid. They are used in displays.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supercritical_fluids_what",
+      "nodeId": "entity_supercritical_fluids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A supercritical fluid is past the critical point. It has properties of both liquid and gas.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ionic_what",
+      "nodeId": "entity_ionic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ionic bonding is the attraction between positive and negative ions. It usually forms between a metal and a nonmetal.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_covalent_what",
+      "nodeId": "entity_covalent",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Covalent bonding is atoms sharing electrons. It usually forms between nonmetals.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metallic_bond_what",
+      "nodeId": "entity_metallic_bond",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metallic bonding is a lattice of positive ions in a sea of shared electrons. It gives metals their conductivity.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_intermolecular_forces_what",
+      "nodeId": "entity_intermolecular_forces",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Intermolecular forces are attractions between molecules, weaker than the bonds inside them. They include hydrogen bonding and van der Waals forces.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_molecular_geometry_what",
+      "nodeId": "entity_molecular_geometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Molecular geometry is the 3D shape of a molecule. It comes from how the electron pairs arrange around the central atom.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quarks_what",
+      "nodeId": "entity_quarks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quarks are fundamental particles that combine to make hadrons such as protons and neutrons.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_leptons_what",
+      "nodeId": "entity_leptons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Leptons are fundamental particles that do not feel the strong force. Electrons and neutrinos are leptons.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bosons_what",
+      "nodeId": "entity_bosons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bosons are particles with integer spin. They include the force carriers and the Higgs.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hadrons_what",
+      "nodeId": "entity_hadrons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hadrons are particles made of quarks. Protons and neutrons are hadrons. They sit beside quarks, not under them.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_antimatter_what",
+      "nodeId": "entity_antimatter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Antimatter is matter made of antiparticles. When it meets ordinary matter, both can annihilate into energy.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alkali_metals_what",
+      "nodeId": "entity_alkali_metals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Alkali metals are the elements in group 1. They are soft, highly reactive metals that form +1 ions.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alkaline_earth_metals_what",
+      "nodeId": "entity_alkaline_earth_metals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Alkaline earth metals are the elements in group 2. They are reactive metals that form +2 ions.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transition_metals_what",
+      "nodeId": "entity_transition_metals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transition metals are elements whose atoms have an incomplete d sub-shell, or which form cations with an incomplete d sub-shell (IUPAC).",
+        "By that definition, Group 12 (zinc, cadmium, mercury) is not included, because the d shell is full in the common +2 state. Some tables still shade Group 12 with the d-block.",
+        "Source: IUPAC definition. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lanthanides_what",
+      "nodeId": "entity_lanthanides",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lanthanides are the first row of the f-block. They are rare-earth metals with similar chemistry.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_actinides_what",
+      "nodeId": "entity_actinides",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Actinides are the second row of the f-block. They are radioactive. Uranium and plutonium are actinides.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_halogens_what",
+      "nodeId": "entity_halogens",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Halogens are the elements in group 17. They are reactive nonmetals that form -1 ions and diatomic molecules.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_noble_gases_what",
+      "nodeId": "entity_noble_gases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Noble gases are the elements in group 18. They are mostly inert because their outer shells are full.",
+        "Source: page pass. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metalloids_what",
+      "nodeId": "entity_metalloids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metalloids are not a numbered group. They are a diagonal series of elements with properties between metals and nonmetals.",
+        "The six commonly recognized metalloids are boron, silicon, germanium, arsenic, antimony, and tellurium. Polonium and astatine are sometimes included. There is no single official list.",
+        "Source: OpenStax Chemistry 2e / common usage. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_superheavy_elements_what",
+      "nodeId": "entity_superheavy_elements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Superheavy elements are the elements with atomic number 104 and above (the transactinides). The last actinide is lawrencium (103).",
+        "They are synthetic and short-lived. Some sources talk about a further region beyond about Z = 126, but the standard line used here is 104 and up.",
+        "Source: IUPAC / common definition. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

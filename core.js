@@ -1090,6 +1090,12 @@
       if (window.__globe) window.__globe.visible = mode === "geo";
       document.getElementById("timeline-overlay")?.classList.toggle("open", mode === "timeline");
       clearPins();
+      if (mode !== "mushroom") {
+        if (typeof Graph.pauseAnimation === "function") Graph.pauseAnimation();
+        mushroomAll = false;
+      } else {
+        if (typeof Graph.resumeAnimation === "function") Graph.resumeAnimation();
+      }
       if (mode === "mushroom") {
         if (window.__mushroomPos) {
           fullData.nodes.forEach(n => {

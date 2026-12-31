@@ -42981,6 +42981,96 @@
         "region_methods_tools"
       ],
       "primary_parent": "region_methods_tools"
+    },
+    {
+      "id": "entity_acids_bases",
+      "label": "Acids and Bases",
+      "primary_parent": "entity_chemistry",
+      "parents": [
+        "entity_chemistry"
+      ],
+      "node_type": "entity",
+      "description": "Acids, bases, pH, buffers, and titration."
+    },
+    {
+      "id": "entity_electrochemistry",
+      "label": "Electrochemistry",
+      "primary_parent": "entity_chemistry",
+      "parents": [
+        "entity_chemistry"
+      ],
+      "node_type": "entity",
+      "description": "Galvanic cells, electrolytic cells, and electrode potentials."
+    },
+    {
+      "id": "entity_rf",
+      "label": "RF and Oscillators",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "RF and Oscillators. Split from Electric Fields."
+    },
+    {
+      "id": "entity_antennas",
+      "label": "Antennas",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "Antennas. Split from Electric Fields."
+    },
+    {
+      "id": "entity_digital_signals",
+      "label": "Digital Signals",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "Digital Signals. Split from Electric Fields."
+    },
+    {
+      "id": "entity_em_comms",
+      "label": "Electromagnetic Communications",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "Electromagnetic Communications. Split from Electric Fields."
+    },
+    {
+      "id": "entity_em_systems",
+      "label": "System Reliability",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "System Reliability. Split from Electric Fields."
+    },
+    {
+      "id": "entity_control_theory",
+      "label": "Control Theory",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "Control Theory. Split from Electric Fields."
+    },
+    {
+      "id": "entity_em_security",
+      "label": "Electromagnetic Security",
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ],
+      "node_type": "entity",
+      "description": "Electromagnetic Security. Split from Electric Fields."
     }
   ],
   "edges": [
@@ -54922,6 +55012,53 @@
     {
       "source": "region_methods_tools",
       "target": "entity_to_sort",
+      "relation_type": "contains"
+    }
+  ],
+  "links": [
+    {
+      "source": "entity_chemistry",
+      "target": "entity_acids_bases",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_chemistry",
+      "target": "entity_electrochemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_rf",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_antennas",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_digital_signals",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_em_comms",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_em_systems",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_control_theory",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_em_security",
       "relation_type": "contains"
     }
   ]

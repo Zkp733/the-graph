@@ -146,7 +146,7 @@
         return "Reference";
       }
       const groups = { Jobs: [], Parts: [], Process: [], Reference: [] };
-      pages.forEach(n => groups[pageType(n.title)].push(n));
+      pages.forEach(n => { if (!n.group) groups[pageType(n.title)].push(n); });
       let html = `<div class="nb-crumb" title="What governs what is open"><span data-back-regions style="color:#8ab;">Regions</span> <span style="color:#556;">/</span> ${crumb}</div></div>`;
       html += `<div class="nb-section" data-about-toggle="1" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:16px; text-align:center; margin-right:6px; font-size:14px; line-height:1;">▾</span> About · ${current.label}</div><div id="about-box" class="nb-about"><p>${about}</p></div>`;
       html += `<div class="nb-section" data-group-toggle="children" style="cursor:pointer;"><span class="group-arrow" style="display:inline-block; width:16px; text-align:center; margin-right:6px; font-size:14px; line-height:1;">▾</span> Children</div>`;

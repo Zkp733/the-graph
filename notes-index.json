@@ -9816,28 +9816,28 @@
     },
     {
       "id": "note_pillar_matter_class_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Mixtures",
       "label": "Mixtures",
       "order": 17
     },
     {
       "id": "note_pillar_matter_class_homogeneous_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Homogeneous mixtures",
       "label": "Homogeneous mixtures",
       "order": 18
     },
     {
       "id": "note_pillar_matter_class_heterogeneous_mixtures",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_mixtures",
       "title": "Heterogeneous mixtures",
       "label": "Heterogeneous mixtures",
       "order": 19
     },
     {
       "id": "note_pillar_matter_class_states_of_matter",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_states_matter",
       "title": "States of matter",
       "label": "States of matter",
       "order": 20
@@ -9851,7 +9851,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_properties",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_physical_vs_chemical",
       "title": "Chemical properties",
       "label": "Chemical properties",
       "order": 22
@@ -9865,7 +9865,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_changes",
-      "nodeId": "entity_elements_compounds",
+      "nodeId": "entity_physical_vs_chemical",
       "title": "Chemical changes",
       "label": "Chemical changes",
       "order": 24
@@ -13446,6 +13446,27 @@
       "title": "The pieces",
       "label": "The pieces",
       "order": 5
+    },
+    {
+      "id": "note_entity_physical_vs_chemical_physical_changes",
+      "nodeId": "entity_physical_vs_chemical",
+      "title": "Physical changes",
+      "label": "Physical changes",
+      "order": 2
+    },
+    {
+      "id": "note_entity_physical_vs_chemical_what",
+      "nodeId": "entity_physical_vs_chemical",
+      "title": "What this is",
+      "label": "What this is",
+      "order": 1
+    },
+    {
+      "id": "note_pillar_matter_class_density",
+      "nodeId": "pillar_matter_class",
+      "title": "Density",
+      "label": "Density",
+      "order": 20
     }
   ]
 }

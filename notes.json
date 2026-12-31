@@ -2828,7 +2828,7 @@
     },
     {
       "id": "note_entity_energy_what_this_is",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -2842,7 +2842,7 @@
     },
     {
       "id": "note_entity_energy_the_order",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -7110,7 +7110,7 @@
     },
     {
       "id": "note_entity_materials_drywall_and_mold",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Drywall and mold",
       "label": "Drywall and mold",
       "blocks": [
@@ -22278,7 +22278,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_properties",
-      "nodeId": "entity_physical_vs_chemical",
+      "nodeId": "pillar_interact",
       "title": "Chemical properties",
       "label": "Chemical properties",
       "blocks": [
@@ -22310,7 +22310,7 @@
     },
     {
       "id": "note_pillar_matter_class_chemical_changes",
-      "nodeId": "entity_physical_vs_chemical",
+      "nodeId": "pillar_interact",
       "title": "Chemical changes",
       "label": "Chemical changes",
       "blocks": [
@@ -25462,7 +25462,7 @@
     },
     {
       "id": "note_pillar_matter_class_mass_defect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Mass defect",
       "label": "Mass defect",
       "blocks": [
@@ -25766,7 +25766,7 @@
     },
     {
       "id": "note_pillar_matter_class_crystal_field_theory",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Crystal field theory",
       "label": "Crystal field theory",
       "blocks": [
@@ -26311,7 +26311,7 @@
     },
     {
       "id": "note_pillar_matter_class_materials_science",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Materials science",
       "label": "Materials science",
       "blocks": [
@@ -26343,7 +26343,7 @@
     },
     {
       "id": "note_pillar_matter_class_ceramic",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ceramic",
       "label": "Ceramic",
       "blocks": [
@@ -26359,7 +26359,7 @@
     },
     {
       "id": "note_pillar_matter_class_composite",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Composite",
       "label": "Composite",
       "blocks": [
@@ -26375,7 +26375,7 @@
     },
     {
       "id": "note_pillar_matter_class_alloy",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Alloy",
       "label": "Alloy",
       "blocks": [
@@ -26391,7 +26391,7 @@
     },
     {
       "id": "note_pillar_matter_class_crystal_structure",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Crystal structure",
       "label": "Crystal structure",
       "blocks": [
@@ -26407,7 +26407,7 @@
     },
     {
       "id": "note_pillar_matter_class_unit_cell",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Unit cell",
       "label": "Unit cell",
       "blocks": [
@@ -26423,7 +26423,7 @@
     },
     {
       "id": "note_pillar_matter_class_lattice",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Lattice",
       "label": "Lattice",
       "blocks": [
@@ -26439,7 +26439,7 @@
     },
     {
       "id": "note_pillar_matter_class_defect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Defect",
       "label": "Defect",
       "blocks": [
@@ -26455,7 +26455,7 @@
     },
     {
       "id": "note_pillar_matter_class_grain",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Grain",
       "label": "Grain",
       "blocks": [
@@ -26471,7 +26471,7 @@
     },
     {
       "id": "note_pillar_matter_class_grain_boundary",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Grain boundary",
       "label": "Grain boundary",
       "blocks": [
@@ -26551,7 +26551,7 @@
     },
     {
       "id": "note_pillar_matter_class_triple_point",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Triple point",
       "label": "Triple point",
       "blocks": [
@@ -26567,7 +26567,7 @@
     },
     {
       "id": "note_pillar_matter_class_critical_point",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Critical point",
       "label": "Critical point",
       "blocks": [
@@ -26583,7 +26583,7 @@
     },
     {
       "id": "note_pillar_matter_class_eutectic",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Eutectic",
       "label": "Eutectic",
       "blocks": [
@@ -26631,7 +26631,7 @@
     },
     {
       "id": "note_pillar_matter_class_interstitial",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Interstitial",
       "label": "Interstitial",
       "blocks": [
@@ -26647,7 +26647,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardening",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardening",
       "label": "Hardening",
       "blocks": [
@@ -26663,7 +26663,7 @@
     },
     {
       "id": "note_pillar_matter_class_annealing",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Annealing",
       "label": "Annealing",
       "blocks": [
@@ -26679,7 +26679,7 @@
     },
     {
       "id": "note_pillar_matter_class_quenching",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Quenching",
       "label": "Quenching",
       "blocks": [
@@ -26695,7 +26695,7 @@
     },
     {
       "id": "note_pillar_matter_class_tempering",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tempering",
       "label": "Tempering",
       "blocks": [
@@ -26711,7 +26711,7 @@
     },
     {
       "id": "note_pillar_matter_class_work_hardening",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Work hardening",
       "label": "Work hardening",
       "blocks": [
@@ -26743,7 +26743,7 @@
     },
     {
       "id": "note_pillar_matter_class_fatigue",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Fatigue",
       "label": "Fatigue",
       "blocks": [
@@ -26759,7 +26759,7 @@
     },
     {
       "id": "note_pillar_matter_class_creep",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Creep",
       "label": "Creep",
       "blocks": [
@@ -26775,7 +26775,7 @@
     },
     {
       "id": "note_pillar_matter_class_fracture",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Fracture",
       "label": "Fracture",
       "blocks": [
@@ -26791,7 +26791,7 @@
     },
     {
       "id": "note_pillar_matter_class_ductile",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ductile",
       "label": "Ductile",
       "blocks": [
@@ -26807,7 +26807,7 @@
     },
     {
       "id": "note_pillar_matter_class_brittle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Brittle",
       "label": "Brittle",
       "blocks": [
@@ -26823,7 +26823,7 @@
     },
     {
       "id": "note_pillar_matter_class_toughness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Toughness",
       "label": "Toughness",
       "blocks": [
@@ -26839,7 +26839,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardness",
       "label": "Hardness",
       "blocks": [
@@ -26855,7 +26855,7 @@
     },
     {
       "id": "note_pillar_matter_class_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Strength",
       "label": "Strength",
       "blocks": [
@@ -26871,7 +26871,7 @@
     },
     {
       "id": "note_pillar_matter_class_stiffness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stiffness",
       "label": "Stiffness",
       "blocks": [
@@ -26887,7 +26887,7 @@
     },
     {
       "id": "note_pillar_matter_class_yield_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Yield strength",
       "label": "Yield strength",
       "blocks": [
@@ -26903,7 +26903,7 @@
     },
     {
       "id": "note_pillar_matter_class_ultimate_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ultimate strength",
       "label": "Ultimate strength",
       "blocks": [
@@ -26919,7 +26919,7 @@
     },
     {
       "id": "note_pillar_matter_class_elastic_modulus",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Elastic modulus",
       "label": "Elastic modulus",
       "blocks": [
@@ -26935,7 +26935,7 @@
     },
     {
       "id": "note_pillar_matter_class_poissons_ratio",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Poisson's ratio",
       "label": "Poisson's ratio",
       "blocks": [
@@ -26951,7 +26951,7 @@
     },
     {
       "id": "note_pillar_matter_class_stress",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stress",
       "label": "Stress",
       "blocks": [
@@ -26967,7 +26967,7 @@
     },
     {
       "id": "note_pillar_matter_class_strain",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Strain",
       "label": "Strain",
       "blocks": [
@@ -26983,7 +26983,7 @@
     },
     {
       "id": "note_pillar_matter_class_stress_strain_curve",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stress-strain curve",
       "label": "Stress-strain curve",
       "blocks": [
@@ -27031,7 +27031,7 @@
     },
     {
       "id": "note_pillar_matter_class_tensile_test",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tensile test",
       "label": "Tensile test",
       "blocks": [
@@ -27063,7 +27063,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardness_test",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardness test",
       "label": "Hardness test",
       "blocks": [
@@ -27079,7 +27079,7 @@
     },
     {
       "id": "note_pillar_matter_class_density",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Density",
       "label": "Density",
       "blocks": [
@@ -27095,7 +27095,7 @@
     },
     {
       "id": "note_pillar_matter_class_specific_gravity",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Specific gravity",
       "label": "Specific gravity",
       "blocks": [
@@ -27111,7 +27111,7 @@
     },
     {
       "id": "note_pillar_matter_class_viscosity",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Viscosity",
       "label": "Viscosity",
       "blocks": [
@@ -27159,7 +27159,7 @@
     },
     {
       "id": "note_pillar_matter_class_wetting",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Wetting",
       "label": "Wetting",
       "blocks": [
@@ -27175,7 +27175,7 @@
     },
     {
       "id": "note_pillar_matter_class_contact_angle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Contact angle",
       "label": "Contact angle",
       "blocks": [
@@ -27239,7 +27239,7 @@
     },
     {
       "id": "note_pillar_matter_class_osmosis",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Osmosis",
       "label": "Osmosis",
       "blocks": [
@@ -27255,7 +27255,7 @@
     },
     {
       "id": "note_pillar_matter_class_colloid",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Colloid",
       "label": "Colloid",
       "blocks": [
@@ -27303,7 +27303,7 @@
     },
     {
       "id": "note_pillar_matter_class_surfactant",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Surfactant",
       "label": "Surfactant",
       "blocks": [
@@ -27319,7 +27319,7 @@
     },
     {
       "id": "note_pillar_matter_class_micelle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Micelle",
       "label": "Micelle",
       "blocks": [
@@ -27335,7 +27335,7 @@
     },
     {
       "id": "note_pillar_matter_class_gel",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Gel",
       "label": "Gel",
       "blocks": [
@@ -27351,7 +27351,7 @@
     },
     {
       "id": "note_pillar_matter_class_foam",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Foam",
       "label": "Foam",
       "blocks": [
@@ -27367,7 +27367,7 @@
     },
     {
       "id": "note_pillar_matter_class_aerosol",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Aerosol",
       "label": "Aerosol",
       "blocks": [
@@ -27383,7 +27383,7 @@
     },
     {
       "id": "note_pillar_matter_class_tyndall_effect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tyndall effect",
       "label": "Tyndall effect",
       "blocks": [
@@ -28730,7 +28730,7 @@
     },
     {
       "id": "note_pillar_forms_energy_renewable_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Renewable energy",
       "label": "Renewable energy",
       "blocks": [
@@ -28746,7 +28746,7 @@
     },
     {
       "id": "note_pillar_forms_energy_non-renewable_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Non-renewable energy",
       "label": "Non-renewable energy",
       "blocks": [
@@ -28762,7 +28762,7 @@
     },
     {
       "id": "note_pillar_forms_energy_fossil_fuel",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Fossil fuel",
       "label": "Fossil fuel",
       "blocks": [
@@ -28778,7 +28778,7 @@
     },
     {
       "id": "note_pillar_forms_energy_solar_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Solar energy",
       "label": "Solar energy",
       "blocks": [
@@ -28794,7 +28794,7 @@
     },
     {
       "id": "note_pillar_forms_energy_wind_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Wind energy",
       "label": "Wind energy",
       "blocks": [
@@ -28810,7 +28810,7 @@
     },
     {
       "id": "note_pillar_forms_energy_hydroelectric",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Hydroelectric",
       "label": "Hydroelectric",
       "blocks": [
@@ -28842,7 +28842,7 @@
     },
     {
       "id": "note_pillar_forms_energy_biomass",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Biomass",
       "label": "Biomass",
       "blocks": [
@@ -28874,7 +28874,7 @@
     },
     {
       "id": "note_pillar_forms_energy_battery",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Battery",
       "label": "Battery",
       "blocks": [
@@ -28890,7 +28890,7 @@
     },
     {
       "id": "note_pillar_forms_energy_fuel_cell",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Fuel cell",
       "label": "Fuel cell",
       "blocks": [
@@ -28906,7 +28906,7 @@
     },
     {
       "id": "note_pillar_forms_energy_capacitor",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Capacitor",
       "label": "Capacitor",
       "blocks": [
@@ -28922,7 +28922,7 @@
     },
     {
       "id": "note_pillar_forms_energy_flywheel",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Flywheel",
       "label": "Flywheel",
       "blocks": [
@@ -28938,7 +28938,7 @@
     },
     {
       "id": "note_pillar_forms_energy_pumped_storage",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Pumped storage",
       "label": "Pumped storage",
       "blocks": [
@@ -28954,7 +28954,7 @@
     },
     {
       "id": "note_pillar_forms_energy_compressed_air",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Compressed air",
       "label": "Compressed air",
       "blocks": [
@@ -29034,7 +29034,7 @@
     },
     {
       "id": "note_pillar_forms_energy_grid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Grid",
       "label": "Grid",
       "blocks": [
@@ -29050,7 +29050,7 @@
     },
     {
       "id": "note_pillar_forms_energy_baseload",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Baseload",
       "label": "Baseload",
       "blocks": [
@@ -29066,7 +29066,7 @@
     },
     {
       "id": "note_pillar_forms_energy_peak_load",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Peak load",
       "label": "Peak load",
       "blocks": [
@@ -29082,7 +29082,7 @@
     },
     {
       "id": "note_pillar_forms_energy_load_following",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Load following",
       "label": "Load following",
       "blocks": [
@@ -29098,7 +29098,7 @@
     },
     {
       "id": "note_pillar_forms_energy_frequency_regulation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Frequency regulation",
       "label": "Frequency regulation",
       "blocks": [
@@ -29114,7 +29114,7 @@
     },
     {
       "id": "note_pillar_forms_energy_transmission",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Transmission",
       "label": "Transmission",
       "blocks": [
@@ -29130,7 +29130,7 @@
     },
     {
       "id": "note_pillar_forms_energy_distribution",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Distribution",
       "label": "Distribution",
       "blocks": [
@@ -29146,7 +29146,7 @@
     },
     {
       "id": "note_pillar_forms_energy_transformer",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Transformer",
       "label": "Transformer",
       "blocks": [
@@ -29162,7 +29162,7 @@
     },
     {
       "id": "note_pillar_forms_energy_substation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Substation",
       "label": "Substation",
       "blocks": [
@@ -29178,7 +29178,7 @@
     },
     {
       "id": "note_pillar_forms_energy_smart_grid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Smart grid",
       "label": "Smart grid",
       "blocks": [
@@ -29194,7 +29194,7 @@
     },
     {
       "id": "note_pillar_forms_energy_demand_response",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Demand response",
       "label": "Demand response",
       "blocks": [
@@ -29210,7 +29210,7 @@
     },
     {
       "id": "note_pillar_forms_energy_microgrid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Microgrid",
       "label": "Microgrid",
       "blocks": [
@@ -29226,7 +29226,7 @@
     },
     {
       "id": "note_pillar_forms_energy_distributed_generation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Distributed generation",
       "label": "Distributed generation",
       "blocks": [
@@ -29242,7 +29242,7 @@
     },
     {
       "id": "note_pillar_forms_energy_net_metering",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Net metering",
       "label": "Net metering",
       "blocks": [
@@ -29258,7 +29258,7 @@
     },
     {
       "id": "note_pillar_forms_energy_capacity_factor",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Capacity factor",
       "label": "Capacity factor",
       "blocks": [
@@ -29274,7 +29274,7 @@
     },
     {
       "id": "note_pillar_forms_energy_curtailment",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Curtailment",
       "label": "Curtailment",
       "blocks": [
@@ -29290,7 +29290,7 @@
     },
     {
       "id": "note_pillar_forms_energy_intermittency",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Intermittency",
       "label": "Intermittency",
       "blocks": [
@@ -29306,7 +29306,7 @@
     },
     {
       "id": "note_pillar_forms_energy_inverter",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Inverter",
       "label": "Inverter",
       "blocks": [
@@ -29322,7 +29322,7 @@
     },
     {
       "id": "note_pillar_forms_energy_rectifier",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Rectifier",
       "label": "Rectifier",
       "blocks": [
@@ -29402,7 +29402,7 @@
     },
     {
       "id": "note_pillar_forms_energy_harmonics",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Harmonics",
       "label": "Harmonics",
       "blocks": [
@@ -29434,7 +29434,7 @@
     },
     {
       "id": "note_pillar_forms_energy_voltage_sag",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Voltage sag",
       "label": "Voltage sag",
       "blocks": [
@@ -29450,7 +29450,7 @@
     },
     {
       "id": "note_pillar_forms_energy_voltage_swell",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Voltage swell",
       "label": "Voltage swell",
       "blocks": [
@@ -29466,7 +29466,7 @@
     },
     {
       "id": "note_pillar_forms_energy_flicker",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Flicker",
       "label": "Flicker",
       "blocks": [
@@ -29482,7 +29482,7 @@
     },
     {
       "id": "note_pillar_forms_energy_blackout",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Blackout",
       "label": "Blackout",
       "blocks": [
@@ -30573,7 +30573,7 @@
     },
     {
       "id": "note_entity_physical_vs_chemical_physical_changes",
-      "nodeId": "entity_physical_vs_chemical",
+      "nodeId": "pillar_interact",
       "title": "Physical changes",
       "label": "Physical changes",
       "blocks": [
@@ -30586,7 +30586,7 @@
     },
     {
       "id": "note_entity_physical_vs_chemical_what",
-      "nodeId": "entity_physical_vs_chemical",
+      "nodeId": "pillar_interact",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -30599,7 +30599,7 @@
       "order": 1
     },
     {
-      "id": "note_pillar_matter_class_density",
+      "id": "note_pillar_matter_class_density_2",
       "nodeId": "pillar_matter_class",
       "title": "Density",
       "label": "Density",

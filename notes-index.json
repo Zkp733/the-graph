@@ -3795,6 +3795,13 @@
       "order": 1000
     },
     {
+      "id": "note_entity_electronics_jobs_to_add_later",
+      "nodeId": "entity_electronics",
+      "title": "Jobs to add later",
+      "label": "Jobs to add later",
+      "order": 1000
+    },
+    {
       "id": "note_entity_electronics_heaters",
       "nodeId": "entity_electronics",
       "title": "Heaters",
@@ -8989,7 +8996,7 @@
       "order": 358
     },
     {
-      "id": "note_electric_fields_gain_1",
+      "id": "note_electric_fields_gain",
       "nodeId": "electric_fields",
       "title": "Gain",
       "label": "Gain",
@@ -9451,7 +9458,7 @@
       "order": 424
     },
     {
-      "id": "note_electric_fields_waveguide_1",
+      "id": "note_electric_fields_waveguide",
       "nodeId": "electric_fields",
       "title": "Waveguide",
       "label": "Waveguide",
@@ -10613,7 +10620,7 @@
       "order": 593
     },
     {
-      "id": "note_electric_fields_clipping_1",
+      "id": "note_electric_fields_clipping",
       "nodeId": "electric_fields",
       "title": "Clipping",
       "label": "Clipping",
@@ -14349,209 +14356,6 @@
       "title": "Sources",
       "label": "Sources",
       "order": 99
-    },
-    {
-      "id": "note_entity_doppler_effect_2051",
-      "nodeId": "entity_doppler_effect",
-      "title": "The order",
-      "label": "The order",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2052",
-      "nodeId": "entity_doppler_effect",
-      "title": "The pieces",
-      "label": "The pieces",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2053",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium): moving source",
-      "label": "Angle (sound, medium): moving source",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2054",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium): moving observer",
-      "label": "Angle (sound, medium): moving observer",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2055",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium): moving source and moving observer give different formulas",
-      "label": "Angle (sound, medium): moving source and moving observer give different formulas",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2056",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium): moving together, no shift",
-      "label": "Angle (sound, medium): moving together, no shift",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2057",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium): the shift toward and the shift away are not equal",
-      "label": "Angle (sound, medium): the shift toward and the shift away are not equal",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2058",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity",
-      "label": "Angle (sound, medium, source at the speed of sound): the observed frequency in front approaches infinity",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2059",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium, source faster than sound): sonic boom",
-      "label": "Angle (sound, medium, source faster than sound): sonic boom",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2060",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium, source faster than sound): two booms from an aircraft",
-      "label": "Angle (sound, medium, source faster than sound): two booms from an aircraft",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2061",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (sound, medium, source faster than sound): damage and the ban on supersonic flights",
-      "label": "Angle (sound, medium, source faster than sound): damage and the ban on supersonic flights",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2062",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (waves, source faster than the wave speed): bow wakes",
-      "label": "Angle (waves, source faster than the wave speed): bow wakes",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2063",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum): only relative speed matters",
-      "label": "Angle (light, vacuum): only relative speed matters",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2064",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum, relativistic): University Physics Volume 3 formula",
-      "label": "Angle (light, vacuum, relativistic): University Physics Volume 3 formula",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2065",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum, low speed): Astronomy 2e approximation",
-      "label": "Angle (light, vacuum, low speed): Astronomy 2e approximation",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2066",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum): redshift and blueshift",
-      "label": "Angle (light, vacuum): redshift and blueshift",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2067",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum): University Physics Volume 3 names for red shift and blue shift",
-      "label": "Angle (light, vacuum): University Physics Volume 3 names for red shift and blue shift",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2068",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum): radial velocity",
-      "label": "Angle (light, vacuum): radial velocity",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2069",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, vacuum, low speed): measuring speed from spectral lines",
-      "label": "Angle (light, vacuum, low speed): measuring speed from spectral lines",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2070",
-      "nodeId": "entity_doppler_effect",
-      "title": "Found in: blood flow",
-      "label": "Found in: blood flow",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2071",
-      "nodeId": "entity_doppler_effect",
-      "title": "Found in: police radar",
-      "label": "Found in: police radar",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2072",
-      "nodeId": "entity_doppler_effect",
-      "title": "Found in: weather radar",
-      "label": "Found in: weather radar",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2073",
-      "nodeId": "entity_doppler_effect",
-      "title": "Found in: galaxies",
-      "label": "Found in: galaxies",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2074",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, galaxies): age of the universe as University Physics Volume 1 states it",
-      "label": "Angle (light, galaxies): age of the universe as University Physics Volume 1 states it",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2075",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (light, galaxies): age of the universe as College Physics 2e states it",
-      "label": "Angle (light, galaxies): age of the universe as College Physics 2e states it",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2076",
-      "nodeId": "entity_doppler_effect",
-      "title": "Conflicts with: age-of-universe wording",
-      "label": "Conflicts with: age-of-universe wording",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2077",
-      "nodeId": "entity_doppler_effect",
-      "title": "Sources (additions)",
-      "label": "Sources (additions)",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2077_1",
-      "nodeId": "entity_doppler_effect",
-      "title": "Outcome: age of the universe",
-      "label": "Outcome: age of the universe",
-      "order": 0
-    },
-    {
-      "id": "note_entity_doppler_effect_2078",
-      "nodeId": "entity_doppler_effect",
-      "title": "Angle (radar): the formula a speed gun uses",
-      "label": "Angle (radar): the formula a speed gun uses",
-      "order": 0
     }
   ]
 }

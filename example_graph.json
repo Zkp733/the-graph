@@ -3218,10 +3218,11 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "The upper bound on heat-engine efficiency.",
-      "primary_parent": "entity_thermodynamics_2",
+      "primary_parent": "entity_heat_engines",
       "parents": [
         "region_matter_energy",
-        "entity_thermodynamics_2"
+        "entity_thermodynamics_2",
+        "entity_heat_engines"
       ],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
@@ -11027,7 +11028,7 @@
     {
       "id": "entity_mass_energy",
       "label": "Mass\u2013Energy Equivalence",
-      "primary_parent": "entity_relativity_chaos",
+      "primary_parent": "entity_relativity",
       "description": "E = mc\u00b2. Mass and energy are two measures of the same thing. A small mass change releases a large amount of energy.",
       "node_type": "concept",
       "confidence": 4,
@@ -11039,12 +11040,15 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_relativity"
+      ]
     },
     {
       "id": "entity_efficiency",
       "label": "Efficiency and Energy Loss",
-      "primary_parent": "entity_thermodynamics_2",
+      "primary_parent": "entity_heat_engines",
       "description": "Efficiency is useful output over input. Energy is not lost; it becomes a form that is harder to use, usually heat.",
       "node_type": "concept",
       "confidence": 4,
@@ -11056,7 +11060,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_heat_engines"
+      ]
     },
     {
       "id": "pillar_info_foundations",
@@ -54952,6 +54959,61 @@
       "source": "entity_immunology",
       "target": "entity_adaptive_immunity",
       "relation_type": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_silver",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_nickel",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_copper",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_aluminum",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_gold",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metals",
+      "target": "entity_titanium",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_alloys_mat",
+      "target": "entity_steel",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_alloys_mat",
+      "target": "entity_brass",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_alloys_mat",
+      "target": "entity_bronze",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_electric_fields",
+      "target": "entity_faradays_law",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_materials",
+      "target": "entity_density",
+      "kind": "contains"
     }
   ],
   "links": [

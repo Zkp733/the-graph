@@ -1171,10 +1171,12 @@
       "nodeId": "entity_mechanics",
       "title": "What this is",
       "blocks": [
-        "Mechanics is the study of motion and forces. It splits into kinematics (motion without forces), dynamics (motion with forces), and statics (forces in balance)."
+        "Classical mechanics describes how forces affect the motion of large objects and bulk matter, from projectiles and machinery to planets, deformable solids, and fluids. Its children here are Fluid Dynamics, Kinematics, Dynamics, Statics, Work and Energy Transformation, Rotational Motion, Friction, and Stress and Strain. It belongs under Physics because forces and the motion they produce are a central part of that subject.",
+        "It is an approximation that works for low-energy objects when quantum effects can be ignored.",
+        "Source: Wikipedia, Classical mechanics. https://en.wikipedia.org/wiki/Classical_mechanics Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok"
+      "updatedBy": "Lee"
     },
     {
       "id": "note_entity_quantum_mechanics_83",
@@ -2272,12 +2274,12 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Thermodynamics is heat, work, and the direction of change. It is the trunk under Physics that tells you what a system can do and what it cannot.",
-        "Open Heat Transfer for how energy moves. Open Entropy for the direction. Open Conservation of Energy for the first law.",
-        "Mechanics owns motion. Thermodynamics owns the heat that motion produces and the work heat can do."
+        "Thermodynamics deals with heat and temperature and with energy transfers that change the temperature of objects. Its children are Entropy, Laws of Thermodynamics, Statistical Mechanics, Non-equilibrium Thermodynamics, Heat Transfer, Temperature and Specific Heat, Efficiency and Energy Loss, Heat Engines, and Free Energy. It is placed under Physics because it is one of the areas of physics.",
+        "Heat flows between objects because of a temperature difference.",
+        "Source: OpenStax University Physics Volume 2, Introduction. https://openstax.org/books/university-physics-volume-2/pages/1-introduction Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -30600,11 +30602,12 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Relativity and chaos covers Special and General Relativity, and systems whose behavior is sensitive to starting conditions.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "This branch groups two areas of physics: relativity, including special relativity's unified spacetime and general relativity's description of gravity as spacetime curvature, and chaos theory, which studies deterministic systems that are extremely sensitive to initial conditions. Its current children are Relativity and Mass\u2013Energy Equivalence. There is no chaos child yet.",
+        "Special relativity is based on two postulates: the laws of physics have the same mathematical form in every inertial system, and the speed of light in vacuum is constant.",
+        "Source: Wikipedia, Branches of physics. https://en.wikipedia.org/wiki/Branches_of_physics Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -32176,8 +32179,10 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Approaches to Quantum Gravity is the node for the attempts to join gravity and the quantum. Under it: String Theory and Loop Quantum Gravity. It sits under Quantum Gravity.",
-        "Source: none yet; placement and children from the live graph only. Last checked: 2026-12-31."
+        "Several proposed theories try to describe gravity in situations where quantum effects also matter, such as near black holes or shortly after the Big Bang. This node collects two of them, String Theory and Loop Quantum Gravity.",
+        "String theory tries to describe all fundamental forces, whereas loop quantum gravity seeks to quantize gravity separately from the other forces.",
+        "There is still no complete and consistent theory of quantum gravity.",
+        "Source: Wikipedia, Quantum gravity. https://en.wikipedia.org/wiki/Quantum_gravity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -62489,6 +62494,2145 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1
+    },
+    {
+      "id": "note_entity_steel_the_order_metal",
+      "nodeId": "entity_steel",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Iron and carbon: steel is an alloy of iron and carbon.",
+        "2. Carbon content: the amount of carbon changes hardness and strength.",
+        "3. Other elements: chromium, nickel, and others change corrosion resistance and other properties.",
+        "4. Heat treatment: heating and cooling change the structure and properties.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_steel_the_pieces_metal",
+      "nodeId": "entity_steel",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Iron: the base metal.",
+        "Carbon: the main alloying element that hardens steel.",
+        "Alloying elements: chromium, nickel, and others that change properties.",
+        "Heat treatment: heating and cooling that changes structure.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_aluminum_the_order_metal",
+      "nodeId": "entity_aluminum",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Light metal: aluminum is light and abundant in Earth's crust.",
+        "2. Corrosion resistance: a thin oxide layer protects the surface.",
+        "3. Alloys: other elements strengthen aluminum for structural use.",
+        "4. Uses: construction, packaging, and transportation.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_aluminum_the_pieces_metal",
+      "nodeId": "entity_aluminum",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Oxide layer: thin film that protects aluminum from further corrosion.",
+        "Alloying elements: elements added to strengthen aluminum.",
+        "Density: lower than most structural metals.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_copper_the_order_metal",
+      "nodeId": "entity_copper",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Conductivity: copper conducts heat and electricity well.",
+        "2. Alloys: copper forms bronze with tin and brass with zinc.",
+        "3. Uses: electrical wiring, plumbing, and decorative items.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_copper_the_pieces_metal",
+      "nodeId": "entity_copper",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Electrical conductivity: copper's ability to carry electric current.",
+        "Bronze: alloy of copper and tin.",
+        "Brass: alloy of copper and zinc.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_gold_the_order_metal",
+      "nodeId": "entity_gold",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Soft metal: gold is dense and soft.",
+        "2. Corrosion resistance: gold does not tarnish or corrode in air.",
+        "3. Uses: jewelry, electronics, and as a store of value.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_gold_the_pieces_metal",
+      "nodeId": "entity_gold",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Density: gold is one of the densest metals.",
+        "Corrosion resistance: gold does not react with oxygen or most acids.",
+        "Malleability: gold can be hammered into very thin sheets.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_silver_the_order_metal",
+      "nodeId": "entity_silver",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Conductivity: silver has the highest electrical and thermal conductivity of any metal.",
+        "2. Softness: silver is soft and is often alloyed for use.",
+        "3. Uses: jewelry, electronics, and photography.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_silver_the_pieces_metal",
+      "nodeId": "entity_silver",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Electrical conductivity: highest of any metal.",
+        "Thermal conductivity: highest of any metal.",
+        "Sterling silver: alloy of silver and copper used in jewelry.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_bronze_the_order_metal",
+      "nodeId": "entity_bronze",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Copper and tin: bronze is an alloy of copper and tin.",
+        "2. Hardness: bronze is harder than pure copper.",
+        "3. History: one of the first alloys used by humans.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_bronze_the_pieces_metal",
+      "nodeId": "entity_bronze",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Copper: the base metal.",
+        "Tin: the main alloying element.",
+        "Hardness: greater than pure copper.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_brass_the_order_metal",
+      "nodeId": "entity_brass",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Copper and zinc: brass is an alloy of copper and zinc.",
+        "2. Strength: brass is stronger than pure copper.",
+        "3. Uses: fittings, instruments, and decorative items.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_brass_the_pieces_metal",
+      "nodeId": "entity_brass",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Copper: the base metal.",
+        "Zinc: the main alloying element.",
+        "Strength: greater than pure copper.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_titanium_the_order_metal",
+      "nodeId": "entity_titanium",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Light and strong: titanium is light, strong, and corrosion-resistant.",
+        "2. Biocompatibility: titanium is used in medical implants.",
+        "3. Uses: aerospace, medical, and chemical processing.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_titanium_the_pieces_metal",
+      "nodeId": "entity_titanium",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Density: lower than steel.",
+        "Corrosion resistance: high in many environments.",
+        "Biocompatibility: suitable for medical implants.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_nickel_the_order_metal",
+      "nodeId": "entity_nickel",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Hard metal: nickel is hard and corrosion-resistant.",
+        "2. Alloys: nickel is used in stainless steel and other alloys.",
+        "3. Uses: stainless steel, batteries, and plating.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 2
+    },
+    {
+      "id": "note_entity_nickel_the_pieces_metal",
+      "nodeId": "entity_nickel",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Hardness: nickel is a hard metal.",
+        "Stainless steel: alloy that contains nickel.",
+        "Plating: nickel is used to coat other metals.",
+        "Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_entity_acoustics_the_order_l4d",
+      "nodeId": "entity_acoustics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Sound and hearing: sound is a disturbance transmitted through matter; hearing is the perception of that sound.",
+        "2. Vibration: a vibrating source, such as a speaker cone.",
+        "3. Compression and rarefaction: high-pressure and low-pressure regions.",
+        "4. Propagation: the alternating regions travel outward at the frequency of the source.",
+        "Source: OpenStax University Physics Volume 1, 17.1 Sound Waves. https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_acoustics_the_pieces_l4d",
+      "nodeId": "entity_acoustics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Vibrating source: transfers energy to the surrounding medium.",
+        "Medium: matter through which the disturbance travels.",
+        "Compression: high-pressure region.",
+        "Rarefaction: low-pressure region.",
+        "Source: OpenStax University Physics Volume 1, 17.1 Sound Waves. https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_em_waves_the_order_l4d",
+      "nodeId": "entity_em_waves",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Source of the wave: accelerating charges.",
+        "2. Field changes: changing electric fields relate to changing magnetic fields.",
+        "3. Propagation direction: the electric and magnetic fields are perpendicular to the direction of travel.",
+        "4. Reception: incoming waves induce oscillating currents in a receiving antenna.",
+        "Source: OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves. https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_em_waves_the_pieces_l4d",
+      "nodeId": "entity_em_waves",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Electric field: oscillating component of the wave.",
+        "Magnetic field: oscillating component of the wave.",
+        "Transmitting antenna: carries an alternating current that produces radiation.",
+        "Receiving antenna: develops oscillating currents when waves reach it.",
+        "Source: OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves. https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_interference_the_order_l4d",
+      "nodeId": "entity_interference",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Individual waves: two or more waves traveling through the same medium.",
+        "2. Overlap: the places and times where the waves meet.",
+        "3. Superposition: add the displacements of the individual waves.",
+        "4. Phase comparison: compare the phases to determine constructive or destructive interference.",
+        "Source: OpenStax University Physics Volume 1, 16.5 Interference of Waves. https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_interference_the_pieces_l4d",
+      "nodeId": "entity_interference",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Superposition: addition of individual displacements.",
+        "Phase: timing relationship that determines how overlapping waves combine.",
+        "Constructive interference: reinforcement when identical waves arrive in phase.",
+        "Destructive interference: cancellation when identical waves arrive out of phase.",
+        "Source: OpenStax University Physics Volume 1, 16.5 Interference of Waves. https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_diffraction_the_order_l4d",
+      "nodeId": "entity_diffraction",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Approaching wave: a wave traveling toward an opening or obstacle.",
+        "2. Size comparison: compare the wavelength with the size of the opening.",
+        "3. Spreading: the wave bends and spreads after passing through a narrow opening.",
+        "4. Diffraction pattern: bright central maximum and alternating dark minima.",
+        "Source: OpenStax University Physics Volume 3, 4.1 Single-Slit Diffraction. https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_diffraction_the_pieces_l4d",
+      "nodeId": "entity_diffraction",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Slit: narrow opening through which the wave passes and spreads.",
+        "Wavelength: determines, together with the slit width, the angles at which dark minima occur.",
+        "Path difference: difference in distance traveled by rays from different parts of the slit.",
+        "Central maximum: wide, bright central band.",
+        "Source: OpenStax University Physics Volume 3, 4.1 Single-Slit Diffraction. https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_resonance_the_order_l4d",
+      "nodeId": "entity_resonance",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Oscillating system: a system that can vibrate, such as a swing or a string.",
+        "2. Driving force: a repeated driving force.",
+        "3. Frequency matching: compare the driving frequency with the natural frequency.",
+        "4. Large response: large-amplitude motion develops at resonance.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_resonance_the_pieces_l4d",
+      "nodeId": "entity_resonance",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Driving force: periodic force that can produce large motion.",
+        "Natural frequency: frequency of vibration at which a driving force produces resonance.",
+        "Response amplitude: size of the motion produced.",
+        "Fundamental frequency: lowest frequency that produces a normal mode.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_standing_waves_the_order_l4d",
+      "nodeId": "entity_standing_waves",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Confined waves: waves that bounce back and forth within a particular region.",
+        "2. Opposing waves: two identical waves traveling in opposite directions.",
+        "3. Nodes and antinodes: points that remain at rest and points where oscillation is greatest.",
+        "4. Normal modes: the allowed standing wave patterns.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_standing_waves_the_pieces_l4d",
+      "nodeId": "entity_standing_waves",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Node: fixed point where the displacement of the medium is always zero.",
+        "Antinode: point between two nodes where the medium oscillates with maximum amplitude.",
+        "Fundamental mode: first standing wave mode.",
+        "Normal modes: standing wave patterns that are possible for a given system.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_simple_harmonic_motion_the_order_l4d",
+      "nodeId": "entity_simple_harmonic_motion",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Equilibrium: the position where the net force is zero.",
+        "2. Displacement: move the mass away from equilibrium and release it.",
+        "3. Return toward equilibrium: the spring accelerates it back.",
+        "4. Period and frequency: the time of one oscillation and the number of oscillations per unit time.",
+        "Source: OpenStax University Physics Volume 1, 15.1 Simple Harmonic Motion. https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_simple_harmonic_motion_the_pieces_l4d",
+      "nodeId": "entity_simple_harmonic_motion",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Equilibrium position: central position about which the object oscillates.",
+        "Restoring force: net force proportional to displacement and directed opposite to it.",
+        "Amplitude: maximum displacement from equilibrium.",
+        "Period: time required for one complete oscillation.",
+        "Source: OpenStax University Physics Volume 1, 15.1 Simple Harmonic Motion. https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_quantum_mechanics_the_order_l4d",
+      "nodeId": "entity_quantum_mechanics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Atomic scale: systems at and below the scale of atoms.",
+        "2. Quantum state: a wave function that provides probability amplitudes.",
+        "3. Time evolution: the Schr\u00f6dinger equation determines how an initial quantum state changes with time.",
+        "4. Measurement: the Born rule gives the probability of each possible result.",
+        "Source: Wikipedia, Quantum mechanics. https://en.wikipedia.org/wiki/Quantum_mechanics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_quantum_mechanics_the_pieces_l4d",
+      "nodeId": "entity_quantum_mechanics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Quantum state: description of a quantum system, often represented by a wave function.",
+        "Probability amplitude: quantity from which the Born rule gives probabilities.",
+        "Schr\u00f6dinger equation: determines how the quantum state evolves over time.",
+        "Superposition: linear combination of eigenstates.",
+        "Source: Wikipedia, Quantum mechanics. https://en.wikipedia.org/wiki/Quantum_mechanics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_particle_physics_the_order_l4d",
+      "nodeId": "entity_particle_physics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Smallest scales: below the scale of atomic nuclei.",
+        "2. Fundamental forces: strong, electromagnetic, weak, and gravitational.",
+        "3. Quarks: the six quarks bind together to form hadrons.",
+        "4. Leptons: the electron, muon, tau, and their neutrinos.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_particle_physics_the_pieces_l4d",
+      "nodeId": "entity_particle_physics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Quarks: fundamental particles that bind in groups through the strong force.",
+        "Leptons: family of particles that includes the electron, muon, tau, and their neutrinos.",
+        "Hadrons: composite particles made of quarks.",
+        "Bosons: particles with integral spin that carry forces.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_nuclear_physics_the_order_l4d",
+      "nodeId": "entity_nuclear_physics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Nucleons: protons and neutrons packed into the center of an atom.",
+        "2. Counting: atomic number from the protons, mass number from the total number of nucleons.",
+        "3. Isotopes: nuclei with the same number of protons and different numbers of neutrons.",
+        "4. Competing forces: electrical repulsion vs the strong nuclear force.",
+        "Source: OpenStax University Physics Volume 3, 10.1 Properties of Nuclei. https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_nuclear_physics_the_pieces_l4d",
+      "nodeId": "entity_nuclear_physics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Proton: positively charged nucleon.",
+        "Neutron: nucleon with no electric charge.",
+        "Mass number: total number of protons and neutrons.",
+        "Strong nuclear force: short-range attractive force between nucleons.",
+        "Source: OpenStax University Physics Volume 3, 10.1 Properties of Nuclei. https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_relativity_the_order_l4d",
+      "nodeId": "entity_relativity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Two theories: special relativity (no gravity) and general relativity (theory of gravitation).",
+        "2. Postulates: the same laws of physics for all inertial observers and the same speed of light.",
+        "3. Consequences: relativity of simultaneity, time dilation, and length contraction.",
+        "4. Spacetime curvature: mass, energy, and momentum curve spacetime.",
+        "Source: Wikipedia, Theory of relativity. https://en.wikipedia.org/wiki/Theory_of_relativity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_relativity_the_pieces_l4d",
+      "nodeId": "entity_relativity",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Inertial frame: reference frame in which the laws of physics are the same.",
+        "Speed of light: same in vacuum for all observers.",
+        "Spacetime: unified four-dimensional entity combining space and time.",
+        "Time dilation: slowing of clocks as measured for moving clocks.",
+        "Source: Wikipedia, Theory of relativity. https://en.wikipedia.org/wiki/Theory_of_relativity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_mass_energy_the_order_l4e",
+      "nodeId": "entity_mass_energy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Mass and energy: a change in a particle's energy corresponds to a change in its mass.",
+        "2. Rest energy: the energy an object has at rest is its mass times the square of the speed of light.",
+        "3. Moving particles: rest energy vs the total relativistic energy of a moving particle.",
+        "4. Conservation: include mass-energy equivalence when checking conservation of energy.",
+        "Source: OpenStax University Physics Volume 3, 5.9 Relativistic Energy. https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_mass_energy_the_pieces_l4e",
+      "nodeId": "entity_mass_energy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Mass: property of an object that determines its rest energy.",
+        "Speed of light: constant whose square relates rest energy to mass.",
+        "Rest energy: energy that a particle has when it is at rest.",
+        "Total energy: relativistic energy of a particle, related to its mass and velocity.",
+        "Source: OpenStax University Physics Volume 3, 5.9 Relativistic Energy. https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_fluid_dynamics_the_order_l4e",
+      "nodeId": "entity_fluid_dynamics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Fluid in motion: fluid dynamics vs fluid statics.",
+        "2. Ideal fluid: a fluid whose viscosity is negligible.",
+        "3. Streamlines: the paths followed by small volumes of fluid.",
+        "4. Flow type: smooth and laminar vs irregular and turbulent.",
+        "Source: OpenStax University Physics Volume 1, 14.5 Fluid Dynamics. https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_fluid_dynamics_the_pieces_l4e",
+      "nodeId": "entity_fluid_dynamics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Ideal fluid: simplified fluid with negligible viscosity.",
+        "Streamline: line representing the path of a small volume of fluid.",
+        "Laminar flow: smooth, steady flow.",
+        "Turbulent flow: irregular flow.",
+        "Source: OpenStax University Physics Volume 1, 14.5 Fluid Dynamics. https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_kinematics_the_order_l4e",
+      "nodeId": "entity_kinematics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Reference frame: a frame of reference and a coordinate system.",
+        "2. Initial conditions: position, velocity, or acceleration.",
+        "3. Trajectory: the position of a moving point as a function of time.",
+        "4. Velocity and acceleration: the rate of change of position and velocity.",
+        "Source: Wikipedia, Kinematics. https://en.wikipedia.org/wiki/Kinematics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_kinematics_the_pieces_l4e",
+      "nodeId": "entity_kinematics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Reference frame: frame relative to which positions and motion are described.",
+        "Position: location of an object at a given time.",
+        "Velocity: vector describing the rate and direction of change of position.",
+        "Acceleration: vector describing the rate of change of velocity.",
+        "Source: Wikipedia, Kinematics. https://en.wikipedia.org/wiki/Kinematics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_dynamics_the_order_l4e",
+      "nodeId": "entity_dynamics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Forces: the forces acting on the object.",
+        "2. Inertia: what the object does if no force acts on it.",
+        "3. Net force: the combination of forces acting on the object.",
+        "4. Acceleration: how the net force changes the object's motion.",
+        "Source: Wikipedia, Newton's laws of motion. https://en.wikipedia.org/wiki/Newton's_laws_of_motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_dynamics_the_pieces_l4e",
+      "nodeId": "entity_dynamics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Force: interaction that changes an object's motion.",
+        "Inertia: property expressed by Newton's first law.",
+        "Mass: relates an object's velocity to its momentum.",
+        "Net force: total force on a body.",
+        "Source: Wikipedia, Newton's laws of motion. https://en.wikipedia.org/wiki/Newton's_laws_of_motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_statics_the_order_l4e",
+      "nodeId": "entity_statics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. System: the physical system and whether it is in equilibrium.",
+        "2. Forces: contact forces and body forces.",
+        "3. Force balance: the sum of forces is zero.",
+        "4. Moment balance: the sum of moments is zero.",
+        "Source: Wikipedia, Statics. https://en.wikipedia.org/wiki/Statics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_statics_the_pieces_l4e",
+      "nodeId": "entity_statics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Contact force: force produced by direct physical contact.",
+        "Body force: force produced by a field.",
+        "Moment: turning effect of a force.",
+        "First condition for equilibrium: the sum of the forces is zero.",
+        "Source: Wikipedia, Statics. https://en.wikipedia.org/wiki/Statics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_work_energy_the_order_l4e",
+      "nodeId": "entity_work_energy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Initial state: kinetic and potential energies at the beginning.",
+        "2. Mechanical energy: kinetic plus potential energy.",
+        "3. Classify forces: conservative vs non-conservative.",
+        "4. Final state: compare the mechanical energy at the end with the beginning.",
+        "Source: OpenStax University Physics Volume 1, 8.3 Conservation of Energy. https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_work_energy_the_pieces_l4e",
+      "nodeId": "entity_work_energy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Kinetic energy: one component of mechanical energy.",
+        "Potential energy: component whose change accounts for work done by conservative forces.",
+        "Mechanical energy: sum of kinetic and potential energy.",
+        "Conservative force: force whose work can be expressed through a change in potential energy.",
+        "Source: OpenStax University Physics Volume 1, 8.3 Conservation of Energy. https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_rotational_motion_the_order_l4e",
+      "nodeId": "entity_rotational_motion",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Axis and direction: the axis of rotation and whether the object turns clockwise or counterclockwise.",
+        "2. Angular position: the angle that locates a point on its circular path.",
+        "3. Angular velocity: how quickly the angle changes with time.",
+        "4. Tangential speed: the speed along the circular path.",
+        "Source: OpenStax University Physics Volume 1, 10.1 Rotational Variables. https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_rotational_motion_the_pieces_l4e",
+      "nodeId": "entity_rotational_motion",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Axis of rotation: axis about which a rigid body turns.",
+        "Angular position: angle that locates a particle along its circular path.",
+        "Angular velocity: rate of change of angular position with time.",
+        "Tangential speed: speed of a point along its circular path.",
+        "Source: OpenStax University Physics Volume 1, 10.1 Rotational Variables. https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_friction_the_order_l4e",
+      "nodeId": "entity_friction",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Contact: two systems in contact and their surface roughness.",
+        "2. Static friction: friction that opposes the applied force while the surfaces remain stationary.",
+        "3. Maximum static friction: the largest static friction from the coefficient and the normal force.",
+        "4. Kinetic friction: friction that opposes relative motion once the surfaces slide.",
+        "Source: OpenStax University Physics Volume 1, 6.2 Friction. https://openstax.org/books/university-physics-volume-1/pages/6-2-friction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_friction_the_pieces_l4e",
+      "nodeId": "entity_friction",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Contact surfaces: surfaces whose roughness contributes to friction.",
+        "Static friction: friction between systems that are stationary relative to one another.",
+        "Kinetic friction: friction between systems that are moving relative to one another.",
+        "Coefficient of friction: unitless quantity that depends on the materials in contact.",
+        "Source: OpenStax University Physics Volume 1, 6.2 Friction. https://openstax.org/books/university-physics-volume-1/pages/6-2-friction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_entropy_the_order_l4e",
+      "nodeId": "entity_entropy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Initial and final states: the two states between which the system changes.",
+        "2. State function: the entropy change depends only on those states.",
+        "3. Heat exchange: a reversible process at constant temperature.",
+        "4. Second law: the entropy of a closed system does not decrease.",
+        "Source: OpenStax University Physics Volume 2, 4.6 Entropy. https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_entropy_the_pieces_l4e",
+      "nodeId": "entity_entropy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Entropy: thermodynamic variable used to express the second law of thermodynamics.",
+        "State function: property whose change depends only on the initial and final states.",
+        "Heat exchanged: heat transferred to or from the system.",
+        "Second law: the entropy of a closed system and the entire universe never decreases.",
+        "Source: OpenStax University Physics Volume 2, 4.6 Entropy. https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_carnot_the_order_l4e",
+      "nodeId": "entity_carnot",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Two reservoirs: the hot and cold reservoirs between which the engine operates.",
+        "2. Isothermal expansion: the gas absorbs heat and expands at constant temperature.",
+        "3. Adiabatic expansion: the gas expands further and cools.",
+        "4. Maximum efficiency: the upper limit on efficiency for engines working between the same two reservoirs.",
+        "Source: OpenStax University Physics Volume 2, 4.5 The Carnot Cycle. https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_carnot_the_pieces_l4e",
+      "nodeId": "entity_carnot",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Hot reservoir: supplies heat to the gas during isothermal expansion.",
+        "Cold reservoir: receives heat from the gas during isothermal compression.",
+        "Isothermal processes: expansion and compression at constant temperature.",
+        "Carnot efficiency: maximum possible efficiency of converting heat into work.",
+        "Source: OpenStax University Physics Volume 2, 4.5 The Carnot Cycle. https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_efficiency_the_order_l4e",
+      "nodeId": "entity_efficiency",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Heat input: the heat transferred into a cyclical heat engine.",
+        "2. Useful work: the net work produced by the engine.",
+        "3. Efficiency ratio: net work output divided by heat input.",
+        "4. Limits: a cyclical engine cannot convert all heat from a reservoir into work.",
+        "Source: OpenStax College Physics 2e, 15.3 Introduction to the Second Law of Thermodynamics. https://openstax.org/books/college-physics-2e/pages/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_efficiency_the_pieces_l4e",
+      "nodeId": "entity_efficiency",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Heat input: heat transferred to the engine.",
+        "Net work output: useful work delivered by the engine.",
+        "Waste heat: heat transferred from the engine into the environment.",
+        "Efficiency: ratio of net work output to heat input.",
+        "Source: OpenStax College Physics 2e, 15.3 Introduction to the Second Law of Thermodynamics. https://openstax.org/books/college-physics-2e/pages/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_heat_engines_the_order_l4e",
+      "nodeId": "entity_heat_engines",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Working substance: the substance that carries out the engine's cycle.",
+        "2. Heat absorption: heat absorbed by the engine from a hot reservoir.",
+        "3. Work production: part of that energy converted into useful mechanical work.",
+        "4. Heat rejection: the remaining energy discarded as heat into a cold reservoir.",
+        "Source: OpenStax University Physics Volume 2, 4.2 Heat Engines. https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_heat_engines_the_pieces_l4e",
+      "nodeId": "entity_heat_engines",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Hot reservoir: high-temperature source from which the engine absorbs heat.",
+        "Working substance: material carried through repeated cycles.",
+        "Mechanical work: useful output produced from part of the absorbed heat.",
+        "Cold reservoir: low-temperature sink that receives the remaining energy as heat.",
+        "Source: OpenStax University Physics Volume 2, 4.2 Heat Engines. https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_free_energy_the_order_l4e",
+      "nodeId": "entity_free_energy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Process: the process and the constant temperature and pressure.",
+        "2. Enthalpy and entropy: the changes in the system's enthalpy and entropy.",
+        "3. Calculate free energy: combine the enthalpy change, entropy change, and absolute temperature.",
+        "4. Determine spontaneity: use the sign of the free energy change.",
+        "Source: OpenStax Chemistry 2e, 16.4 Free Energy. https://openstax.org/books/chemistry-2e/pages/16-4-free-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_free_energy_the_pieces_l4e",
+      "nodeId": "entity_free_energy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Gibbs free energy: state function defined from the system's enthalpy and entropy.",
+        "Enthalpy change: change in enthalpy that contributes to the free energy change.",
+        "Entropy change: change in entropy whose contribution to free energy depends on temperature.",
+        "Spontaneity: tendency indicated by the sign of the free energy change.",
+        "Source: OpenStax Chemistry 2e, 16.4 Free Energy. https://openstax.org/books/chemistry-2e/pages/16-4-free-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_laws_of_thermodynamics_what_this_is_fix",
+      "nodeId": "entity_laws_of_thermodynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The laws of thermodynamics describe how energy moves and changes in a system. The first law is conservation of energy. The second law says entropy of a closed system does not decrease. The third law says entropy approaches a minimum as temperature approaches absolute zero. Source: OpenStax University Physics Volume 2. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electromagnetism_what_this_is_fix",
+      "nodeId": "entity_electromagnetism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electromagnetism is the interaction of electric and magnetic fields. Moving charges produce magnetic fields. Changing magnetic fields produce electric fields. Electromagnetic waves carry energy through space. Source: OpenStax University Physics Volume 2. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heat_transfer_the_pieces_fix",
+      "nodeId": "entity_heat_transfer",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Conduction: heat transfer through direct contact.",
+        "Convection: heat transfer by the movement of a fluid.",
+        "Radiation: heat transfer by electromagnetic waves.",
+        "Temperature difference: drives heat from hotter to colder.",
+        "Source: OpenStax University Physics Volume 2. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 3
+    },
+    {
+      "id": "note_supply_demand_the_order_ha",
+      "nodeId": "supply_demand",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Demand: how much consumers are willing and able to buy at each price.",
+        "2. Law of demand: quantity demanded falls as price rises.",
+        "3. Supply: quantities supplied at different prices.",
+        "4. Equilibrium: the price where quantity demanded equals quantity supplied.",
+        "Source: OpenStax Principles of Microeconomics 3e, 3.1 Demand, Supply, and Equilibrium. https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_supply_demand_the_pieces_ha",
+      "nodeId": "supply_demand",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Demand curve: shows that quantity demanded decreases as price increases.",
+        "Supply curve: shows the relationship between price and the quantity producers supply.",
+        "Equilibrium price: price at which the plans of consumers and producers agree.",
+        "Surplus: unsold supply that occurs when price is above equilibrium.",
+        "Source: OpenStax Principles of Microeconomics 3e, 3.1 Demand, Supply, and Equilibrium. https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_market_structures_the_order_ha",
+      "nodeId": "market_structures",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Define the market: the buyers and sellers and the goods or services exchanged.",
+        "2. Count sellers: the number and size of the firms in the market.",
+        "3. Compare products: homogeneous or differentiated products.",
+        "4. Classify: perfect competition, monopolistic competition, oligopoly, or monopoly.",
+        "Source: Wikipedia, Market structure. https://en.wikipedia.org/wiki/Market_structure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_market_structures_the_pieces_ha",
+      "nodeId": "market_structures",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Perfect competition: many buyers and sellers, homogeneous products, free entry.",
+        "Monopolistic competition: many sellers offering closely related but differentiated products.",
+        "Oligopoly: a small number of firms control most of the market.",
+        "Monopoly: only one enterprise, access restricted or blocked.",
+        "Source: Wikipedia, Market structure. https://en.wikipedia.org/wiki/Market_structure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_elasticity_the_order_ha",
+      "nodeId": "elasticity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Price change: the initial and new prices.",
+        "2. Quantity change: the corresponding change in quantity demanded or supplied.",
+        "3. Percentages: the percentage change in quantity and the percentage change in price.",
+        "4. Classify: elastic (greater than one), inelastic (less than one), or unitary.",
+        "Source: OpenStax Principles of Microeconomics 3e, 5.1 Price Elasticity of Demand and Price Elasticity of Supply. https://openstax.org/books/principles-microeconomics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_elasticity_the_pieces_ha",
+      "nodeId": "elasticity",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Price elasticity of demand: percentage change in quantity demanded divided by percentage change in price.",
+        "Price elasticity of supply: percentage change in quantity supplied divided by percentage change in price.",
+        "Elastic: response greater than one.",
+        "Inelastic: response less than one.",
+        "Source: OpenStax Principles of Microeconomics 3e, 5.1 Price Elasticity of Demand and Price Elasticity of Supply. https://openstax.org/books/principles-microeconomics-3e/pages/5-1-price-elasticity-of-demand-and-price-elasticity-of-supply Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_gdp_the_order_ha",
+      "nodeId": "gdp",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Country and period: the country and the year or other period being measured.",
+        "2. Final goods and services: final output produced within the country.",
+        "3. Consumption and investment: consumer spending and business investment.",
+        "4. Net exports: exports minus imports.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 6.1 Measuring the Size of the Economy. https://openstax.org/books/principles-macroeconomics-3e/pages/6-1-measuring-the-size-of-the-economy-gross-domestic-product Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_gdp_the_pieces_ha",
+      "nodeId": "gdp",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Final goods and services: output counted in GDP without double counting.",
+        "Consumption: spending by consumers on goods and services.",
+        "Investment: business spending included as a component of GDP.",
+        "Net exports: exports minus imports.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 6.1 Measuring the Size of the Economy. https://openstax.org/books/principles-macroeconomics-3e/pages/6-1-measuring-the-size-of-the-economy-gross-domestic-product Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_inflation_the_order_ha",
+      "nodeId": "inflation",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Survey spending: use a survey of household spending to learn what people buy.",
+        "2. Choose a basket: select goods and services representative of average household purchases.",
+        "3. Collect prices: gather prices of the selected products regularly.",
+        "4. Compare over time: compare the Consumer Price Index across periods.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 9.2 How to Measure Changes in the Cost of Living. https://openstax.org/books/principles-macroeconomics-3e/pages/9-2-how-to-measure-changes-in-the-cost-of-living Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_inflation_the_pieces_ha",
+      "nodeId": "inflation",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Basket of goods: set of goods and services representing typical household purchases.",
+        "Consumer Price Index: most commonly cited measure of inflation in the United States.",
+        "Base period: period used as the reference point for the price index.",
+        "Core inflation index: measure calculated by excluding volatile items.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 9.2 How to Measure Changes in the Cost of Living. https://openstax.org/books/principles-macroeconomics-3e/pages/9-2-how-to-measure-changes-in-the-cost-of-living Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_monetary_policy_the_order_ha",
+      "nodeId": "monetary_policy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Central bank decisions: the Federal Open Market Committee decides on open market operations.",
+        "2. Target interest rate: the federal funds rate targeted through those operations.",
+        "3. Buy or sell bonds: buying bonds increases the money supply; selling decreases it.",
+        "4. Other tools: discount rate, reserve requirements, and interest paid on reserve balances.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 15.3 How a Central Bank Executes Monetary Policy. https://openstax.org/books/principles-macroeconomics-3e/pages/15-3-how-a-central-bank-executes-monetary-policy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_monetary_policy_the_pieces_ha",
+      "nodeId": "monetary_policy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Federal Open Market Committee: makes decisions about the Federal Reserve's open market operations.",
+        "Open market operations: central bank purchases and sales of bonds that change the money supply.",
+        "Federal funds rate: interest rate commercial banks charge for overnight loans.",
+        "Reserve requirement: percentage of deposits that a bank is legally required to hold.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 15.3 How a Central Bank Executes Monetary Policy. https://openstax.org/books/principles-macroeconomics-3e/pages/15-3-how-a-central-bank-executes-monetary-policy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_fiscal_policy_the_order_ha",
+      "nodeId": "fiscal_policy",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Assess the economy: use the aggregate demand and aggregate supply model.",
+        "2. Choose a direction: expansionary or contractionary fiscal policy.",
+        "3. Choose tools: changes in government spending or changes in taxes.",
+        "4. Output and prices: the resulting equilibrium output and price level.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 17.4 Using Fiscal Policy. https://openstax.org/books/principles-macroeconomics-3e/pages/17-4-using-fiscal-policy-to-fight-recession-unemployment-and-inflation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_fiscal_policy_the_pieces_ha",
+      "nodeId": "fiscal_policy",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Government spending: government purchases that can be increased or decreased.",
+        "Taxes: government revenues that can be raised or lowered.",
+        "Expansionary fiscal policy: increases aggregate demand through more spending or lower taxes.",
+        "Contractionary fiscal policy: decreases aggregate demand through spending cuts or higher taxes.",
+        "Source: OpenStax Principles of Macroeconomics 3e, 17.4 Using Fiscal Policy. https://openstax.org/books/principles-macroeconomics-3e/pages/17-4-using-fiscal-policy-to-fight-recession-unemployment-and-inflation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_crypto_the_order_ha",
+      "nodeId": "entity_crypto",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Crypto asset: the crypto asset and the blockchain or similar distributed ledger used to transfer it.",
+        "2. Wallet: a crypto wallet uses a private key and a public key.",
+        "3. Protect keys: secure the private key and store any seed phrase without sharing it.",
+        "4. Choose custody: manage the assets yourself or use a third-party custodian.",
+        "Source: U.S. Securities and Exchange Commission, Crypto Asset Custody Basics. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0 Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_crypto_the_pieces_ha",
+      "nodeId": "entity_crypto",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Blockchain: distributed ledger technology used to generate, issue, or transfer crypto assets.",
+        "Private key: randomly generated passcode used to authorize transactions.",
+        "Public key: code used to verify transactions.",
+        "Hot wallet: wallet connected to the internet.",
+        "Cold wallet: wallet typically stored on a physical device not connected to the internet.",
+        "Source: U.S. Securities and Exchange Commission, Crypto Asset Custody Basics. https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0 Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_commodity_markets_the_order_ha2",
+      "nodeId": "entity_commodity_markets",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Price risk: a change in a commodity's price could reduce what a producer earns or increase what a consumer pays.",
+        "2. Choose a contract: find a futures contract for the commodity on an organized exchange.",
+        "3. Hedge: use futures to lock in a predetermined price.",
+        "4. Close the position: offset the futures position with an opposite trade.",
+        "Source: U.S. Commodity Futures Trading Commission, Economic Purpose of Futures Markets. https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/economicpurpose.html Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_commodity_markets_the_pieces_ha2",
+      "nodeId": "entity_commodity_markets",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Hedger: commodity producer or consumer that uses futures to limit risk from changing prices.",
+        "Futures contract: standardized agreement traded on an organized exchange for a commodity.",
+        "Clearing house: stands between buyers and sellers of exchange-traded futures.",
+        "Margin: performance bond that helps ensure traders meet their financial obligations.",
+        "Source: U.S. Commodity Futures Trading Commission, Economic Purpose of Futures Markets. https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/economicpurpose.html Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_solar_power_the_order_ha2",
+      "nodeId": "entity_solar_power",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Solar radiation: the heat and light emitted by the sun as electromagnetic radiation.",
+        "2. Capture light: photovoltaic cells in a solar panel absorb energy from sunlight.",
+        "3. Create current: electrical charges move in response to the cell's internal electric field.",
+        "4. Storage: thermal energy storage for times when the sun sets or clouds reduce production.",
+        "Source: U.S. Department of Energy, How Does Solar Energy Work? https://www.energy.gov/cmei/systems/how-does-solar-energy-work Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_solar_power_the_pieces_ha2",
+      "nodeId": "entity_solar_power",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Solar radiation: heat and light from the sun that solar technologies convert into useful energy.",
+        "Photovoltaic cells: absorb sunlight in solar panels and produce electricity.",
+        "Mirrors: reflect and concentrate sunlight in concentrating solar-thermal systems.",
+        "Thermal energy storage: stores heat for later use when sunlight is unavailable.",
+        "Source: U.S. Department of Energy, How Does Solar Energy Work? https://www.energy.gov/cmei/systems/how-does-solar-energy-work Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_wind_power_the_order_ha2",
+      "nodeId": "entity_wind_power",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Origin of wind: wind arises from uneven solar heating of the atmosphere and the Earth's rotation.",
+        "2. Airflow over blades: a pressure difference creates lift and drag.",
+        "3. Rotor: lift causes the rotor to spin.",
+        "4. Generator: converts the rotation into electricity.",
+        "Source: U.S. Department of Energy, How Do Wind Turbines Work? https://www.energy.gov/cmei/systems/how-do-wind-turbines-work Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_wind_power_the_pieces_ha2",
+      "nodeId": "entity_wind_power",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Rotor blades: work like airplane wings and capture aerodynamic force from the wind.",
+        "Gearbox: speeds up the rotation and allows a physically smaller generator.",
+        "Generator: converts mechanical rotation into electricity.",
+        "Wind plant: groups larger wind turbines together to provide bulk power to the electrical grid.",
+        "Source: U.S. Department of Energy, How Do Wind Turbines Work? https://www.energy.gov/cmei/systems/how-do-wind-turbines-work Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_cooking_the_order_ha2",
+      "nodeId": "entity_cooking",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Thaw safely: defrost frozen food in the refrigerator, in cold water, or in the microwave.",
+        "2. Clean: wash hands with soap and warm water, and clean utensils and surfaces.",
+        "3. Separate: keep raw meat, poultry, seafood, and eggs away from other foods.",
+        "4. Cook: use a food thermometer to check that food reaches a safe minimum internal temperature.",
+        "5. Chill: refrigerate or freeze leftovers and other perishable food promptly.",
+        "Source: U.S. Food and Drug Administration, Safe Food Handling. https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_cooking_the_pieces_ha2",
+      "nodeId": "entity_cooking",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Soap and warm water: used to wash hands before and after handling food.",
+        "Food thermometer: checks the internal temperature of food.",
+        "Refrigerator: keeps food at 40\u00b0 F or below.",
+        "Freezer: keeps frozen food at 0\u00b0 F or below.",
+        "Source: U.S. Food and Drug Administration, Safe Food Handling. https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_home_automation_the_order_ha2",
+      "nodeId": "entity_home_automation",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Choose what to control: lighting, climate, appliances, or security.",
+        "2. Connect devices: link controlled devices to a central hub or gateway.",
+        "3. Check communication: wireless signals or signaling over electrical wiring.",
+        "4. Use an interface: wall-mounted terminal, computer, mobile application, or web interface.",
+        "Source: Wikipedia, Home automation. https://en.wikipedia.org/wiki/Home_automation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_home_automation_the_pieces_ha2",
+      "nodeId": "entity_home_automation",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Controlled devices: lighting, climate systems, entertainment systems, and appliances.",
+        "Sensors: monitor home conditions.",
+        "Central hub: connects controlled devices.",
+        "User interface: allows people to control the system.",
+        "Source: Wikipedia, Home automation. https://en.wikipedia.org/wiki/Home_automation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_dishwasher_the_order_ha3",
+      "nodeId": "entity_dishwasher",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Load the racks: place dishware, cookware, and cutlery in the dishwasher.",
+        "2. Detergent: use detergent specially formulated for dishwashers.",
+        "3. Spray and recirculate: a pump sends water and detergent to rotating sprayers.",
+        "4. Rinse: fresh hot water enters the tub for one or more rinse cycles.",
+        "5. Dry: the final drying stage; rinse aid helps reduce water spots.",
+        "Source: Wikipedia, Dishwasher. https://en.wikipedia.org/wiki/Dishwasher Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_dishwasher_the_pieces_ha3",
+      "nodeId": "entity_dishwasher",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Racks: hold the items being washed.",
+        "Pump: sends the mixture of water and detergent to the sprayers.",
+        "Rotating sprayers: spray hot water and detergent onto the dishes.",
+        "Dishwasher detergent: cleaning product specially formulated for use in a dishwasher.",
+        "Source: Wikipedia, Dishwasher. https://en.wikipedia.org/wiki/Dishwasher Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_furnace_the_order_ha3",
+      "nodeId": "entity_furnace",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Combustion: fuel burns inside the furnace's heat exchanger.",
+        "2. Absorb heat: the metal walls of the heat exchanger absorb heat from the combustion gases.",
+        "3. Circulate air: the blower fan pushes cooler indoor air over the outside of the heat exchanger.",
+        "4. Distribute warmth: the warmed air flows through ducts into the living spaces.",
+        "Source: Carrier, Understanding Heat Exchangers. https://www.carrier.com/us/en/residential/hvac-resources/heat-exchanger/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_furnace_the_pieces_ha3",
+      "nodeId": "entity_furnace",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Heat exchanger: transfers heat from combustion gases to indoor air while keeping the two separate.",
+        "Blower fan: pushes indoor air over the heat exchanger.",
+        "Ducts: carry warmed air into the living spaces.",
+        "Venting: carries toxic combustion byproducts safely outside.",
+        "Source: Carrier, Understanding Heat Exchangers. https://www.carrier.com/us/en/residential/hvac-resources/heat-exchanger/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_microwave_the_order_ha3",
+      "nodeId": "entity_microwave",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Check the oven: do not use the microwave if its door does not close firmly or is damaged.",
+        "2. Choose cookware: put food in cookware specially made for use in a microwave oven.",
+        "3. Generate microwaves: a magnetron produces microwaves inside the oven.",
+        "4. Heat the food: microwaves cause water molecules in food to vibrate, producing heat.",
+        "Source: U.S. Food and Drug Administration, Microwave Ovens. https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_microwave_the_pieces_ha3",
+      "nodeId": "entity_microwave",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Magnetron: electron tube that produces microwaves inside the oven.",
+        "Metal interior: reflects microwaves within the oven.",
+        "Door: must close firmly and be undamaged.",
+        "Microwave-safe cookware: holds food while allowing microwaves to pass through it.",
+        "Source: U.S. Food and Drug Administration, Microwave Ovens. https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_kitchen_the_order_ha3",
+      "nodeId": "entity_kitchen",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Store food: the refrigerator and cabinets used to store food and supplies.",
+        "2. Prepare food: worktops to prepare ingredients for cooking.",
+        "3. Cook: the stove and other appliances cook the food.",
+        "4. Clean up: the sink or a dishwasher to wash dishes.",
+        "Source: Wikipedia, Kitchen. https://en.wikipedia.org/wiki/Kitchen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_kitchen_the_pieces_ha3",
+      "nodeId": "entity_kitchen",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Stove: cooking appliance typically found in a modern residential kitchen.",
+        "Sink: provides hot and cold running water.",
+        "Refrigerator: appliance used to store food.",
+        "Worktops: surfaces used for preparing food.",
+        "Source: Wikipedia, Kitchen. https://en.wikipedia.org/wiki/Kitchen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_lighting_the_order_ha3",
+      "nodeId": "entity_lighting",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Purpose: whether the lighting is needed for a practical task, for appearance, or for both.",
+        "2. Daylight: natural light captured through windows, skylights, or light shelves.",
+        "3. Artificial light: light fixtures where artificial lighting is needed.",
+        "4. Types of lighting: concentrated task lighting or mainly decorative accent lighting.",
+        "Source: Wikipedia, Lighting. https://en.wikipedia.org/wiki/Lighting Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_lighting_the_pieces_ha3",
+      "nodeId": "entity_lighting",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Daylighting: use of natural daylight as a source of light in buildings.",
+        "Light fixture: provides artificial light indoors or outdoors.",
+        "Task lighting: functional, concentrated lighting used for activities such as reading.",
+        "Accent lighting: mainly decorative lighting.",
+        "Source: Wikipedia, Lighting. https://en.wikipedia.org/wiki/Lighting Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_semantics_the_order_ha4",
+      "nodeId": "entity_semantics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Linguistic meaning: what meaning is and how words get their meaning.",
+        "2. Word meanings: whether a word has one meaning or several and how it relates to other words.",
+        "3. Sense and reference: the ideas associated with an expression versus the object to which it points.",
+        "4. Composition: how arranging words together creates the meaning of a sentence.",
+        "Source: Wikipedia, Semantics. https://en.wikipedia.org/wiki/Semantics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_semantics_the_pieces_ha4",
+      "nodeId": "entity_semantics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Lexical semantics: studies the meanings of words and the relations between them.",
+        "Phrasal semantics: studies sentence meaning through the combination of words.",
+        "Sense: ideas and concepts associated with an expression.",
+        "Reference: object to which an expression points.",
+        "Source: Wikipedia, Semantics. https://en.wikipedia.org/wiki/Semantics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_psychology_the_order_ha4",
+      "nodeId": "entity_psychology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Question: a question about how or why a mental process or behavior occurs.",
+        "2. Hypothesis: a tentative explanation that fits within a broader scientific theory.",
+        "3. Make it measurable: define the question so that it can be tested with observable or measurable data.",
+        "4. Observe or experiment: make observations or carry out an experiment to test the hypothesis.",
+        "Source: OpenStax Psychology 2e, 1.1 What Is Psychology? https://openstax.org/books/psychology-2e/pages/1-1-what-is-psychology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_psychology_the_pieces_ha4",
+      "nodeId": "entity_psychology",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Mind: mental processes that psychologists study indirectly.",
+        "Behavior: observable actions that contribute to the study of psychology.",
+        "Hypothesis: tentative explanation for a phenomenon.",
+        "Scientific theory: broad explanation consistently supported by evidence over time.",
+        "Source: OpenStax Psychology 2e, 1.1 What Is Psychology? https://openstax.org/books/psychology-2e/pages/1-1-what-is-psychology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_sociology_the_order_ha4",
+      "nodeId": "entity_sociology",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Identify the group: a group of people who interact with one another.",
+        "2. Choose a level: study small groups and individual interactions, or trends among large groups and societies.",
+        "3. Examine culture: the shared practices, values, and beliefs of the group.",
+        "4. Use the sociological imagination: relate individuals' behavior and experiences to history and social structure.",
+        "Source: OpenStax Introduction to Sociology 3e, 1.1 What Is Sociology? https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_sociology_the_pieces_ha4",
+      "nodeId": "entity_sociology",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Society: people who live in a defined geographic area, interact, and share a common culture.",
+        "Culture: shared practices, values, and beliefs of a group.",
+        "Micro-level analysis: study of small groups and individual interactions.",
+        "Macro-level analysis: study of trends among and between large groups and societies.",
+        "Source: OpenStax Introduction to Sociology 3e, 1.1 What Is Sociology? https://openstax.org/books/introduction-sociology-3e/pages/1-1-what-is-sociology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_economics_the_order_ha4",
+      "nodeId": "entity_economics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Scarcity: human wants exceed the goods, services, and resources available.",
+        "2. Resources: limited resources such as labor, tools, land, raw materials, and time.",
+        "3. Decision makers: whether the decision is made by an individual, a family, a business, or a society.",
+        "4. Production: how resources are used to produce goods and services.",
+        "Source: OpenStax Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important? https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_economics_the_pieces_ha4",
+      "nodeId": "entity_economics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Scarcity: condition in which human wants exceed what is available.",
+        "Resources: limited inputs necessary to produce goods and services.",
+        "Goods and services: things people want that are produced using resources.",
+        "Division of labor: splitting production into tasks performed by different workers.",
+        "Source: OpenStax Principles of Economics 3e, 1.1 What Is Economics, and Why Is It Important? https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_source_criticism_the_order_ha4",
+      "nodeId": "entity_source_criticism",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Start with an overview: use reliable introductory sources as an entry point, then follow the sources they cite.",
+        "2. Stop: pause before accepting a claim and take time to reflect on it.",
+        "3. Investigate the source: find out who wrote the material and check the reputation of the author and publisher.",
+        "4. Trace the claim: follow citations back to the original publication to see the claim in context.",
+        "Source: OpenStax Introduction to Philosophy, 2.4 Gathering Information, Evaluating Sources, and Understanding Evidence. https://openstax.org/books/introduction-philosophy/pages/2-4-gathering-information-evaluating-sources-and-understanding-evidence Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_source_criticism_the_pieces_ha4",
+      "nodeId": "entity_source_criticism",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Primary sources: original texts or publications in which a claim first appears.",
+        "Authorship and credentials: information about who produced a source and their qualifications.",
+        "Lateral reading: checking a source's reputation by searching what other sources say about it.",
+        "Citations: references that lead from a source to earlier publications.",
+        "Source: OpenStax Introduction to Philosophy, 2.4 Gathering Information, Evaluating Sources, and Understanding Evidence. https://openstax.org/books/introduction-philosophy/pages/2-4-gathering-information-evaluating-sources-and-understanding-evidence Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_series_circuits_the_order_ha5",
+      "nodeId": "entity_series_circuits",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. One path: current has only one path through all the components.",
+        "2. Same current: the current is the same at every point in the circuit.",
+        "3. Voltage divides: the total voltage divides across the components.",
+        "4. Resistance adds: the total resistance is the sum of the individual resistances.",
+        "Source: OpenStax University Physics Volume 2, 10.3 Resistors in Series and Parallel. https://openstax.org/books/university-physics-volume-2/pages/10-3-resistors-in-series-and-parallel Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_series_circuits_the_pieces_ha5",
+      "nodeId": "entity_series_circuits",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Series connection: components connected end to end so that current has only one path.",
+        "Current: the same at every point in a series circuit.",
+        "Voltage drop: the voltage across each component.",
+        "Total resistance: the sum of the individual resistances.",
+        "Source: OpenStax University Physics Volume 2, 10.3 Resistors in Series and Parallel. https://openstax.org/books/university-physics-volume-2/pages/10-3-resistors-in-series-and-parallel Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_parallel_circuits_the_order_ha5",
+      "nodeId": "entity_parallel_circuits",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Multiple paths: current can flow through more than one path.",
+        "2. Same voltage: the voltage is the same across each parallel branch.",
+        "3. Current divides: the total current divides among the branches.",
+        "4. Resistance decreases: the total resistance is less than the smallest individual resistance.",
+        "Source: OpenStax University Physics Volume 2, 10.3 Resistors in Series and Parallel. https://openstax.org/books/university-physics-volume-2/pages/10-3-resistors-in-series-and-parallel Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_parallel_circuits_the_pieces_ha5",
+      "nodeId": "entity_parallel_circuits",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Parallel connection: components connected so that current has more than one path.",
+        "Voltage: the same across each parallel branch.",
+        "Current division: the total current divides among the branches.",
+        "Total resistance: less than the smallest individual resistance.",
+        "Source: OpenStax University Physics Volume 2, 10.3 Resistors in Series and Parallel. https://openstax.org/books/university-physics-volume-2/pages/10-3-resistors-in-series-and-parallel Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_logic_gates_the_order_ha5",
+      "nodeId": "entity_logic_gates",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Inputs: the binary signals that enter the gate.",
+        "2. Operation: the logical operation the gate performs.",
+        "3. Output: the binary result of the operation.",
+        "4. Combination: how gates can be combined to perform more complex operations.",
+        "Source: OpenStax University Physics Volume 2, 8.3 Digital Electronics. https://openstax.org/books/university-physics-volume-2/pages/8-3-digital-electronics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_logic_gates_the_pieces_ha5",
+      "nodeId": "entity_logic_gates",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "AND gate: output is 1 only if all inputs are 1.",
+        "OR gate: output is 1 if any input is 1.",
+        "NOT gate: output is the opposite of the input.",
+        "NAND gate: output is 0 only if all inputs are 1.",
+        "Source: OpenStax University Physics Volume 2, 8.3 Digital Electronics. https://openstax.org/books/university-physics-volume-2/pages/8-3-digital-electronics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_modem_the_order_ha5",
+      "nodeId": "entity_modem",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Digital data: the binary data from the computer.",
+        "2. Modulation: the modem converts the digital data into an analog signal.",
+        "3. Transmission: the analog signal travels over the telephone line or cable.",
+        "4. Demodulation: the receiving modem converts the analog signal back into digital data.",
+        "Source: Wikipedia, Modem. https://en.wikipedia.org/wiki/Modem Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_modem_the_pieces_ha5",
+      "nodeId": "entity_modem",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Modulator: converts digital data into an analog signal.",
+        "Demodulator: converts an analog signal back into digital data.",
+        "Telephone line or cable: the medium over which the analog signal travels.",
+        "Digital data: the binary information being transmitted.",
+        "Source: Wikipedia, Modem. https://en.wikipedia.org/wiki/Modem Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_clock_the_order_ha5",
+      "nodeId": "entity_clock",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Oscillator: a regular oscillation provides the time base.",
+        "2. Frequency: the number of oscillations per second.",
+        "3. Counting: the oscillations are counted to measure time.",
+        "4. Display: the counted time is shown on a display.",
+        "Source: Wikipedia, Clock. https://en.wikipedia.org/wiki/Clock Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_clock_the_pieces_ha5",
+      "nodeId": "entity_clock",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Oscillator: produces a regular oscillation.",
+        "Frequency: the number of oscillations per second.",
+        "Counter: counts the oscillations.",
+        "Display: shows the counted time.",
+        "Source: Wikipedia, Clock. https://en.wikipedia.org/wiki/Clock Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_elon_musk_the_order_ha6",
+      "nodeId": "entity_elon_musk",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Early life: born in South Africa, moved to Canada, then the US.",
+        "2. Companies: co-founded Zip2, PayPal, SpaceX, Tesla, Neuralink, The Boring Company.",
+        "3. SpaceX: developed reusable rockets and commercial spaceflight.",
+        "4. Tesla: advanced electric vehicles and energy storage.",
+        "Source: Royal Society, Elon Musk. https://royalsociety.org/people/elon-musk-13959/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_elon_musk_the_pieces_ha6",
+      "nodeId": "entity_elon_musk",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "SpaceX: company developing reusable rockets and commercial spaceflight.",
+        "Tesla: company advancing electric vehicles and energy storage.",
+        "PayPal: online payment system co-founded by Musk.",
+        "Neuralink: company developing brain-computer interfaces.",
+        "Source: Royal Society, Elon Musk. https://royalsociety.org/people/elon-musk-13959/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_jeff_bezos_the_order_ha6",
+      "nodeId": "entity_jeff_bezos",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Early life: born in Albuquerque, raised in Houston and Miami.",
+        "2. Amazon: founded Amazon in 1994 as an online bookstore.",
+        "3. Expansion: expanded Amazon into e-commerce, cloud computing, and other services.",
+        "4. Blue Origin: founded Blue Origin for space exploration.",
+        "Source: Bezos Earth Fund, Jeff Bezos. https://www.bezosearthfund.org/about/jeff-bezos Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_jeff_bezos_the_pieces_ha6",
+      "nodeId": "entity_jeff_bezos",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Amazon: e-commerce and cloud computing company founded by Bezos.",
+        "Blue Origin: space exploration company founded by Bezos.",
+        "Bezos Earth Fund: philanthropic organization focused on climate and nature.",
+        "Source: Bezos Earth Fund, Jeff Bezos. https://www.bezosearthfund.org/about/jeff-bezos Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_nikola_tesla_the_order_ha6",
+      "nodeId": "entity_nikola_tesla",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Early life: born in the Austrian Empire, studied engineering.",
+        "2. AC power: developed alternating current systems for electricity distribution.",
+        "3. Inventions: invented the Tesla coil, induction motor, and other electrical devices.",
+        "4. Later work: explored wireless power transmission and other ideas.",
+        "Source: National MagLab, Nikola Tesla. https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/nikola-tesla Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_nikola_tesla_the_pieces_ha6",
+      "nodeId": "entity_nikola_tesla",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Alternating current: system for electricity distribution developed by Tesla.",
+        "Tesla coil: device that produces high-voltage, low-current, high-frequency electricity.",
+        "Induction motor: electric motor that uses electromagnetic induction.",
+        "Wireless power: ideas for transmitting electricity without wires.",
+        "Source: National MagLab, Nikola Tesla. https://nationalmaglab.org/magnet-academy/history-of-electricity-magnetism/pioneers/nikola-tesla Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
     }
   ]
 }

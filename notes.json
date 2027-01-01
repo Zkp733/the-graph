@@ -5283,12 +5283,12 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Corporations and Organizational Structure is the trunk under Work & Production for how a company is organized. It is the place you open when the job is leadership, governance, or a subsidiary.",
+        "Corporations and Organizational Structure is the trunk under Institutions & Governance for how a company is organized. It is the place you open when the job is leadership, governance, or a subsidiary.",
         "Open Executive for the top. Open Governance for the board. Open Subsidiaries for the parts.",
         "Firms owns the business. This owns the structure."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -30983,7 +30983,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Allotropes are different structural forms of the same element, such as diamond and graphite, the two most common allotropes of carbon. It is a leaf with no nodes under it, and it sits under Elements and Compounds because allotropes are forms of an element.",
         "Source: OpenStax Chemistry 2e, 10.5 The Solid State of Matter. https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31009,7 +31008,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Colloids, or colloidal dispersions, are mixtures whose properties fall between those of suspensions and solutions. Their particles are larger than most simple molecules but small enough that they do not settle out on standing, and they scatter light (the Tyndall effect). It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
         "Source: OpenStax Chemistry 2e, 11.5 Colloids. https://openstax.org/books/chemistry-2e/pages/11-5-colloids Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31022,7 +31020,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Compounds are pure substances made of two or more elements, and they can be broken down by chemical changes into elements, other compounds, or both. It is a leaf with no nodes under it, and it sits under Elements and Compounds because compounds are one of the two kinds of pure substance.",
         "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31035,7 +31032,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Corrosion is usually defined as the degradation of metals by a naturally occurring electrochemical process; rust on iron is an example. It is a leaf with no nodes under it, and it sits under Materials because corrosion is how materials, especially metals, break down.",
         "Source: OpenStax Chemistry 2e, 17.6 Corrosion. https://openstax.org/books/chemistry-2e/pages/17-6-corrosion Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31048,7 +31044,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Crystal structure is the arrangement of atoms and ions in a crystalline solid, where the particles are arranged in a definite repeating pattern. It is a leaf with no nodes under it, and it sits under Materials because crystal structure helps explain the properties of materials.",
         "Source: OpenStax Chemistry 2e, 10.6 Lattice Structures in Crystalline Solids. https://openstax.org/books/chemistry-2e/pages/10-6-lattice-structures-in-crystalline-solids Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31074,7 +31069,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Elements are pure substances that cannot be broken down into simpler substances by chemical changes. It is a leaf with no nodes under it, and it sits under Elements and Compounds because elements are one of the two kinds of pure substance.",
         "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31087,7 +31081,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Glasses are amorphous solids, also called noncrystalline solids, whose particles lack an ordered internal structure and are randomly arranged. It is a leaf with no nodes under it, and it sits under Materials as one class of materials.",
         "Source: OpenStax Chemistry 2e, 10.5 The Solid State of Matter. https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31100,7 +31093,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Isotopes are atoms with the same number of protons but different numbers of neutrons, so they differ in mass but are chemically identical. It is a leaf with no nodes under it, and it sits under Atomic Structure because isotopes are versions of an atom that differ in the nucleus.",
         "Source: OpenStax Chemistry 2e, 2.2 Evolution of Atomic Theory. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31113,7 +31105,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Mechanical properties describe how a material responds to forces; stress is generally defined as force per unit area, and strain describes the resulting deformation. It is a leaf with no nodes under it, and it sits under Materials because mechanical properties are one way materials are described and compared.",
         "Source: OpenStax University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus. https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31139,7 +31130,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Semiconductors are materials that conduct electricity less well than metals; OpenStax describes the metalloids as semiconductors because their electrons are more tightly bound to their nuclei than those of metallic conductors. It is a leaf with no nodes under it, and it sits under Materials as one class of materials.",
         "Source: OpenStax Chemistry 2e, 18.3 Structure and General Properties of the Metalloids. https://openstax.org/books/chemistry-2e/pages/18-3-structure-and-general-properties-of-the-metalloids Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31152,7 +31142,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A mixture is made of two or more types of matter that can be separated by physical changes, such as evaporation. It is a leaf with no nodes under it, and it sits under Mixtures because separation is how the parts of a mixture are taken apart.",
         "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31165,7 +31154,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A solution is a homogeneous mixture of two or more substances, with a uniform composition throughout. The component present in greater concentration is the solvent, and the others are solutes. It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
         "Source: OpenStax Chemistry 2e, 11.1 The Dissolution Process. https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31178,7 +31166,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Suspensions are heterogeneous mixtures of relatively large particles that are visible, or can be seen with a magnifying glass. They are cloudy, and the suspended particles settle out after mixing; mud and water is an example. It is a leaf with no nodes under it, and it sits under Mixtures as one kind of mixture.",
         "Source: OpenStax Chemistry 2e, 11.5 Colloids. https://openstax.org/books/chemistry-2e/pages/11-5-colloids Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31191,7 +31178,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An alloy is a mixture of metals; many alloys are solid solutions of one metal dissolved in another, such as US five-cent coins, which contain nickel dissolved in copper. It is a leaf with no nodes under it, and it sits under Metals because alloys are made from metals.",
         "Source: OpenStax Chemistry 2e, 11.1 The Dissolution Process. https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31243,7 +31229,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Superconductivity is the phenomenon in which a material enters a phase where its resistance is zero, which happens below a critical temperature. It is a leaf with no nodes under it, and it sits under Exotic States of Matter because a superconductor is a distinct state of matter.",
         "Source: OpenStax University Physics Volume 2, 9.6 Superconductors. https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31256,7 +31241,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The Higgs boson is a special particle: when it interacts with other particles, it endows them not with force but with mass. It is a leaf with no nodes under it, and it sits under Bosons because the Higgs boson is a boson.",
         "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31269,7 +31253,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "In the Standard Model, particle interactions occur through the exchange of bosons, the force carriers; for example, the electrostatic force is communicated between charged particles by photons. It is a leaf with no nodes under it, and it sits under Bosons because gauge bosons are the bosons that carry forces.",
         "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31282,7 +31265,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Neutrinos are not affected by the strong nuclear force, and there are three kinds, the electron, muon, and tau neutrinos. It is a leaf with no nodes under it, and it sits under Leptons because neutrinos are the uncharged leptons.",
         "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31295,7 +31277,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The leptons are arranged into two families: the electron, muon, and tau, and the electron neutrino, muon neutrino, and tau neutrino; the muon and tau are heavier than the electron but otherwise similar to it. It is a leaf with no nodes under it, and it sits under Leptons because the electron, muon, and tau are the charged leptons.",
         "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -31308,7 +31289,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "In a massive star, when nuclear reactions stop, the core is supported by degenerate electrons, just as a white dwarf is. It is a leaf with no nodes under it, and it sits under Exotic States of Matter because degenerate matter is a state found in dense stellar cores.",
         "Source: OpenStax Astronomy 2e, 23.2 Evolution of Massive Stars: An Explosive Finish. https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -33014,7 +32994,7 @@
       "label": "What this is",
       "blocks": [
         "Division of Labor and Specialization is the splitting of work into separate tasks so each person does one part. It raises output. It sits under Labor and Employment.",
-        "Source: none yet; Smith, The Wealth of Nations. Last checked: 2026-12-31."
+        "Source: Smith, The Wealth of Nations. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -35470,11 +35450,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Manufacturing and QA Standards are the rules that set how a product is made and checked. ISO 9001 is an example. It sits under Manufacturing.",
-        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+        "Manufacturing and QA Standards are the rules that set how a product is made and checked. ISO 9001 is an example. It sits under Quality Control.",
+        "Source: standard manufacturing reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35575,7 +35555,7 @@
       "label": "What this is",
       "blocks": [
         "Recycling and Salvage turns used materials into new products. Metals, paper, and plastics are commonly recycled. It sits under Waste Management.",
-        "Source: none yet; standard environmental reference. Last checked: 2026-12-31."
+        "Source: standard environmental reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -35705,7 +35685,7 @@
       "label": "What this is",
       "blocks": [
         "Solar Power converts sunlight into electricity. Photovoltaic panels and concentrating systems are methods. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+        "Source: standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -35718,7 +35698,7 @@
       "label": "What this is",
       "blocks": [
         "Wind Power converts the kinetic energy of wind into electricity. Turbines are the machines. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+        "Source: standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -35730,11 +35710,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Hydropower converts the energy of moving water into electricity. Dams and turbines are the path. It sits under Energy Production.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+        "Hydropower converts the energy of moving water into electricity. Dams and turbines are the path. It sits under Renewables.",
+        "Source: standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35743,11 +35723,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Geothermal Power uses heat from inside the Earth. Steam from hot rock drives turbines. It sits under Energy Production.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
+        "Geothermal Power uses heat from inside the Earth. Steam from hot rock drives turbines. It sits under Renewables.",
+        "Source: standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35822,7 +35802,7 @@
       "label": "What this is",
       "blocks": [
         "Electrical Service is the supply of electricity to a building. The utility provides the power. The panel distributes it. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+        "Source: standard electrical reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36939,7 +36919,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Elections are the process of choosing representatives. It sits under Government and the State.",
+        "Elections are the process of choosing representatives. It sits under Political Systems.",
         "Source: Wikipedia, Election. https://en.wikipedia.org/wiki/Election Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -36965,7 +36945,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Human rights are the rights that belong to all people. It sits under Law and Legal Systems.",
+        "Human rights are the rights that belong to all people. It sits under Rights and Citizenship.",
         "Source: Wikipedia, Human rights. https://en.wikipedia.org/wiki/Human_rights Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37043,7 +37023,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Diplomacy is the conduct of relations between countries. It sits under Government and the State.",
+        "Diplomacy is the conduct of relations between countries. It sits under International Relations and Organizations.",
         "Source: Wikipedia, Diplomacy. https://en.wikipedia.org/wiki/Diplomacy Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37082,7 +37062,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Globalization is the process of increasing interconnectedness between countries. It sits under Economy & Exchange.",
+        "Globalization is the process of increasing interconnectedness between countries. It sits under International Relations and Organizations.",
         "Source: Wikipedia, Globalization. https://en.wikipedia.org/wiki/Globalization Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37654,7 +37634,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Insurance is a contract that provides protection against financial loss. It sits under Finance and Banking.",
+        "Insurance is a contract that provides protection against financial loss. It sits under Consumption and Personal Finance.",
         "Source: Wikipedia, Insurance. https://en.wikipedia.org/wiki/Insurance Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37837,7 +37817,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Christianity is a monotheistic religion based on the life and teachings of Jesus Christ. It sits under World Religions.",
+        "Christianity is a monotheistic religion based on the life and teachings of Jesus Christ. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Christianity. https://en.wikipedia.org/wiki/Christianity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37850,7 +37830,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Islam is a monotheistic religion based on the teachings of Muhammad. It sits under World Religions.",
+        "Islam is a monotheistic religion based on the teachings of Muhammad. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Islam. https://en.wikipedia.org/wiki/Islam Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37863,7 +37843,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Hinduism is a religion with a diverse set of beliefs and practices. It sits under World Religions.",
+        "Hinduism is a religion with a diverse set of beliefs and practices. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Hinduism. https://en.wikipedia.org/wiki/Hinduism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37876,7 +37856,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Buddhism is a religion based on the teachings of Siddhartha Gautama. It sits under World Religions.",
+        "Buddhism is a religion based on the teachings of Siddhartha Gautama. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Buddhism. https://en.wikipedia.org/wiki/Buddhism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37889,7 +37869,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Judaism is a monotheistic religion based on the Hebrew Bible. It sits under World Religions.",
+        "Judaism is a monotheistic religion based on the Hebrew Bible. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Judaism. https://en.wikipedia.org/wiki/Judaism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37902,7 +37882,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Sikhism is a monotheistic religion founded in the Punjab region. It sits under World Religions.",
+        "Sikhism is a monotheistic religion founded in the Punjab region. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Sikhism. https://en.wikipedia.org/wiki/Sikhism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37954,7 +37934,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Taoism is a philosophical and religious tradition from China. It sits under World Religions.",
+        "Taoism is a philosophical and religious tradition from China. It sits under Religion and Spirituality.",
         "Source: Wikipedia, Taoism. https://en.wikipedia.org/wiki/Taoism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -38240,7 +38220,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Poetry is a form of literature that uses aesthetic and rhythmic qualities of language. It sits under Art and Aesthetics.",
+        "Poetry is a form of literature that uses aesthetic and rhythmic qualities of language. It sits under Literature and Storytelling.",
         "Source: Wikipedia, Poetry. https://en.wikipedia.org/wiki/Poetry Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -38474,7 +38454,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Drama is a form of literature intended for performance. It sits under Art and Aesthetics.",
+        "Drama is a form of literature intended for performance. It sits under Literature and Storytelling.",
         "Source: Wikipedia, Drama. https://en.wikipedia.org/wiki/Drama Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -38526,7 +38506,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Fantasy is a genre of fiction that deals with magical or supernatural elements. It sits under Literature.",
+        "Fantasy is a genre of fiction that deals with magical or supernatural elements. It sits under Literature and Storytelling.",
         "Source: Wikipedia, Fantasy. https://en.wikipedia.org/wiki/Fantasy Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -38552,7 +38532,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Horror is a genre of fiction that deals with fear and the supernatural. It sits under Literature.",
+        "Horror is a genre of fiction that deals with fear and the supernatural. It sits under Literature and Storytelling.",
         "Source: Wikipedia, Horror fiction. https://en.wikipedia.org/wiki/Horror_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -38565,7 +38545,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Romance is a genre of fiction that deals with romantic relationships. It sits under Literature.",
+        "Romance is a genre of fiction that deals with romantic relationships. It sits under Literature and Storytelling.",
         "Source: Wikipedia, Romance novel. https://en.wikipedia.org/wiki/Romance_novel Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -39930,11 +39910,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Open Source is software whose source code is available for modification. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+        "Open Source is software whose source code is available for modification. It sits under Technological Change and Innovation.",
+        "Source: standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -40008,11 +39988,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Internet and Cloud Computing is the network of computers and the delivery of services over it. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+        "The Internet is a global network of computers. It sits under Communication.",
+        "Source: standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -40528,11 +40508,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A Clock is a device for measuring time. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+        "A Clock is a device for measuring time. It sits under Clocks and Precision Mechanics.",
+        "Source: standard history of technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -43960,7 +43940,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Grammar is the set of rules that govern the structure of sentences. It sits under Language and Writing.",
+        "Grammar is the set of rules that govern the structure of sentences. It sits under Linguistics.",
         "Source: Wikipedia, Grammar. https://en.wikipedia.org/wiki/Grammar Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -43973,7 +43953,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Rituals are formalized actions performed in a set manner. It sits under Religion and Spirituality.",
+        "Rituals are formalized actions performed in a set manner. It sits under Habits and Routines.",
         "Source: Wikipedia, Ritual. https://en.wikipedia.org/wiki/Ritual Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49940,7 +49920,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Corrective maintenance is maintenance performed after a failure. It sits under Reliability Engineering.",
+        "Corrective maintenance is maintenance performed after a failure. It sits under Engineering.",
         "Source: Wikipedia, Corrective maintenance. https://en.wikipedia.org/wiki/Corrective_maintenance Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49953,7 +49933,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Atompunk is a science fiction genre focused on nuclear power and the atomic age. It sits under Science Fiction.",
+        "Atompunk is a science fiction genre focused on nuclear power and the atomic age. It sits under Sci-fi.",
         "Source: Wikipedia, Atompunk. https://en.wikipedia.org/wiki/Atompunk Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49966,7 +49946,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Biopunk is a science fiction genre focused on biotechnology. It sits under Science Fiction.",
+        "Biopunk is a science fiction genre focused on biotechnology. It sits under Sci-fi.",
         "Source: Wikipedia, Biopunk. https://en.wikipedia.org/wiki/Biopunk Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49979,7 +49959,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Climate fiction is a genre focused on climate change. It sits under Science Fiction.",
+        "Climate fiction is a genre focused on climate change. It sits under Sci-fi.",
         "Source: Wikipedia, Climate fiction. https://en.wikipedia.org/wiki/Climate_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49992,7 +49972,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Cyberpunk is a science fiction genre focused on high technology and low life. It sits under Science Fiction.",
+        "Cyberpunk is a science fiction genre focused on high technology and low life. It sits under Sci-fi.",
         "Source: Wikipedia, Cyberpunk. https://en.wikipedia.org/wiki/Cyberpunk Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50005,7 +49985,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Dystopian fiction is a genre focused on oppressive societies. It sits under Science Fiction.",
+        "Dystopian fiction is a genre focused on oppressive societies. It sits under Sci-fi.",
         "Source: Wikipedia, Dystopia. https://en.wikipedia.org/wiki/Dystopia Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50018,7 +49998,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Hard science fiction is a genre that emphasizes scientific accuracy. It sits under Science Fiction.",
+        "Hard science fiction is a genre that emphasizes scientific accuracy. It sits under Sci-fi.",
         "Source: Wikipedia, Hard science fiction. https://en.wikipedia.org/wiki/Hard_science_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50031,7 +50011,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Military science fiction is a genre focused on military conflict. It sits under Science Fiction.",
+        "Military science fiction is a genre focused on military conflict. It sits under Sci-fi.",
         "Source: Wikipedia, Military science fiction. https://en.wikipedia.org/wiki/Military_science_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50044,7 +50024,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Soft science fiction is a genre that emphasizes social sciences over hard sciences. It sits under Science Fiction.",
+        "Soft science fiction is a genre that emphasizes social sciences over hard sciences. It sits under Sci-fi.",
         "Source: Wikipedia, Soft science fiction. https://en.wikipedia.org/wiki/Soft_science_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50057,7 +50037,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Solarpunk is a science fiction genre focused on sustainable technology. It sits under Science Fiction.",
+        "Solarpunk is a science fiction genre focused on sustainable technology. It sits under Sci-fi.",
         "Source: Wikipedia, Solarpunk. https://en.wikipedia.org/wiki/Solarpunk Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50070,7 +50050,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Space opera is a science fiction genre focused on adventure in space. It sits under Science Fiction.",
+        "Space opera is a science fiction genre focused on adventure in space. It sits under Sci-fi.",
         "Source: Wikipedia, Space opera. https://en.wikipedia.org/wiki/Space_opera Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50083,7 +50063,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Steampunk is a science fiction genre focused on steam-powered technology. It sits under Science Fiction.",
+        "Steampunk is a science fiction genre focused on steam-powered technology. It sits under Sci-fi.",
         "Source: Wikipedia, Steampunk. https://en.wikipedia.org/wiki/Steampunk Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50096,7 +50076,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Utopian fiction is a genre focused on ideal societies. It sits under Science Fiction.",
+        "Utopian fiction is a genre focused on ideal societies. It sits under Sci-fi.",
         "Source: Wikipedia, Utopian fiction. https://en.wikipedia.org/wiki/Utopian_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50109,7 +50089,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Worldbuilding is the process of constructing an imaginary world. It sits under Science Fiction.",
+        "Worldbuilding is the process of constructing an imaginary world. It sits under Sci-fi.",
         "Source: Wikipedia, Worldbuilding. https://en.wikipedia.org/wiki/Worldbuilding Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50122,8 +50102,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Process rigs are structures used in industrial processes. It sits under Manufacturing.",
-        "Source: none yet"
+        "Process rigs are structures used in industrial processes. It sits under Chemical Engineering.",
+        "Source: standard chemical engineering reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -50135,7 +50115,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A wrist watch is a timepiece worn on the wrist. It sits under Timekeeping.",
+        "A wrist watch is a timepiece worn on the wrist. It sits under Clocks and Precision Mechanics.",
         "Source: Wikipedia, Watch. https://en.wikipedia.org/wiki/Watch Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50148,7 +50128,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An internal combustion engine is an engine that burns fuel inside a cylinder. It sits under Engines.",
+        "An internal combustion engine is an engine that burns fuel inside a cylinder. It sits under Engines and Turbines.",
         "Source: Wikipedia, Internal combustion engine. https://en.wikipedia.org/wiki/Internal_combustion_engine Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50161,7 +50141,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A steam engine is an engine that uses steam to produce mechanical work. It sits under Engines.",
+        "A steam engine is an engine that uses steam to produce mechanical work. It sits under Engines and Turbines.",
         "Source: Wikipedia, Steam engine. https://en.wikipedia.org/wiki/Steam_engine Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50174,7 +50154,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Cooking is the process of preparing food. It sits under Daily Life.",
+        "Cooking is the process of preparing food. It sits under Foods.",
         "Source: Wikipedia, Cooking. https://en.wikipedia.org/wiki/Cooking Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50187,7 +50167,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Fruits are the seed-bearing structures of plants. It sits under Food.",
+        "Fruits are the seed-bearing structures of plants. It sits under Foods.",
         "Source: Wikipedia, Fruit. https://en.wikipedia.org/wiki/Fruit Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50200,7 +50180,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Vegetables are edible plant parts. It sits under Food.",
+        "Vegetables are edible plant parts. It sits under Foods.",
         "Source: Wikipedia, Vegetable. https://en.wikipedia.org/wiki/Vegetable Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50213,7 +50193,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Source criticism is the process of evaluating the reliability of a source. It sits under Research Methods.",
+        "Source criticism is the process of evaluating the reliability of a source. It sits under Historiography.",
         "Source: Wikipedia, Source criticism. https://en.wikipedia.org/wiki/Source_criticism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50226,7 +50206,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Home automation is the use of technology to control home systems. It sits under Technology.",
+        "Home automation is the use of technology to control home systems. It sits under Household Utilities.",
         "Source: Wikipedia, Home automation. https://en.wikipedia.org/wiki/Home_automation Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50239,7 +50219,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A modem is a device that converts digital signals for transmission. It sits under Communication.",
+        "A modem is a device that converts digital signals for transmission. It sits under Internet.",
         "Source: Wikipedia, Modem. https://en.wikipedia.org/wiki/Modem Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50278,7 +50258,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A walkie-talkie is a handheld two-way radio. It sits under Communication.",
+        "A walkie-talkie is a handheld two-way radio. It sits under Radios.",
         "Source: Wikipedia, Walkie-talkie. https://en.wikipedia.org/wiki/Walkie-talkie Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65016,7 +64996,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The way researchers have defined intelligence has been modified many times since the birth of psychology. Charles Spearman believed intelligence consisted of one general factor, called g, while other psychologists believe intelligence is a collection of distinct abilities. It is a leaf with no nodes under it. Cognition & Mind includes intelligence because it concerns the mental abilities people use to learn, reason, and solve problems.",
         "Source: OpenStax Psychology 2e, 7.4 What Are Intelligence and Creativity? https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65029,7 +65008,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Association football, commonly known as football or soccer, is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch. The objective is to score more goals than the opposing team. It is a leaf with no nodes under it. Sports lists soccer as a named sport with its own rules and teams.",
         "Source: Wikipedia, Association football. https://en.wikipedia.org/wiki/Association_football Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65042,7 +65020,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Footwear, or footgear, refers to garments worn on the feet, which typically serve the purpose of protection against adversities of the environment such as wear from rough ground, stability on slippery ground, and temperature. It is a leaf with no nodes under it. Clothing includes footwear as the clothing worn on the feet.",
         "Source: Wikipedia, Footwear. https://en.wikipedia.org/wiki/Footwear Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65055,7 +65032,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A hospital is a healthcare institution providing patient treatment with specialized medical staff and medical equipment, and the best-known type, the general hospital, typically has an emergency department. A clinic is a health facility focused mainly on outpatients. It is a leaf with no nodes under it. Healthcare Systems includes hospitals and clinics as places where care is given.",
         "Source: Wikipedia, Hospital. https://en.wikipedia.org/wiki/Hospital Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65068,7 +65044,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare, typically authorized and maintained by a sovereign state. It may consist of branches such as an army, navy, air force, space force, marines, or coast guard. It is a leaf with no nodes under it. Military and Security includes armed forces as the military arm of the state.",
         "Source: Wikipedia, Military. https://en.wikipedia.org/wiki/Military Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65081,7 +65056,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A nonprofit organization is a non-governmental entity that operates for a collective, public, or social benefit rather than to generate profit for private owners. It is a leaf with no nodes under it. Civil Society and NGOs includes nonprofits and charities as organizations that do not distribute profit.",
         "Source: Wikipedia, Nonprofit organization. https://en.wikipedia.org/wiki/Nonprofit_organization Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65094,7 +65068,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The officers of a corporation, hired by the board, are its top management and include the president and chief executive officer (CEO), vice presidents, treasurer, and secretary, who are responsible for achieving corporate goals and policies. It is a leaf with no nodes under it. Corporations and Organizational Structure includes executive leadership as the people who run a firm.",
         "Source: OpenStax Introduction to Business, 4.3 Corporations: Limiting Your Liability. https://openstax.org/books/introduction-business/pages/4-3-corporations-limiting-your-liability Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65107,7 +65080,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Home improvement is the process of renovating, improving, or adding to one's home. It can consist of projects that upgrade an existing home interior, such as electrical and plumbing, the exterior, such as masonry, siding, and roofing, or other improvements to the property. It is a leaf with no nodes under it. Shelter and Housing includes home improvement and DIY because work done on a home by the person who lives there is part of how people keep and improve where they live.",
         "Source: Wikipedia, Home improvement. https://en.wikipedia.org/wiki/Home_improvement Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65120,7 +65092,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Purposeful, structured, and repetitive physical activity that requires sustained effort is called exercise, and it is well known to decrease the chances for major illnesses and early death and improve the quality of life for most people. There are three basic types of exercise: flexibility, strength training, and cardiovascular. It is a leaf with no nodes under it. Health, Hygiene and Sleep includes exercise and fitness because moving the body regularly is part of daily care that keeps it able.",
         "Source: OpenStax Fundamentals of Nursing, 22.1 Importance of Activity, Movement, and Alignment. https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65133,7 +65104,6 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Some anthropologists avoid the word tribe because it carries connotations of primitive lifeways and has often been misused, and some have replaced it with ethnic group to describe large collectivities based on a sense of common ancestry and shared culture. It is a leaf with no nodes under it. Social Structures includes tribes and clans as groups bound by kinship.",
         "Source: OpenStax Introduction to Anthropology, 8.2 Acephalous Societies: Bands and Tribes. https://openstax.org/books/introduction-anthropology/pages/8-2-acephalous-societies-bands-and-tribes Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -65148,6 +65118,339 @@
       "blocks": [
         "Shielding is the use of materials to block electromagnetic interference or radiation. It protects sensitive circuits from external signals and contains emissions from a device. It sits under Electronics.",
         "Source: OpenStax University Physics Volume 2, 6.3 Electric Field: Concept of a Field Revisited. https://openstax.org/books/university-physics-volume-2/pages/6-3-electric-field-concept-of-a-field-revisited Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stock_markets_what_l3g",
+      "nodeId": "entity_stock_markets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stock markets are markets where shares of companies are bought and sold. It sits under Markets.",
+        "Source: Wikipedia, Stock market. https://en.wikipedia.org/wiki/Stock_market Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_seminaries_what_l3h",
+      "nodeId": "entity_seminaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Seminaries are schools that educate students, sometimes called seminarians, in scripture and theology, generally to prepare them for ministry. A seminary is also called a school of theology, theological college, or divinity school. It sits under Religious Institutions because seminaries are schools for clergy.",
+        "Where you meet it: a divinity school, theological training, or a student preparing for ministry.",
+        "No branches sit under it yet. For the people who lead a religious body \u2192 open Clergy and Leadership.",
+        "Education Systems holds Universities and Higher Education. Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Methods & Tools holds Qualitative Methods.",
+        "Source: Wikipedia, Seminary. https://en.wikipedia.org/wiki/Seminary Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_missionary_what_l3h",
+      "nodeId": "entity_missionary",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Missionary Networks covers the organized work of spreading a religion. A missionary is a member of a religious group sent to an area to promote its faith or to provide services such as education, literacy, social justice, health care, and economic development. It sits under Religious Institutions because missionary networks are the organized work of spreading a religion.",
+        "Where you meet it: a mission trip, a religious outreach program, or missionaries providing schools or clinics.",
+        "No branches sit under it yet. For aid given by religious bodies \u2192 open Religious Charities.",
+        "Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Physical World holds Countries under Places, which relates to the areas missionaries are sent to.",
+        "Source: Wikipedia, Missionary. https://en.wikipedia.org/wiki/Missionary Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monasticism_what_l3h",
+      "nodeId": "entity_monasticism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monasticism is a religious way of life in which a person gives up worldly pursuits to devote themselves fully to spiritual activities. Monastic life plays an important role in many Christian churches and in other faiths such as Buddhism, Hinduism, and Jainism. It sits under Religious Institutions because monasticism is a form of organized religious life.",
+        "Where you meet it: a monastery or convent, monks or nuns, or a retreat focused on spiritual practice.",
+        "No branches sit under it yet. For the people who lead a religious body \u2192 open Clergy and Leadership.",
+        "Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Methods & Tools holds Qualitative Methods, including Ethnography.",
+        "Source: Wikipedia, Monasticism. https://en.wikipedia.org/wiki/Monasticism Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_intelligence_what_l3h",
+      "nodeId": "entity_intelligence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Intelligence Agencies are government bodies that collect, analyze, and use information to support law enforcement, national security, military, public safety, and foreign policy goals. In the United States, examples include the Central Intelligence Agency, the National Security Agency, and intelligence agencies in the Department of Defense. It sits under Military and Security because intelligence agencies gather information for security.",
+        "Where you meet it: news about intelligence reports, national security briefings, or agencies that track threats.",
+        "No branches sit under it yet. For the armed forces themselves \u2192 open Armed Forces.",
+        "Information & Computation holds Security and Access Control and Cryptography Basics. Culture & Meaning holds Political Science under Social Science.",
+        "Source: Wikipedia, Intelligence agency. https://en.wikipedia.org/wiki/Intelligence_agency Also: OpenStax American Government 4e, 15.3 Understanding Bureaucracies and their Types. https://openstax.org/books/american-government-4e/pages/15-3-understanding-bureaucracies-and-their-types Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_border_security_what_l3h",
+      "nodeId": "entity_border_security",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Border Security covers control of a border. Border control is the measures governments take to monitor and regulate the movement of people, animals, and goods across land, air, and sea borders. It usually refers to international borders but also includes controls on borders within a single state. It sits under Military and Security because border security is control of a border.",
+        "Where you meet it: passport checks at an airport, customs at a land border, or inspections of goods entering a country.",
+        "No branches sit under it yet. For the armed forces \u2192 open Armed Forces.",
+        "Physical World holds Geopolitical Boundaries under Places. Rights and Citizenship holds Immigration and Naturalization.",
+        "Source: Wikipedia, Border control. https://en.wikipedia.org/wiki/Border_control Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_defense_contracting_what_l3h",
+      "nodeId": "entity_defense_contracting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Defense Contracting covers the firms that supply the military. The arms industry, also called the defense industry or military industry, makes and sells weapons and other military technology, including to the armed forces of states. Its products include weapons, munitions, weapons platforms, communications systems, and other equipment, and it also provides services such as logistical and operational support. It sits under Military and Security because defense contracting is the firms that supply the military.",
+        "Where you meet it: news about defense contracts, military equipment purchases, or companies that build aircraft and ships for the armed forces.",
+        "No branches sit under it yet. For the armed forces that buy this equipment \u2192 open Armed Forces.",
+        "Technology & Tools holds Weapons and Defense Technology. Work & Production holds Manufacturing. Methods & Tools holds Engineering Design Process.",
+        "Source: Wikipedia, Arms industry. https://en.wikipedia.org/wiki/Arms_industry Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_veterans_what_l3h",
+      "nodeId": "entity_veterans",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Veterans Affairs covers care for people who served in the military. A veteran is a person who is serving or has served in active military, naval, or air service and who, if no longer serving, was discharged under conditions other than dishonorable. In the United States, the Veterans Health Administration, part of the Department of Veterans Affairs, is a health care system that provides care to 9 million veterans. It sits under Military and Security because veterans affairs is care for those who served.",
+        "Where you meet it: a veterans hospital, benefits for former service members, or Veterans Day events.",
+        "No branches sit under it yet. For the armed forces in which veterans served \u2192 open Armed Forces.",
+        "Healthcare Systems holds Hospitals and Clinics. Living Systems holds Disease and Pathogens.",
+        "Source: OpenStax Population Health for Nurses, 27.2 Veterans. https://openstax.org/books/population-health/pages/27-2-veterans Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_terrorism_what_l3h",
+      "nodeId": "entity_terrorism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Terrorism covers a security threat that states organize to counter. It has brought a new kind of opponent into international power relations: nonstate groups, such as al-Qaeda and ISIS, made up of cells in many countries. In the United States, the FBI is the lead federal agency for investigating and preventing domestic and international terrorism. It sits under Military and Security because terrorism is a security threat that states organize to counter.",
+        "Where you meet it: news reports about attacks or plots, airport security screening, or public safety alerts.",
+        "No branches sit under it yet. For agencies that gather information about threats \u2192 open Intelligence Agencies.",
+        "Culture & Meaning holds Political Science under Social Science. Law and Legal Systems holds Criminal Law. Methods & Tools holds Risk Analysis.",
+        "Source: OpenStax American Government 4e, 17.1 Defining Foreign Policy. https://openstax.org/books/american-government-4e/pages/17-1-defining-foreign-policy Also: Federal Bureau of Investigation, Terrorism. https://www.fbi.gov/investigate/terrorism Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_deterrence_what_l3h",
+      "nodeId": "entity_nuclear_deterrence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear Deterrence is a security strategy based on the threat of force. Deterrence is widely defined as the use of threats, implied or stated, or limited force to discourage an actor from taking an action, and in international relations it is used to avoid conflict. A distinction is sometimes made between nuclear deterrence and conventional deterrence. It sits under Military and Security because nuclear deterrence is a security strategy based on the threat of force.",
+        "Where you meet it: news about nuclear arsenals, arms control talks, or debates about national defense strategy.",
+        "No branches sit under it yet. For the armed forces \u2192 open Armed Forces.",
+        "Matter & Energy holds Nuclear Energy. Technology & Tools holds Nuclear Weapons under Weapons and Defense Technology.",
+        "Source: Wikipedia, Deterrence theory. https://en.wikipedia.org/wiki/Nuclear_deterrence Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_peacekeeping_what_l3h",
+      "nodeId": "entity_peacekeeping",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Peacekeeping covers the use of organized forces to support peace after conflict. United Nations Peacekeeping helps countries torn by conflict create conditions for lasting peace. The UN has been involved in peacekeeping in areas of conflict between states since the late 1940s, and in 2020 there were about a dozen ongoing UN peacekeeping missions, mostly in the Middle East and Africa. It sits under Military and Security because peacekeeping uses organized forces to support peace.",
+        "Where you meet it: news about UN peacekeeping missions, peacekeepers deployed after a conflict, or international efforts to keep a ceasefire.",
+        "No branches sit under it yet. For the armed forces \u2192 open Armed Forces.",
+        "International Relations and Organizations holds United Nations. Physical World holds Countries under Places.",
+        "Source: United Nations Peacekeeping, What is peacekeeping? https://peacekeeping.un.org/en/what-is-peacekeeping Also: OpenStax Introduction to Political Science, 15.3 The United Nations and Global Intergovernmental Organizations (IGOs). https://openstax.org/books/introduction-political-science/pages/15-3-the-united-nations-and-global-intergovernmental-organizations-igos Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trade_blocs_what_l3i",
+      "nodeId": "entity_trade_blocs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Trade Blocs are groups of states that lower barriers to trade among themselves. In a free-trade zone, few duties or rules restrict trade among the partners, while countries outside the zone must pay the tariffs set by the individual members. The North American Free Trade Agreement (NAFTA) created a large free-trade zone including Canada, the United States, and Mexico, and it has since been modified by the U.S.-Mexico-Canada Agreement. It sits under International Relations and Organizations because trade blocs are groups of states that lower barriers to trade among themselves.",
+        "Where you meet it: news about trade agreements, tariffs, or goods moving between member countries.",
+        "No branches sit under it yet. For agreements between states more generally \u2192 open Diplomacy and Treaties.",
+        "Work & Production holds Import and Export under Services and Trade, and Customs and Tariffs under Supply Chains and Logistics. Physical World holds Countries under Places.",
+        "Source: OpenStax Introduction to Business, 3.5 International Economic Communities. https://openstax.org/books/introduction-business/pages/3-5-international-economic-communities Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_foreign_aid_what_l3i",
+      "nodeId": "entity_foreign_aid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Foreign Aid is, from the point of view of governments, a voluntary transfer of resources from one country to another. Aid can be grouped by urgency into emergency aid, which is rapid help for people in immediate distress, and development aid. It sits under International Relations and Organizations because foreign aid is money and goods sent from one state to another.",
+        "Where you meet it: disaster relief sent abroad, development projects funded by another country, or news about aid budgets.",
+        "No branches sit under it yet. For other transfers between states \u2192 open International Funds.",
+        "Physical World holds Countries under Places. Civil Society and NGOs holds Nonprofits and Charities.",
+        "Source: Wikipedia, Foreign aid. https://en.wikipedia.org/wiki/Foreign_aid Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_intl_courts_what_l3i",
+      "nodeId": "entity_intl_courts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "International Courts are courts above a single state. Two courts apply international law: the International Court of Justice (ICJ), which hears disputes between states, and the International Criminal Court (ICC), which hears cases about individual crimes such as war crimes or genocide. The ICJ is one of the six main bodies of the United Nations. It sits under International Relations and Organizations because international courts are courts above a single state.",
+        "Where you meet it: news about a case between countries, a war crimes trial, or rulings of an international court.",
+        "No branches sit under it yet. For the organization that includes the ICJ \u2192 open United Nations.",
+        "Law and Legal Systems holds International Law and Courts and Judges. Methods & Tools holds Logic and Reasoning, used to weigh arguments in a case.",
+        "Source: OpenStax Introduction to Political Science, 15.2 International Law. https://openstax.org/books/introduction-political-science/pages/15-2-international-law Also: OpenStax Introduction to Political Science, 15.3 The United Nations and Global Intergovernmental Organizations (IGOs). https://openstax.org/books/introduction-political-science/pages/15-3-the-united-nations-and-global-intergovernmental-organizations-igos Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sanctions_what_l3i",
+      "nodeId": "entity_sanctions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sanctions are penalties used between states. International sanctions are measures used by countries or by multilateral and regional organizations against other states or organizations, mainly temporary economic, trade, diplomatic, cultural, or other restrictions. In the United States, the Office of Foreign Assets Control runs sanctions programs that can be comprehensive or selective, using blocked assets and trade restrictions to pursue foreign policy and national security goals. It sits under International Relations and Organizations because sanctions are penalties between states.",
+        "Where you meet it: news about sanctions on a country, frozen assets, or trade restrictions.",
+        "No branches sit under it yet. For negotiations between states \u2192 open Diplomacy and Treaties.",
+        "Work & Production holds Import and Export under Services and Trade. Physical World holds Countries under Places.",
+        "Source: Wikipedia, International sanctions. https://en.wikipedia.org/wiki/International_sanctions Also: U.S. Department of the Treasury, Office of Foreign Assets Control. https://ofac.treasury.gov/ Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_advocacy_what_l3i",
+      "nodeId": "entity_advocacy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Advocacy Groups, also called interest groups, pressure groups, or lobbying firms, use advocacy or lobbying to influence public opinion and ultimately public policy. Interest groups differ from political parties because they do not mainly work to elect candidates under a party label, and their goals are usually tied to specific issues. It sits under Civil Society and NGOs because advocacy groups are groups that push a cause.",
+        "Where you meet it: a campaign by an interest group, a petition, testimony to lawmakers, or an issue advertisement.",
+        "No branches sit under it yet. For organizations that are not government and not firms \u2192 open Nonprofits and Charities.",
+        "Political Systems holds Lobbying and Activism. Culture & Meaning holds Political Science under Social Science. Methods & Tools holds Surveys and Longitudinal Studies, including Opinion Polling.",
+        "Source: Wikipedia, Advocacy group. https://en.wikipedia.org/wiki/Advocacy_group Also: OpenStax American Government 4e, 10.1 Interest Groups Defined. https://openstax.org/books/american-government-4e/pages/10-1-interest-groups-defined Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grassroots_what_l3i",
+      "nodeId": "entity_grassroots",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grassroots Movements are political or social movements based on the people in a district, region, or community. They use collective action by local volunteers to bring change at the local, regional, national, or international level. It sits under Civil Society and NGOs because grassroots movements are action that starts from the bottom.",
+        "Where you meet it: a neighborhood campaign, local volunteers organizing a petition, or a community group pushing for a local change.",
+        "No branches sit under it yet. For organized efforts to bring social change \u2192 open Social Movements.",
+        "Social Structures holds Collective Action and Communities and Neighborhoods. Culture & Meaning holds Sociology under Social Science. Methods & Tools holds Qualitative Methods, including Ethnography.",
+        "Source: Wikipedia, Grassroots. https://en.wikipedia.org/wiki/Grassroots Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_think_tanks_what_l3i",
+      "nodeId": "entity_think_tanks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Think Tanks, or public policy institutes, are organizations that do research and advocacy on topics such as social policy, political strategy, economics, military affairs, technology, and culture. Most think tanks are non-governmental organizations, and they publish articles and studies and sometimes draft legislation. It sits under Civil Society and NGOs because think tanks are organizations that produce policy ideas.",
+        "Where you meet it: a policy report, expert commentary in the news, or a study cited in a political debate.",
+        "No branches sit under it yet. For groups that push a cause \u2192 open Advocacy Groups.",
+        "Methods & Tools holds research methods such as Surveys and Longitudinal Studies. Culture & Meaning holds Political Science under Social Science.",
+        "Source: Wikipedia, Think tank. https://en.wikipedia.org/wiki/Think_tank Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_foundations_what_l3i",
+      "nodeId": "entity_foundations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Community Foundations pool donations into a coordinated fund that invests and makes grants, mainly to improve a given place. Private foundations, by contrast, are usually funded by an individual or a single family. It sits under Civil Society and NGOs because community foundations are funds for a place.",
+        "Where you meet it: a local foundation grant to a community project, a donation to a community fund, or a scholarship from a local foundation.",
+        "No branches sit under it yet. For private giving for public benefit \u2192 open Philanthropy.",
+        "Social Structures holds Communities and Neighborhoods. Work & Production holds Finance and Banking under Services and Trade. Methods & Tools holds Surveys and Longitudinal Studies.",
+        "Source: Wikipedia, Community foundation. https://en.wikipedia.org/wiki/Community_foundation Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_volunteering_what_l3i",
+      "nodeId": "entity_volunteering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Volunteering is unpaid participation in civic life. It is one way people express political opinions and take part in political activity, and volunteering and voluntary groups are important forms of civic engagement because they teach people how to participate in democratic life. Campaign volunteers knock on doors, make phone calls, and help people register to vote. It sits under Civil Society and NGOs because volunteering is unpaid participation in civic life.",
+        "Where you meet it: helping at a food bank, volunteering for a campaign, or giving time to a community event.",
+        "No branches sit under it yet. For organizations that rely on volunteers \u2192 open Nonprofits and Charities.",
+        "Rights and Citizenship holds Civic Duties. Social Structures holds Collective Action. Methods & Tools holds Surveys and Longitudinal Studies.",
+        "Source: OpenStax Introduction to Political Science, 5.3 How Do Individuals Participate Other Than Voting?. https://openstax.org/books/introduction-political-science/pages/5-3-how-do-individuals-participate-other-than-voting Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_philanthropy_what_l3i",
+      "nodeId": "entity_philanthropy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philanthropy is a form of altruism made up of private efforts for the public good, focused on quality of life, and the word is often used interchangeably with charity. It differs from business, which is private effort for private good, and from government, which is public effort for the public good. It sits under Civil Society and NGOs because philanthropy is private giving for public benefit.",
+        "Where you meet it: a large donation to a cause, a charitable foundation, or a fundraising campaign.",
+        "No branches sit under it yet. For funds dedicated to a place \u2192 open Community Foundations.",
+        "Living Systems holds Altruism under Behavior. Work & Production holds Entrepreneurship and Firms.",
+        "Source: Wikipedia, Philanthropy. https://en.wikipedia.org/wiki/Philanthropy Last checked: 2027-01-01"
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

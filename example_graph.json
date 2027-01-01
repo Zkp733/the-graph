@@ -208,7 +208,7 @@
       "label": "Social Structures",
       "node_type": "entity",
       "layer": "verified",
-      "description": "Patterns of relationships, groups, and collective behavior.",
+      "description": "Social Structures covers the patterns of relationships, groups, and positions that organize how people live together. Its branches are Social Networks, Social Class and Stratification, Caste Systems, Demographics, Kinship and Family Units, Social Mobility, Status and Roles, Tribes and Clans, Communities and Neighborhoods, Clubs and Associations, Bureaucracies, Collective Action, and Social Inequality. They range from small groups such as families, clans, and clubs to large patterns such as class, caste, and inequality across a whole society. The node also has What this is and The order pages.",
       "primary_parent": "pillar_ha_institutions",
       "parents": [
         "region_human_activity"
@@ -417,7 +417,7 @@
       "label": "Law and Legal Systems",
       "node_type": "entity",
       "layer": "verified",
-      "description": "Rules that are written and enforced.",
+      "description": "Law and Legal Systems covers the rules a society writes down and enforces, and the courts and agencies that apply them. Its branches are Constitutions, Courts and Judges, Policing and Law Enforcement, Prisons and Rehabilitation, Regulatory Compliance, Contracts, Property Law, Torts, Family Law, Intellectual Property, International Law, Administrative Law, Criminal Law, and Civil Law. They include the main areas of law, such as criminal, civil, contract, and property law, and the institutions that enforce and decide it. The node also has What this is and The order pages.",
       "primary_parent": "pillar_ha_institutions",
       "parents": [
         "pillar_ha_institutions"
@@ -12579,7 +12579,7 @@
       "id": "entity_leisure",
       "label": "Leisure, Play and Recreation",
       "primary_parent": "pillar_ha_daily",
-      "description": "Time not spent on work.",
+      "description": "Leisure, Play and Recreation covers what people do with time that is not spent on work or obligations. Its branches are Hobbies and Crafts, Board and Video Games, Outdoor Recreation, Travel and Sightseeing, Reading, Socializing, Toys, Gardening, and Collecting. They range from quiet activities such as reading and collecting to outdoor recreation and travel. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12596,7 +12596,7 @@
       "id": "entity_mobility",
       "label": "Transportation and Mobility",
       "primary_parent": "pillar_ha_daily",
-      "description": "How people move from place to place.",
+      "description": "Transportation and Mobility covers how people get from place to place in daily life, on foot, by vehicle, or by public transport. Its branches are Walking and Cycling, Personal Vehicles and Driving, Public Transit, Ride-sharing, Commuting, and Domestic and Air Travel. The focus is the traveler's side of moving around; the vehicles and systems themselves sit under Technology & Tools. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12613,7 +12613,7 @@
       "id": "entity_consumption",
       "label": "Consumption and Personal Finance",
       "primary_parent": "pillar_ha_daily",
-      "description": "What people buy and how they handle money.",
+      "description": "Consumption and Personal Finance covers what people buy and how they handle their own money, from budgeting and saving to debt, insurance, and taxes. Its branches are Budgeting and Saving, Shopping and Purchasing Habits, Investing and Retirement, Debt Management, Insurance, and Personal Taxes. Besides What this is and The order, the node carries Job: Set a monthly budget and Money at a glance. The separate Taxes node was merged away, leaving Personal Taxes here for an individual's taxes.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12630,7 +12630,7 @@
       "id": "entity_government",
       "label": "Government and the State",
       "primary_parent": "pillar_ha_institutions",
-      "description": "The body that makes and enforces rules for a territory.",
+      "description": "Government and the State covers the body that makes and enforces rules for a territory, how it is organized, and how it raises and spends money. Its branches are Taxation, Executive, Legislative and Judicial Branches, Local, Regional and National Governments, Public Administration, Sovereignty, Public Policy, Legislatures, and Branches of Government. Executive, Legislative and Judicial Branches and Branches of Government overlap, as do Legislatures and the legislative branch. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12647,7 +12647,7 @@
       "id": "entity_political_systems",
       "label": "Political Systems",
       "primary_parent": "pillar_ha_institutions",
-      "description": "Democracy, autocracy, and the forms between.",
+      "description": "Political Systems covers the forms of rule, such as democracy, monarchy, and authoritarian government, and the parties, elections, and ideas through which political power is contested. Its branches are Democracies, Republics, Monarchies, Authoritarian Regimes, Political Parties, Elections and Voting, Lobbying and Activism, Political Ideologies, and Federalism. The focus is the type of system and how people take part in it, while the working parts of a state sit under Government and the State. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12664,7 +12664,7 @@
       "id": "entity_rights",
       "label": "Rights and Citizenship",
       "primary_parent": "pillar_ha_institutions",
-      "description": "What a person can claim, and who counts as a member.",
+      "description": "Rights and Citizenship covers what a person can claim, who counts as a member of a political community, and the duties that come with membership. Its branches are Human Rights, Civil Liberties, Voting Rights, Immigration and Naturalization, Civic Duties, Refugees and Asylum, Freedom of Expression, Privacy, and Discrimination. They cover both rights held by everyone, such as human rights, and rights tied to citizenship, such as voting. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12698,7 +12698,7 @@
       "id": "entity_education_systems",
       "label": "Education Systems",
       "primary_parent": "pillar_ha_institutions",
-      "description": "How a society teaches.",
+      "description": "Education Systems covers how a society organizes teaching and learning, from early childhood through adulthood. Its branches are Early Childhood Education, K\u201312 Schooling, Universities and Higher Education, Vocational Training, Curricula, Accreditation and Standardized Testing, Special Education, Adult and Continuing Education, Homeschooling, and Online Learning. They include levels of schooling, ways of learning outside a regular school, and the curricula and tests that set standards. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -12715,7 +12715,7 @@
       "id": "entity_healthcare_systems",
       "label": "Healthcare Systems",
       "primary_parent": "pillar_ha_institutions",
-      "description": "How a society treats the sick.",
+      "description": "Healthcare Systems covers how a society organizes, delivers, and pays for care for the sick and the elderly. Its branches are Hospitals and Clinics, Public Health Agencies, Health Insurance Models, Pharmaceutical Regulation, Emergency Services, Elder and Hospice Care, Primary Care, Public Health, Pharmaceuticals, Long-Term Care, and Mental Health Care. Public Health Agencies overlaps with Public Health, Pharmaceutical Regulation overlaps with Pharmaceuticals, and Elder and Hospice Care overlaps with Long-Term Care. The node also has What this is and The order pages.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -16561,44 +16561,10 @@
       "tags": []
     },
     {
-      "id": "entity_pharma_reg",
-      "label": "Pharmaceutical Regulation",
-      "primary_parent": "entity_healthcare_systems",
-      "description": "Rules for drugs.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_emergency",
       "label": "Emergency Services",
       "primary_parent": "entity_healthcare_systems",
       "description": "Care for the urgent case.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_hospice",
-      "label": "Elder and Hospice Care",
-      "primary_parent": "entity_healthcare_systems",
-      "description": "Care at the end.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -16922,23 +16888,6 @@
       "label": "Nonprofits and Charities",
       "primary_parent": "entity_civil_society",
       "description": "Organizations that do not distribute profit.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_advocacy",
-      "label": "Advocacy Groups",
-      "primary_parent": "entity_civil_society",
-      "description": "Groups that push a cause.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -18537,40 +18486,6 @@
       "label": "Automobiles and EVs",
       "primary_parent": "entity_transport_tech",
       "description": "Cars, including electric.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_telegraph",
-      "label": "Telegraph and Telephone",
-      "primary_parent": "entity_communication",
-      "description": "Sending a signal or a voice.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_radio_tv",
-      "label": "Radio and Television",
-      "primary_parent": "entity_communication",
-      "description": "Broadcast sound and image.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -34408,25 +34323,6 @@
       "tags": []
     },
     {
-      "id": "entity_activism",
-      "label": "Activism",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_civil_society",
-      "parents": [
-        "entity_civil_society"
-      ],
-      "entered_at": "2026-12-22T04:04:50Z",
-      "last_verified": "2026-12-22T04:04:50Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_management",
       "label": "Management",
       "node_type": "entity",
@@ -42109,11 +42005,6 @@
       "primary_parent": "entity_law"
     },
     {
-      "id": "entity_branches_of_government",
-      "label": "Branches of Government",
-      "primary_parent": "entity_government"
-    },
-    {
       "id": "entity_ethics",
       "label": "Ethics",
       "primary_parent": "entity_philosophy"
@@ -47235,7 +47126,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_pharma_reg",
+      "target": "entity_pharmaceuticals",
       "relation_type": "contains"
     },
     {
@@ -47245,7 +47136,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_hospice",
+      "target": "entity_long_term_care",
       "relation_type": "contains"
     },
     {
@@ -47345,7 +47236,7 @@
     },
     {
       "source": "entity_civil_society",
-      "target": "entity_advocacy",
+      "target": "entity_lobbying",
       "relation_type": "contains"
     },
     {
@@ -47825,12 +47716,12 @@
     },
     {
       "source": "entity_communication",
-      "target": "entity_telegraph",
+      "target": "entity_electric_telegraph",
       "relation_type": "contains"
     },
     {
       "source": "entity_communication",
-      "target": "entity_radio_tv",
+      "target": "entity_radios",
       "relation_type": "contains"
     },
     {
@@ -52270,7 +52161,7 @@
     },
     {
       "source": "entity_civil_society",
-      "target": "entity_activism",
+      "target": "entity_social_movements",
       "relation_type": "contains"
     },
     {
@@ -54545,7 +54436,7 @@
     },
     {
       "source": "entity_government",
-      "target": "entity_branches_of_government",
+      "target": "entity_branches",
       "relation_type": "contains"
     },
     {
@@ -54826,11 +54717,6 @@
     {
       "source": "entity_alloys_mat",
       "target": "entity_bronze",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_electric_fields",
-      "target": "entity_faradays_law",
       "kind": "contains"
     },
     {
@@ -59510,7 +59396,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_pharma_reg",
+      "target": "entity_pharmaceuticals",
       "relation_type": "contains"
     },
     {
@@ -59520,7 +59406,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_hospice",
+      "target": "entity_long_term_care",
       "relation_type": "contains"
     },
     {
@@ -59620,7 +59506,7 @@
     },
     {
       "source": "entity_civil_society",
-      "target": "entity_advocacy",
+      "target": "entity_lobbying",
       "relation_type": "contains"
     },
     {
@@ -60100,12 +59986,12 @@
     },
     {
       "source": "entity_communication",
-      "target": "entity_telegraph",
+      "target": "entity_electric_telegraph",
       "relation_type": "contains"
     },
     {
       "source": "entity_communication",
-      "target": "entity_radio_tv",
+      "target": "entity_radios",
       "relation_type": "contains"
     },
     {
@@ -64615,7 +64501,7 @@
     },
     {
       "source": "entity_civil_society",
-      "target": "entity_activism",
+      "target": "entity_social_movements",
       "relation_type": "contains"
     },
     {

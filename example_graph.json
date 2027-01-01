@@ -42192,12 +42192,18 @@
     {
       "id": "entity_stars",
       "label": "Stars",
-      "primary_parent": "entity_stellar_astronomy"
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
     },
     {
       "id": "entity_galaxies",
       "label": "Galaxies",
-      "primary_parent": "entity_galactic_astronomy"
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
     },
     {
       "id": "entity_galaxy_clusters",
@@ -42601,6 +42607,2049 @@
       "last_verified": "2027-01-01T00:00:00Z",
       "verification_status": "verified",
       "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_joints",
+      "label": "Joints",
+      "layer": 0,
+      "primary_parent": "entity_skeletal",
+      "parents": [
+        "entity_skeletal"
+      ]
+    },
+    {
+      "id": "entity_film",
+      "label": "Film",
+      "layer": 0,
+      "primary_parent": "entity_to_sort",
+      "parents": [
+        "entity_to_sort"
+      ]
+    },
+    {
+      "id": "entity_inflation",
+      "label": "Inflation",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_skin",
+      "label": "Skin",
+      "layer": 0,
+      "primary_parent": "entity_integumentary",
+      "parents": [
+        "entity_integumentary"
+      ]
+    },
+    {
+      "id": "entity_pandas",
+      "label": "Pandas",
+      "layer": 0,
+      "primary_parent": "entity_libraries",
+      "parents": [
+        "entity_libraries"
+      ]
+    },
+    {
+      "id": "entity_uterus",
+      "label": "Uterus",
+      "layer": 0,
+      "primary_parent": "entity_reproductive",
+      "parents": [
+        "entity_reproductive"
+      ]
+    },
+    {
+      "id": "entity_nucleolus",
+      "label": "Nucleolus",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_kubernetes",
+      "label": "Kubernetes",
+      "layer": 0,
+      "primary_parent": "entity_devops",
+      "parents": [
+        "entity_devops"
+      ]
+    },
+    {
+      "id": "entity_intestines",
+      "label": "Intestines",
+      "layer": 0,
+      "primary_parent": "entity_digestive",
+      "parents": [
+        "entity_digestive"
+      ]
+    },
+    {
+      "id": "entity_ribosomes",
+      "label": "Ribosomes",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_eukaryotic_cells",
+      "label": "Eukaryotic Cells",
+      "layer": 0,
+      "primary_parent": "entity_cells",
+      "parents": [
+        "entity_cells"
+      ]
+    },
+    {
+      "id": "entity_aesthetics",
+      "label": "Aesthetics",
+      "layer": 0,
+      "primary_parent": "entity_philosophy",
+      "parents": [
+        "entity_philosophy"
+      ]
+    },
+    {
+      "id": "entity_population_ecology",
+      "label": "Population Ecology",
+      "layer": 0,
+      "primary_parent": "entity_ecology",
+      "parents": [
+        "entity_ecology"
+      ]
+    },
+    {
+      "id": "entity_main_sequence",
+      "label": "Main Sequence",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_teeth",
+      "label": "Teeth",
+      "layer": 0,
+      "primary_parent": "entity_digestive",
+      "parents": [
+        "entity_digestive"
+      ]
+    },
+    {
+      "id": "entity_war",
+      "label": "War",
+      "layer": 0,
+      "primary_parent": "entity_military",
+      "parents": [
+        "entity_military"
+      ]
+    },
+    {
+      "id": "entity_veins",
+      "label": "Veins",
+      "layer": 0,
+      "primary_parent": "entity_circulatory",
+      "parents": [
+        "entity_circulatory"
+      ]
+    },
+    {
+      "id": "entity_monetary_policy",
+      "label": "Monetary Policy",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_adrenal_glands",
+      "label": "Adrenal Glands",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_sponges",
+      "label": "Sponges",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_testing",
+      "label": "Testing",
+      "layer": 0,
+      "primary_parent": "entity_software_testing",
+      "parents": [
+        "entity_software_testing"
+      ]
+    },
+    {
+      "id": "entity_fossil_record",
+      "label": "Fossil Record",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_centrioles",
+      "label": "Centrioles",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_white_blood_cells",
+      "label": "White Blood Cells",
+      "layer": 0,
+      "primary_parent": "entity_blood",
+      "parents": [
+        "entity_blood"
+      ]
+    },
+    {
+      "id": "entity_golgi_apparatus",
+      "label": "Golgi Apparatus",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "guide_start",
+      "label": "Guide Start",
+      "layer": 0,
+      "primary_parent": "entity_guide",
+      "parents": [
+        "entity_guide"
+      ]
+    },
+    {
+      "id": "entity_mitosis",
+      "label": "Mitosis",
+      "layer": 0,
+      "primary_parent": "entity_cell_division",
+      "parents": [
+        "entity_cell_division"
+      ]
+    },
+    {
+      "id": "entity_vacuoles",
+      "label": "Vacuoles",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_toaster",
+      "label": "Toaster",
+      "layer": 0,
+      "primary_parent": "entity_appliances",
+      "parents": [
+        "entity_appliances"
+      ]
+    },
+    {
+      "id": "entity_spleen",
+      "label": "Spleen",
+      "layer": 0,
+      "primary_parent": "entity_immune",
+      "parents": [
+        "entity_immune"
+      ]
+    },
+    {
+      "id": "entity_government_spending",
+      "label": "Government Spending",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_science_fiction",
+      "label": "Science Fiction",
+      "layer": 0,
+      "primary_parent": "entity_literature",
+      "parents": [
+        "entity_literature"
+      ]
+    },
+    {
+      "id": "entity_tariffs",
+      "label": "Tariffs",
+      "layer": 0,
+      "primary_parent": "entity_trade",
+      "parents": [
+        "entity_trade"
+      ]
+    },
+    {
+      "id": "entity_political_parties",
+      "label": "Political Parties",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_prokaryotes",
+      "label": "Prokaryotes",
+      "layer": 0,
+      "primary_parent": "entity_cells",
+      "parents": [
+        "entity_cells"
+      ]
+    },
+    {
+      "id": "entity_gcp",
+      "label": "Gcp",
+      "layer": 0,
+      "primary_parent": "entity_cloud",
+      "parents": [
+        "entity_cloud"
+      ]
+    },
+    {
+      "id": "entity_european_union",
+      "label": "European Union",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_embryo",
+      "label": "Embryo",
+      "layer": 0,
+      "primary_parent": "entity_development",
+      "parents": [
+        "entity_development"
+      ]
+    },
+    {
+      "id": "entity_android",
+      "label": "Android",
+      "layer": 0,
+      "primary_parent": "entity_mobile",
+      "parents": [
+        "entity_mobile"
+      ]
+    },
+    {
+      "id": "entity_hubble_constant",
+      "label": "Hubble Constant",
+      "layer": 0,
+      "primary_parent": "entity_cosmology",
+      "parents": [
+        "entity_cosmology"
+      ]
+    },
+    {
+      "id": "entity_poverty",
+      "label": "Poverty",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_red_giants",
+      "label": "Red Giants",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_red_blood_cells",
+      "label": "Red Blood Cells",
+      "layer": 0,
+      "primary_parent": "entity_blood",
+      "parents": [
+        "entity_blood"
+      ]
+    },
+    {
+      "id": "entity_treaties",
+      "label": "Treaties",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_animals",
+      "label": "Animals",
+      "layer": 0,
+      "primary_parent": "entity_zoology",
+      "parents": [
+        "entity_zoology"
+      ]
+    },
+    {
+      "id": "entity_moons",
+      "label": "Moons",
+      "layer": 0,
+      "primary_parent": "entity_solar_system",
+      "parents": [
+        "entity_solar_system"
+      ]
+    },
+    {
+      "id": "entity_cnidarians",
+      "label": "Cnidarians",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_planets",
+      "label": "Planets",
+      "layer": 0,
+      "primary_parent": "entity_solar_system",
+      "parents": [
+        "entity_solar_system"
+      ]
+    },
+    {
+      "id": "entity_rivers",
+      "label": "Rivers",
+      "layer": 0,
+      "primary_parent": "entity_hydrology",
+      "parents": [
+        "entity_hydrology"
+      ]
+    },
+    {
+      "id": "entity_platelets",
+      "label": "Platelets",
+      "layer": 0,
+      "primary_parent": "entity_blood",
+      "parents": [
+        "entity_blood"
+      ]
+    },
+    {
+      "id": "entity_contract_law",
+      "label": "Contract Law",
+      "layer": 0,
+      "primary_parent": "entity_law",
+      "parents": [
+        "entity_law"
+      ]
+    },
+    {
+      "id": "entity_nato",
+      "label": "Nato",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_thriller",
+      "label": "Thriller",
+      "layer": 0,
+      "primary_parent": "entity_literature",
+      "parents": [
+        "entity_literature"
+      ]
+    },
+    {
+      "id": "entity_diaphragm",
+      "label": "Diaphragm",
+      "layer": 0,
+      "primary_parent": "entity_respiratory",
+      "parents": [
+        "entity_respiratory"
+      ]
+    },
+    {
+      "id": "entity_placenta",
+      "label": "Placenta",
+      "layer": 0,
+      "primary_parent": "entity_reproductive",
+      "parents": [
+        "entity_reproductive"
+      ]
+    },
+    {
+      "id": "entity_pancreas",
+      "label": "Pancreas",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_nerves",
+      "label": "Nerves",
+      "layer": 0,
+      "primary_parent": "entity_nervous",
+      "parents": [
+        "entity_nervous"
+      ]
+    },
+    {
+      "id": "entity_mystery",
+      "label": "Mystery",
+      "layer": 0,
+      "primary_parent": "entity_literature",
+      "parents": [
+        "entity_literature"
+      ]
+    },
+    {
+      "id": "entity_agnosticism",
+      "label": "Agnosticism",
+      "layer": 0,
+      "primary_parent": "entity_religion",
+      "parents": [
+        "entity_religion"
+      ]
+    },
+    {
+      "id": "error_correction",
+      "label": "Error Correction",
+      "layer": 0,
+      "primary_parent": "entity_error_correction",
+      "parents": [
+        "entity_error_correction"
+      ]
+    },
+    {
+      "id": "entity_sperm",
+      "label": "Sperm",
+      "layer": 0,
+      "primary_parent": "entity_reproductive",
+      "parents": [
+        "entity_reproductive"
+      ]
+    },
+    {
+      "id": "entity_docker",
+      "label": "Docker",
+      "layer": 0,
+      "primary_parent": "entity_devops",
+      "parents": [
+        "entity_devops"
+      ]
+    },
+    {
+      "id": "entity_cryptography",
+      "label": "Cryptography",
+      "layer": 0,
+      "primary_parent": "entity_security",
+      "parents": [
+        "entity_security"
+      ]
+    },
+    {
+      "id": "entity_thymus",
+      "label": "Thymus",
+      "layer": 0,
+      "primary_parent": "entity_immune",
+      "parents": [
+        "entity_immune"
+      ]
+    },
+    {
+      "id": "entity_dryer",
+      "label": "Dryer",
+      "layer": 0,
+      "primary_parent": "entity_appliances",
+      "parents": [
+        "entity_appliances"
+      ]
+    },
+    {
+      "id": "entity_branches_of_government",
+      "label": "Branches Of Government",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_insulin",
+      "label": "Insulin",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_elliptical_galaxies",
+      "label": "Elliptical Galaxies",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_stomach",
+      "label": "Stomach",
+      "layer": 0,
+      "primary_parent": "entity_digestive",
+      "parents": [
+        "entity_digestive"
+      ]
+    },
+    {
+      "id": "entity_plate_boundaries",
+      "label": "Plate Boundaries",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_hair",
+      "label": "Hair",
+      "layer": 0,
+      "primary_parent": "entity_integumentary",
+      "parents": [
+        "entity_integumentary"
+      ]
+    },
+    {
+      "id": "compression",
+      "label": "Compression",
+      "layer": 0,
+      "primary_parent": "entity_data_compression",
+      "parents": [
+        "entity_data_compression"
+      ]
+    },
+    {
+      "id": "entity_tendons",
+      "label": "Tendons",
+      "layer": 0,
+      "primary_parent": "entity_muscular",
+      "parents": [
+        "entity_muscular"
+      ]
+    },
+    {
+      "id": "entity_radio_telescopes",
+      "label": "Radio Telescopes",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_tectonic_plates",
+      "label": "Tectonic Plates",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_nucleotides",
+      "label": "Nucleotides",
+      "layer": 0,
+      "primary_parent": "entity_genetics",
+      "parents": [
+        "entity_genetics"
+      ]
+    },
+    {
+      "id": "entity_macos",
+      "label": "Macos",
+      "layer": 0,
+      "primary_parent": "entity_operating_systems",
+      "parents": [
+        "entity_operating_systems"
+      ]
+    },
+    {
+      "id": "entity_fetus",
+      "label": "Fetus",
+      "layer": 0,
+      "primary_parent": "entity_development",
+      "parents": [
+        "entity_development"
+      ]
+    },
+    {
+      "id": "entity_react",
+      "label": "React",
+      "layer": 0,
+      "primary_parent": "entity_web",
+      "parents": [
+        "entity_web"
+      ]
+    },
+    {
+      "id": "entity_bladder",
+      "label": "Bladder",
+      "layer": 0,
+      "primary_parent": "entity_excretory",
+      "parents": [
+        "entity_excretory"
+      ]
+    },
+    {
+      "id": "entity_judiciary",
+      "label": "Judiciary",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_nodejs",
+      "label": "Nodejs",
+      "layer": 0,
+      "primary_parent": "entity_runtime",
+      "parents": [
+        "entity_runtime"
+      ]
+    },
+    {
+      "id": "entity_ear_drum",
+      "label": "Ear Drum",
+      "layer": 0,
+      "primary_parent": "entity_sensory",
+      "parents": [
+        "entity_sensory"
+      ]
+    },
+    {
+      "id": "entity_angiosperms",
+      "label": "Angiosperms",
+      "layer": 0,
+      "primary_parent": "entity_botany",
+      "parents": [
+        "entity_botany"
+      ]
+    },
+    {
+      "id": "entity_eukaryotes",
+      "label": "Eukaryotes",
+      "layer": 0,
+      "primary_parent": "entity_cells",
+      "parents": [
+        "entity_cells"
+      ]
+    },
+    {
+      "id": "entity_frontal_lobe",
+      "label": "Frontal Lobe",
+      "layer": 0,
+      "primary_parent": "entity_brain",
+      "parents": [
+        "entity_brain"
+      ]
+    },
+    {
+      "id": "entity_thyroid",
+      "label": "Thyroid",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_glucose",
+      "label": "Glucose",
+      "layer": 0,
+      "primary_parent": "entity_metabolism",
+      "parents": [
+        "entity_metabolism"
+      ]
+    },
+    {
+      "id": "entity_united_nations",
+      "label": "United Nations",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_atheism",
+      "label": "Atheism",
+      "layer": 0,
+      "primary_parent": "entity_religion",
+      "parents": [
+        "entity_religion"
+      ]
+    },
+    {
+      "id": "entity_shinto",
+      "label": "Shinto",
+      "layer": 0,
+      "primary_parent": "entity_religion",
+      "parents": [
+        "entity_religion"
+      ]
+    },
+    {
+      "id": "entity_central_banks",
+      "label": "Central Banks",
+      "layer": 0,
+      "primary_parent": "entity_finance",
+      "parents": [
+        "entity_finance"
+      ]
+    },
+    {
+      "id": "entity_ios",
+      "label": "Ios",
+      "layer": 0,
+      "primary_parent": "entity_mobile",
+      "parents": [
+        "entity_mobile"
+      ]
+    },
+    {
+      "id": "entity_css",
+      "label": "Css",
+      "layer": 0,
+      "primary_parent": "entity_web",
+      "parents": [
+        "entity_web"
+      ]
+    },
+    {
+      "id": "entity_blender",
+      "label": "Blender",
+      "layer": 0,
+      "primary_parent": "entity_software",
+      "parents": [
+        "entity_software"
+      ]
+    },
+    {
+      "id": "entity_parallel_circuits",
+      "label": "Parallel Circuits",
+      "layer": 0,
+      "primary_parent": "entity_circuits",
+      "parents": [
+        "entity_circuits"
+      ]
+    },
+    {
+      "id": "entity_power_supply",
+      "label": "Power Supply",
+      "layer": 0,
+      "primary_parent": "entity_electronics",
+      "parents": [
+        "entity_electronics"
+      ]
+    },
+    {
+      "id": "entity_mendelian_inheritance",
+      "label": "Mendelian Inheritance",
+      "layer": 0,
+      "primary_parent": "entity_genetics",
+      "parents": [
+        "entity_genetics"
+      ]
+    },
+    {
+      "id": "entity_sun",
+      "label": "Sun",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_plants",
+      "label": "Plants",
+      "layer": 0,
+      "primary_parent": "entity_botany",
+      "parents": [
+        "entity_botany"
+      ]
+    },
+    {
+      "id": "entity_vitamins",
+      "label": "Vitamins",
+      "layer": 0,
+      "primary_parent": "entity_nutrition",
+      "parents": [
+        "entity_nutrition"
+      ]
+    },
+    {
+      "id": "entity_executive",
+      "label": "Executive",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_pytorch",
+      "label": "Pytorch",
+      "layer": 0,
+      "primary_parent": "entity_libraries",
+      "parents": [
+        "entity_libraries"
+      ]
+    },
+    {
+      "id": "entity_windows",
+      "label": "Windows",
+      "layer": 0,
+      "primary_parent": "entity_operating_systems",
+      "parents": [
+        "entity_operating_systems"
+      ]
+    },
+    {
+      "id": "entity_html",
+      "label": "Html",
+      "layer": 0,
+      "primary_parent": "entity_web",
+      "parents": [
+        "entity_web"
+      ]
+    },
+    {
+      "id": "entity_oven",
+      "label": "Oven",
+      "layer": 0,
+      "primary_parent": "entity_appliances",
+      "parents": [
+        "entity_appliances"
+      ]
+    },
+    {
+      "id": "entity_economic_growth",
+      "label": "Economic Growth",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_stock_markets",
+      "label": "Stock Markets",
+      "layer": 0,
+      "primary_parent": "entity_finance",
+      "parents": [
+        "entity_finance"
+      ]
+    },
+    {
+      "id": "entity_prokaryotic_cells",
+      "label": "Prokaryotic Cells",
+      "layer": 0,
+      "primary_parent": "entity_cells",
+      "parents": [
+        "entity_cells"
+      ]
+    },
+    {
+      "id": "entity_water_heater",
+      "label": "Water Heater",
+      "layer": 0,
+      "primary_parent": "entity_appliances",
+      "parents": [
+        "entity_appliances"
+      ]
+    },
+    {
+      "id": "entity_flatworms",
+      "label": "Flatworms",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_testes",
+      "label": "Testes",
+      "layer": 0,
+      "primary_parent": "entity_reproductive",
+      "parents": [
+        "entity_reproductive"
+      ]
+    },
+    {
+      "id": "entity_mollusks",
+      "label": "Mollusks",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_taxes",
+      "label": "Taxes",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_telegraph",
+      "label": "Telegraph",
+      "layer": 0,
+      "primary_parent": "entity_communication",
+      "parents": [
+        "entity_communication"
+      ]
+    },
+    {
+      "id": "entity_circulatory_system",
+      "label": "Circulatory System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_conservation_biology",
+      "label": "Conservation Biology",
+      "layer": 0,
+      "primary_parent": "entity_ecology",
+      "parents": [
+        "entity_ecology"
+      ]
+    },
+    {
+      "id": "the_musclular_system",
+      "label": "The Musclular System",
+      "layer": 0,
+      "primary_parent": "entity_muscular",
+      "parents": [
+        "entity_muscular"
+      ]
+    },
+    {
+      "id": "entity_nuclear_membrane",
+      "label": "Nuclear Membrane",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_annelids",
+      "label": "Annelids",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_capillaries",
+      "label": "Capillaries",
+      "layer": 0,
+      "primary_parent": "entity_circulatory",
+      "parents": [
+        "entity_circulatory"
+      ]
+    },
+    {
+      "id": "entity_arteries",
+      "label": "Arteries",
+      "layer": 0,
+      "primary_parent": "entity_circulatory",
+      "parents": [
+        "entity_circulatory"
+      ]
+    },
+    {
+      "id": "entity_javascript",
+      "label": "Javascript",
+      "layer": 0,
+      "primary_parent": "entity_programming_languages",
+      "parents": [
+        "entity_programming_languages"
+      ]
+    },
+    {
+      "id": "entity_hurricanes",
+      "label": "Hurricanes",
+      "layer": 0,
+      "primary_parent": "entity_meteorology",
+      "parents": [
+        "entity_meteorology"
+      ]
+    },
+    {
+      "id": "entity_python",
+      "label": "Python",
+      "layer": 0,
+      "primary_parent": "entity_programming_languages",
+      "parents": [
+        "entity_programming_languages"
+      ]
+    },
+    {
+      "id": "entity_trade",
+      "label": "Trade",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_dictatorship",
+      "label": "Dictatorship",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_supply_and_demand",
+      "label": "Supply And Demand",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_mutations",
+      "label": "Mutations",
+      "layer": 0,
+      "primary_parent": "entity_genetics",
+      "parents": [
+        "entity_genetics"
+      ]
+    },
+    {
+      "id": "entity_lymph_nodes",
+      "label": "Lymph Nodes",
+      "layer": 0,
+      "primary_parent": "entity_immune",
+      "parents": [
+        "entity_immune"
+      ]
+    },
+    {
+      "id": "entity_habitable_zone",
+      "label": "Habitable Zone",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_crustaceans",
+      "label": "Crustaceans",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_interest_rates",
+      "label": "Interest Rates",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_adaptation",
+      "label": "Adaptation",
+      "layer": 0,
+      "primary_parent": "entity_evolution",
+      "parents": [
+        "entity_evolution"
+      ]
+    },
+    {
+      "id": "entity_unemployment",
+      "label": "Unemployment",
+      "layer": 0,
+      "primary_parent": "entity_labor",
+      "parents": [
+        "entity_labor"
+      ]
+    },
+    {
+      "id": "entity_mantle",
+      "label": "Mantle",
+      "layer": 0,
+      "primary_parent": "entity_earth",
+      "parents": [
+        "entity_earth"
+      ]
+    },
+    {
+      "id": "entity_fiscal_policy",
+      "label": "Fiscal Policy",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_andromeda",
+      "label": "Andromeda",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_viruses",
+      "label": "Viruses",
+      "layer": 0,
+      "primary_parent": "entity_microbiology",
+      "parents": [
+        "entity_microbiology"
+      ]
+    },
+    {
+      "id": "entity_git",
+      "label": "Git",
+      "layer": 0,
+      "primary_parent": "entity_version_control",
+      "parents": [
+        "entity_version_control"
+      ]
+    },
+    {
+      "id": "entity_numpy",
+      "label": "Numpy",
+      "layer": 0,
+      "primary_parent": "entity_libraries",
+      "parents": [
+        "entity_libraries"
+      ]
+    },
+    {
+      "id": "entity_monarchy",
+      "label": "Monarchy",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_estuaries",
+      "label": "Estuaries",
+      "layer": 0,
+      "primary_parent": "entity_hydrology",
+      "parents": [
+        "entity_hydrology"
+      ]
+    },
+    {
+      "id": "entity_peace",
+      "label": "Peace",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_muscles",
+      "label": "Muscles",
+      "layer": 0,
+      "primary_parent": "entity_muscular",
+      "parents": [
+        "entity_muscular"
+      ]
+    },
+    {
+      "id": "entity_heater",
+      "label": "Heater",
+      "layer": 0,
+      "primary_parent": "entity_appliances",
+      "parents": [
+        "entity_appliances"
+      ]
+    },
+    {
+      "id": "entity_georg_ohm",
+      "label": "Georg Ohm",
+      "layer": 0,
+      "primary_parent": "entity_inventors",
+      "parents": [
+        "entity_inventors"
+      ]
+    },
+    {
+      "id": "entity_series_circuits",
+      "label": "Series Circuits",
+      "layer": 0,
+      "primary_parent": "entity_circuits",
+      "parents": [
+        "entity_circuits"
+      ]
+    },
+    {
+      "id": "entity_constitution",
+      "label": "Constitution",
+      "layer": 0,
+      "primary_parent": "entity_law",
+      "parents": [
+        "entity_law"
+      ]
+    },
+    {
+      "id": "entity_endoplasmic_reticulum",
+      "label": "Endoplasmic Reticulum",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_azure",
+      "label": "Azure",
+      "layer": 0,
+      "primary_parent": "entity_cloud",
+      "parents": [
+        "entity_cloud"
+      ]
+    },
+    {
+      "id": "entity_ice_caps",
+      "label": "Ice Caps",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_chromatin",
+      "label": "Chromatin",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_linux",
+      "label": "Linux",
+      "layer": 0,
+      "primary_parent": "entity_operating_systems",
+      "parents": [
+        "entity_operating_systems"
+      ]
+    },
+    {
+      "id": "entity_testosterone",
+      "label": "Testosterone",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_histones",
+      "label": "Histones",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_spinal_cord",
+      "label": "Spinal Cord",
+      "layer": 0,
+      "primary_parent": "entity_nervous",
+      "parents": [
+        "entity_nervous"
+      ]
+    },
+    {
+      "id": "entity_meiosis",
+      "label": "Meiosis",
+      "layer": 0,
+      "primary_parent": "entity_cell_division",
+      "parents": [
+        "entity_cell_division"
+      ]
+    },
+    {
+      "id": "entity_property_rights",
+      "label": "Property Rights",
+      "layer": 0,
+      "primary_parent": "entity_law",
+      "parents": [
+        "entity_law"
+      ]
+    },
+    {
+      "id": "entity_mitochondria",
+      "label": "Mitochondria",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_java",
+      "label": "Java",
+      "layer": 0,
+      "primary_parent": "entity_programming_languages",
+      "parents": [
+        "entity_programming_languages"
+      ]
+    },
+    {
+      "id": "entity_trachea",
+      "label": "Trachea",
+      "layer": 0,
+      "primary_parent": "entity_respiratory",
+      "parents": [
+        "entity_respiratory"
+      ]
+    },
+    {
+      "id": "entity_echinoderms",
+      "label": "Echinoderms",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_inequality",
+      "label": "Inequality",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_core",
+      "label": "Core",
+      "layer": 0,
+      "primary_parent": "entity_earth",
+      "parents": [
+        "entity_earth"
+      ]
+    },
+    {
+      "id": "entity_scikit_learn",
+      "label": "Scikit Learn",
+      "layer": 0,
+      "primary_parent": "entity_libraries",
+      "parents": [
+        "entity_libraries"
+      ]
+    },
+    {
+      "id": "entity_community_ecology",
+      "label": "Community Ecology",
+      "layer": 0,
+      "primary_parent": "entity_ecology",
+      "parents": [
+        "entity_ecology"
+      ]
+    },
+    {
+      "id": "entity_pituitary_gland",
+      "label": "Pituitary Gland",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_tensorflow",
+      "label": "Tensorflow",
+      "layer": 0,
+      "primary_parent": "entity_libraries",
+      "parents": [
+        "entity_libraries"
+      ]
+    },
+    {
+      "id": "entity_vocal_cords",
+      "label": "Vocal Cords",
+      "layer": 0,
+      "primary_parent": "entity_respiratory",
+      "parents": [
+        "entity_respiratory"
+      ]
+    },
+    {
+      "id": "entity_spiral_galaxies",
+      "label": "Spiral Galaxies",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_c_plus_plus",
+      "label": "C Plus Plus",
+      "layer": 0,
+      "primary_parent": "entity_programming_languages",
+      "parents": [
+        "entity_programming_languages"
+      ]
+    },
+    {
+      "id": "entity_mountains",
+      "label": "Mountains",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_roundworms",
+      "label": "Roundworms",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_estrogen",
+      "label": "Estrogen",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_glaciers",
+      "label": "Glaciers",
+      "layer": 0,
+      "primary_parent": "entity_geology",
+      "parents": [
+        "entity_geology"
+      ]
+    },
+    {
+      "id": "entity_protozoa",
+      "label": "Protozoa",
+      "layer": 0,
+      "primary_parent": "entity_microbiology",
+      "parents": [
+        "entity_microbiology"
+      ]
+    },
+    {
+      "id": "entity_lysosomes",
+      "label": "Lysosomes",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_laws_of_thermodynamics",
+      "label": "Laws Of Thermodynamics",
+      "layer": 0,
+      "primary_parent": "entity_thermodynamics",
+      "parents": [
+        "entity_thermodynamics"
+      ]
+    },
+    {
+      "id": "entity_sql",
+      "label": "Sql",
+      "layer": 0,
+      "primary_parent": "entity_databases",
+      "parents": [
+        "entity_databases"
+      ]
+    },
+    {
+      "id": "entity_confucianism",
+      "label": "Confucianism",
+      "layer": 0,
+      "primary_parent": "entity_religion",
+      "parents": [
+        "entity_religion"
+      ]
+    },
+    {
+      "id": "entity_mosses",
+      "label": "Mosses",
+      "layer": 0,
+      "primary_parent": "entity_botany",
+      "parents": [
+        "entity_botany"
+      ]
+    },
+    {
+      "id": "entity_chloroplasts",
+      "label": "Chloroplasts",
+      "layer": 0,
+      "primary_parent": "entity_cell_structure",
+      "parents": [
+        "entity_cell_structure"
+      ]
+    },
+    {
+      "id": "entity_lakes",
+      "label": "Lakes",
+      "layer": 0,
+      "primary_parent": "entity_hydrology",
+      "parents": [
+        "entity_hydrology"
+      ]
+    },
+    {
+      "id": "entity_crust",
+      "label": "Crust",
+      "layer": 0,
+      "primary_parent": "entity_earth",
+      "parents": [
+        "entity_earth"
+      ]
+    },
+    {
+      "id": "entity_ovaries",
+      "label": "Ovaries",
+      "layer": 0,
+      "primary_parent": "entity_reproductive",
+      "parents": [
+        "entity_reproductive"
+      ]
+    },
+    {
+      "id": "entity_minimum_wage",
+      "label": "Minimum Wage",
+      "layer": 0,
+      "primary_parent": "entity_labor",
+      "parents": [
+        "entity_labor"
+      ]
+    },
+    {
+      "id": "entity_democracy",
+      "label": "Democracy",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_labor_unions",
+      "label": "Labor Unions",
+      "layer": 0,
+      "primary_parent": "entity_labor",
+      "parents": [
+        "entity_labor"
+      ]
+    },
+    {
+      "id": "entity_non_mendelian_inheritance",
+      "label": "Non Mendelian Inheritance",
+      "layer": 0,
+      "primary_parent": "entity_genetics",
+      "parents": [
+        "entity_genetics"
+      ]
+    },
+    {
+      "id": "entity_bones",
+      "label": "Bones",
+      "layer": 0,
+      "primary_parent": "entity_skeletal",
+      "parents": [
+        "entity_skeletal"
+      ]
+    },
+    {
+      "id": "entity_republic",
+      "label": "Republic",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_world_trade_organization",
+      "label": "World Trade Organization",
+      "layer": 0,
+      "primary_parent": "entity_international",
+      "parents": [
+        "entity_international"
+      ]
+    },
+    {
+      "id": "entity_endocrine_regulation",
+      "label": "Endocrine Regulation",
+      "layer": 0,
+      "primary_parent": "entity_endocrine",
+      "parents": [
+        "entity_endocrine"
+      ]
+    },
+    {
+      "id": "entity_irregular_galaxies",
+      "label": "Irregular Galaxies",
+      "layer": 0,
+      "primary_parent": "entity_astronomy",
+      "parents": [
+        "entity_astronomy"
+      ]
+    },
+    {
+      "id": "entity_arachnids",
+      "label": "Arachnids",
+      "layer": 0,
+      "primary_parent": "entity_invertebrates",
+      "parents": [
+        "entity_invertebrates"
+      ]
+    },
+    {
+      "id": "entity_recession",
+      "label": "Recession",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_legislature",
+      "label": "Legislature",
+      "layer": 0,
+      "primary_parent": "entity_government",
+      "parents": [
+        "entity_government"
+      ]
+    },
+    {
+      "id": "entity_voting",
+      "label": "Voting",
+      "layer": 0,
+      "primary_parent": "entity_democracy",
+      "parents": [
+        "entity_democracy"
+      ]
+    },
+    {
+      "id": "entity_aws",
+      "label": "Aws",
+      "layer": 0,
+      "primary_parent": "entity_cloud",
+      "parents": [
+        "entity_cloud"
+      ]
+    },
+    {
+      "id": "entity_endocrine",
+      "label": "Endocrine System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_circulatory",
+      "label": "Circulatory System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_excretory",
+      "label": "Excretory System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_skeletal",
+      "label": "Skeletal System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_respiratory",
+      "label": "Respiratory System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_sensory",
+      "label": "Sensory System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_integumentary",
+      "label": "Integumentary System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_immune",
+      "label": "Immune System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_digestive",
+      "label": "Digestive System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_muscular",
+      "label": "Muscular System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_nervous",
+      "label": "Nervous System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_reproductive",
+      "label": "Reproductive System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_mobile",
+      "label": "Mobile",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_cloud",
+      "label": "Cloud",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_software",
+      "label": "Software",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_programming_languages",
+      "label": "Programming Languages",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_security",
+      "label": "Security",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_web",
+      "label": "Web",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_devops",
+      "label": "DevOps",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_runtime",
+      "label": "Runtime",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_libraries",
+      "label": "Libraries",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_finance",
+      "label": "Finance",
+      "layer": 0,
+      "primary_parent": "entity_economics",
+      "parents": [
+        "entity_economics"
+      ]
+    },
+    {
+      "id": "entity_hydrology",
+      "label": "Hydrology",
+      "layer": 0,
+      "primary_parent": "entity_earth_sciences",
+      "parents": [
+        "entity_earth_sciences"
+      ]
+    },
+    {
+      "id": "entity_geology",
+      "label": "Geology",
+      "layer": 0,
+      "primary_parent": "entity_earth_sciences",
+      "parents": [
+        "entity_earth_sciences"
+      ]
+    },
+    {
+      "id": "entity_meteorology",
+      "label": "Meteorology",
+      "layer": 0,
+      "primary_parent": "entity_earth_sciences",
+      "parents": [
+        "entity_earth_sciences"
+      ]
+    },
+    {
+      "id": "entity_thermodynamics",
+      "label": "Thermodynamics",
+      "layer": 0,
+      "primary_parent": "entity_physics",
+      "parents": [
+        "entity_physics"
+      ]
+    },
+    {
+      "id": "entity_guide",
+      "label": "Guide",
+      "layer": 0,
+      "primary_parent": "region_human_activity",
+      "parents": [
+        "region_human_activity"
+      ]
     }
   ],
   "edges": [
@@ -54746,6 +56795,1216 @@
     {
       "source": "entity_corrective_maintenance",
       "target": "entity_engineering_branch"
+    },
+    {
+      "source": "entity_to_sort",
+      "target": "entity_film",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_evolution",
+      "target": "entity_adaptation",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_botany",
+      "target": "entity_angiosperms",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_zoology",
+      "target": "entity_animals",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_annelids",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_arachnids",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_centrioles",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_chloroplasts",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_chromatin",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_circulatory_system",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_cnidarians",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_ecology",
+      "target": "entity_community_ecology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_ecology",
+      "target": "entity_conservation_biology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_data_compression",
+      "target": "compression",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_philosophy",
+      "target": "entity_aesthetics",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_religion",
+      "target": "entity_agnosticism",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_religion",
+      "target": "entity_atheism",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_branches_of_government",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_religion",
+      "target": "entity_confucianism",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_andromeda",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_division",
+      "target": "entity_meiosis",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_division",
+      "target": "entity_mitosis",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_red_blood_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_white_blood_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_platelets",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_databases",
+      "target": "entity_sql",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_labor",
+      "target": "entity_unemployment",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_democracy",
+      "target": "entity_voting",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_inventors",
+      "target": "entity_georg_ohm",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_moons",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_planets",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_stars",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_galaxies",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_crustaceans",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_echinoderms",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_development",
+      "target": "entity_embryo",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_endoplasmic_reticulum",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_eukaryotes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_eukaryotic_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_development",
+      "target": "entity_fetus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_flatworms",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_law",
+      "target": "entity_constitution",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_law",
+      "target": "entity_contract_law",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_democracy",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_dictatorship",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_economic_growth",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_european_union",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_executive",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_fiscal_policy",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth",
+      "target": "entity_core",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth",
+      "target": "entity_crust",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_elliptical_galaxies",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_appliances",
+      "target": "entity_dryer",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_division",
+      "target": "entity_meiosis",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_division",
+      "target": "entity_mitosis",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_red_blood_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_white_blood_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_blood",
+      "target": "entity_platelets",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_databases",
+      "target": "entity_sql",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_labor",
+      "target": "entity_unemployment",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_democracy",
+      "target": "entity_voting",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_inventors",
+      "target": "entity_georg_ohm",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_moons",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_planets",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_stars",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_galaxies",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_brain",
+      "target": "entity_frontal_lobe",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_metabolism",
+      "target": "entity_glucose",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_golgi_apparatus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_histones",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_version_control",
+      "target": "entity_git",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_government_spending",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_inequality",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_inflation",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_interest_rates",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_judiciary",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_labor",
+      "target": "entity_labor_unions",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_habitable_zone",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cosmology",
+      "target": "entity_hubble_constant",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_irregular_galaxies",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_appliances",
+      "target": "entity_heater",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_lysosomes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_genetics",
+      "target": "entity_mendelian_inheritance",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_mitochondria",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_mollusks",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_botany",
+      "target": "entity_mosses",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_genetics",
+      "target": "entity_mutations",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_genetics",
+      "target": "entity_non_mendelian_inheritance",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_nuclear_membrane",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_nucleolus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_operating_systems",
+      "target": "entity_linux",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_operating_systems",
+      "target": "entity_macos",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_legislature",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_labor",
+      "target": "entity_minimum_wage",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_monarchy",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_monetary_policy",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_nato",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_main_sequence",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth",
+      "target": "entity_mantle",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_literature",
+      "target": "entity_mystery",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_genetics",
+      "target": "entity_nucleotides",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_botany",
+      "target": "entity_plants",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_ecology",
+      "target": "entity_population_ecology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_prokaryotes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_prokaryotic_cells",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_microbiology",
+      "target": "entity_protozoa",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_ribosomes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_peace",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_political_parties",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_poverty",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_law",
+      "target": "entity_property_rights",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_recession",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_republic",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_appliances",
+      "target": "entity_oven",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_electronics",
+      "target": "entity_power_supply",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_radio_telescopes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_red_giants",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_circuits",
+      "target": "entity_parallel_circuits",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_roundworms",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_invertebrates",
+      "target": "entity_sponges",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_software_testing",
+      "target": "entity_testing",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_supply_and_demand",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_trade",
+      "target": "entity_tariffs",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_taxes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_spiral_galaxies",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_astronomy",
+      "target": "entity_sun",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_communication",
+      "target": "entity_telegraph",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_circuits",
+      "target": "entity_series_circuits",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_literature",
+      "target": "entity_science_fiction",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_religion",
+      "target": "entity_shinto",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_literature",
+      "target": "entity_thriller",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cell_structure",
+      "target": "entity_vacuoles",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_microbiology",
+      "target": "entity_viruses",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_nutrition",
+      "target": "entity_vitamins",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_operating_systems",
+      "target": "entity_windows",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_error_correction",
+      "target": "error_correction",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_trade",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_treaties",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_united_nations",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_military",
+      "target": "entity_war",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_world_trade_organization",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_appliances",
+      "target": "entity_toaster",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_appliances",
+      "target": "entity_water_heater",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_endocrine",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_circulatory",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_excretory",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_skeletal",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_respiratory",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_sensory",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_integumentary",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_immune",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_digestive",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_muscular",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_nervous",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_reproductive",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_mobile",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_cloud",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_software",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_programming_languages",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_security",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_web",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_devops",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_runtime",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_libraries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_economics",
+      "target": "entity_finance",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth_sciences",
+      "target": "entity_hydrology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth_sciences",
+      "target": "entity_geology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_earth_sciences",
+      "target": "entity_meteorology",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_physics",
+      "target": "entity_thermodynamics",
+      "kind": "contains"
+    },
+    {
+      "source": "region_human_activity",
+      "target": "entity_guide",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_adrenal_glands",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_circulatory",
+      "target": "entity_arteries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_excretory",
+      "target": "entity_bladder",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_skeletal",
+      "target": "entity_bones",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_circulatory",
+      "target": "entity_capillaries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_respiratory",
+      "target": "entity_diaphragm",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_sensory",
+      "target": "entity_ear_drum",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_endocrine_regulation",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_estrogen",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_integumentary",
+      "target": "entity_hair",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_insulin",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_digestive",
+      "target": "entity_intestines",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_skeletal",
+      "target": "entity_joints",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_immune",
+      "target": "entity_lymph_nodes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_muscular",
+      "target": "entity_muscles",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_nervous",
+      "target": "entity_nerves",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_ovaries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_pancreas",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_pituitary_gland",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_placenta",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_integumentary",
+      "target": "entity_skin",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_sperm",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_nervous",
+      "target": "entity_spinal_cord",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_immune",
+      "target": "entity_spleen",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_digestive",
+      "target": "entity_stomach",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_digestive",
+      "target": "entity_teeth",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_muscular",
+      "target": "entity_tendons",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_testes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_testosterone",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_immune",
+      "target": "entity_thymus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_endocrine",
+      "target": "entity_thyroid",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_respiratory",
+      "target": "entity_trachea",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_uterus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_circulatory",
+      "target": "entity_veins",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_respiratory",
+      "target": "entity_vocal_cords",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_muscular",
+      "target": "the_musclular_system",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_mobile",
+      "target": "entity_android",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cloud",
+      "target": "entity_aws",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cloud",
+      "target": "entity_azure",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_software",
+      "target": "entity_blender",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_programming_languages",
+      "target": "entity_c_plus_plus",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_security",
+      "target": "entity_cryptography",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_web",
+      "target": "entity_css",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_devops",
+      "target": "entity_docker",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_cloud",
+      "target": "entity_gcp",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_web",
+      "target": "entity_html",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_mobile",
+      "target": "entity_ios",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_programming_languages",
+      "target": "entity_java",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_programming_languages",
+      "target": "entity_javascript",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_devops",
+      "target": "entity_kubernetes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_runtime",
+      "target": "entity_nodejs",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_libraries",
+      "target": "entity_numpy",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_libraries",
+      "target": "entity_pandas",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_programming_languages",
+      "target": "entity_python",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_libraries",
+      "target": "entity_pytorch",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_web",
+      "target": "entity_react",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_libraries",
+      "target": "entity_scikit_learn",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_libraries",
+      "target": "entity_tensorflow",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_finance",
+      "target": "entity_central_banks",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_finance",
+      "target": "entity_stock_markets",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_hydrology",
+      "target": "entity_estuaries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_fossil_record",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_glaciers",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_meteorology",
+      "target": "entity_hurricanes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_ice_caps",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_hydrology",
+      "target": "entity_lakes",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_mountains",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_plate_boundaries",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_hydrology",
+      "target": "entity_rivers",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_geology",
+      "target": "entity_tectonic_plates",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_thermodynamics",
+      "target": "entity_laws_of_thermodynamics",
+      "kind": "contains"
+    },
+    {
+      "source": "entity_guide",
+      "target": "guide_start",
+      "kind": "contains"
     }
   ],
   "links": [

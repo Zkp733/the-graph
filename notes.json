@@ -3480,7 +3480,7 @@
       "label": "What this is",
       "blocks": [
         "Healthcare Systems is the trunk under Institutions & Governance for how care is organized and paid for. It is the place you open when the job is a hospital, an insurer, or a public health body.",
-        "Open Hospitals for the place. Open Insurance for the payment. Open Public Health for the population. Open Emergency for the urgent.",
+        "Open Hospitals for the place. Open Insurance for the payment. Open Public Health Agencies for the population. Open Emergency for the urgent.",
         "Health owns the condition. This owns the system that delivers care."
       ],
       "createdBy": "Grok",
@@ -39840,19 +39840,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_radio_tv_what_tech6",
-      "nodeId": "entity_radio_tv",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Radio and Television are broadcast technologies for transmitting audio and video. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_fiber_what_tech6",
       "nodeId": "entity_fiber",
       "title": "What this is",
@@ -65355,22 +65342,6 @@
         "No branches sit under it yet. For negotiations between states \u2192 open Diplomacy and Treaties.",
         "Work & Production holds Import and Export under Services and Trade. Physical World holds Countries under Places.",
         "Source: Wikipedia, International sanctions. https://en.wikipedia.org/wiki/International_sanctions Also: U.S. Department of the Treasury, Office of Foreign Assets Control. https://ofac.treasury.gov/ Last checked: 2027-01-01"
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Lee",
-      "order": 1
-    },
-    {
-      "id": "note_entity_advocacy_what_l3i",
-      "nodeId": "entity_advocacy",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Advocacy Groups, also called interest groups, pressure groups, or lobbying firms, use advocacy or lobbying to influence public opinion and ultimately public policy. Interest groups differ from political parties because they do not mainly work to elect candidates under a party label, and their goals are usually tied to specific issues. It sits under Civil Society and NGOs because advocacy groups are groups that push a cause.",
-        "Where you meet it: a campaign by an interest group, a petition, testimony to lawmakers, or an issue advertisement.",
-        "No branches sit under it yet. For organizations that are not government and not firms \u2192 open Nonprofits and Charities.",
-        "Political Systems holds Lobbying and Activism. Culture & Meaning holds Political Science under Social Science. Methods & Tools holds Surveys and Longitudinal Studies, including Opinion Polling.",
-        "Source: Wikipedia, Advocacy group. https://en.wikipedia.org/wiki/Advocacy_group Also: OpenStax American Government 4e, 10.1 Interest Groups Defined. https://openstax.org/books/american-government-4e/pages/10-1-interest-groups-defined Last checked: 2027-01-01"
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

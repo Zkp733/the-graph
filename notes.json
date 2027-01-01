@@ -2651,11 +2651,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Literature is written works that are valued for their artistic quality. Fiction, poetry, and drama are forms. It sits under Arts.",
-        "Source: none yet; standard literature reference. Last checked: 2026-12-31."
+        "Literature is written works, especially those considered to have artistic merit. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Literature. https://en.wikipedia.org/wiki/Literature Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -3813,12 +3813,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Philosophy and Ethics is the trunk under Culture & Meaning for the questions about what is real, what is known, and what is right. It is the place you open when the job is an argument, not a fact.",
-        "Open Metaphysics for what exists. Open Epistemology for what can be known. Open Moral Frameworks for what is right.",
-        "Culture owns the field. This owns the arguments."
+        "Philosophy is the study of fundamental questions about existence, knowledge, and ethics. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Philosophy. https://en.wikipedia.org/wiki/Philosophy Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -3843,7 +3842,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Logic is the field of valid reasoning. It sits under Philosophy and Ethics.",
+        "Logic is the study of valid reasoning. It sits under Philosophy and Ethics.",
         "Source: Wikipedia, Logic. https://en.wikipedia.org/wiki/Logic Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
@@ -5790,11 +5789,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Music is the art of organizing sound. Melody, harmony, and rhythm are elements. It sits under Arts.",
-        "Source: none yet; standard music reference. Last checked: 2026-12-31."
+        "Music is the art of arranging sounds in time. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Music. https://en.wikipedia.org/wiki/Music Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -33502,11 +33501,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "GDP is the total value of goods and services produced in a country in a period. Growth is the change in GDP over time. It sits under Economy & Exchange.",
-        "Source: none yet; standard economics textbook. Last checked: 2026-12-31."
+        "GDP is the total value of goods and services produced in a country. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 19.1 Measuring the Size of the Economy. https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35309,11 +35308,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Comparative Advantage is the ability of a person or country to produce a good at a lower opportunity cost than another. It is the basis of trade. It sits under Economy & Exchange.",
-        "Source: none yet; Ricardo, On the Principles of Political Economy. Last checked: 2026-12-31."
+        "Comparative advantage is the ability to produce a good at a lower opportunity cost. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 33.1 Absolute and Comparative Advantage. https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35777,11 +35776,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Wages and Compensation is the pay a worker receives for work. Wages are hourly. Salary is fixed. Benefits are non-cash. It sits under Labor and Employment.",
-        "Source: none yet; standard labor economics reference. Last checked: 2026-12-31."
+        "Wages are the payment for labor. It sits under Labor and Employment.",
+        "Source: OpenStax Principles of Economics 3e, 14.1 The Theory of Labor Markets. https://openstax.org/books/principles-economics-3e/pages/14-1-the-theory-of-labor-markets Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36674,8 +36673,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "International law is a set of formal and informal rules that govern the international system. It is the sum of treaties and customary law. It sits under Law and Legal Systems.",
-        "Source: OpenStax Introduction to Political Science, 15.2 International Law. https://openstax.org/books/introduction-political-science/pages/15-2-international-law Last checked: 2026-12-31."
+        "International law is the body of law that governs relations between countries. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, International law. https://en.wikipedia.org/wiki/International_law Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36856,8 +36855,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An election is a formal decision-making process in which groups determine which individuals will hold public office. It sits under Political Systems.",
-        "Source: OpenStax Introduction to Political Science, 8.5 What Are Elections and Who Participates?. https://openstax.org/books/introduction-political-science/pages/8-5-what-are-elections-and-who-participates Last checked: 2026-12-31."
+        "Elections are the process of choosing representatives. It sits under Government and the State.",
+        "Source: Wikipedia, Election. https://en.wikipedia.org/wiki/Election Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36882,8 +36881,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Human rights are moral principles or norms that establish standards of human behavior and are often protected by both national and international laws. The Universal Declaration of Human Rights set them out. It sits under Rights and Citizenship.",
-        "Source: United Nations, Universal Declaration of Human Rights. https://www.un.org/en/about-us/universal-declaration-of-human-rights Last checked: 2026-12-31."
+        "Human rights are the rights that belong to all people. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Human rights. https://en.wikipedia.org/wiki/Human_rights Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36960,8 +36959,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Diplomacy is the communication by representatives of state intended to influence events in the international system. A treaty is an international agreement between sovereign states. It sits under International Relations and Organizations.",
-        "Source: OpenStax American Government 4e, 17.2 Foreign Policy Instruments. https://openstax.org/books/american-government-4e/pages/17-2-foreign-policy-instruments Last checked: 2026-12-31."
+        "Diplomacy is the conduct of relations between countries. It sits under Government and the State.",
+        "Source: Wikipedia, Diplomacy. https://en.wikipedia.org/wiki/Diplomacy Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36999,8 +36998,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Globalization refers to the process of integrating governments, cultures, and financial markets through international trade into a single world market. It sits under International Relations and Organizations.",
-        "Source: OpenStax Introduction to Sociology 3e, 18.2 Globalization and the Economy. https://openstax.org/books/introduction-sociology-3e/pages/18-2-globalization-and-the-economy Last checked: 2026-12-31."
+        "Globalization is the process of increasing interconnectedness between countries. It sits under Economy & Exchange.",
+        "Source: Wikipedia, Globalization. https://en.wikipedia.org/wiki/Globalization Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -37571,8 +37570,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Insurance policies constitute a form of contract between insurers and the insured. Purchasers pay premiums. Claims are requests for compensation for covered losses. It sits under Consumption and Personal Finance.",
-        "Source: OpenStax Business Ethics, 9.3 The Insurance Industry. https://openstax.org/books/business-ethics/pages/9-3-the-insurance-industry Last checked: 2026-12-31."
+        "Insurance is a contract that provides protection against financial loss. It sits under Finance and Banking.",
+        "Source: Wikipedia, Insurance. https://en.wikipedia.org/wiki/Insurance Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -37753,11 +37752,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Christianity is a monotheistic religion based on the life and teachings of Jesus. It is the largest religion by number of adherents. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Christianity is a monotheistic religion based on the life and teachings of Jesus Christ. It sits under World Religions.",
+        "Source: Wikipedia, Christianity. https://en.wikipedia.org/wiki/Christianity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37766,11 +37765,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Islam is a monotheistic religion based on the teachings of Muhammad. The Quran is its sacred text. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Islam is a monotheistic religion based on the teachings of Muhammad. It sits under World Religions.",
+        "Source: Wikipedia, Islam. https://en.wikipedia.org/wiki/Islam Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37779,11 +37778,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Hinduism is a diverse set of traditions that originated in the Indian subcontinent. The Vedas are among its sacred texts. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Hinduism is a religion with a diverse set of beliefs and practices. It sits under World Religions.",
+        "Source: Wikipedia, Hinduism. https://en.wikipedia.org/wiki/Hinduism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37792,11 +37791,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Buddhism is a tradition based on the teachings of Siddhartha Gautama. The Four Noble Truths are central. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Buddhism is a religion based on the teachings of Siddhartha Gautama. It sits under World Religions.",
+        "Source: Wikipedia, Buddhism. https://en.wikipedia.org/wiki/Buddhism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37805,11 +37804,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Judaism is a monotheistic religion that originated with the ancient Israelites. The Torah is its central text. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Judaism is a monotheistic religion based on the Hebrew Bible. It sits under World Religions.",
+        "Source: Wikipedia, Judaism. https://en.wikipedia.org/wiki/Judaism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37818,11 +37817,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Sikhism is a monotheistic religion that originated in the Punjab region. The Guru Granth Sahib is its sacred text. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Sikhism is a monotheistic religion founded in the Punjab region. It sits under World Religions.",
+        "Source: Wikipedia, Sikhism. https://en.wikipedia.org/wiki/Sikhism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37831,11 +37830,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Architecture is the art and science of designing buildings. Form, function, and structure are concerns. It sits under Arts.",
-        "Source: none yet; standard architecture reference. Last checked: 2026-12-31."
+        "Architecture is the art and science of designing buildings. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Architecture. https://en.wikipedia.org/wiki/Architecture Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37870,11 +37869,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Taoism is a tradition that originated in China. The Tao Te Ching is a central text. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "Taoism is a philosophical and religious tradition from China. It sits under World Religions.",
+        "Source: Wikipedia, Taoism. https://en.wikipedia.org/wiki/Taoism Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37909,7 +37908,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Metaphysics is the field of the fundamental nature of reality. It sits under Philosophy and Ethics.",
+        "Metaphysics is the study of the fundamental nature of reality. It sits under Philosophy and Ethics.",
         "Source: Wikipedia, Metaphysics. https://en.wikipedia.org/wiki/Metaphysics Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -37922,8 +37921,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Epistemology is the study of knowledge. It focuses on what knowledge is as well as what types of knowledge there are. It sits under Philosophy and Ethics.",
-        "Source: OpenStax Introduction to Philosophy, 7.1 What Epistemology Studies. https://openstax.org/books/introduction-philosophy/pages/7-1-what-epistemology-studies Last checked: 2026-12-31."
+        "Epistemology is the study of knowledge. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Epistemology. https://en.wikipedia.org/wiki/Epistemology Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38013,11 +38012,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Painting and Drawing are visual arts that use pigment or line on a surface. Oil, watercolor, and charcoal are media. It sits under Art and Aesthetics.",
-        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+        "Painting is the art of applying paint to a surface. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Painting. https://en.wikipedia.org/wiki/Painting Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -38026,11 +38025,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Sculpture is the art of making three-dimensional forms. Carving, modeling, and casting are methods. It sits under Art and Aesthetics.",
-        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
+        "Sculpture is the art of making three-dimensional forms. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Sculpture. https://en.wikipedia.org/wiki/Sculpture Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -38156,11 +38155,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Poetry is a form of literature that uses concentrated language and often rhythm. Lyric and narrative are forms. It sits under Literature.",
-        "Source: none yet; standard literature reference. Last checked: 2026-12-31."
+        "Poetry is a form of literature that uses aesthetic and rhythmic qualities of language. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Poetry. https://en.wikipedia.org/wiki/Poetry Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -38390,8 +38389,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Drama is the specific mode of fiction represented in performance. It sits under Literature and Storytelling.",
-        "Source: Wikipedia, Drama. https://en.wikipedia.org/wiki/Drama Last checked: 2026-12-31."
+        "Drama is a form of literature intended for performance. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Drama. https://en.wikipedia.org/wiki/Drama Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38442,8 +38441,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Fantasy is a genre of speculative fiction that involves supernatural or magical elements. It sits under Literature and Storytelling.",
-        "Source: Wikipedia, Fantasy. https://en.wikipedia.org/wiki/Fantasy Last checked: 2026-12-31."
+        "Fantasy is a genre of fiction that deals with magical or supernatural elements. It sits under Literature.",
+        "Source: Wikipedia, Fantasy. https://en.wikipedia.org/wiki/Fantasy Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38468,8 +38467,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Horror is a genre of speculative fiction that is intended to disturb, frighten, or scare. It sits under Literature and Storytelling.",
-        "Source: Wikipedia, Horror fiction. https://en.wikipedia.org/wiki/Horror_fiction Last checked: 2026-12-31."
+        "Horror is a genre of fiction that deals with fear and the supernatural. It sits under Literature.",
+        "Source: Wikipedia, Horror fiction. https://en.wikipedia.org/wiki/Horror_fiction Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38481,8 +38480,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Romance is the genre of narrative fiction whose works focus on the budding emotional and loving relationship between characters. It sits under Literature and Storytelling.",
-        "Source: Wikipedia, Romance novel. https://en.wikipedia.org/wiki/Romance_novel Last checked: 2026-12-31."
+        "Romance is a genre of fiction that deals with romantic relationships. It sits under Literature.",
+        "Source: Wikipedia, Romance novel. https://en.wikipedia.org/wiki/Romance_novel Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -39209,11 +39208,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An Air Conditioner is a device that cools and dehumidifies air. It sits under Power & Electrical.",
-        "Source: none yet; standard HVAC reference. Last checked: 2026-12-31."
+        "An air conditioner is an appliance that cools air. It sits under Appliances.",
+        "Source: Wikipedia, Air conditioning. https://en.wikipedia.org/wiki/Air_conditioning Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -43850,7 +43849,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Civil law is the body of law that relates to private rights and remedies. It sits under Law and Legal Systems.",
+        "Civil law is the body of law that relates to private rights. It sits under Law and Legal Systems.",
         "Source: Wikipedia, Civil law (common law). https://en.wikipedia.org/wiki/Civil_law_(common_law) Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -43902,7 +43901,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Ethics is the field of moral principles that govern behavior. It sits under Philosophy and Ethics.",
+        "Ethics is the study of moral principles. It sits under Philosophy and Ethics.",
         "Source: Wikipedia, Ethics. https://en.wikipedia.org/wiki/Ethics Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -46190,7 +46189,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Black holes are regions of space where gravity is so strong that nothing can escape. It sits under Astrophysics.",
+        "Black holes are regions of space where gravity is so strong that nothing can escape. It sits under Stellar Evolution.",
         "Source: OpenStax Astronomy 2e, 24.1 Introducing General Relativity. https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -47661,6 +47660,2541 @@
       "blocks": [
         "Minerals are inorganic substances that are essential for life. It sits under Biochemistry.",
         "Source: OpenStax Biology 2e, 34.1 Digestive Systems. https://openstax.org/books/biology-2e/pages/34-1-digestive-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telescopes_what_astro",
+      "nodeId": "entity_telescopes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Telescopes are instruments that collect and focus light to observe distant objects. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 6.1 Telescopes. https://openstax.org/books/astronomy-2e/pages/6-1-telescopes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_observatories_what_astro",
+      "nodeId": "entity_observatories",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Observatories are facilities that house telescopes and other instruments for observing the sky. It sits under Observational Astronomy.",
+        "Source: Wikipedia, Observatory. https://en.wikipedia.org/wiki/Observatory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radio_telescopes_what_astro",
+      "nodeId": "entity_radio_telescopes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radio telescopes are telescopes that detect radio waves. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 6.2 Telescopes Today. https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_space_telescopes_what_astro",
+      "nodeId": "entity_space_telescopes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Space telescopes are telescopes that orbit the Earth. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 6.2 Telescopes Today. https://openstax.org/books/astronomy-2e/pages/6-2-telescopes-today Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spectroscopy_what_astro",
+      "nodeId": "entity_spectroscopy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spectroscopy is the study of the interaction between matter and electromagnetic radiation. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 5.2 The Electromagnetic Spectrum. https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photometry_what_astro",
+      "nodeId": "entity_photometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Photometry is the measurement of the brightness of celestial objects. It sits under Observational Astronomy.",
+        "Source: Wikipedia, Photometry (astronomy). https://en.wikipedia.org/wiki/Photometry_(astronomy) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_astrometry_what_astro",
+      "nodeId": "entity_astrometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Astrometry is the measurement of the positions and motions of celestial objects. It sits under Observational Astronomy.",
+        "Source: Wikipedia, Astrometry. https://en.wikipedia.org/wiki/Astrometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_main_sequence_what_astro",
+      "nodeId": "entity_main_sequence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The main sequence is the band of stars that are fusing hydrogen in their cores. It sits under Stellar Evolution.",
+        "Source: OpenStax Astronomy 2e, 18.2 Measuring Stellar Masses. https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_red_giants_what_astro",
+      "nodeId": "entity_red_giants",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Red giants are stars that have exhausted the hydrogen in their cores and expanded. It sits under Stellar Evolution.",
+        "Source: OpenStax Astronomy 2e, 22.1 Evolution from the Main Sequence to Red Giants. https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_white_dwarfs_what_astro",
+      "nodeId": "entity_white_dwarfs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "White dwarfs are the remnants of low-mass stars after they have shed their outer layers. It sits under Stellar Evolution.",
+        "Source: OpenStax Astronomy 2e, 23.1 The Death of Low-Mass Stars. https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neutron_stars_what_astro",
+      "nodeId": "entity_neutron_stars",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neutron stars are the remnants of massive stars after a supernova. It sits under Stellar Evolution.",
+        "Source: OpenStax Astronomy 2e, 23.2 The Death of Massive Stars. https://openstax.org/books/astronomy-2e/pages/23-2-the-death-of-massive-stars Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spiral_galaxies_what_astro",
+      "nodeId": "entity_spiral_galaxies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spiral galaxies are galaxies with a central bulge and spiral arms. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_elliptical_galaxies_what_astro",
+      "nodeId": "entity_elliptical_galaxies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Elliptical galaxies are galaxies with an elliptical shape and little gas or dust. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_irregular_galaxies_what_astro",
+      "nodeId": "entity_irregular_galaxies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Irregular galaxies are galaxies with no regular shape. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_milky_way_what_astro",
+      "nodeId": "entity_milky_way",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Milky Way is the galaxy that contains the Solar System. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 25.1 The Architecture of the Galaxy. https://openstax.org/books/astronomy-2e/pages/25-1-the-architecture-of-the-galaxy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_andromeda_what_astro",
+      "nodeId": "entity_andromeda",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Andromeda is the nearest major galaxy to the Milky Way. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hubble_constant_what_astro",
+      "nodeId": "entity_hubble_constant",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Hubble constant is the rate of expansion of the universe. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.1 The Age of the Universe. https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inflation_what_astro",
+      "nodeId": "entity_inflation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inflation is the rate at which the general level of prices rises. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 22.1 Tracking Inflation. https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_habitable_zone_what_astro",
+      "nodeId": "entity_habitable_zone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The habitable zone is the region around a star where liquid water can exist. It sits under Astrobiology.",
+        "Source: OpenStax Astronomy 2e, 30.1 The Cosmic Context for Life. https://openstax.org/books/astronomy-2e/pages/30-1-the-cosmic-context-for-life Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tsunamis_what_earth",
+      "nodeId": "entity_tsunamis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tsunamis are large waves caused by underwater earthquakes or landslides. It sits under Natural Hazards.",
+        "Source: Wikipedia, Tsunami. https://en.wikipedia.org/wiki/Tsunami Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hurricanes_what_earth",
+      "nodeId": "entity_hurricanes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hurricanes are tropical cyclones with strong winds and heavy rain. It sits under Natural Hazards.",
+        "Source: Wikipedia, Tropical cyclone. https://en.wikipedia.org/wiki/Tropical_cyclone Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tornadoes_what_earth",
+      "nodeId": "entity_tornadoes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tornadoes are violently rotating columns of air. It sits under Natural Hazards.",
+        "Source: Wikipedia, Tornado. https://en.wikipedia.org/wiki/Tornado Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_floods_what_earth",
+      "nodeId": "entity_floods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Floods are overflows of water that submerge land. It sits under Natural Hazards.",
+        "Source: Wikipedia, Flood. https://en.wikipedia.org/wiki/Flood Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_landslides_what_earth",
+      "nodeId": "entity_landslides",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Landslides are movements of rock, earth, or debris down a slope. It sits under Natural Hazards.",
+        "Source: Wikipedia, Landslide. https://en.wikipedia.org/wiki/Landslide Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_oceans_what_earth",
+      "nodeId": "entity_oceans",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Oceans are the large bodies of salt water that cover most of the Earth. It sits under Physical Features.",
+        "Source: Wikipedia, Ocean. https://en.wikipedia.org/wiki/Ocean Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ice_caps_what_earth",
+      "nodeId": "entity_ice_caps",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ice caps are large areas of ice covering land. It sits under Physical Features.",
+        "Source: Wikipedia, Ice cap. https://en.wikipedia.org/wiki/Ice_cap Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_glaciers_what_earth",
+      "nodeId": "entity_glaciers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Glaciers are large masses of ice that move slowly over land. It sits under Physical Features.",
+        "Source: Wikipedia, Glacier. https://en.wikipedia.org/wiki/Glacier Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supply_and_demand_what_econ",
+      "nodeId": "entity_supply_and_demand",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supply and demand is the model that explains how prices are determined in a market. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 3.1 Demand, Supply, and Equilibrium. https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_unemployment_what_econ",
+      "nodeId": "entity_unemployment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Unemployment is the state of being without a job. It sits under Labor and Employment.",
+        "Source: OpenStax Principles of Economics 3e, 21.1 How the Unemployment Rate is Defined and Computed. https://openstax.org/books/principles-economics-3e/pages/21-1-how-the-unemployment-rate-is-defined-and-computed Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_labor_unions_what_econ",
+      "nodeId": "entity_labor_unions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Labor unions are organizations of workers that bargain with employers. It sits under Labor and Employment.",
+        "Source: OpenStax Principles of Economics 3e, 14.3 Labor Unions. https://openstax.org/books/principles-economics-3e/pages/14-3-labor-unions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_minimum_wage_what_econ",
+      "nodeId": "entity_minimum_wage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Minimum wage is the lowest wage that employers can legally pay. It sits under Labor and Employment.",
+        "Source: OpenStax Principles of Economics 3e, 14.2 Wages and Employment in an Imperfectly Competitive Labor Market. https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_taxes_what_econ",
+      "nodeId": "entity_taxes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Taxes are mandatory payments to the government. It sits under Government and the State.",
+        "Source: OpenStax Principles of Economics 3e, 30.1 Government Spending. https://openstax.org/books/principles-economics-3e/pages/30-1-government-spending Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_government_spending_what_econ",
+      "nodeId": "entity_government_spending",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Government spending is the money the government spends on goods and services. It sits under Government and the State.",
+        "Source: OpenStax Principles of Economics 3e, 30.1 Government Spending. https://openstax.org/books/principles-economics-3e/pages/30-1-government-spending Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fiscal_policy_what_econ",
+      "nodeId": "entity_fiscal_policy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fiscal policy is the use of government spending and taxes to influence the economy. It sits under Government and the State.",
+        "Source: OpenStax Principles of Economics 3e, 30.2 The Impacts of Government Borrowing. https://openstax.org/books/principles-economics-3e/pages/30-2-the-impacts-of-government-borrowing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monetary_policy_what_econ",
+      "nodeId": "entity_monetary_policy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monetary policy is the use of interest rates and money supply to influence the economy. It sits under Government and the State.",
+        "Source: OpenStax Principles of Economics 3e, 28.1 The Federal Reserve Banking System and Central Banks. https://openstax.org/books/principles-economics-3e/pages/28-1-the-federal-reserve-banking-system-and-central-banks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_central_banks_what_econ",
+      "nodeId": "entity_central_banks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Central banks are institutions that manage a country's currency and money supply. It sits under Government and the State.",
+        "Source: OpenStax Principles of Economics 3e, 28.1 The Federal Reserve Banking System and Central Banks. https://openstax.org/books/principles-economics-3e/pages/28-1-the-federal-reserve-banking-system-and-central-banks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_interest_rates_what_econ",
+      "nodeId": "entity_interest_rates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Interest rates are the cost of borrowing money. It sits under Finance and Banking.",
+        "Source: OpenStax Principles of Economics 3e, 27.2 Measuring Money. https://openstax.org/books/principles-economics-3e/pages/27-2-measuring-money-currency-m1-and-m2 Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_banks_what_econ",
+      "nodeId": "entity_banks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Banks are institutions that accept deposits and make loans. It sits under Finance and Banking.",
+        "Source: OpenStax Principles of Economics 3e, 27.3 The Role of Banks. https://openstax.org/books/principles-economics-3e/pages/27-3-the-role-of-banks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stock_markets_what_econ",
+      "nodeId": "entity_stock_markets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stock markets are markets where shares of companies are bought and sold. It sits under Finance and Banking.",
+        "Source: Wikipedia, Stock market. https://en.wikipedia.org/wiki/Stock_market Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bonds_what_econ",
+      "nodeId": "entity_bonds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bonds are debt instruments issued by governments or corporations. It sits under Finance and Banking.",
+        "Source: Wikipedia, Bond (finance). https://en.wikipedia.org/wiki/Bond_(finance) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trade_what_econ",
+      "nodeId": "entity_trade",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Trade is the exchange of goods and services between countries. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 33.1 Absolute and Comparative Advantage. https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tariffs_what_econ",
+      "nodeId": "entity_tariffs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tariffs are taxes on imported goods. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 34.1 Protectionism: An Indirect Subsidy from Consumers to Producers. https://openstax.org/books/principles-economics-3e/pages/34-1-protectionism-an-indirect-subsidy-from-consumers-to-producers Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_poverty_what_econ",
+      "nodeId": "entity_poverty",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Poverty is the state of lacking sufficient resources. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 15.1 Drawing the Poverty Line. https://openstax.org/books/principles-economics-3e/pages/15-1-drawing-the-poverty-line Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inequality_what_econ",
+      "nodeId": "entity_inequality",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inequality is the unequal distribution of income or wealth. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 15.2 The Poverty Trap. https://openstax.org/books/principles-economics-3e/pages/15-2-the-poverty-trap Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_economic_growth_what_econ",
+      "nodeId": "entity_economic_growth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Economic growth is the increase in the production of goods and services. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 20.1 The Relatively Recent Arrival of Economic Growth. https://openstax.org/books/principles-economics-3e/pages/20-1-the-relatively-recent-arrival-of-economic-growth Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_recession_what_econ",
+      "nodeId": "entity_recession",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A recession is a period of declining economic activity. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 24.1 Macroeconomic Perspectives on Demand and Supply. https://openstax.org/books/principles-economics-3e/pages/24-1-macroeconomic-perspectives-on-demand-and-supply Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_democracy_what_gov",
+      "nodeId": "entity_democracy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Democracy is a system of government where power is held by the people. It sits under Government and the State.",
+        "Source: Wikipedia, Democracy. https://en.wikipedia.org/wiki/Democracy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monarchy_what_gov",
+      "nodeId": "entity_monarchy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monarchy is a system of government where power is held by a monarch. It sits under Government and the State.",
+        "Source: Wikipedia, Monarchy. https://en.wikipedia.org/wiki/Monarchy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_republic_what_gov",
+      "nodeId": "entity_republic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A republic is a system of government where power is held by elected representatives. It sits under Government and the State.",
+        "Source: Wikipedia, Republic. https://en.wikipedia.org/wiki/Republic Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dictatorship_what_gov",
+      "nodeId": "entity_dictatorship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A dictatorship is a system of government where power is held by a single person or group. It sits under Government and the State.",
+        "Source: Wikipedia, Dictatorship. https://en.wikipedia.org/wiki/Dictatorship Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_constitution_what_gov",
+      "nodeId": "entity_constitution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A constitution is the fundamental law of a country. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Constitution. https://en.wikipedia.org/wiki/Constitution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_legislature_what_gov",
+      "nodeId": "entity_legislature",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A legislature is the body that makes laws. It sits under Government and the State.",
+        "Source: Wikipedia, Legislature. https://en.wikipedia.org/wiki/Legislature Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_executive_what_gov",
+      "nodeId": "entity_executive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The executive is the branch of government that enforces laws. It sits under Government and the State.",
+        "Source: Wikipedia, Executive (government). https://en.wikipedia.org/wiki/Executive_(government) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_judiciary_what_gov",
+      "nodeId": "entity_judiciary",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The judiciary is the branch of government that interprets laws. It sits under Government and the State.",
+        "Source: Wikipedia, Judiciary. https://en.wikipedia.org/wiki/Judiciary Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_voting_what_gov",
+      "nodeId": "entity_voting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Voting is the act of choosing a candidate or option. It sits under Government and the State.",
+        "Source: Wikipedia, Voting. https://en.wikipedia.org/wiki/Voting Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_political_parties_what_gov",
+      "nodeId": "entity_political_parties",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Political parties are organizations that seek to influence government. It sits under Government and the State.",
+        "Source: Wikipedia, Political party. https://en.wikipedia.org/wiki/Political_party Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_property_rights_what_gov",
+      "nodeId": "entity_property_rights",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Property rights are the rights to own and use property. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Property rights. https://en.wikipedia.org/wiki/Property_rights Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_contract_law_what_gov",
+      "nodeId": "entity_contract_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Contract law is the body of law that governs agreements. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Contract. https://en.wikipedia.org/wiki/Contract Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_war_what_gov",
+      "nodeId": "entity_war",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "War is armed conflict between groups. It sits under Government and the State.",
+        "Source: Wikipedia, War. https://en.wikipedia.org/wiki/War Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_peace_what_gov",
+      "nodeId": "entity_peace",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Peace is the absence of war. It sits under Government and the State.",
+        "Source: Wikipedia, Peace. https://en.wikipedia.org/wiki/Peace Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_treaties_what_gov",
+      "nodeId": "entity_treaties",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Treaties are formal agreements between countries. It sits under Government and the State.",
+        "Source: Wikipedia, Treaty. https://en.wikipedia.org/wiki/Treaty Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_united_nations_what_gov",
+      "nodeId": "entity_united_nations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The United Nations is an international organization that promotes peace and cooperation. It sits under Government and the State.",
+        "Source: Wikipedia, United Nations. https://en.wikipedia.org/wiki/United_Nations Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nato_what_gov",
+      "nodeId": "entity_nato",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "NATO is a military alliance of North American and European countries. It sits under Government and the State.",
+        "Source: Wikipedia, NATO. https://en.wikipedia.org/wiki/NATO Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_european_union_what_gov",
+      "nodeId": "entity_european_union",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The European Union is a political and economic union of European countries. It sits under Government and the State.",
+        "Source: Wikipedia, European Union. https://en.wikipedia.org/wiki/European_Union Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_world_trade_organization_what_gov",
+      "nodeId": "entity_world_trade_organization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The World Trade Organization is an international organization that regulates trade. It sits under Government and the State.",
+        "Source: Wikipedia, World Trade Organization. https://en.wikipedia.org/wiki/World_Trade_Organization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_confucianism_what_culture",
+      "nodeId": "entity_confucianism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Confucianism is a philosophical and ethical system from China. It sits under World Religions.",
+        "Source: Wikipedia, Confucianism. https://en.wikipedia.org/wiki/Confucianism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_shinto_what_culture",
+      "nodeId": "entity_shinto",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Shinto is a religion native to Japan. It sits under World Religions.",
+        "Source: Wikipedia, Shinto. https://en.wikipedia.org/wiki/Shinto Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atheism_what_culture",
+      "nodeId": "entity_atheism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atheism is the absence of belief in gods. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Atheism. https://en.wikipedia.org/wiki/Atheism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_agnosticism_what_culture",
+      "nodeId": "entity_agnosticism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Agnosticism is the view that the existence of gods is unknown. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Agnosticism. https://en.wikipedia.org/wiki/Agnosticism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aesthetics_what_culture",
+      "nodeId": "entity_aesthetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aesthetics is the study of beauty and art. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Aesthetics. https://en.wikipedia.org/wiki/Aesthetics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_film_what_culture",
+      "nodeId": "entity_film",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Film is the art of moving images. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Film. https://en.wikipedia.org/wiki/Film Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_python_what_tech",
+      "nodeId": "entity_python",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Python is a high-level programming language. It sits under Programming Languages.",
+        "Source: Wikipedia, Python (programming language). https://en.wikipedia.org/wiki/Python_(programming_language) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_javascript_what_tech",
+      "nodeId": "entity_javascript",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "JavaScript is a programming language used for web development. It sits under Programming Languages.",
+        "Source: Wikipedia, JavaScript. https://en.wikipedia.org/wiki/JavaScript Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_java_what_tech",
+      "nodeId": "entity_java",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Java is a programming language designed to be portable. It sits under Programming Languages.",
+        "Source: Wikipedia, Java (programming language). https://en.wikipedia.org/wiki/Java_(programming_language) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_c_plus_plus_what_tech",
+      "nodeId": "entity_c_plus_plus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "C++ is a programming language that adds object-oriented features to C. It sits under Programming Languages.",
+        "Source: Wikipedia, C++. https://en.wikipedia.org/wiki/C%2B%2B Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sql_what_tech",
+      "nodeId": "entity_sql",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "SQL is a language for managing relational databases. It sits under Databases.",
+        "Source: Wikipedia, SQL. https://en.wikipedia.org/wiki/SQL Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_git_what_tech",
+      "nodeId": "entity_git",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Git is a version control system. It sits under Software Engineering.",
+        "Source: Wikipedia, Git. https://en.wikipedia.org/wiki/Git Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_docker_what_tech",
+      "nodeId": "entity_docker",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Docker is a platform for running applications in containers. It sits under Software Engineering.",
+        "Source: Wikipedia, Docker (software). https://en.wikipedia.org/wiki/Docker_(software) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kubernetes_what_tech",
+      "nodeId": "entity_kubernetes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Kubernetes is a system for managing containerized applications. It sits under Software Engineering.",
+        "Source: Wikipedia, Kubernetes. https://en.wikipedia.org/wiki/Kubernetes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aws_what_tech",
+      "nodeId": "entity_aws",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "AWS is a cloud computing platform. It sits under Cloud Computing.",
+        "Source: Wikipedia, Amazon Web Services. https://en.wikipedia.org/wiki/Amazon_Web_Services Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_azure_what_tech",
+      "nodeId": "entity_azure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Azure is a cloud computing platform. It sits under Cloud Computing.",
+        "Source: Wikipedia, Microsoft Azure. https://en.wikipedia.org/wiki/Microsoft_Azure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gcp_what_tech",
+      "nodeId": "entity_gcp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "GCP is a cloud computing platform. It sits under Cloud Computing.",
+        "Source: Wikipedia, Google Cloud Platform. https://en.wikipedia.org/wiki/Google_Cloud_Platform Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_linux_what_tech",
+      "nodeId": "entity_linux",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Linux is an operating system kernel. It sits under Operating Systems.",
+        "Source: Wikipedia, Linux. https://en.wikipedia.org/wiki/Linux Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_windows_what_tech",
+      "nodeId": "entity_windows",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Windows is an operating system. It sits under Operating Systems.",
+        "Source: Wikipedia, Microsoft Windows. https://en.wikipedia.org/wiki/Microsoft_Windows Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_macos_what_tech",
+      "nodeId": "entity_macos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "macOS is an operating system. It sits under Operating Systems.",
+        "Source: Wikipedia, macOS. https://en.wikipedia.org/wiki/MacOS Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_android_what_tech",
+      "nodeId": "entity_android",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Android is an operating system for mobile devices. It sits under Operating Systems.",
+        "Source: Wikipedia, Android (operating system). https://en.wikipedia.org/wiki/Android_(operating_system) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ios_what_tech",
+      "nodeId": "entity_ios",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "iOS is an operating system for mobile devices. It sits under Operating Systems.",
+        "Source: Wikipedia, iOS. https://en.wikipedia.org/wiki/IOS Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_html_what_tech",
+      "nodeId": "entity_html",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "HTML is a markup language for creating web pages. It sits under Web Development.",
+        "Source: Wikipedia, HTML. https://en.wikipedia.org/wiki/HTML Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_css_what_tech",
+      "nodeId": "entity_css",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CSS is a style sheet language for web pages. It sits under Web Development.",
+        "Source: Wikipedia, CSS. https://en.wikipedia.org/wiki/CSS Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_react_what_tech",
+      "nodeId": "entity_react",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "React is a JavaScript library for building user interfaces. It sits under Web Development.",
+        "Source: Wikipedia, React (JavaScript library). https://en.wikipedia.org/wiki/React_(JavaScript_library) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nodejs_what_tech",
+      "nodeId": "entity_nodejs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Node.js is a runtime for running JavaScript on the server. It sits under Web Development.",
+        "Source: Wikipedia, Node.js. https://en.wikipedia.org/wiki/Node.js Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tensorflow_what_tech",
+      "nodeId": "entity_tensorflow",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "TensorFlow is a library for machine learning. It sits under Machine Learning.",
+        "Source: Wikipedia, TensorFlow. https://en.wikipedia.org/wiki/TensorFlow Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pytorch_what_tech",
+      "nodeId": "entity_pytorch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "PyTorch is a library for machine learning. It sits under Machine Learning.",
+        "Source: Wikipedia, PyTorch. https://en.wikipedia.org/wiki/PyTorch Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scikit_learn_what_tech",
+      "nodeId": "entity_scikit_learn",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "scikit-learn is a library for machine learning. It sits under Machine Learning.",
+        "Source: Wikipedia, scikit-learn. https://en.wikipedia.org/wiki/Scikit-learn Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pandas_what_tech",
+      "nodeId": "entity_pandas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pandas is a library for data analysis. It sits under Data Science.",
+        "Source: Wikipedia, pandas (software). https://en.wikipedia.org/wiki/Pandas_(software) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_numpy_what_tech",
+      "nodeId": "entity_numpy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "NumPy is a library for numerical computing. It sits under Data Science.",
+        "Source: Wikipedia, NumPy. https://en.wikipedia.org/wiki/NumPy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reproducibility_what_methods5",
+      "nodeId": "entity_reproducibility",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reproducibility is the ability of independent researchers to obtain consistent results using the same methods. It sits under Peer Review & Validation.",
+        "Source: Wikipedia, Reproducibility. https://en.wikipedia.org/wiki/Reproducibility Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_golden_ratio_what_methods5",
+      "nodeId": "entity_golden_ratio",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The golden ratio is a mathematical constant that appears in geometry and nature. It sits under Mathematical Modeling.",
+        "Source: Wikipedia, Golden ratio. https://en.wikipedia.org/wiki/Golden_ratio Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_probability_what_methods5",
+      "nodeId": "entity_probability",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Probability is a mathematical tool used to study randomness. It sits under Statistics & Inference.",
+        "Source: OpenStax Introductory Statistics 2e, 1.1 Definitions of Statistics, Probability, and Key Terms. https://openstax.org/books/introductory-statistics-2e/pages/1-1-definitions-of-statistics-probability-and-key-terms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_causal_inference_what_methods5",
+      "nodeId": "entity_causal_inference",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Causal inference covers methods for distinguishing causation from correlation. It sits under Statistics & Inference.",
+        "Source: Wikipedia, Causal inference. https://en.wikipedia.org/wiki/Causal_inference Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trigonometry_what_methods5",
+      "nodeId": "entity_trigonometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Trigonometry studies the relationships between the angles and sides of triangles. It sits under Geometry.",
+        "Source: OpenStax Precalculus 2e, 5.4 Right Triangle Trigonometry. https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_differential_equations_what_methods5",
+      "nodeId": "entity_differential_equations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A differential equation is an equation that contains an unknown function and one or more of its derivatives. It sits under Calculus.",
+        "Source: OpenStax Calculus Volume 2, 4.1 Basics of Differential Equations. https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_combinatorics_what_methods5",
+      "nodeId": "entity_combinatorics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Combinatorics is the mathematical discipline devoted to counting. It sits under Discrete Math and Graph Theory.",
+        "Source: OpenStax Contemporary Mathematics, 7.1 The Multiplication Rule for Counting. https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_optimization_what_methods5",
+      "nodeId": "entity_optimization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Optimization is finding the best solution among alternatives under given constraints. It sits under Numerical Methods and Optimization.",
+        "Source: OpenStax Calculus Volume 1, 4.7 Applied Optimization Problems. https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_modular_what_methods5",
+      "nodeId": "entity_modular",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Modular arithmetic works with remainders after division by a fixed number. It sits under Number Theory.",
+        "Source: LibreTexts, Abstract Algebra. https://math.libretexts.org/Bookshelves/Abstract_and_Geometric_Algebra/Abstract_Algebra%3A_Theory_and_Applications_(Judson)/01%3A_Preliminaries/1.02%3A_Sets_and_Equivalence_Relations Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_primes_what_methods5",
+      "nodeId": "entity_primes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A prime number is a natural number with only two unique divisors, 1 and itself. It sits under Number Theory.",
+        "Source: OpenStax Contemporary Mathematics, 3.1 Prime and Composite Numbers. https://openstax.org/books/contemporary-mathematics/pages/3-1-prime-and-composite-numbers Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_systematic_error_what_methods5",
+      "nodeId": "entity_systematic_error",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Systematic error is error that shifts every measurement the same way. It sits under Uncertainty and Error Analysis.",
+        "Source: Wikipedia, Observational error. https://en.wikipedia.org/wiki/Observational_error Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_random_error_what_methods5",
+      "nodeId": "entity_random_error",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Random error is error that scatters around the true value. It sits under Uncertainty and Error Analysis.",
+        "Source: Wikipedia, Observational error. https://en.wikipedia.org/wiki/Observational_error Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sig_figs_what_methods5",
+      "nodeId": "entity_sig_figs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Significant figures are all of the digits in a measurement, including the uncertain last digit. It sits under Uncertainty and Error Analysis.",
+        "Source: OpenStax Chemistry 2e, 1.5 Measurement Uncertainty, Accuracy, and Precision. https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_error_propagation_what_methods5",
+      "nodeId": "entity_error_propagation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Error propagation is how uncertainty moves through a calculation. It sits under Uncertainty and Error Analysis.",
+        "Source: Wikipedia, Propagation of uncertainty. https://en.wikipedia.org/wiki/Propagation_of_uncertainty Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_accuracy_precision_what_methods5",
+      "nodeId": "entity_accuracy_precision",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Accuracy is how close a measurement is to the true value, and precision is how close repeated measurements are to each other. It sits under Uncertainty and Error Analysis.",
+        "Source: OpenStax Chemistry 2e, 1.5 Measurement Uncertainty, Accuracy, and Precision. https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_confidence_intervals_what_methods5",
+      "nodeId": "entity_confidence_intervals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A confidence interval is a range, built from sample data, that estimates an unknown population value. It sits under Uncertainty and Error Analysis.",
+        "Source: OpenStax Introductory Statistics 2e, 8.1 A Single Population Mean using the Normal Distribution. https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_case_control_studies_what_methods5",
+      "nodeId": "entity_case_control_studies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Case-control studies compare a group of individuals with a disease to a similar group without the disease. It sits under Clinical and Medical Trials.",
+        "Source: OpenStax Microbiology, 16.2 Tracking Infectious Diseases. https://openstax.org/books/microbiology/pages/16-2-tracking-infectious-diseases Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermocouples_what_methods5",
+      "nodeId": "entity_thermocouples",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A thermocouple is a temperature sensor made of two dissimilar electrical conductors. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Thermocouple. https://en.wikipedia.org/wiki/Thermocouple Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermistor_what_methods5",
+      "nodeId": "entity_thermistor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A thermistor is a semiconductor resistor whose resistance changes with temperature. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Thermistor. https://en.wikipedia.org/wiki/Thermistor Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rtds_what_methods5",
+      "nodeId": "entity_rtds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "RTDs are sensors that measure temperature from the electrical resistance of a substance. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Resistance thermometer. https://en.wikipedia.org/wiki/Resistance_thermometer Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ir_thermometers_what_methods5",
+      "nodeId": "entity_ir_thermometers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An infrared thermometer infers temperature from the thermal radiation emitted by an object. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Infrared thermometer. https://en.wikipedia.org/wiki/Infrared_thermometer Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermal_cameras_what_methods5",
+      "nodeId": "entity_thermal_cameras",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A thermal camera detects infrared radiation and turns it into an image. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Thermography. https://en.wikipedia.org/wiki/Thermography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_liquid_glass_what_methods5",
+      "nodeId": "entity_liquid_glass",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A liquid-in-glass thermometer uses the thermal expansion of a liquid to indicate temperature. It sits under Thermometers and Temperature Sensors.",
+        "Source: Wikipedia, Mercury-in-glass thermometer. https://en.wikipedia.org/wiki/Mercury-in-glass_thermometer Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_afm_what_methods5",
+      "nodeId": "entity_afm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atomic force microscopy is a very-high-resolution type of scanning probe microscopy. It sits under Microscopes.",
+        "Source: Wikipedia, Atomic force microscopy. https://en.wikipedia.org/wiki/Atomic_force_microscopy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sem_tem_what_methods5",
+      "nodeId": "entity_sem_tem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An electron microscope uses a beam of electrons as its source of illumination. It sits under Microscopes.",
+        "Source: Wikipedia, Electron microscope. https://en.wikipedia.org/wiki/Electron_microscope Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_refrigerator_what_ha5",
+      "nodeId": "entity_refrigerator",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A refrigerator is an appliance that keeps food cold. It sits under Appliances.",
+        "Source: Wikipedia, Refrigerator. https://en.wikipedia.org/wiki/Refrigerator Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_washing_machine_what_ha5",
+      "nodeId": "entity_washing_machine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A washing machine is an appliance that cleans clothes. It sits under Appliances.",
+        "Source: Wikipedia, Washing machine. https://en.wikipedia.org/wiki/Washing_machine Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dryer_what_ha5",
+      "nodeId": "entity_dryer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A dryer is an appliance that dries clothes. It sits under Appliances.",
+        "Source: Wikipedia, Clothes dryer. https://en.wikipedia.org/wiki/Clothes_dryer Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dishwasher_what_ha5",
+      "nodeId": "entity_dishwasher",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A dishwasher is an appliance that cleans dishes. It sits under Appliances.",
+        "Source: Wikipedia, Dishwasher. https://en.wikipedia.org/wiki/Dishwasher Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_oven_what_ha5",
+      "nodeId": "entity_oven",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An oven is an appliance that cooks food. It sits under Appliances.",
+        "Source: Wikipedia, Oven. https://en.wikipedia.org/wiki/Oven Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_microwave_what_ha5",
+      "nodeId": "entity_microwave",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A microwave is an appliance that heats food using microwaves. It sits under Appliances.",
+        "Source: Wikipedia, Microwave oven. https://en.wikipedia.org/wiki/Microwave_oven Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_toaster_what_ha5",
+      "nodeId": "entity_toaster",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A toaster is an appliance that toasts bread. It sits under Appliances.",
+        "Source: Wikipedia, Toaster. https://en.wikipedia.org/wiki/Toaster Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blender_what_ha5",
+      "nodeId": "entity_blender",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A blender is an appliance that mixes and blends food. It sits under Appliances.",
+        "Source: Wikipedia, Blender. https://en.wikipedia.org/wiki/Blender Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vacuum_cleaner_what_ha5",
+      "nodeId": "entity_vacuum_cleaner",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A vacuum cleaner is an appliance that removes dust and dirt. It sits under Appliances.",
+        "Source: Wikipedia, Vacuum cleaner. https://en.wikipedia.org/wiki/Vacuum_cleaner Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heater_what_ha5",
+      "nodeId": "entity_heater",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A heater is an appliance that warms air. It sits under Appliances.",
+        "Source: Wikipedia, Heater. https://en.wikipedia.org/wiki/Heater Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_water_heater_what_ha5",
+      "nodeId": "entity_water_heater",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A water heater is an appliance that heats water. It sits under Appliances.",
+        "Source: Wikipedia, Water heating. https://en.wikipedia.org/wiki/Water_heating Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_furniture_what_ha5",
+      "nodeId": "entity_furniture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Furniture is movable objects used to support human activities. It sits under Interior Design.",
+        "Source: Wikipedia, Furniture. https://en.wikipedia.org/wiki/Furniture Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lighting_what_ha5",
+      "nodeId": "entity_lighting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lighting is the use of light to achieve practical or aesthetic effects. It sits under Interior Design.",
+        "Source: Wikipedia, Lighting. https://en.wikipedia.org/wiki/Lighting Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_color_schemes_what_ha5",
+      "nodeId": "entity_color_schemes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Color schemes are combinations of colors used in design. It sits under Interior Design.",
+        "Source: Wikipedia, Color scheme. https://en.wikipedia.org/wiki/Color_scheme Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flooring_what_ha5",
+      "nodeId": "entity_flooring",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flooring is the material used to cover the floor. It sits under Interior Design.",
+        "Source: Wikipedia, Flooring. https://en.wikipedia.org/wiki/Flooring Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_window_treatments_what_ha5",
+      "nodeId": "entity_window_treatments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Window treatments are coverings for windows. It sits under Interior Design.",
+        "Source: Wikipedia, Window treatment. https://en.wikipedia.org/wiki/Window_treatment Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_decor_what_ha5",
+      "nodeId": "entity_decor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Decor is the decoration of a space. It sits under Interior Design.",
+        "Source: Wikipedia, Interior design. https://en.wikipedia.org/wiki/Interior_design Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_science_fiction_what_ha5",
+      "nodeId": "entity_science_fiction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Science fiction is a genre of fiction that deals with imaginative and futuristic concepts. It sits under Literature.",
+        "Source: Wikipedia, Science fiction. https://en.wikipedia.org/wiki/Science_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mystery_what_ha5",
+      "nodeId": "entity_mystery",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mystery is a genre of fiction that deals with solving a crime or puzzle. It sits under Literature.",
+        "Source: Wikipedia, Mystery fiction. https://en.wikipedia.org/wiki/Mystery_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thriller_what_ha5",
+      "nodeId": "entity_thriller",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Thriller is a genre of fiction that deals with suspense and tension. It sits under Literature.",
+        "Source: Wikipedia, Thriller (genre). https://en.wikipedia.org/wiki/Thriller_(genre) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_georg_ohm_what_ha5",
+      "nodeId": "entity_georg_ohm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Georg Ohm was a German physicist who discovered Ohm's law. It sits under Inventors.",
+        "Source: Wikipedia, Georg Ohm. https://en.wikipedia.org/wiki/Georg_Ohm Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_georg_simon_ohm_what_ha6",
+      "nodeId": "entity_georg_simon_ohm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Georg Simon Ohm was a German physicist who discovered Ohm's law. It sits under Inventors.",
+        "Source: Wikipedia, Georg Ohm. https://en.wikipedia.org/wiki/Georg_Ohm Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_humphry_davy_what_ha6",
+      "nodeId": "entity_humphry_davy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sir Humphry Davy was a British chemist who isolated several elements using electricity. It sits under Inventors.",
+        "Source: Wikipedia, Humphry Davy. https://en.wikipedia.org/wiki/Humphry_Davy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_jeff_bezos_what_ha6",
+      "nodeId": "entity_jeff_bezos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Jeff Bezos is the founder of Amazon. It sits under Inventors.",
+        "Source: Wikipedia, Jeff Bezos. https://en.wikipedia.org/wiki/Jeff_Bezos Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_competition_what_ha6",
+      "nodeId": "competition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Competition is a situation where different firms contend for limited business. It sits under Microeconomics.",
+        "Source: Wikipedia, Competition (economics). https://en.wikipedia.org/wiki/Competition_(economics) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_consumer_surplus_what_ha6",
+      "nodeId": "consumer_surplus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Consumer surplus is the monetary gain consumers obtain from buying at a price lower than they would pay. It sits under Microeconomics.",
+        "Source: Wikipedia, Economic surplus. https://en.wikipedia.org/wiki/Economic_surplus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_producer_surplus_what_ha6",
+      "nodeId": "producer_surplus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Producer surplus is the amount producers benefit by selling at a price higher than they would accept. It sits under Microeconomics.",
+        "Source: Wikipedia, Economic surplus. https://en.wikipedia.org/wiki/Economic_surplus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_marginal_revenue_what_ha6",
+      "nodeId": "marginal_revenue",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marginal revenue is the additional total revenue from increasing sales by one unit. It sits under Microeconomics.",
+        "Source: Wikipedia, Marginal revenue. https://en.wikipedia.org/wiki/Marginal_revenue Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_market_structures_what_ha6",
+      "nodeId": "market_structures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Market structure describes how firms are differentiated and categorized. It sits under Microeconomics.",
+        "Source: Wikipedia, Market structure. https://en.wikipedia.org/wiki/Market_structure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_perfect_competition_what_ha6",
+      "nodeId": "perfect_competition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Perfect competition is a market where many firms produce identical products. It sits under Microeconomics.",
+        "Source: OpenStax Principles of Microeconomics 3e, 8.1 Perfect Competition and Why It Matters. https://openstax.org/books/principles-microeconomics-3e/pages/8-1-perfect-competition-and-why-it-matters Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commercial_banking_what_ha6",
+      "nodeId": "entity_commercial_banking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A commercial bank is a financial institution that accepts deposits and provides loans. It sits under Finance and Banking.",
+        "Source: Wikipedia, Commercial bank. https://en.wikipedia.org/wiki/Commercial_bank Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_investment_banking_what_ha6",
+      "nodeId": "entity_investment_banking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Investment banking is an advisory-based financial service for corporations and governments. It sits under Finance and Banking.",
+        "Source: Wikipedia, Investment banking. https://en.wikipedia.org/wiki/Investment_banking Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_archaeology_what_ha6",
+      "nodeId": "entity_archaeology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Archaeology is the study of human activity through material culture. It sits under Social Science.",
+        "Source: Wikipedia, Archaeology. https://en.wikipedia.org/wiki/Archaeology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_criminology_what_ha6",
+      "nodeId": "entity_criminology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Criminology is the study of crime and deviant behaviour. It sits under Social Science.",
+        "Source: Wikipedia, Criminology. https://en.wikipedia.org/wiki/Criminology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_human_geography_what_ha6",
+      "nodeId": "entity_human_geography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Human geography is a branch of geography that studies how people interact with habitats. It sits under Social Science.",
+        "Source: Wikipedia, Human geography. https://en.wikipedia.org/wiki/Human_geography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_political_science_what_ha6",
+      "nodeId": "entity_political_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Political science is a field that studies politics and government. It sits under Social Science.",
+        "Source: Wikipedia, Political science. https://en.wikipedia.org/wiki/Political_science Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_research_methods_what_ha6",
+      "nodeId": "entity_research_methods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Research is creative and systematic work to increase knowledge. It sits under Social Science.",
+        "Source: Wikipedia, Research. https://en.wikipedia.org/wiki/Research Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_acceptance_sampling_what_ha6",
+      "nodeId": "entity_acceptance_sampling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Acceptance sampling uses statistical sampling to determine whether to accept or reject a production lot. It sits under Quality Control.",
+        "Source: Wikipedia, Acceptance sampling. https://en.wikipedia.org/wiki/Acceptance_sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quality_management_systems_what_ha6",
+      "nodeId": "entity_quality_management_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A quality management system is a collection of business processes focused on meeting customer requirements. It sits under Quality Control.",
+        "Source: Wikipedia, Quality management system. https://en.wikipedia.org/wiki/Quality_management_system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_six_sigma_what_ha6",
+      "nodeId": "entity_six_sigma",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Six Sigma is a set of techniques and tools for process improvement. It sits under Quality Control.",
+        "Source: Wikipedia, Six Sigma. https://en.wikipedia.org/wiki/Six_Sigma Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_statistical_process_control_what_ha6",
+      "nodeId": "entity_statistical_process_control",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Statistical process control is the application of statistical methods to monitor and control quality. It sits under Quality Control.",
+        "Source: Wikipedia, Statistical process control. https://en.wikipedia.org/wiki/Statistical_process_control Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_total_quality_management_what_ha6",
+      "nodeId": "entity_total_quality_management",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Total quality management is an organization-wide effort to continuously improve quality. It sits under Quality Control.",
+        "Source: Wikipedia, Total quality management. https://en.wikipedia.org/wiki/Total_quality_management Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_accelerated_life_testing_what_ha6",
+      "nodeId": "entity_accelerated_life_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Accelerated life testing tests a product under conditions beyond its normal service conditions. It sits under Reliability Engineering.",
+        "Source: Wikipedia, Accelerated life testing. https://en.wikipedia.org/wiki/Accelerated_life_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_predictive_maintenance_what_ha6",
+      "nodeId": "entity_predictive_maintenance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Predictive maintenance determines the condition of equipment to estimate when maintenance should be performed. It sits under Reliability Engineering.",
+        "Source: Wikipedia, Predictive maintenance. https://en.wikipedia.org/wiki/Predictive_maintenance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_preventive_maintenance_what_ha6",
+      "nodeId": "entity_preventive_maintenance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Preventive maintenance is a routine for periodically inspecting equipment. It sits under Reliability Engineering.",
+        "Source: Wikipedia, Maintenance. https://en.wikipedia.org/wiki/Maintenance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_redundancy_what_ha6",
+      "nodeId": "entity_redundancy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Redundancy is the intentional duplication of critical components to increase reliability. It sits under Reliability Engineering.",
+        "Source: Wikipedia, Redundancy (engineering). https://en.wikipedia.org/wiki/Redundancy_(engineering) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monopolistic_competition_what_rest",
+      "nodeId": "entity_monopolistic_competition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monopolistic competition is a market structure with many firms selling differentiated products. It sits under Microeconomics.",
+        "Source: OpenStax Principles of Microeconomics 3e, 10.1 Monopolistic Competition. https://openstax.org/books/principles-microeconomics-3e/pages/10-1-monopolistic-competition Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_corrective_maintenance_what_rest",
+      "nodeId": "entity_corrective_maintenance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Corrective maintenance is maintenance performed after a failure. It sits under Reliability Engineering.",
+        "Source: Wikipedia, Corrective maintenance. https://en.wikipedia.org/wiki/Corrective_maintenance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atompunk_what_rest",
+      "nodeId": "entity_atompunk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atompunk is a science fiction genre focused on nuclear power and the atomic age. It sits under Science Fiction.",
+        "Source: Wikipedia, Atompunk. https://en.wikipedia.org/wiki/Atompunk Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biopunk_what_rest",
+      "nodeId": "entity_biopunk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biopunk is a science fiction genre focused on biotechnology. It sits under Science Fiction.",
+        "Source: Wikipedia, Biopunk. https://en.wikipedia.org/wiki/Biopunk Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_fiction_what_rest",
+      "nodeId": "entity_climate_fiction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate fiction is a genre focused on climate change. It sits under Science Fiction.",
+        "Source: Wikipedia, Climate fiction. https://en.wikipedia.org/wiki/Climate_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cyberpunk_what_rest",
+      "nodeId": "entity_cyberpunk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cyberpunk is a science fiction genre focused on high technology and low life. It sits under Science Fiction.",
+        "Source: Wikipedia, Cyberpunk. https://en.wikipedia.org/wiki/Cyberpunk Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dystopian_what_rest",
+      "nodeId": "entity_dystopian",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dystopian fiction is a genre focused on oppressive societies. It sits under Science Fiction.",
+        "Source: Wikipedia, Dystopia. https://en.wikipedia.org/wiki/Dystopia Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hard_sci_fi_what_rest",
+      "nodeId": "entity_hard_sci_fi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hard science fiction is a genre that emphasizes scientific accuracy. It sits under Science Fiction.",
+        "Source: Wikipedia, Hard science fiction. https://en.wikipedia.org/wiki/Hard_science_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_military_sci_fi_what_rest",
+      "nodeId": "entity_military_sci_fi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Military science fiction is a genre focused on military conflict. It sits under Science Fiction.",
+        "Source: Wikipedia, Military science fiction. https://en.wikipedia.org/wiki/Military_science_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_soft_sci_fi_what_rest",
+      "nodeId": "entity_soft_sci_fi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Soft science fiction is a genre that emphasizes social sciences over hard sciences. It sits under Science Fiction.",
+        "Source: Wikipedia, Soft science fiction. https://en.wikipedia.org/wiki/Soft_science_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solarpunk_what_rest",
+      "nodeId": "entity_solarpunk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Solarpunk is a science fiction genre focused on sustainable technology. It sits under Science Fiction.",
+        "Source: Wikipedia, Solarpunk. https://en.wikipedia.org/wiki/Solarpunk Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_space_opera_what_rest",
+      "nodeId": "entity_space_opera",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Space opera is a science fiction genre focused on adventure in space. It sits under Science Fiction.",
+        "Source: Wikipedia, Space opera. https://en.wikipedia.org/wiki/Space_opera Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_steampunk_what_rest",
+      "nodeId": "entity_steampunk",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Steampunk is a science fiction genre focused on steam-powered technology. It sits under Science Fiction.",
+        "Source: Wikipedia, Steampunk. https://en.wikipedia.org/wiki/Steampunk Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_utopian_fiction_what_rest",
+      "nodeId": "entity_utopian_fiction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Utopian fiction is a genre focused on ideal societies. It sits under Science Fiction.",
+        "Source: Wikipedia, Utopian fiction. https://en.wikipedia.org/wiki/Utopian_fiction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_worldbuilding_what_rest",
+      "nodeId": "entity_worldbuilding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Worldbuilding is the process of constructing an imaginary world. It sits under Science Fiction.",
+        "Source: Wikipedia, Worldbuilding. https://en.wikipedia.org/wiki/Worldbuilding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_process_rigs_what_rest",
+      "nodeId": "entity_process_rigs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Process rigs are structures used in industrial processes. It sits under Manufacturing.",
+        "Source: none yet"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wrist_watch_what_rest",
+      "nodeId": "entity_wrist_watch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A wrist watch is a timepiece worn on the wrist. It sits under Timekeeping.",
+        "Source: Wikipedia, Watch. https://en.wikipedia.org/wiki/Watch Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_internal_combustion_what_rest",
+      "nodeId": "entity_internal_combustion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An internal combustion engine is an engine that burns fuel inside a cylinder. It sits under Engines.",
+        "Source: Wikipedia, Internal combustion engine. https://en.wikipedia.org/wiki/Internal_combustion_engine Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_steam_engines_what_rest",
+      "nodeId": "entity_steam_engines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A steam engine is an engine that uses steam to produce mechanical work. It sits under Engines.",
+        "Source: Wikipedia, Steam engine. https://en.wikipedia.org/wiki/Steam_engine Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cooking_what_rest",
+      "nodeId": "entity_cooking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cooking is the process of preparing food. It sits under Daily Life.",
+        "Source: Wikipedia, Cooking. https://en.wikipedia.org/wiki/Cooking Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fruits_what_rest",
+      "nodeId": "entity_fruits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fruits are the seed-bearing structures of plants. It sits under Food.",
+        "Source: Wikipedia, Fruit. https://en.wikipedia.org/wiki/Fruit Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vegetables_what_rest",
+      "nodeId": "entity_vegetables",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vegetables are edible plant parts. It sits under Food.",
+        "Source: Wikipedia, Vegetable. https://en.wikipedia.org/wiki/Vegetable Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_source_criticism_what_rest",
+      "nodeId": "entity_source_criticism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Source criticism is the process of evaluating the reliability of a source. It sits under Research Methods.",
+        "Source: Wikipedia, Source criticism. https://en.wikipedia.org/wiki/Source_criticism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_home_automation_what_rest",
+      "nodeId": "entity_home_automation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Home automation is the use of technology to control home systems. It sits under Technology.",
+        "Source: Wikipedia, Home automation. https://en.wikipedia.org/wiki/Home_automation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_modem_what_rest",
+      "nodeId": "entity_modem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A modem is a device that converts digital signals for transmission. It sits under Communication.",
+        "Source: Wikipedia, Modem. https://en.wikipedia.org/wiki/Modem Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_phonetics_what_rest",
+      "nodeId": "entity_phonetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Phonetics is the study of speech sounds. It sits under Linguistics.",
+        "Source: Wikipedia, Phonetics. https://en.wikipedia.org/wiki/Phonetics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_semantics_what_rest",
+      "nodeId": "entity_semantics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Semantics is the study of meaning in language. It sits under Linguistics.",
+        "Source: Wikipedia, Semantics. https://en.wikipedia.org/wiki/Semantics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_walkie_talkie_what_rest",
+      "nodeId": "entity_walkie_talkie",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A walkie-talkie is a handheld two-way radio. It sits under Communication.",
+        "Source: Wikipedia, Walkie-talkie. https://en.wikipedia.org/wiki/Walkie-talkie Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

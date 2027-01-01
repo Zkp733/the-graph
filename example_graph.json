@@ -42661,12 +42661,12 @@
     {
       "id": "entity_geological_time_scale",
       "label": "Geological Time Scale",
-      "primary_parent": "entity_earth_history"
+      "primary_parent": "entity_earth_history_soil"
     },
     {
       "id": "entity_fossils",
       "label": "Fossils",
-      "primary_parent": "entity_earth_history"
+      "primary_parent": "entity_earth_history_soil"
     },
     {
       "id": "entity_prokaryotic_cells",
@@ -42722,6 +42722,16 @@
       "id": "entity_adaptive_immunity",
       "label": "Adaptive Immunity",
       "primary_parent": "entity_immunology"
+    },
+    {
+      "id": "entity_monopolistic_competition",
+      "label": "Monopolistic Competition",
+      "primary_parent": "entity_microeconomics"
+    },
+    {
+      "id": "entity_corrective_maintenance",
+      "label": "Corrective Maintenance",
+      "primary_parent": "entity_reliability_engineering"
     }
   ],
   "edges": [

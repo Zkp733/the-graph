@@ -2655,7 +2655,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Literature is written works, especially those considered to have artistic merit. It sits under Art and Aesthetics.",
+        "Literature is written works, especially those considered to have artistic merit. It sits under Culture & Meaning.",
         "Source: Wikipedia, Literature. https://en.wikipedia.org/wiki/Literature Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
@@ -3817,7 +3817,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Philosophy is the study of fundamental questions about existence, knowledge, and ethics. It sits under Philosophy and Ethics.",
+        "Philosophy is the study of fundamental questions about existence, knowledge, and ethics. It sits under Culture & Meaning.",
         "Source: Wikipedia, Philosophy. https://en.wikipedia.org/wiki/Philosophy Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
@@ -5793,7 +5793,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Music is the art of arranging sounds in time. It sits under Art and Aesthetics.",
+        "Music is the art of arranging sounds in time. It sits under Culture & Meaning.",
         "Source: Wikipedia, Music. https://en.wikipedia.org/wiki/Music Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
@@ -33013,11 +33013,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Division of Labor and Specialization is the splitting of work into separate tasks so each person does one part. It raises output. It sits under Work & Production.",
+        "Division of Labor and Specialization is the splitting of work into separate tasks so each person does one part. It raises output. It sits under Labor and Employment.",
         "Source: none yet; Smith, The Wealth of Nations. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -33581,7 +33581,7 @@
     },
     {
       "id": "note_entity_gdp_what_wp",
-      "nodeId": "entity_gdp",
+      "nodeId": "gdp",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -33607,7 +33607,7 @@
     },
     {
       "id": "note_entity_white_collar_what_wp",
-      "nodeId": "entity_white_collar",
+      "nodeId": "entity_professions",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -35574,11 +35574,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Recycling and Salvage turns used materials into new products. Metals, paper, and plastics are commonly recycled. It sits under Resource Extraction.",
+        "Recycling and Salvage turns used materials into new products. Metals, paper, and plastics are commonly recycled. It sits under Waste Management.",
         "Source: none yet; standard environmental reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35704,11 +35704,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Solar Power converts sunlight into electricity. Photovoltaic panels and concentrating systems are methods. It sits under Energy Production.",
+        "Solar Power converts sunlight into electricity. Photovoltaic panels and concentrating systems are methods. It sits under Renewables.",
         "Source: none yet; standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35717,11 +35717,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Wind Power converts the kinetic energy of wind into electricity. Turbines are the machines. It sits under Energy Production.",
+        "Wind Power converts the kinetic energy of wind into electricity. Turbines are the machines. It sits under Renewables.",
         "Source: none yet; standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -35821,11 +35821,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Electrical Service is the supply of electricity to a building. The utility provides the power. The panel distributes it. It sits under Services and Trade.",
+        "Electrical Service is the supply of electricity to a building. The utility provides the power. The panel distributes it. It sits under Power & Electrical.",
         "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37693,8 +37693,9 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Translation is the process of synthesizing a protein from an RNA template. It sits under Molecular Biology.",
-        "Source: OpenStax Biology 2e, 15.5 Ribosomes and Protein Synthesis. https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis Last checked: 2027-01-01."
+        "Translation conveys the meaning of a text written in one language through an equivalent text in another language. This node has no children yet. It belongs here because it carries written meaning between languages, whereas interpreting does this for spoken or signed communication.",
+        "It sits under Language and Writing.",
+        "Source: Wikipedia, Translation. https://en.wikipedia.org/wiki/Translation Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38378,7 +38379,7 @@
     },
     {
       "id": "note_entity_research_ethics_what_lee_cult",
-      "nodeId": "entity_research_ethics",
+      "nodeId": "entity_research_ethics_2",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -39262,7 +39263,7 @@
     },
     {
       "id": "note_entity_motor_what_tech2",
-      "nodeId": "entity_motor",
+      "nodeId": "entity_electric_motors",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -39292,7 +39293,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An air conditioner is an appliance that cools air. It sits under Appliances.",
+        "An air conditioner is an appliance that cools air. It sits under Power & Electrical.",
         "Source: Wikipedia, Air conditioning. https://en.wikipedia.org/wiki/Air_conditioning Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -40003,7 +40004,7 @@
     },
     {
       "id": "note_entity_internet_cloud_what_tech7",
-      "nodeId": "entity_internet_cloud",
+      "nodeId": "entity_internet",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -43786,7 +43787,7 @@
     },
     {
       "id": "note_entity_markets_what_human4",
-      "nodeId": "entity_markets",
+      "nodeId": "entity_markets_money",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -43864,7 +43865,7 @@
     },
     {
       "id": "note_entity_roads_what_human4",
-      "nodeId": "entity_roads",
+      "nodeId": "entity_roads_bridges",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -48245,7 +48246,7 @@
     },
     {
       "id": "note_entity_stock_markets_what_econ",
-      "nodeId": "entity_stock_markets",
+      "nodeId": "entity_stock_bond",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -48262,7 +48263,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Bonds are debt instruments issued by governments or corporations. It sits under Finance and Banking.",
+        "Bonds are debt instruments issued by governments or corporations. It sits under Stock and Bond Markets.",
         "Source: Wikipedia, Bond (finance). https://en.wikipedia.org/wiki/Bond_(finance) Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -49532,7 +49533,7 @@
     },
     {
       "id": "note_entity_decor_what_ha5",
-      "nodeId": "entity_decor",
+      "nodeId": "entity_interior_design",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -51950,7 +51951,7 @@
     },
     {
       "id": "note_taxes_what_ha8",
-      "nodeId": "taxes",
+      "nodeId": "entity_taxation",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -64633,6 +64634,511 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 3
+    },
+    {
+      "id": "note_entity_reproducibility_the_order_mt1",
+      "nodeId": "entity_reproducibility",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Method: describe the method in enough detail that another person can repeat it.",
+        "2. Data: record the data and the conditions under which it was collected.",
+        "3. Analysis: state the analysis so that another person can run it on the same data.",
+        "4. Result: report the result and the uncertainty.",
+        "Source: OpenStax Introduction to Statistics, 1.2 Data, Sampling, and Variation in Data and Sampling. https://openstax.org/books/introductory-statistics/pages/1-2-data-sampling-and-variation-in-data-and-sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_reproducibility_the_pieces_mt1",
+      "nodeId": "entity_reproducibility",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Method: the steps used to collect or generate the data.",
+        "Data: the recorded observations.",
+        "Analysis: the procedure used to turn the data into a result.",
+        "Uncertainty: the range within which the result is expected to fall.",
+        "Source: OpenStax Introduction to Statistics, 1.2 Data, Sampling, and Variation in Data and Sampling. https://openstax.org/books/introductory-statistics/pages/1-2-data-sampling-and-variation-in-data-and-sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_base_units_the_order_mt1",
+      "nodeId": "entity_base_units",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Quantity: identify the physical quantity to be measured.",
+        "2. Unit: choose the SI base unit for that quantity.",
+        "3. Definition: note how the unit is defined.",
+        "4. Symbol: use the standard symbol for the unit.",
+        "Source: NIST, SI Units. https://www.nist.gov/pml/owm/metric-si/si-units Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_base_units_the_pieces_mt1",
+      "nodeId": "entity_base_units",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Meter: the SI base unit of length.",
+        "Kilogram: the SI base unit of mass.",
+        "Second: the SI base unit of time.",
+        "Ampere: the SI base unit of electric current.",
+        "Source: NIST, SI Units. https://www.nist.gov/pml/owm/metric-si/si-units Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_differential_calculus_the_order_mt1",
+      "nodeId": "entity_differential_calculus",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Function: identify the function whose rate of change is needed.",
+        "2. Limit: find the limit of the difference quotient as the interval approaches zero.",
+        "3. Derivative: the result of that limit is the derivative.",
+        "4. Interpretation: the derivative gives the instantaneous rate of change.",
+        "Source: OpenStax Calculus Volume 1, 3.1 Defining the Derivative. https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_differential_calculus_the_pieces_mt1",
+      "nodeId": "entity_differential_calculus",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Function: the relationship between input and output.",
+        "Difference quotient: the average rate of change over an interval.",
+        "Limit: the value the difference quotient approaches as the interval shrinks.",
+        "Derivative: the instantaneous rate of change.",
+        "Source: OpenStax Calculus Volume 1, 3.1 Defining the Derivative. https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_probability_the_order_mt1",
+      "nodeId": "entity_probability",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Event: identify the event whose probability is needed.",
+        "2. Sample space: list all possible outcomes.",
+        "3. Favorable outcomes: count the outcomes that match the event.",
+        "4. Probability: divide the number of favorable outcomes by the total number of outcomes.",
+        "Source: OpenStax Introductory Statistics, 3.1 Terminology. https://openstax.org/books/introductory-statistics/pages/3-1-terminology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_probability_the_pieces_mt1",
+      "nodeId": "entity_probability",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Event: a set of outcomes.",
+        "Sample space: all possible outcomes.",
+        "Favorable outcomes: outcomes that match the event.",
+        "Probability: the ratio of favorable outcomes to total outcomes.",
+        "Source: OpenStax Introductory Statistics, 3.1 Terminology. https://openstax.org/books/introductory-statistics/pages/3-1-terminology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_confidence_intervals_the_order_mt1",
+      "nodeId": "entity_confidence_intervals",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Sample: collect a random sample from the population.",
+        "2. Statistic: calculate the sample statistic.",
+        "3. Standard error: estimate the standard error of the statistic.",
+        "4. Interval: construct the interval around the statistic using the standard error and a critical value.",
+        "Source: OpenStax Introductory Statistics, 8.1 A Single Population Mean using the Normal Distribution. https://openstax.org/books/introductory-statistics/pages/8-1-a-single-population-mean-using-the-normal-distribution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_confidence_intervals_the_pieces_mt1",
+      "nodeId": "entity_confidence_intervals",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Sample: a subset of the population.",
+        "Statistic: a value calculated from the sample.",
+        "Standard error: the estimated standard deviation of the statistic.",
+        "Critical value: the value from a distribution used to set the width of the interval.",
+        "Source: OpenStax Introductory Statistics, 8.1 A Single Population Mean using the Normal Distribution. https://openstax.org/books/introductory-statistics/pages/8-1-a-single-population-mean-using-the-normal-distribution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_foods_what_ha",
+      "nodeId": "entity_foods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Foods are edible substances made of protein, carbohydrates, fat, or other nutrients. Eating food supplies nutrients the body needs to survive. Its children are Fruits, Vegetables, and Cooking.",
+        "It sits under Food and Eating.",
+        "Source: OpenStax Nutrition for Nurses, 1.1 What Is Nutrition? https://openstax.org/books/nutrition/pages/1-1-what-is-nutrition Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_household_utilities_what_ha",
+      "nodeId": "entity_household_utilities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Household utilities are the essential services supplied to a home, such as water, gas, electricity, telephone, and waste disposal. Utilities maintain the infrastructure behind these services and often provide the services themselves. Its only child is Home Automation.",
+        "It sits under Shelter and Housing.",
+        "Source: Wikipedia, Public utility. https://en.wikipedia.org/wiki/Public_utility Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_appliances_what_ha",
+      "nodeId": "entity_appliances",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Appliances are machines that help with household tasks such as cooking, cleaning, and preserving food. Its children are Dishwasher, Washing Machine, Furnace, Space Heater, Fan, Microwave, Vacuum Cleaner, Refrigerator, and Grill.",
+        "It sits under Shelter and Housing.",
+        "Source: Wikipedia, Home appliance. https://en.wikipedia.org/wiki/Home_appliance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rooms_what_ha",
+      "nodeId": "entity_rooms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rooms are enclosed spaces within a building, typically bounded by walls and entered through a door or another opening. Their size, fixtures, and furnishings support the activity carried out in them. Its children are Garage Door, Computer Room, Home Gym, Bathroom, Dining Room, Basement, Kitchen, and Garage Workshop.",
+        "It sits under Shelter and Housing.",
+        "Source: Wikipedia, Room. https://en.wikipedia.org/wiki/Room Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_interior_design_what_ha",
+      "nodeId": "entity_interior_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Interior design is the art and science of improving the inside of a building so that it is healthier and more pleasing to the people who use it. It includes planning how a space is laid out and coordinating the work to change it. Its children are Furniture, Lighting, Color Schemes, Flooring, Window Treatments, and Decor.",
+        "It sits under Shelter and Housing.",
+        "Source: Wikipedia, Interior design. https://en.wikipedia.org/wiki/Interior_design Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_resistors_what_l4",
+      "nodeId": "resistors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Resistors are components that provide electrical resistance, measured in ohms, which limits the flow of current through a circuit. For a given voltage, the current through a resistor decreases as its resistance increases. This node has no children yet; its existing page covers reading resistance values and power ratings and checking a resistor with a meter. Resistors are grouped under Components because they are individual parts used to build electronic circuits.",
+        "It sits under Components.",
+        "Source: OpenStax College Physics 2e, 20.2 Ohm's Law: Resistance and Simple Circuits. https://openstax.org/books/college-physics-2e/pages/20-2-ohms-law-resistance-and-simple-circuits Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_capacitors_what_l4",
+      "nodeId": "capacitors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Capacitors are devices that store electrical charge and electrical energy, usually in two conductors separated by an insulating material. This node has no children yet; its existing page covers capacitance values, voltage ratings, polarity, and checking capacitors. Capacitors are grouped under Components because they are individual parts used in electronic circuits.",
+        "It sits under Components.",
+        "Source: OpenStax University Physics Volume 2, 8.1 Capacitors and Capacitance. https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_transistors_what_l4",
+      "nodeId": "transistors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transistors are semiconductor devices that can amplify or switch electrical signals, and they are used in applications such as amplifiers and computers. This node has no children yet; its existing page compares bipolar junction transistors (BJTs), controlled by base current, with MOSFETs, controlled by gate voltage. Transistors are grouped under Components because they are individual parts used to build electronic circuits.",
+        "It sits under Components.",
+        "Source: OpenStax University Physics Volume 3, 9.7 Semiconductor Devices. https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_diodes_what_l4",
+      "nodeId": "diodes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diodes are semiconductor devices that allow electric current to flow in only one direction. A semiconductor diode joins a p-type semiconductor to an n-type semiconductor, forming a p-n junction. This node has no children yet; its existing Diodes and LEDs page covers identifying the direction of a diode and using light-emitting diodes. Diodes are grouped under Components because they are individual parts used to build electronic circuits.",
+        "It sits under Components.",
+        "Source: OpenStax University Physics Volume 3, 9.7 Semiconductor Devices. https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_generac_ultra_15000_what_l4",
+      "nodeId": "generac_ultra_15000",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Generac Ultra Source 15000 is a gasoline portable generator for commercial, industrial, and residential use. The 15,000-watt version (model 004582-1) is rated at 15.0 kW maximum power and 22.5 kW surge power, and it uses a 992 cc engine. This node has no children yet; its existing pages cover specifications, manuals, wiring diagrams, parts, and troubleshooting. It is grouped under Generators because it is a specific model of generator.",
+        "It sits under Generators.",
+        "Source: Generac Power Systems, Ultra Source Portable Generator Owner's Manual 0E0226 (copy on Amazon). https://images-na.ssl-images-amazon.com/images/I/B1n26UsBzUS.pdf Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_building_circuits_what_l4",
+      "nodeId": "entity_building_circuits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Building Circuits covers how electrical power from a building's service is distributed through panels and breakers to the circuits that supply lights, outlets, and other loads. This node has no children yet; its pages describe panels, breakers, wiring, grounding, boxes, and conduit, along with jobs such as running a new circuit, troubleshooting a dead outlet, and getting work inspected. It is grouped under Electrical Service because these circuits carry power onward from the service panel into the building.",
+        "It sits under Electrical Service.",
+        "Source: Occupational Safety and Health Administration, 29 CFR 1910.305 Wiring methods, components, and equipment for general use. https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.305 Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_isaac_newton_what_l4",
+      "nodeId": "entity_isaac_newton",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Isaac Newton was a mathematician and physicist known for his three laws of motion and his theory of universal gravitation. He also proposed and constructed a reflecting telescope. This node has no children yet; its existing page summarizes his work on motion, gravity, and calculus. He is grouped under Inventors because the reflecting telescope connects his scientific work to the invention of new devices.",
+        "It sits under Inventors.",
+        "Source: MacTutor History of Mathematics, University of St Andrews: Isaac Newton. https://mathshistory.st-andrews.ac.uk/Biographies/Newton/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_michael_faraday_what_l4",
+      "nodeId": "entity_michael_faraday",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Michael Faraday was a scientist who showed that a magnet could induce an electric current in a wire, leading to the first dynamo. He also used lines of force to think about electricity and magnetism. This node has no children yet; its existing page covers electromagnetic induction and his concept of field lines. He is grouped under Inventors because his experiments produced devices, including the dynamo, that converted mechanical energy into electrical energy.",
+        "It sits under Inventors.",
+        "Source: MacTutor History of Mathematics, University of St Andrews: Michael Faraday. https://mathshistory.st-andrews.ac.uk/Biographies/Faraday/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thomas_edison_what_l4",
+      "nodeId": "entity_thomas_edison",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Thomas Edison was an American inventor who developed the phonograph, the first machine to record and reproduce sound, and a practical incandescent electric lighting system. He established a research and development laboratory at Menlo Park, New Jersey, where he worked with a staff of assistants. This node has no children yet; its existing page summarizes his light bulb, the phonograph, his patents, and his laboratory. He is grouped under Inventors because he made inventing devices and systems his profession.",
+        "It sits under Inventors.",
+        "Source: National Park Service, Edison Biography. https://www.nps.gov/edis/learn/historyculture/edison-biography.htm Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_albert_einstein_what_l4",
+      "nodeId": "entity_albert_einstein",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Albert Einstein was a theoretical physicist who developed the special and general theories of relativity. He received the 1921 Nobel Prize in Physics, especially for discovering the law of the photoelectric effect. This node has no children yet; its existing page summarizes relativity, the photoelectric effect, and the relationship between mass and energy. He is grouped under Inventors as a figure in Technological Change and Innovation, though his own work was primarily in theoretical physics.",
+        "It sits under Inventors.",
+        "Source: NobelPrize.org, Albert Einstein Biographical. https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/ Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_intelligence_2_what_l3",
+      "nodeId": "entity_intelligence_2",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The way researchers have defined intelligence has been modified many times since the birth of psychology. Charles Spearman believed intelligence consisted of one general factor, called g, while other psychologists believe intelligence is a collection of distinct abilities. It is a leaf with no nodes under it. Cognition & Mind includes intelligence because it concerns the mental abilities people use to learn, reason, and solve problems.",
+        "Source: OpenStax Psychology 2e, 7.4 What Are Intelligence and Creativity? https://openstax.org/books/psychology-2e/pages/7-4-what-are-intelligence-and-creativity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_soccer_what_l3",
+      "nodeId": "entity_soccer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Association football, commonly known as football or soccer, is a team sport played between two teams of 11 players each who mostly use their feet to kick an inflated ball around a pitch. The objective is to score more goals than the opposing team. It is a leaf with no nodes under it. Sports lists soccer as a named sport with its own rules and teams.",
+        "Source: Wikipedia, Association football. https://en.wikipedia.org/wiki/Association_football Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_footwear_what_l3",
+      "nodeId": "entity_footwear",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Footwear, or footgear, refers to garments worn on the feet, which typically serve the purpose of protection against adversities of the environment such as wear from rough ground, stability on slippery ground, and temperature. It is a leaf with no nodes under it. Clothing includes footwear as the clothing worn on the feet.",
+        "Source: Wikipedia, Footwear. https://en.wikipedia.org/wiki/Footwear Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hospitals_what_l3",
+      "nodeId": "entity_hospitals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A hospital is a healthcare institution providing patient treatment with specialized medical staff and medical equipment, and the best-known type, the general hospital, typically has an emergency department. A clinic is a health facility focused mainly on outpatients. It is a leaf with no nodes under it. Healthcare Systems includes hospitals and clinics as places where care is given.",
+        "Source: Wikipedia, Hospital. https://en.wikipedia.org/wiki/Hospital Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_armed_forces_what_l3",
+      "nodeId": "entity_armed_forces",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A military, also known collectively as armed forces, is a heavily armed, highly organized force primarily intended for warfare, typically authorized and maintained by a sovereign state. It may consist of branches such as an army, navy, air force, space force, marines, or coast guard. It is a leaf with no nodes under it. Military and Security includes armed forces as the military arm of the state.",
+        "Source: Wikipedia, Military. https://en.wikipedia.org/wiki/Military Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nonprofits_what_l3",
+      "nodeId": "entity_nonprofits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A nonprofit organization is a non-governmental entity that operates for a collective, public, or social benefit rather than to generate profit for private owners. It is a leaf with no nodes under it. Civil Society and NGOs includes nonprofits and charities as organizations that do not distribute profit.",
+        "Source: Wikipedia, Nonprofit organization. https://en.wikipedia.org/wiki/Nonprofit_organization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_csuite_what_l3",
+      "nodeId": "entity_csuite",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The officers of a corporation, hired by the board, are its top management and include the president and chief executive officer (CEO), vice presidents, treasurer, and secretary, who are responsible for achieving corporate goals and policies. It is a leaf with no nodes under it. Corporations and Organizational Structure includes executive leadership as the people who run a firm.",
+        "Source: OpenStax Introduction to Business, 4.3 Corporations: Limiting Your Liability. https://openstax.org/books/introduction-business/pages/4-3-corporations-limiting-your-liability Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_home_diy_what_l3",
+      "nodeId": "entity_home_diy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Home improvement is the process of renovating, improving, or adding to one's home. It can consist of projects that upgrade an existing home interior, such as electrical and plumbing, the exterior, such as masonry, siding, and roofing, or other improvements to the property. It is a leaf with no nodes under it. Shelter and Housing includes home improvement and DIY because work done on a home by the person who lives there is part of how people keep and improve where they live.",
+        "Source: Wikipedia, Home improvement. https://en.wikipedia.org/wiki/Home_improvement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_exercise_what_l3",
+      "nodeId": "entity_exercise",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Purposeful, structured, and repetitive physical activity that requires sustained effort is called exercise, and it is well known to decrease the chances for major illnesses and early death and improve the quality of life for most people. There are three basic types of exercise: flexibility, strength training, and cardiovascular. It is a leaf with no nodes under it. Health, Hygiene and Sleep includes exercise and fitness because moving the body regularly is part of daily care that keeps it able.",
+        "Source: OpenStax Fundamentals of Nursing, 22.1 Importance of Activity, Movement, and Alignment. https://openstax.org/books/fundamentals-nursing/pages/22-1-importance-of-activity-movement-and-alignment Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tribes_what_l3",
+      "nodeId": "entity_tribes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Some anthropologists avoid the word tribe because it carries connotations of primitive lifeways and has often been misused, and some have replaced it with ethnic group to describe large collectivities based on a sense of common ancestry and shared culture. It is a leaf with no nodes under it. Social Structures includes tribes and clans as groups bound by kinship.",
+        "Source: OpenStax Introduction to Anthropology, 8.2 Acephalous Societies: Bands and Tribes. https://openstax.org/books/introduction-anthropology/pages/8-2-acephalous-societies-bands-and-tribes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

@@ -5124,26 +5124,6 @@
       "tags": []
     },
     {
-      "id": "entity_motor",
-      "label": "Motor",
-      "node_type": "entity",
-      "primary_parent": "entity_power_electrical",
-      "parents": [
-        "entity_power_electrical",
-        "entity_electric_motors"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_fan",
       "label": "Fan",
       "node_type": "entity",
@@ -5914,7 +5894,7 @@
       "node_type": "entity",
       "primary_parent": "entity_interior_design",
       "parents": [
-        "entity_interior"
+        "entity_interior_design"
       ],
       "description": "",
       "layer": "verified",
@@ -10435,23 +10415,6 @@
       "tags": []
     },
     {
-      "id": "taxes",
-      "label": "Taxes",
-      "node_type": "concept",
-      "primary_parent": "entity_taxation",
-      "description": "Taxes. A part of business and economics.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "government_spending",
       "label": "Government Spending",
       "node_type": "concept",
@@ -13589,23 +13552,6 @@
       "tags": []
     },
     {
-      "id": "entity_gdp",
-      "label": "GDP and Economic Growth",
-      "primary_parent": "entity_economy",
-      "description": "The size of an economy and how it changes.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_informal_markets",
       "label": "Informal and Black Markets",
       "primary_parent": "entity_economy",
@@ -13644,23 +13590,6 @@
       "label": "Trades and Crafts",
       "primary_parent": "entity_occupations",
       "description": "Skilled manual work.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_white_collar",
-      "label": "White-collar Professions",
-      "primary_parent": "entity_occupations",
-      "description": "Office and professional work.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -18145,23 +18074,6 @@
       "tags": []
     },
     {
-      "id": "entity_research_ethics",
-      "label": "Ethics in Research",
-      "primary_parent": "entity_science_culture",
-      "description": "What research may not do.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_sci_comm",
       "label": "Science Communication",
       "primary_parent": "entity_science_culture",
@@ -18710,23 +18622,6 @@
       "label": "Software and Operating Systems",
       "primary_parent": "entity_computing",
       "description": "Cross-link to Software under Information.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_internet_cloud",
-      "label": "Internet and Cloud Computing",
-      "primary_parent": "entity_computing",
-      "description": "Networks and remote machines.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -27460,7 +27355,8 @@
       "color": "",
       "tags": [],
       "parents": [
-        "entity_services_trade"
+        "entity_services_trade",
+        "entity_power_electrical"
       ]
     },
     {
@@ -29555,8 +29451,7 @@
       "description": "",
       "primary_parent": "entity_electronics",
       "parents": [
-        "entity_electronics",
-        "entity_power_supply"
+        "entity_electronics"
       ],
       "entered_at": "2026-12-21T05:13:28Z",
       "last_verified": "2026-12-21T05:13:28Z",
@@ -35433,7 +35328,8 @@
       "description": "",
       "primary_parent": "entity_renewables",
       "parents": [
-        "entity_energy_production"
+        "entity_energy_production",
+        "entity_renewables"
       ],
       "entered_at": "2026-12-22T04:04:50Z",
       "last_verified": "2026-12-22T04:04:50Z",
@@ -35452,7 +35348,8 @@
       "description": "",
       "primary_parent": "entity_renewables",
       "parents": [
-        "entity_energy_production"
+        "entity_energy_production",
+        "entity_renewables"
       ],
       "entered_at": "2026-12-22T04:04:50Z",
       "last_verified": "2026-12-22T04:04:50Z",
@@ -35471,7 +35368,8 @@
       "description": "",
       "primary_parent": "entity_renewables",
       "parents": [
-        "entity_energy_production"
+        "entity_energy_production",
+        "entity_renewables"
       ],
       "entered_at": "2026-12-22T04:04:50Z",
       "last_verified": "2026-12-22T04:04:50Z",
@@ -35490,7 +35388,8 @@
       "description": "",
       "primary_parent": "entity_renewables",
       "parents": [
-        "entity_energy_production"
+        "entity_energy_production",
+        "entity_renewables"
       ],
       "entered_at": "2026-12-22T04:04:50Z",
       "last_verified": "2026-12-22T04:04:50Z",
@@ -42054,11 +41953,6 @@
       "primary_parent": "entity_interior_design"
     },
     {
-      "id": "entity_decor",
-      "label": "Decor",
-      "primary_parent": "entity_interior_design"
-    },
-    {
       "id": "entity_interior_design",
       "label": "Interior Design",
       "primary_parent": "entity_shelter"
@@ -42184,11 +42078,6 @@
       "primary_parent": "entity_nlp"
     },
     {
-      "id": "entity_markets",
-      "label": "Markets",
-      "primary_parent": "entity_economy"
-    },
-    {
       "id": "entity_money",
       "label": "Money",
       "primary_parent": "entity_economy"
@@ -42211,11 +42100,6 @@
     {
       "id": "entity_buildings",
       "label": "Buildings",
-      "primary_parent": "entity_construction"
-    },
-    {
-      "id": "entity_roads",
-      "label": "Roads",
       "primary_parent": "entity_construction"
     },
     {
@@ -42840,48 +42724,6 @@
       "primary_parent": "entity_species",
       "parents": [
         "entity_species"
-      ],
-      "entered_at": "2027-01-01T00:00:00Z",
-      "last_verified": "2027-01-01T00:00:00Z",
-      "verification_status": "verified",
-      "structural_confidence": 1.0
-    },
-    {
-      "id": "entity_commercial_banks",
-      "label": "Commercial Banks",
-      "node_type": "entity",
-      "layer": "verified",
-      "primary_parent": "entity_banks",
-      "parents": [
-        "entity_banks"
-      ],
-      "entered_at": "2027-01-01T00:00:00Z",
-      "last_verified": "2027-01-01T00:00:00Z",
-      "verification_status": "verified",
-      "structural_confidence": 1.0
-    },
-    {
-      "id": "entity_investment_banks",
-      "label": "Investment Banks",
-      "node_type": "entity",
-      "layer": "verified",
-      "primary_parent": "entity_banks",
-      "parents": [
-        "entity_banks"
-      ],
-      "entered_at": "2027-01-01T00:00:00Z",
-      "last_verified": "2027-01-01T00:00:00Z",
-      "verification_status": "verified",
-      "structural_confidence": 1.0
-    },
-    {
-      "id": "entity_stock_markets",
-      "label": "Stock and Bond Markets",
-      "node_type": "entity",
-      "layer": "verified",
-      "primary_parent": "entity_markets",
-      "parents": [
-        "entity_markets"
       ],
       "entered_at": "2027-01-01T00:00:00Z",
       "last_verified": "2027-01-01T00:00:00Z",
@@ -44147,7 +43989,7 @@
     },
     {
       "source": "entity_power_electrical",
-      "target": "entity_motor",
+      "target": "entity_electric_motors",
       "relation_type": "contains"
     },
     {
@@ -45602,7 +45444,7 @@
     },
     {
       "source": "entity_taxation",
-      "target": "taxes",
+      "target": "entity_taxation",
       "relation_type": "contains"
     },
     {
@@ -46517,7 +46359,7 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_gdp",
+      "target": "gdp",
       "relation_type": "contains"
     },
     {
@@ -46537,7 +46379,7 @@
     },
     {
       "source": "entity_occupations",
-      "target": "entity_white_collar",
+      "target": "entity_professions",
       "relation_type": "contains"
     },
     {
@@ -47857,7 +47699,7 @@
     },
     {
       "source": "entity_science_culture",
-      "target": "entity_research_ethics",
+      "target": "entity_research_ethics_2",
       "relation_type": "contains"
     },
     {
@@ -48027,7 +47869,7 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_internet_cloud",
+      "target": "entity_internet",
       "relation_type": "contains"
     },
     {
@@ -54532,7 +54374,7 @@
     },
     {
       "source": "entity_interior_design",
-      "target": "entity_decor",
+      "target": "entity_interior_design",
       "relation_type": "contains"
     },
     {
@@ -54662,7 +54504,7 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_markets",
+      "target": "entity_markets_money",
       "relation_type": "contains"
     },
     {
@@ -54692,7 +54534,7 @@
     },
     {
       "source": "entity_construction",
-      "target": "entity_roads",
+      "target": "entity_roads_bridges",
       "relation_type": "contains"
     },
     {
@@ -55014,6 +54856,34 @@
       "source": "entity_materials",
       "target": "entity_density",
       "kind": "contains"
+    },
+    {
+      "source": "entity_monopolistic_competition",
+      "target": "entity_microeconomics"
+    },
+    {
+      "source": "entity_garage_door",
+      "target": "entity_rooms"
+    },
+    {
+      "source": "entity_furniture",
+      "target": "entity_interior_design"
+    },
+    {
+      "source": "entity_subpanel",
+      "target": "entity_circuits"
+    },
+    {
+      "source": "entity_connectors",
+      "target": "entity_components"
+    },
+    {
+      "source": "entity_shielding",
+      "target": "entity_electronics"
+    },
+    {
+      "source": "entity_corrective_maintenance",
+      "target": "entity_engineering_branch"
     }
   ],
   "links": [
@@ -55693,11 +55563,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_ha_work",
-      "target": "entity_energy_systems",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_life_sciences",
       "target": "entity_marine_biology",
       "relation_type": "contains"
@@ -55954,7 +55819,7 @@
     },
     {
       "source": "entity_tools_making",
-      "target": "entity_telescope",
+      "target": "entity_telescopes",
       "relation_type": "contains"
     },
     {
@@ -55984,7 +55849,7 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_transistor",
+      "target": "transistors",
       "relation_type": "contains"
     },
     {
@@ -55999,7 +55864,7 @@
     },
     {
       "source": "entity_tools_making",
-      "target": "entity_3d_printer",
+      "target": "entity_3d_printers",
       "relation_type": "contains"
     },
     {
@@ -56039,17 +55904,12 @@
     },
     {
       "source": "entity_power_electrical",
-      "target": "entity_power_supply",
+      "target": "entity_power_supplies",
       "relation_type": "contains"
     },
     {
       "source": "entity_tools_making",
       "target": "entity_metal_grinder",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_air_sea",
-      "target": "entity_jets",
       "relation_type": "contains"
     },
     {
@@ -56069,7 +55929,7 @@
     },
     {
       "source": "entity_tools_making",
-      "target": "entity_welder",
+      "target": "entity_welders",
       "relation_type": "contains"
     },
     {
@@ -56105,11 +55965,6 @@
     {
       "source": "entity_appliances",
       "target": "entity_dishwasher",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_air_sea",
-      "target": "entity_airplanes",
       "relation_type": "contains"
     },
     {
@@ -56149,7 +56004,7 @@
     },
     {
       "source": "entity_power_electrical",
-      "target": "entity_steam_engine",
+      "target": "entity_steam_engines",
       "relation_type": "contains"
     },
     {
@@ -56164,7 +56019,7 @@
     },
     {
       "source": "entity_tools_making",
-      "target": "entity_sewing_machine",
+      "target": "entity_sewing_machines",
       "relation_type": "contains"
     },
     {
@@ -56323,28 +56178,18 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_appliances",
-      "target": "entity_washer_dryer",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_communication",
       "target": "entity_speakers",
       "relation_type": "contains"
     },
     {
       "source": "entity_power_electrical",
-      "target": "entity_multimeter",
+      "target": "entity_multimeters",
       "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_space_heater",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing",
-      "target": "entity_processor",
       "relation_type": "contains"
     },
     {
@@ -56478,21 +56323,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_air_sea",
-      "target": "entity_rockets",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_land_transport",
-      "target": "entity_buses",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_land_transport",
-      "target": "entity_rvs",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_land_transport",
       "target": "entity_farm_equipment",
       "relation_type": "contains"
@@ -56555,11 +56385,6 @@
     {
       "source": "entity_household_utilities",
       "target": "entity_utilities",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_home_diy",
-      "target": "entity_home_improvement",
       "relation_type": "contains"
     },
     {
@@ -58398,11 +58223,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_ha_work",
-      "target": "entity_energy_sources",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_relativity",
       "target": "entity_spacetime",
       "relation_type": "contains"
@@ -58689,7 +58509,7 @@
     },
     {
       "source": "pillar_ha_tech",
-      "target": "entity_eng_design",
+      "target": "entity_eng_process",
       "relation_type": "contains"
     },
     {
@@ -59174,11 +58994,6 @@
     },
     {
       "source": "entity_clothing",
-      "target": "entity_accessories",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_clothing",
       "target": "entity_garment_care",
       "relation_type": "contains"
     },
@@ -59234,7 +59049,7 @@
     },
     {
       "source": "entity_shelter",
-      "target": "entity_interior",
+      "target": "entity_interior_design",
       "relation_type": "contains"
     },
     {
@@ -64974,11 +64789,6 @@
     },
     {
       "source": "entity_fire_harness",
-      "target": "entity_control_of_fire",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_fire_harness",
       "target": "entity_animal_power",
       "relation_type": "contains"
     },
@@ -65054,7 +64864,7 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_business_cycles",
+      "target": "business_cycle",
       "relation_type": "contains"
     },
     {
@@ -65094,7 +64904,7 @@
     },
     {
       "source": "entity_energy_production",
-      "target": "entity_electric_grid",
+      "target": "entity_electrical_grids",
       "relation_type": "contains"
     },
     {

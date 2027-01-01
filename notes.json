@@ -11584,7 +11584,7 @@
     },
     {
       "id": "note_entity_home_improvement_winter_vehicle",
-      "nodeId": "entity_home_improvement",
+      "nodeId": "entity_shelter",
       "title": "Winter vehicle care",
       "label": "Winter vehicle care",
       "blocks": [
@@ -11600,7 +11600,7 @@
     },
     {
       "id": "note_entity_home_improvement_frozen_pipes",
-      "nodeId": "entity_home_improvement",
+      "nodeId": "entity_shelter",
       "title": "Keeping pipes from freezing",
       "label": "Keeping pipes from freezing",
       "blocks": [
@@ -36649,32 +36649,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_democracy_what_inst",
-      "nodeId": "entity_democracy",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Democracy is a system of government in which the people hold power, either directly or through elected representatives. It sits under Political Systems.",
-        "Source: none yet; standard political science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_authoritarianism_what_inst",
-      "nodeId": "entity_authoritarianism",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Authoritarianism is a system of government in which power is concentrated and not accountable to the people. It sits under Political Systems.",
-        "Source: none yet; standard political science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_bureaucracies_what_lee_inst",
       "nodeId": "entity_bureaucracies",
       "title": "What this is",
@@ -37858,45 +37832,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_visual_arts_what_cult",
-      "nodeId": "entity_visual_arts",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Visual Arts are art forms that are primarily seen. Painting, sculpture, and photography are visual arts. It sits under Arts.",
-        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_performing_arts_what_cult",
-      "nodeId": "entity_performing_arts",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Performing Arts are art forms that are primarily experienced in time. Theater, dance, and music are performing arts. It sits under Arts.",
-        "Source: none yet; standard art history reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_film_what_cult",
-      "nodeId": "entity_film",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Film is the art of moving pictures. Narrative and documentary are forms. It sits under Arts.",
-        "Source: none yet; standard film studies reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_architecture_what_cult",
       "nodeId": "entity_architecture",
       "title": "What this is",
@@ -37904,19 +37839,6 @@
       "blocks": [
         "Architecture is the art and science of designing buildings. Form, function, and structure are concerns. It sits under Arts.",
         "Source: none yet; standard architecture reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_design_what_cult",
-      "nodeId": "entity_design",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Design is the process of planning the form and function of an object or system. Graphic, industrial, and interior are fields. It sits under Arts.",
-        "Source: none yet; standard design reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -39262,149 +39184,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_steam_engine_what_tech",
-      "nodeId": "entity_steam_engine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Steam Engine is a device that converts the energy of steam into mechanical work. It was central to the Industrial Revolution. It sits under Power & Electrical.",
-        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_transistor_what_tech2",
-      "nodeId": "entity_transistor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Transistor is a semiconductor device that can amplify or switch electronic signals. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_resistor_what_tech2",
-      "nodeId": "entity_resistor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Resistor is a component that limits the flow of electric current. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_capacitor_what_tech2",
-      "nodeId": "entity_capacitor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Capacitor is a component that stores electrical energy in an electric field. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_diode_what_tech2",
-      "nodeId": "entity_diode",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Diode is a component that allows current to flow in one direction only. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_inductor_what_tech2",
-      "nodeId": "entity_inductor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Inductor is a component that stores energy in a magnetic field. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_microcontroller_what_tech2",
-      "nodeId": "entity_microcontroller",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Microcontroller is a small computer on a single chip. It is used in embedded systems. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_sensor_what_tech2",
-      "nodeId": "entity_sensor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Sensor is a device that detects a physical quantity and converts it into a signal. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_actuator_what_tech2",
-      "nodeId": "entity_actuator",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Actuator is a device that converts a signal into physical motion. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_transformer_what_tech2",
-      "nodeId": "entity_transformer",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Transformer is a device that transfers electrical energy between circuits through electromagnetic induction. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_generator_what_tech2",
-      "nodeId": "entity_generator",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Generator is a device that converts mechanical energy into electrical energy. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_motor_what_tech2",
       "nodeId": "entity_motor",
       "title": "What this is",
@@ -39418,162 +39197,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_fuse_what_tech2",
-      "nodeId": "entity_fuse",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Fuse is a safety device that breaks a circuit when current exceeds a limit. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_breaker_what_tech2",
-      "nodeId": "entity_breaker",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Circuit Breaker is a switch that automatically interrupts a circuit when current exceeds a limit. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_grounding_what_tech2",
-      "nodeId": "entity_grounding",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Grounding is the connection of an electrical circuit to the earth. It provides a path for fault current. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_wiring_what_tech2",
-      "nodeId": "entity_wiring",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Wiring is the installation of conductors to carry electrical current. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_solar_panel_what_tech2",
-      "nodeId": "entity_solar_panel",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Solar Panel is a device that converts sunlight into electricity. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_wind_turbine_what_tech2",
-      "nodeId": "entity_wind_turbine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Wind Turbine is a device that converts wind energy into electricity. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_hydroelectric_what_tech2",
-      "nodeId": "entity_hydroelectric",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Hydroelectric power is electricity generated from flowing water. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_geothermal_what_tech2",
-      "nodeId": "entity_geothermal",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Geothermal power is electricity generated from heat within the earth. It sits under Renewables.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_nuclear_reactor_what_tech2",
-      "nodeId": "entity_nuclear_reactor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Nuclear Reactor is a device that sustains a controlled nuclear chain reaction. It sits under Nuclear Power.",
-        "Source: none yet; standard nuclear engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_fossil_fuel_plant_what_tech2",
-      "nodeId": "entity_fossil_fuel_plant",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Fossil Fuel Plant is a power plant that burns coal, oil, or gas to generate electricity. It sits under Fossil Fuels.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_computer_what_tech2",
-      "nodeId": "entity_computer",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Computer is a device that processes data according to instructions. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_software_what_tech2",
-      "nodeId": "entity_software",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Software is the set of instructions that tell a computer what to do. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_internet_what_tech2",
       "nodeId": "entity_internet",
       "title": "What this is",
@@ -39581,19 +39204,6 @@
       "blocks": [
         "The Internet is a global network of computers. It sits under Computing.",
         "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_smartphone_what_tech2",
-      "nodeId": "entity_smartphone",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Smartphone is a mobile phone with advanced computing capabilities. It sits under Communication.",
-        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -39620,19 +39230,6 @@
       "blocks": [
         "The Leyden Jar was an early device for storing electric charge. It is a precursor to the capacitor. It sits under Power & Electrical.",
         "Source: none yet; standard history of science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_multimeter_what_tech3",
-      "nodeId": "entity_multimeter",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Multimeter is an instrument that measures voltage, current, and resistance. It sits under Power & Electrical.",
-        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -39886,32 +39483,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_telephone_what_tech3",
-      "nodeId": "entity_telephone",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "The Telephone is a device for transmitting voice over distance. It sits under Communication.",
-        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_radio_what_tech3",
-      "nodeId": "entity_radio",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Radio is the technology of transmitting signals by electromagnetic waves. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_television_what_tech3",
       "nodeId": "entity_television",
       "title": "What this is",
@@ -39919,110 +39490,6 @@
       "blocks": [
         "Television is the technology of transmitting moving images and sound. It sits under Communication.",
         "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_tractor_what_tech4",
-      "nodeId": "entity_tractor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Tractor is a vehicle designed for pulling or pushing agricultural machinery. It sits under Land Transport.",
-        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_combine_what_tech4",
-      "nodeId": "entity_combine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Combine is a machine that harvests grain crops. It sits under Land Transport.",
-        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_motorcycle_what_tech4",
-      "nodeId": "entity_motorcycle",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Motorcycle is a two-wheeled motor vehicle. It sits under Land Transport.",
-        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_bicycle_what_tech4",
-      "nodeId": "entity_bicycle",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Bicycle is a human-powered two-wheeled vehicle. It sits under Land Transport.",
-        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_ship_what_tech4",
-      "nodeId": "entity_ship",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Ship is a large vessel for water transport. It sits under Air & Sea.",
-        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_submarine_what_tech4",
-      "nodeId": "entity_submarine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Submarine is a vessel that can operate underwater. It sits under Air & Sea.",
-        "Source: none yet; standard naval reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_helicopter_what_tech4",
-      "nodeId": "entity_helicopter",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Helicopter is an aircraft that uses rotating wings for lift. It sits under Air & Sea.",
-        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_spacecraft_what_tech4",
-      "nodeId": "entity_spacecraft",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Spacecraft is a vehicle designed to operate in space. It sits under Air & Sea.",
-        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -40042,149 +39509,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_fiber_optics_what_tech4",
-      "nodeId": "entity_fiber_optics",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Fiber Optics is the technology of transmitting data through optical fibers. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_wifi_what_tech4",
-      "nodeId": "entity_wifi",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Wi-Fi is a technology for wireless local area networking. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_bluetooth_what_tech4",
-      "nodeId": "entity_bluetooth",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Bluetooth is a short-range wireless technology standard. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_5g_what_tech4",
-      "nodeId": "entity_5g",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "5G is the fifth generation of cellular network technology. It sits under Communication.",
-        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_cpu_what_tech4",
-      "nodeId": "entity_cpu",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A CPU is the central processing unit of a computer. It executes instructions. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_gpu_what_tech4",
-      "nodeId": "entity_gpu",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A GPU is a graphics processing unit. It is designed for parallel processing. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_operating_system_what_tech4",
-      "nodeId": "entity_operating_system",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Operating System is software that manages computer hardware and software resources. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_programming_language_what_tech4",
-      "nodeId": "entity_programming_language",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Programming Language is a formal language for writing instructions for a computer. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_database_what_tech4",
-      "nodeId": "entity_database",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Database is an organized collection of data. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_artificial_intelligence_what_tech4",
-      "nodeId": "entity_artificial_intelligence",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Artificial Intelligence is the simulation of human intelligence by machines. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_machine_learning_what_tech4",
-      "nodeId": "entity_machine_learning",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Machine Learning is a method of data analysis that automates analytical model building. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_cybersecurity_what_tech4",
       "nodeId": "entity_cybersecurity",
       "title": "What this is",
@@ -40192,19 +39516,6 @@
       "blocks": [
         "Cybersecurity is the protection of computer systems from attack. It sits under Computing.",
         "Source: none yet; standard security reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_internet_of_things_what_tech4",
-      "nodeId": "entity_internet_of_things",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "The Internet of Things is the network of physical devices connected to the internet. It sits under Computing.",
-        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -40445,97 +39756,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_monitor_what_tech5",
-      "nodeId": "entity_monitor",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Monitor is a display device for a computer. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_hard_drive_what_tech5",
-      "nodeId": "entity_hard_drive",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Hard Drive is a data storage device. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_solid_state_drive_what_tech5",
-      "nodeId": "entity_solid_state_drive",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Solid State Drive is a data storage device that uses flash memory. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_motherboard_what_tech5",
-      "nodeId": "entity_motherboard",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Motherboard is the main circuit board of a computer. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_power_supply_unit_what_tech5",
-      "nodeId": "entity_power_supply_unit",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Power Supply Unit is a device that supplies power to a computer. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_network_switch_what_tech5",
-      "nodeId": "entity_network_switch",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Network Switch is a device that connects devices on a computer network. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_server_what_tech5",
-      "nodeId": "entity_server",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Server is a computer that provides services to other computers. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_smartphones_what_tech6",
       "nodeId": "entity_smartphones",
       "title": "What this is",
@@ -40627,116 +39847,12 @@
       "order": 1
     },
     {
-      "id": "note_entity_home_daily_what_tech6",
-      "nodeId": "entity_home_daily",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Home and Daily is the technology used in the home. It sits under Technology & Tools.",
-        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_invention_what_tech6",
-      "nodeId": "entity_invention",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Invention is the creation of a new device or process. It sits under Technology & Society.",
-        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_innovation_what_tech6",
-      "nodeId": "entity_innovation",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Innovation is the improvement of an existing device or process. It sits under Technology & Society.",
-        "Source: none yet; standard business reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_patent_what_tech6",
-      "nodeId": "entity_patent",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Patent is a legal right granted for an invention. It sits under Technology & Society.",
-        "Source: none yet; standard law reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_open_source_what_tech6",
       "nodeId": "entity_open_source",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
         "Open Source is software whose source code is available for modification. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_proprietary_what_tech6",
-      "nodeId": "entity_proprietary",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Proprietary software is software whose source code is not available. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_algorithm_what_tech6",
-      "nodeId": "entity_algorithm",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Algorithm is a step-by-step procedure for solving a problem. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_data_structure_what_tech6",
-      "nodeId": "entity_data_structure",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Data Structure is a way of organizing data. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_protocol_what_tech6",
-      "nodeId": "entity_protocol",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Protocol is a set of rules for communication between devices. It sits under Computing.",
         "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -40848,19 +39964,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_telescope_what_tech7",
-      "nodeId": "entity_telescope",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Telescope is an instrument for observing distant objects. It sits under Tools & Making.",
-        "Source: none yet; standard astronomy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_iron_what_tech7",
       "nodeId": "entity_iron",
       "title": "What this is",
@@ -40900,19 +40003,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_3d_printer_what_tech7",
-      "nodeId": "entity_3d_printer",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A 3D Printer is a device that builds objects layer by layer. It sits under Tools & Making.",
-        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_metal_grinder_what_tech7",
       "nodeId": "entity_metal_grinder",
       "title": "What this is",
@@ -40932,32 +40022,6 @@
       "label": "What this is",
       "blocks": [
         "A Wood Saw is a tool for cutting wood. It sits under Tools & Making.",
-        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_welder_what_tech7",
-      "nodeId": "entity_welder",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Welder is a tool for joining metal. It sits under Tools & Making.",
-        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_sewing_machine_what_tech7",
-      "nodeId": "entity_sewing_machine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Sewing Machine is a device for stitching fabric. It sits under Tools & Making.",
         "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -41186,19 +40250,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_control_of_fire_what_tech8",
-      "nodeId": "entity_control_of_fire",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Control of Fire is the ability to start and manage fire. It sits under Fire and Energy Harnessing.",
-        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_animal_power_what_tech8",
       "nodeId": "entity_animal_power",
       "title": "What this is",
@@ -41394,45 +40445,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_lever_what_tech9",
-      "nodeId": "entity_lever",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Lever is a simple machine that pivots around a fulcrum. It sits under Simple Machines.",
-        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_pulley_what_tech9",
-      "nodeId": "entity_pulley",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Pulley is a simple machine that uses a wheel and rope to change the direction of a force. It sits under Simple Machines.",
-        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_gear_what_tech9",
-      "nodeId": "entity_gear",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Gear is a toothed wheel that transmits torque. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_clock_what_tech9",
       "nodeId": "entity_clock",
       "title": "What this is",
@@ -41446,32 +40458,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_engine_what_tech9",
-      "nodeId": "entity_engine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Engine is a machine that converts energy into mechanical work. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_turbine_what_tech9",
-      "nodeId": "entity_turbine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Turbine is a machine that converts the energy of a fluid into mechanical work. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_cnc_what_tech9",
       "nodeId": "entity_cnc",
       "title": "What this is",
@@ -41479,136 +40465,6 @@
       "blocks": [
         "CNC is computer numerical control. It is used in machining. It sits under Machines and Mechanisms.",
         "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_hydraulics_what_tech9",
-      "nodeId": "entity_hydraulics",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Hydraulics is the use of fluid pressure to transmit force. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_pneumatics_what_tech9",
-      "nodeId": "entity_pneumatics",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Pneumatics is the use of compressed air to transmit force. It sits under Machines and Mechanisms.",
-        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_locomotive_what_tech9",
-      "nodeId": "entity_locomotive",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Locomotive is a vehicle that pulls a train. It sits under Land Transport.",
-        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_automobile_what_tech9",
-      "nodeId": "entity_automobile",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Automobile is a road vehicle powered by an engine. It sits under Land Transport.",
-        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_ev_what_tech9",
-      "nodeId": "entity_ev",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An EV is an electric vehicle. It is powered by electricity. It sits under Land Transport.",
-        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_sailing_what_tech9",
-      "nodeId": "entity_sailing",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Sailing is the use of wind to propel a vessel. It sits under Air & Sea.",
-        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_steamship_what_tech9",
-      "nodeId": "entity_steamship",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Steamship is a vessel powered by a steam engine. It sits under Air & Sea.",
-        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_spacecraft_tech_what_tech9",
-      "nodeId": "entity_spacecraft_tech",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Spacecraft Technology is the technology of vehicles designed for space. It sits under Air & Sea.",
-        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_vaccine_what_tech9",
-      "nodeId": "entity_vaccine",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "A Vaccine is a biological preparation that provides immunity. It sits under Medical Technology.",
-        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_antibiotic_what_tech9",
-      "nodeId": "entity_antibiotic",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "An Antibiotic is a medicine that kills bacteria. It sits under Medical Technology.",
-        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -41674,19 +40530,6 @@
       "blocks": [
         "Telemedicine is the delivery of healthcare at a distance. It sits under Medical Technology.",
         "Source: none yet; standard medical reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_weapons_what_tech9",
-      "nodeId": "entity_weapons",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Weapons are devices designed to inflict harm. It sits under Technology & Tools.",
-        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -42070,19 +40913,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_requirements_what_tech10",
-      "nodeId": "entity_requirements",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Requirements Gathering is the process of defining what a system must do. It sits under Engineering and Design Process.",
-        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_prototyping_what_tech10",
       "nodeId": "entity_prototyping",
       "title": "What this is",
@@ -42096,38 +40926,12 @@
       "order": 1
     },
     {
-      "id": "note_entity_testing_sim_what_tech10",
-      "nodeId": "entity_testing_sim",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Testing and Simulation is the process of verifying that a design works. It sits under Engineering and Design Process.",
-        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_failure_analysis_what_tech10",
       "nodeId": "entity_failure_analysis",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
         "Failure Analysis is the process of determining why a system failed. It sits under Engineering and Design Process.",
-        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_iteration_what_tech10",
-      "nodeId": "entity_iteration",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Iteration is the process of repeating a design cycle to improve it. It sits under Engineering and Design Process.",
         "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -42262,6 +41066,2294 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hypothesis_what_methods",
+      "nodeId": "entity_hypothesis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hypothesis and Testing is the process of proposing an explanation and testing it. It sits under Scientific Method.",
+        "Source: OpenStax Biology 2e, The Process of Science. https://openstax.org/books/biology-2e/pages/1-2-the-process-of-science Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_experiment_what_methods",
+      "nodeId": "entity_experiment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Experimental Design is the process of planning an experiment. Controls, variables, and replication are parts. It sits under Scientific Method.",
+        "Source: OpenStax Biology 2e, The Process of Science. https://openstax.org/books/biology-2e/pages/1-2-the-process-of-science Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_peer_review_what_methods",
+      "nodeId": "entity_peer_review",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Peer Review and Validation is the evaluation of work by qualified members of a field. It sits under Scientific Method.",
+        "Source: none yet; standard scientific method reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_falsifiability_what_methods",
+      "nodeId": "entity_falsifiability",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Falsifiability is the property of a claim that it can be shown to be false. It sits under Scientific Method.",
+        "Source: none yet; standard philosophy of science reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_systematic_reviews_what_methods",
+      "nodeId": "entity_systematic_reviews",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Systematic Reviews are reviews that follow a defined method to summarize evidence. It sits under Scientific Method.",
+        "Source: none yet; standard research methods reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_meta_analysis_what_methods",
+      "nodeId": "entity_meta_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Meta-Analysis is a statistical method for combining results from multiple studies. It sits under Scientific Method.",
+        "Source: none yet; standard statistics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_research_ethics_2_what_methods",
+      "nodeId": "entity_research_ethics_2",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Research Ethics is the set of rules that govern what research may not do. It sits under Scientific Method.",
+        "Source: OpenStax Introduction to Sociology 3e, 2.3 Ethical Concerns. https://openstax.org/books/introduction-sociology-3e/pages/2-3-ethical-concerns Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_modeling_math_what_methods",
+      "nodeId": "entity_modeling_math",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mathematical Modeling is the process of describing a system with equations. It sits under Modeling & Simulation.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monte_carlo_simulation_what_methods",
+      "nodeId": "entity_monte_carlo_simulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monte Carlo Simulation is a method that uses random sampling to estimate results. It sits under Modeling & Simulation.",
+        "Source: none yet; standard computational methods reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_agent_based_modeling_what_methods",
+      "nodeId": "entity_agent_based_modeling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Agent-Based Modeling is a method that simulates the actions of individual agents. It sits under Modeling & Simulation.",
+        "Source: none yet; standard computational methods reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_finite_element_analysis_what_methods",
+      "nodeId": "entity_finite_element_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Finite Element Analysis is a method for solving engineering problems by dividing a system into small elements. It sits under Modeling & Simulation.",
+        "Source: none yet; standard engineering reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computational_fluid_dynamics_what_methods",
+      "nodeId": "entity_computational_fluid_dynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computational Fluid Dynamics is a method for simulating fluid flow. It sits under Modeling & Simulation.",
+        "Source: none yet; standard engineering reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_discrete_event_simulation_what_methods",
+      "nodeId": "entity_discrete_event_simulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Discrete-Event Simulation is a method for modeling systems as a sequence of events. It sits under Modeling & Simulation.",
+        "Source: none yet; standard computational methods reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_system_dynamics_what_methods",
+      "nodeId": "entity_system_dynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "System Dynamics is a method for modeling systems with feedback loops. It sits under Modeling & Simulation.",
+        "Source: none yet; standard systems reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_molecular_dynamics_what_methods",
+      "nodeId": "entity_molecular_dynamics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Molecular Dynamics is a method for simulating the motion of atoms and molecules. It sits under Modeling & Simulation.",
+        "Source: none yet; standard computational chemistry reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_digital_twins_what_methods",
+      "nodeId": "entity_digital_twins",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Digital Twins are virtual models of physical systems. It sits under Modeling & Simulation.",
+        "Source: none yet; standard engineering reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_causal_loop_diagrams_what_methods",
+      "nodeId": "entity_causal_loop_diagrams",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Causal Loop Diagrams are diagrams that show feedback in a system. It sits under Systems Thinking.",
+        "Source: none yet; standard systems reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_leverage_points_what_methods",
+      "nodeId": "entity_leverage_points",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Leverage Points are places in a system where a small change can produce a large effect. It sits under Systems Thinking.",
+        "Source: none yet; standard systems reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hazard_and_operability_studies_what_methods",
+      "nodeId": "entity_hazard_and_operability_studies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hazard and Operability Studies are a method for identifying hazards in a process. It sits under Risk Analysis.",
+        "Source: none yet; standard safety engineering reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_probabilistic_risk_assessment_what_methods",
+      "nodeId": "entity_probabilistic_risk_assessment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Probabilistic Risk Assessment is a method for estimating the probability of failure. It sits under Risk Analysis.",
+        "Source: none yet; standard risk analysis reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cost_benefit_analysis_what_methods",
+      "nodeId": "entity_cost_benefit_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cost-Benefit Analysis is a method for comparing the costs and benefits of a decision. It sits under Risk Analysis.",
+        "Source: none yet; standard economics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_statistics_what_methods",
+      "nodeId": "entity_statistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Statistics and Inference is the field of collecting, analyzing, and interpreting data. It sits under Mathematics.",
+        "Source: OpenStax Introductory Statistics. https://openstax.org/books/introductory-statistics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_set_theory_what_methods",
+      "nodeId": "entity_set_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Set Theory and Relations is the field of sets and the relations between them. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_algebra_what_methods",
+      "nodeId": "entity_algebra",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Algebra is the field of equations and symbols. It sits under Mathematics.",
+        "Source: OpenStax Algebra and Trigonometry. https://openstax.org/books/algebra-and-trigonometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geometry_what_methods",
+      "nodeId": "entity_geometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geometry is the field of shapes and space. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_uncertainty_what_lee_methods",
+      "nodeId": "entity_uncertainty",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Experimental uncertainty analysis is a technique that analyses a derived quantity, based on the uncertainties in the experimentally measured quantities. The uncertainty has two components, bias and random variation. It sits under Measurement and Units.",
+        "Source: OpenStax Chemistry 2e, 1.5 Measurement Uncertainty, Accuracy, and Precision. https://openstax.org/books/chemistry-2e/pages/1-5-measurement-uncertainty-accuracy-and-precision Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_si_units_what_lee_methods",
+      "nodeId": "entity_si_units",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The International System of Units (SI) is the modern form of the metric system. It comprises seven base units: the second, metre, kilogram, ampere, kelvin, mole, and candela. It sits under Measurement and Units.",
+        "Source: OpenStax Chemistry 2e, 1.4 Measurements. https://openstax.org/books/chemistry-2e/pages/1-4-measurements Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_unit_conversion_what_lee_methods",
+      "nodeId": "entity_unit_conversion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conversion of units is the conversion of the unit of measurement in which a quantity is expressed, typically through a multiplicative factor. It sits under Measurement and Units.",
+        "Source: OpenStax University Physics Volume 1, 1.3 Unit Conversion. https://openstax.org/books/university-physics-volume-1/pages/1-3-unit-conversion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dimensional_what_lee_methods",
+      "nodeId": "entity_dimensional",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dimensional analysis tracks the dimensions of physical quantities as calculations are performed. Commensurable quantities have the same dimension. It sits under Measurement and Units.",
+        "Source: OpenStax University Physics Volume 1, 1.4 Dimensional Analysis. https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scales_measurement_what_lee_methods",
+      "nodeId": "entity_scales_measurement",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Data can be classified into four levels of measurement: nominal, ordinal, interval, and ratio. It sits under Measurement and Units.",
+        "Source: OpenStax Introductory Statistics 2e, 1.3 Frequency, Frequency Tables, and Levels of Measurement. https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_imperial_and_us_customary_units_what_lee_methods",
+      "nodeId": "entity_imperial_and_us_customary_units",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The imperial system and United States customary units are systems of measurement still used alongside the metric system. It sits under Measurement and Units.",
+        "Source: Wikipedia, Imperial units. https://en.wikipedia.org/wiki/Imperial_units Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nomenclature_what_lee_methods",
+      "nodeId": "entity_nomenclature",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nomenclature is a system of names or terms, or the rules for forming these terms in a particular field. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Nomenclature. https://en.wikipedia.org/wiki/Nomenclature Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hierarchical_tax_what_lee_methods",
+      "nodeId": "entity_hierarchical_tax",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Taxonomy is a practice and science concerned with classification. A taxonomy organizes taxonomic units known as taxa. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Taxonomy. https://en.wikipedia.org/wiki/Taxonomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_faceted_what_lee_methods",
+      "nodeId": "entity_faceted",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A faceted classification is a classification scheme that uses semantic categories combined to create the full classification entry. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Faceted classification. https://en.wikipedia.org/wiki/Faceted_classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ontologies_what_lee_methods",
+      "nodeId": "entity_ontologies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An ontology is a representation, formal naming, and definitions of the categories, properties, and relations between concepts. A knowledge graph uses a graph-structured data model. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Ontology (information science). https://en.wikipedia.org/wiki/Ontology_(information_science) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cladistics_what_lee_methods",
+      "nodeId": "entity_cladistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cladistics is an approach to biological classification in which organisms are categorized in groups based on hypotheses of most recent common ancestry. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Cladistics. https://en.wikipedia.org/wiki/Cladistics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_controlled_vocabularies_what_lee_methods",
+      "nodeId": "entity_controlled_vocabularies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A controlled vocabulary provides a way to organize knowledge for subsequent retrieval. It uses predefined, preferred terms. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Controlled vocabulary. https://en.wikipedia.org/wiki/Controlled_vocabulary Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_library_classification_what_lee_methods",
+      "nodeId": "entity_library_classification",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A library classification is a system used within a library to organize materials. Each item is typically assigned a call number. It sits under Classification and Taxonomy.",
+        "Source: Wikipedia, Library classification. https://en.wikipedia.org/wiki/Library_classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inductive_what_lee_methods",
+      "nodeId": "entity_inductive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inductive reasoning refers to methods of reasoning in which the conclusion is supported with some degree of probability, but not deductive certainty. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Inductive reasoning. https://en.wikipedia.org/wiki/Inductive_reasoning Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_abductive_what_lee_methods",
+      "nodeId": "entity_abductive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Abductive reasoning is a form of logical inference that seeks the simplest and most likely conclusion from a set of observations. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Abductive reasoning. https://en.wikipedia.org/wiki/Abductive_reasoning Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fallacies_what_lee_methods",
+      "nodeId": "entity_fallacies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A fallacy is the use of invalid or otherwise faulty reasoning in the construction of an argument. It sits under Logic and Reasoning.",
+        "Source: OpenStax Introduction to Philosophy, 5.5 Informal Fallacies. https://openstax.org/books/introduction-philosophy/pages/5-5-informal-fallacies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_proof_techniques_what_lee_methods",
+      "nodeId": "entity_proof_techniques",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A mathematical proof is a deductive argument for a mathematical statement. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Mathematical proof. https://en.wikipedia.org/wiki/Mathematical_proof Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_interviews_what_lee_methods",
+      "nodeId": "entity_interviews",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An interview in qualitative research is a conversation where questions are asked to elicit information. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Research interview. https://en.wikipedia.org/wiki/Research_interview Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_case_studies_what_lee_methods",
+      "nodeId": "entity_case_studies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A case study is an in-depth, detailed examination of a particular case within a real-world context. It sits under Qualitative Methods.",
+        "Source: OpenStax Psychology 2e, 2.2 Approaches to Research. https://openstax.org/books/psychology-2e/pages/2-2-approaches-to-research Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ethnography_what_lee_methods",
+      "nodeId": "entity_ethnography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ethnography is the immersion of the researcher in the natural setting of an entire social community to observe and experience their everyday life and culture. It sits under Qualitative Methods.",
+        "Source: OpenStax Introduction to Sociology 3e, 2.2 Research Methods. https://openstax.org/books/introduction-sociology-3e/pages/2-2-research-methods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_focus_groups_what_lee_methods",
+      "nodeId": "entity_focus_groups",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A focus group is a group interview involving a small number of demographically predefined participants. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Focus group. https://en.wikipedia.org/wiki/Focus_group Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_content_coding_what_lee_methods",
+      "nodeId": "entity_content_coding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Content analysis is the study of documents and communication artifacts. Thematic analysis identifies patterns of meaning within qualitative data. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Content analysis. https://en.wikipedia.org/wiki/Content_analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grounded_theory_what_lee_methods",
+      "nodeId": "entity_grounded_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grounded theory is a systematic methodology that involves the construction of hypotheses and theories through the analysis of data and inductive reasoning. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Grounded theory. https://en.wikipedia.org/wiki/Grounded_theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_discourse_analysis_what_lee_methods",
+      "nodeId": "entity_discourse_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Discourse analysis is a collection of approaches to the analysis of any written, spoken, or sign communication. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Discourse analysis. https://en.wikipedia.org/wiki/Discourse_analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_narrative_analysis_what_lee_methods",
+      "nodeId": "entity_narrative_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Narrative inquiry uses field texts such as stories, autobiography, and interviews as the units of analysis to understand the way people create meaning in their lives. It sits under Qualitative Methods.",
+        "Source: Wikipedia, Narrative inquiry. https://en.wikipedia.org/wiki/Narrative_inquiry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_five_whys_what_methods2",
+      "nodeId": "entity_five_whys",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Five Whys is an iterative technique used to explore the cause-and-effect relationships underlying a problem. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Five whys. https://en.wikipedia.org/wiki/Five_whys Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fishbone_what_methods2",
+      "nodeId": "entity_fishbone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fishbone Diagrams are causal diagrams that show the potential causes of a specific event. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Ishikawa diagram. https://en.wikipedia.org/wiki/Ishikawa_diagram Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fmea_what_methods2",
+      "nodeId": "entity_fmea",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "FMEA is the process of reviewing components to identify potential failure modes and their effects. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Failure mode and effects analysis. https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_debugging_what_methods2",
+      "nodeId": "entity_debugging",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Debugging is the process of finding the root cause of bugs. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Debugging. https://en.wikipedia.org/wiki/Debugging Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pareto_analysis_what_methods2",
+      "nodeId": "entity_pareto_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pareto Analysis uses a chart to assess the most frequently occurring defects. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Pareto chart. https://en.wikipedia.org/wiki/Pareto_chart Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pcr_what_methods2",
+      "nodeId": "entity_pcr",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "PCR is a laboratory method used to amplify copies of specific DNA sequences. It sits under Sample Preparation and Assay Techniques.",
+        "Source: Wikipedia, Polymerase chain reaction. https://en.wikipedia.org/wiki/Polymerase_chain_reaction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_elisa_what_methods2",
+      "nodeId": "entity_elisa",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "ELISA is a widely used enzyme immunoassay that uses antibodies to detect antigens. It sits under Sample Preparation and Assay Techniques.",
+        "Source: OpenStax Microbiology, 20.4 EIAs and ELISAs. https://openstax.org/books/microbiology/pages/20-4-eias-and-elisas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gel_electrophoresis_what_methods2",
+      "nodeId": "entity_gel_electrophoresis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gel Electrophoresis is a technique used to separate DNA fragments of different sizes. It sits under Sample Preparation and Assay Techniques.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cell_culture_what_methods2",
+      "nodeId": "entity_cell_culture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cell Culture is the process by which cells are grown under controlled conditions. It sits under Sample Preparation and Assay Techniques.",
+        "Source: Wikipedia, Cell culture. https://en.wikipedia.org/wiki/Cell_culture Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_western_blotting_what_methods2",
+      "nodeId": "entity_western_blotting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Western Blotting is a technique used to detect specific proteins in a sample. It sits under Sample Preparation and Assay Techniques.",
+        "Source: Wikipedia, Western blot. https://en.wikipedia.org/wiki/Western_blot Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flow_cytometry_what_methods2",
+      "nodeId": "entity_flow_cytometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flow Cytometry is a technique used to detect and measure the physical and chemical characteristics of cells. It sits under Sample Preparation and Assay Techniques.",
+        "Source: Wikipedia, Flow cytometry. https://en.wikipedia.org/wiki/Flow_cytometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_titration_what_methods2",
+      "nodeId": "entity_titration",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Titration is a method for determining the concentration of a substance in a sample. It sits under Sample Preparation and Assay Techniques.",
+        "Source: OpenStax Chemistry 2e, 4.5 Quantitative Chemical Analysis. https://openstax.org/books/chemistry-2e/pages/4-5-quantitative-chemical-analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_staining_what_methods2",
+      "nodeId": "entity_staining",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Staining is a technique used to enhance contrast in samples. It sits under Sample Preparation and Assay Techniques.",
+        "Source: OpenStax Microbiology, 2.4 Staining Microscopic Specimens. https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sampling_methods_what_methods2",
+      "nodeId": "entity_sampling_methods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sampling Methods are methods for selecting a subset of individuals from a population. It sits under Surveys and Longitudinal Studies.",
+        "Source: OpenStax Introductory Statistics 2e, 1.2 Data, Sampling, and Variation. https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_questionnaire_design_what_methods2",
+      "nodeId": "entity_questionnaire_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Questionnaire Design is the design of a questionnaire to gather statistically useful information. It sits under Surveys and Longitudinal Studies.",
+        "Source: Wikipedia, Questionnaire construction. https://en.wikipedia.org/wiki/Questionnaire_construction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_opinion_polling_what_methods2",
+      "nodeId": "entity_opinion_polling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Opinion Polling is a survey of public opinion from a particular sample. It sits under Surveys and Longitudinal Studies.",
+        "Source: Wikipedia, Opinion poll. https://en.wikipedia.org/wiki/Opinion_poll Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_clinical_trials_what_methods2",
+      "nodeId": "entity_clinical_trials",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Clinical Trials are research studies on human participants designed to answer specific questions about interventions. It sits under Experimental and Quasi-Experimental Design.",
+        "Source: Wikipedia, Clinical trial. https://en.wikipedia.org/wiki/Clinical_trial Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_factorial_design_what_methods2",
+      "nodeId": "entity_factorial_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Factorial Design is an experiment that investigates how multiple factors influence an outcome. It sits under Experimental and Quasi-Experimental Design.",
+        "Source: Wikipedia, Factorial experiment. https://en.wikipedia.org/wiki/Factorial_experiment Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_a_b_testing_what_methods2",
+      "nodeId": "entity_a_b_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A/B Testing is a method that compares two variants to determine which is more effective. It sits under Experimental and Quasi-Experimental Design.",
+        "Source: Wikipedia, A/B testing. https://en.wikipedia.org/wiki/A/B_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blinding_what_methods2",
+      "nodeId": "entity_blinding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blinding is a method that withholds information from participants or investigators to reduce bias. It sits under Experimental and Quasi-Experimental Design.",
+        "Source: Wikipedia, Blinded experiment. https://en.wikipedia.org/wiki/Blinded_experiment Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_natural_experiments_what_methods2",
+      "nodeId": "entity_natural_experiments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Natural Experiments are studies in which individuals are exposed to conditions determined by nature. It sits under Experimental and Quasi-Experimental Design.",
+        "Source: Wikipedia, Natural experiment. https://en.wikipedia.org/wiki/Natural_experiment Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_queueing_theory_what_methods2",
+      "nodeId": "entity_queueing_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Queueing Theory is the mathematical study of queues. It sits under Operations Research.",
+        "Source: Wikipedia, Queueing theory. https://en.wikipedia.org/wiki/Queueing_theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_scheduling_2_what_methods2",
+      "nodeId": "entity_scheduling_2",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Scheduling is the process of arranging and optimizing work and workloads. It sits under Operations Research.",
+        "Source: Wikipedia, Scheduling (production processes). https://en.wikipedia.org/wiki/Scheduling_(production_processes) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ndt_what_methods2",
+      "nodeId": "entity_ndt",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Non-Destructive Testing is a group of techniques used to evaluate the properties of a material without causing damage. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Nondestructive testing. https://en.wikipedia.org/wiki/Nondestructive_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mechanical_testing_what_methods2",
+      "nodeId": "entity_mechanical_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mechanical Testing is a group of tests that determine a material's mechanical properties. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Mechanical testing. https://en.wikipedia.org/wiki/Mechanical_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_calculus_what_methods3",
+      "nodeId": "entity_calculus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Calculus is the field of rates of change and accumulation. It sits under Mathematics.",
+        "Source: OpenStax Calculus Volume 1. https://openstax.org/books/calculus-volume-1 Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_discrete_math_what_methods3",
+      "nodeId": "entity_discrete_math",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Discrete Math and Graph Theory is the field of discrete structures and graphs. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_numerical_methods_what_methods3",
+      "nodeId": "entity_numerical_methods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Numerical Methods and Optimization is the field of approximate solutions and finding optimal values. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_decision_theory_what_methods3",
+      "nodeId": "entity_decision_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Decision Theory and Game Theory is the field of making decisions under uncertainty and strategic interaction. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_arithmetic_what_methods3",
+      "nodeId": "entity_arithmetic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Arithmetic is the field of numbers and basic operations. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_number_theory_what_methods3",
+      "nodeId": "entity_number_theory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Number Theory is the field of the properties of numbers. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_analysis_what_methods3",
+      "nodeId": "entity_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Analysis is the field of limits, continuity, and convergence. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_topology_what_methods3",
+      "nodeId": "entity_topology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Topology is the field of properties that are preserved under continuous deformation. It sits under Mathematics.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_first_principles_thinking_what_methods3",
+      "nodeId": "first_principles_thinking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "First Principles Thinking is a method of breaking a problem down to its fundamental truths. It sits under Mental Models.",
+        "Source: none yet; standard reasoning reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_compounding_what_methods3",
+      "nodeId": "compounding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Compounding is the process of growth on growth. It sits under Mental Models.",
+        "Source: none yet; standard mathematics reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_stress_what_methods3",
+      "nodeId": "stress",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stress is the response to a demand. It sits under Mental Models.",
+        "Source: none yet; standard psychology reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_heuristics_what_methods3",
+      "nodeId": "heuristics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heuristics are rules of thumb that simplify decision making. It sits under Mental Models.",
+        "Source: none yet; standard psychology reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_margin_of_safety_what_methods3",
+      "nodeId": "margin_of_safety",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Margin of Safety is the difference between the expected load and the capacity. It sits under Mental Models.",
+        "Source: none yet; standard engineering reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_philosophical_razors_what_methods3",
+      "nodeId": "philosophical_razors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Philosophical Razors are principles that help eliminate unlikely explanations. It sits under Mental Models.",
+        "Source: none yet; standard philosophy reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_the_map_is_not_the_territory_what_methods3",
+      "nodeId": "the_map_is_not_the_territory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Map Is Not The Territory is the principle that a model is not the thing it represents. It sits under Mental Models.",
+        "Source: none yet; standard philosophy reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inversion_what_methods3",
+      "nodeId": "entity_inversion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inversion and Second-Order Thinking is the method of considering the opposite and the consequences of consequences. It sits under Mental Models.",
+        "Source: none yet. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_probabilistic_thinking_what_methods3",
+      "nodeId": "entity_probabilistic_thinking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Probabilistic Thinking is the method of reasoning with probabilities. It sits under Mental Models.",
+        "Source: none yet; standard probability reference. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_arguments_what_methods3",
+      "nodeId": "arguments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Argument is one or more premises directed towards a conclusion. It sits under Logic and Reasoning.",
+        "Source: OpenStax Contemporary Mathematics, 2.7 Logical Arguments. https://openstax.org/books/contemporary-mathematics/pages/2-7-logical-arguments Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_reducto_ad_absurdum_what_methods3",
+      "nodeId": "reducto_ad_absurdum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reductio Ad Absurdum is a form of argument that establishes a claim by showing that the opposite leads to contradiction. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Reductio ad absurdum. https://en.wikipedia.org/wiki/Reductio_ad_absurdum Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_analogical_reasoning_what_methods3",
+      "nodeId": "entity_analogical_reasoning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Analogical Reasoning is the process of transferring meaning from one subject to another based on similarity. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Analogy. https://en.wikipedia.org/wiki/Analogy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_causal_reasoning_what_methods3",
+      "nodeId": "entity_causal_reasoning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Causal Reasoning is the process of identifying the relationship between a cause and its effect. It sits under Logic and Reasoning.",
+        "Source: Wikipedia, Causal reasoning. https://en.wikipedia.org/wiki/Causal_reasoning Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_constraints_what_methods3",
+      "nodeId": "entity_constraints",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Constraints and Trade-offs are the limits and competing goals that shape a design. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Trade-off. https://en.wikipedia.org/wiki/Trade-off Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_requirements_mt_what_methods3",
+      "nodeId": "entity_requirements_mt",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Requirements are the conditions that must be satisfied for a design to be acceptable. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Requirement. https://en.wikipedia.org/wiki/Requirement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_test_revise_what_methods3",
+      "nodeId": "entity_test_revise",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Test and Revise is the process of checking a design and changing it based on the results. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Iterative design. https://en.wikipedia.org/wiki/Iterative_design Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_iterative_what_methods3",
+      "nodeId": "entity_iterative",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Iterative and Agile Methodologies are approaches that work in short cycles and revise. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Agile software development. https://en.wikipedia.org/wiki/Agile_software_development Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dfm_what_methods4",
+      "nodeId": "entity_dfm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Design for Manufacturing is the practice of designing a product to reduce the cost of its manufacture. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Design for manufacturability. https://en.wikipedia.org/wiki/Design_for_manufacturability Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_verification_what_methods4",
+      "nodeId": "entity_verification",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Verification and Validation are procedures for checking that a product meets requirements and fulfills its intended purpose. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Verification and validation. https://en.wikipedia.org/wiki/Verification_and_validation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_human_centered_design_what_methods4",
+      "nodeId": "entity_human_centered_design",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Human-Centered Design is an approach that develops solutions by involving the human perspective in all steps. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Human-centered design. https://en.wikipedia.org/wiki/Human-centered_design Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_technical_drawing_what_methods4",
+      "nodeId": "entity_technical_drawing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Technical Drawing is the act of composing drawings that communicate how something functions or is constructed. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Technical drawing. https://en.wikipedia.org/wiki/Technical_drawing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geometric_dimensioning_and_tolerancing_what_methods4",
+      "nodeId": "entity_geometric_dimensioning_and_tolerancing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geometric Dimensioning and Tolerancing is a system for defining and communicating engineering tolerances. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Geometric dimensioning and tolerancing. https://en.wikipedia.org/wiki/Geometric_dimensioning_and_tolerancing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_em_systems_what_methods4",
+      "nodeId": "entity_em_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "System Reliability is the ability of equipment to function without failure. It sits under Engineering Design Process.",
+        "Source: Wikipedia, Reliability engineering. https://en.wikipedia.org/wiki/Reliability_engineering Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_isolation_what_methods4",
+      "nodeId": "entity_isolation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Isolation is the task of categorizing the type of fault and its location. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Fault detection and isolation. https://en.wikipedia.org/wiki/Fault_detection_and_isolation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_postmortem_what_methods4",
+      "nodeId": "entity_postmortem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diagnostic Logging and Post-Mortems are the recording of events and the review afterward. It sits under Troubleshooting and Root-Cause Analysis.",
+        "Source: Wikipedia, Postmortem documentation. https://en.wikipedia.org/wiki/Postmortem_documentation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_digital_forensics_what_methods4",
+      "nodeId": "entity_digital_forensics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Digital Forensics is the recovery and analysis of material found in digital devices. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Digital forensics. https://en.wikipedia.org/wiki/Digital_forensics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forensic_dna_analysis_what_methods4",
+      "nodeId": "entity_forensic_dna_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forensic DNA Analysis is the process of determining an individual's DNA characteristics for investigation. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, DNA profiling. https://en.wikipedia.org/wiki/DNA_profiling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fingerprint_analysis_what_methods4",
+      "nodeId": "entity_fingerprint_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fingerprint Analysis is the comparison of ridge patterns left by fingers. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Fingerprint. https://en.wikipedia.org/wiki/Fingerprint Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forensic_toxicology_what_methods4",
+      "nodeId": "entity_forensic_toxicology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forensic Toxicology is the analysis of samples for drugs and poisons. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Forensic toxicology. https://en.wikipedia.org/wiki/Forensic_toxicology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ballistics_what_methods4",
+      "nodeId": "entity_ballistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ballistics is the field of the launching, flight, and impact of projectiles. It sits under Forensics and Material Testing.",
+        "Source: Wikipedia, Ballistics. https://en.wikipedia.org/wiki/Ballistics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sanger_sequencing_what_methods4",
+      "nodeId": "entity_sanger_sequencing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sanger Sequencing is a method for reading the order of bases in DNA using chain termination. It sits under DNA Sequencing.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_next_generation_sequencing_what_methods4",
+      "nodeId": "entity_next_generation_sequencing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Next-Generation Sequencing is a group of automated techniques for rapid DNA sequencing. It sits under DNA Sequencing.",
+        "Source: OpenStax Biology 2e, 17.3 Whole-Genome Sequencing. https://openstax.org/books/biology-2e/pages/17-3-whole-genome-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_long_read_sequencing_what_methods4",
+      "nodeId": "entity_long_read_sequencing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Long-Read Sequencing is a class of DNA sequencing methods that produce longer reads. It sits under DNA Sequencing.",
+        "Source: Wikipedia, Third-generation sequencing. https://en.wikipedia.org/wiki/Third-generation_sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rna_sequencing_what_methods4",
+      "nodeId": "entity_rna_sequencing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "RNA Sequencing is a technique used to quantify and identify RNA molecules in a sample. It sits under DNA Sequencing.",
+        "Source: Wikipedia, RNA-Seq. https://en.wikipedia.org/wiki/RNA-Seq Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_immunological_memory_what_living",
+      "nodeId": "entity_immunological_memory",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Immunological memory gives the host long-term protection from reinfection with the same type of pathogen. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.2 Adaptive Immune Response. https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inflammation_what_living",
+      "nodeId": "entity_inflammation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inflammation is the localized redness, swelling, heat, and pain resulting from the movement of leukocytes and fluid to a site of infection. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.1 Innate Immune Response. https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_immunodeficiency_what_living",
+      "nodeId": "entity_immunodeficiency",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Immunodeficiency is the failure, insufficiency, or delay in the response of the immune system. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.4 Disruptions in the Immune System. https://openstax.org/books/biology-2e/pages/42-4-disruptions-in-the-immune-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_complement_system_what_living",
+      "nodeId": "entity_complement_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The complement system is an array of approximately 20 types of soluble proteins that function to destroy extracellular pathogens. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.1 Innate Immune Response. https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_major_histocompatibility_complex_what_living",
+      "nodeId": "entity_major_histocompatibility_complex",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The major histocompatibility complex is a collection of genes coding for MHC molecules found on the surface of all nucleated cells. It sits under Immunology.",
+        "Source: OpenStax Microbiology, 18.2 Major Histocompatibility Complexes and Antigen-Presenting Cells. https://openstax.org/books/microbiology/pages/18-2-major-histocompatibility-complexes-and-antigen-presenting-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_trees_what_living",
+      "nodeId": "trees",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A tree is a perennial plant with an elongated stem, or trunk, that usually supports branches and leaves. It sits under Botany.",
+        "Source: Wikipedia, Tree. https://en.wikipedia.org/wiki/Tree Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plant_anatomy_what_living",
+      "nodeId": "entity_plant_anatomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vascular plants have two distinct organ systems, a shoot system and a root system, and three main types of tissue. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 30.1 The Plant Body. https://openstax.org/books/biology-2e/pages/30-1-the-plant-body Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plant_physiology_what_living",
+      "nodeId": "entity_plant_physiology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plant physiology studies the functioning of plants, including how they take up and transport water and nutrients. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 30.5 Transport of Water and Solutes in Plants. https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plant_reproduction_what_living",
+      "nodeId": "entity_plant_reproduction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plants reproduce sexually, and many are also able to propagate themselves asexually. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 32.1 Reproductive Development and Structure. https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flowering_plants_what_living",
+      "nodeId": "entity_flowering_plants",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flowering plants, or angiosperms, are seed plants distinguished by flowers and fruits. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 26.3 Angiosperms. https://openstax.org/books/biology-2e/pages/26-3-angiosperms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gymnosperms_what_living",
+      "nodeId": "entity_gymnosperms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gymnosperms are a diverse group of seed plants whose name means naked seeds. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 26.2 Gymnosperms. https://openstax.org/books/biology-2e/pages/26-2-gymnosperms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ferns_what_living",
+      "nodeId": "entity_ferns",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ferns are vascular plants that reproduce by spores and have neither seeds nor flowers. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 25.4 Seedless Vascular Plants. https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bryophytes_what_living",
+      "nodeId": "entity_bryophytes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bryophytes are commonly called non-vascular plants. They include liverworts, hornworts, and mosses. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 25.3 Bryophytes. https://openstax.org/books/biology-2e/pages/25-3-bryophytes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_seeds_what_living",
+      "nodeId": "entity_seeds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A seed is a plant structure containing an embryo and stored nutrients within a protective coat. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 26.1 Evolution of Seed Plants. https://openstax.org/books/biology-2e/pages/26-1-evolution-of-seed-plants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flowers_what_living",
+      "nodeId": "entity_flowers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flowers are modified leaves organized around a central receptacle. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 26.3 Angiosperms. https://openstax.org/books/biology-2e/pages/26-3-angiosperms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plant_hormones_what_living",
+      "nodeId": "entity_plant_hormones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plant hormones are a group of unrelated chemical substances that affect plant form and development. It sits under Botany.",
+        "Source: OpenStax Biology 2e, 30.6 Plant Sensory Systems and Responses. https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plant_pathology_what_living",
+      "nodeId": "entity_plant_pathology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plant pathology is the scientific study of plant diseases. It sits under Botany.",
+        "Source: Wikipedia, Plant pathology. https://en.wikipedia.org/wiki/Plant_pathology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_entomology_what_living",
+      "nodeId": "entity_entomology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Entomology is the branch of zoology that focuses on insects. It sits under Zoology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ornithology_what_living",
+      "nodeId": "entity_ornithology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ornithology is the branch of zoology dedicated to the study of birds. It sits under Zoology.",
+        "Source: OpenStax Biology 2e, 29.5 Birds. https://openstax.org/books/biology-2e/pages/29-5-birds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_invertebrates_what_living",
+      "nodeId": "entity_invertebrates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Invertebrates are animals that neither develop nor retain a vertebral column. It sits under Zoology.",
+        "Source: Wikipedia, Invertebrate. https://en.wikipedia.org/wiki/Invertebrate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vertebrates_what_living",
+      "nodeId": "entity_vertebrates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vertebrates are animals belonging to the phylum Chordata. In vertebrates, the notochord is replaced by the vertebral column. It sits under Zoology.",
+        "Source: OpenStax Biology 2e, 29.1 Chordates. https://openstax.org/books/biology-2e/pages/29-1-chordates Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_animal_domestication_what_living",
+      "nodeId": "entity_animal_domestication",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Domestication is a multi-generational mutualistic relationship in which animals of one species take over the control and care of another species. It sits under Zoology.",
+        "Source: Wikipedia, Domestication. https://en.wikipedia.org/wiki/Domestication Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bacteria_what_living",
+      "nodeId": "entity_bacteria",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bacteria are prokaryotes, predominantly single-celled organisms that lack a nucleus. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 4.2 Prokaryotic Cells. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_archaea_what_living",
+      "nodeId": "entity_archaea",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Archaea are prokaryotes that form a domain distinct from Bacteria. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 22.1 Prokaryotic Diversity. https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protists_what_living",
+      "nodeId": "entity_protists",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A protist is a eukaryotic organism that is not an animal, land plant, or fungus. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 23.2 Characteristics of Protists. https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_antibiotic_resistance_what_living2",
+      "nodeId": "entity_antibiotic_resistance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Antimicrobial resistance occurs when microbes evolve mechanisms that protect them from drugs. It sits under Microbiology.",
+        "Source: Wikipedia, Antimicrobial resistance. https://en.wikipedia.org/wiki/Antimicrobial_resistance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_algae_what_living2",
+      "nodeId": "entity_algae",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Algae are a large and diverse group of photosynthetic organisms, excluding land plants. It sits under Microbiology.",
+        "Source: Wikipedia, Algae. https://en.wikipedia.org/wiki/Algae Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biofilms_what_living2",
+      "nodeId": "entity_biofilms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A biofilm is a microbial community held together in a gummy matrix. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 22.1 Prokaryotic Diversity. https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_horizontal_gene_transfer_what_living2",
+      "nodeId": "entity_horizontal_gene_transfer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Horizontal gene transfer introduces genetic material from one species into another by means other than transmission from parent to offspring. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 20.3 Perspectives on the Phylogenetic Tree. https://openstax.org/books/biology-2e/pages/20-3-perspectives-on-the-phylogenetic-tree Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quorum_sensing_what_living2",
+      "nodeId": "entity_quorum_sensing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quorum sensing is bacterial signaling that depends on the number of cells present. It sits under Microbiology.",
+        "Source: OpenStax Biology 2e, 9.4 Signaling in Single-Celled Organisms. https://openstax.org/books/biology-2e/pages/9-4-signaling-in-single-celled-organisms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tissue_organ_what_living2",
+      "nodeId": "entity_tissue_organ",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tissues are groups of cells that interconnect and perform a shared function. Organs are collections of tissues. It sits under Anatomy.",
+        "Source: OpenStax Biology 2e, 4.1 Studying Cells. https://openstax.org/books/biology-2e/pages/4-1-studying-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comparative_anatomy_what_living2",
+      "nodeId": "entity_comparative_anatomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Comparative anatomy studies the similarities and differences in the anatomy of different species. It sits under Anatomy.",
+        "Source: Wikipedia, Comparative anatomy. https://en.wikipedia.org/wiki/Comparative_anatomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_functional_morph_what_living2",
+      "nodeId": "entity_functional_morph",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Functional morphology is the study of the relationship between the structure and function of morphological features. It sits under Anatomy.",
+        "Source: Wikipedia, Functional morphology. https://en.wikipedia.org/wiki/Functional_morphology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_viral_replication_what_living2",
+      "nodeId": "entity_viral_replication",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Viral replication produces new virus particles inside a host. It sits under Virology.",
+        "Source: OpenStax Biology 2e, 21.2 Virus Infections and Hosts. https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_viral_structure_what_living2",
+      "nodeId": "entity_viral_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Viral structure consists of nucleic acid, a protein coat, viral enzymes, and sometimes a lipid envelope. It sits under Virology.",
+        "Source: OpenStax Microbiology, 14.4 Mechanisms of Other Antimicrobial Drugs. https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bacteriophages_what_living2",
+      "nodeId": "entity_bacteriophages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bacteriophages are viruses that infect bacteria. It sits under Virology.",
+        "Source: OpenStax Biology 2e, 21.1 Viral Evolution, Morphology, and Classification. https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_retroviruses_what_living2",
+      "nodeId": "entity_retroviruses",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Retroviruses have an RNA genome that must be reverse transcribed into DNA. It sits under Virology.",
+        "Source: OpenStax Biology 2e, 21.2 Virus Infections and Hosts. https://openstax.org/books/biology-2e/pages/21-2-virus-infections-and-hosts Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_viroids_what_living2",
+      "nodeId": "entity_viroids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Viroids are plant pathogens consisting of small, single-stranded, circular RNA particles. It sits under Virology.",
+        "Source: OpenStax Biology 2e, 21.4 Other Acellular Entities: Prions and Viroids. https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_giant_viruses_what_living2",
+      "nodeId": "entity_giant_viruses",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Giant viruses are very large viruses, some of which are larger than typical bacteria. It sits under Virology.",
+        "Source: Wikipedia, Giant virus. https://en.wikipedia.org/wiki/Giant_virus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_viral_evolution_what_living2",
+      "nodeId": "entity_viral_evolution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Viral evolution concerns how viruses originated and how they change over time. It sits under Virology.",
+        "Source: OpenStax Biology 2e, 21.1 Viral Evolution, Morphology, and Classification. https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plankton_what_living2",
+      "nodeId": "entity_plankton",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plankton are organisms that drift or float in water and are moved by currents. It sits under Marine Biology.",
+        "Source: OpenStax Microbiology, 5.1 Unicellular Eukaryotic Parasites. https://openstax.org/books/microbiology/pages/5-1-unicellular-eukaryotic-parasites Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bioluminescence_what_living2",
+      "nodeId": "entity_bioluminescence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bioluminescence is the production of light by an organism through a chemiluminescent reaction. It sits under Marine Biology.",
+        "Source: Wikipedia, Bioluminescence. https://en.wikipedia.org/wiki/Bioluminescence Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_deep_sea_life_what_living2",
+      "nodeId": "entity_deep_sea_life",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Deep-sea organisms live in ocean depths where sunlight fades. It sits under Marine Biology.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_yeasts_what_living2",
+      "nodeId": "entity_yeasts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Yeasts are unicellular fungi. It sits under Mycology.",
+        "Source: OpenStax Biology 2e, 24.1 Characteristics of Fungi. https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_molds_what_living2",
+      "nodeId": "entity_molds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Molds are multicellular fungi whose bodies are mostly made up of filaments called hyphae. It sits under Mycology.",
+        "Source: OpenStax Microbiology, 5.3 Fungi. https://openstax.org/books/microbiology/pages/5-3-fungi Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mushrooms_what_living2",
+      "nodeId": "entity_mushrooms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A mushroom is the fleshy, spore-bearing fruiting body of a fungus. It sits under Mycology.",
+        "Source: Wikipedia, Mushroom. https://en.wikipedia.org/wiki/Mushroom Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lichens_what_living2",
+      "nodeId": "entity_lichens",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lichens are formed by a symbiotic association between fungi and photosynthetic organisms. It sits under Mycology.",
+        "Source: OpenStax Biology 2e, 24.3 Ecology of Fungi. https://openstax.org/books/biology-2e/pages/24-3-ecology-of-fungi Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mycorrhizae_what_living2",
+      "nodeId": "entity_mycorrhizae",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mycorrhizae are symbiotic associations between fungi and plant roots. It sits under Mycology.",
+        "Source: OpenStax Biology 2e, 31.3 Nutritional Adaptations of Plants. https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spores_what_living2",
+      "nodeId": "entity_spores",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Most fungi produce a large number of spores. It sits under Mycology.",
+        "Source: OpenStax Biology 2e, 24.1 Characteristics of Fungi. https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fungal_diseases_what_living2",
+      "nodeId": "entity_fungal_diseases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A mycosis is a fungal disease that results from infection and direct damage due to the growth of the fungus. It sits under Mycology.",
+        "Source: OpenStax Biology 2e, 24.4 Fungal Parasites and Pathogens. https://openstax.org/books/biology-2e/pages/24-4-fungal-parasites-and-pathogens Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_infectious_disease_what_living3",
+      "nodeId": "entity_infectious_disease",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An infectious disease is any disease caused by the direct effect of a pathogen. It sits under Disease and Pathogens.",
+        "Source: OpenStax Microbiology, 15.1 Characteristics of Infectious Disease. https://openstax.org/books/microbiology/pages/15-1-characteristics-of-infectious-disease Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genetic_disorders_what_living3",
+      "nodeId": "entity_genetic_disorders",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A genetic disorder is a health problem caused by one or more abnormalities in the genome. It sits under Disease and Pathogens.",
+        "Source: OpenStax Biology 2e, 13.2 Chromosomal Basis of Inherited Disorders. https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cancer_what_living3",
+      "nodeId": "entity_cancer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cancer comprises many different diseases caused by a common mechanism: uncontrolled cell growth. It sits under Disease and Pathogens.",
+        "Source: OpenStax Biology 2e, 10.4 Cancer and the Cell Cycle. https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prions_what_living3",
+      "nodeId": "entity_prions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prions are infectious protein particles that contain no nucleic acids. It sits under Disease and Pathogens.",
+        "Source: OpenStax Biology 2e, 21.4 Other Acellular Entities: Prions and Viroids. https://openstax.org/books/biology-2e/pages/21-4-other-acellular-entities-prions-and-viroids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_zoonotic_diseases_what_living3",
+      "nodeId": "entity_zoonotic_diseases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Zoonotic diseases are animal diseases that are transmitted to humans. It sits under Disease and Pathogens.",
+        "Source: OpenStax Biology 2e, 29.5 Birds. https://openstax.org/books/biology-2e/pages/29-5-birds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_disease_vectors_what_living3",
+      "nodeId": "entity_disease_vectors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A disease vector is an animal that transmits a pathogen from one host to another. It sits under Disease and Pathogens.",
+        "Source: OpenStax Microbiology, 6.1 Viruses. https://openstax.org/books/microbiology/pages/6-1-viruses Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_disease_transmission_what_living3",
+      "nodeId": "entity_disease_transmission",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Disease transmission is the passage of a pathogen from one host or source to another. It sits under Disease and Pathogens.",
+        "Source: OpenStax Microbiology, 6.1 Viruses. https://openstax.org/books/microbiology/pages/6-1-viruses Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_epidemics_and_pandemics_what_living3",
+      "nodeId": "entity_epidemics_and_pandemics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An epidemic is the rapid spread of disease to a large number of hosts. A pandemic is an epidemic that spreads across a large region. It sits under Disease and Pathogens.",
+        "Source: Wikipedia, Epidemic. https://en.wikipedia.org/wiki/Epidemic Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chronic_disease_what_living3",
+      "nodeId": "entity_chronic_disease",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A chronic disease is a long-lasting health condition. It sits under Disease and Pathogens.",
+        "Source: OpenStax Microbiology, 15.1 Characteristics of Infectious Disease. https://openstax.org/books/microbiology/pages/15-1-characteristics-of-infectious-disease Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
       "order": 1
     }
   ]

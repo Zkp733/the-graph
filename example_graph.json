@@ -344,7 +344,6 @@
       "description": "The force governing electric and magnetic interactions.",
       "primary_parent": "entity_fundamental_forces",
       "parents": [
-        "entity_fundamental_forces",
         "entity_fundamental_forces"
       ],
       "entered_at": "2026-10-24T12:00:00Z",
@@ -364,7 +363,6 @@
       "description": "The attractive force between masses.",
       "primary_parent": "entity_fundamental_forces",
       "parents": [
-        "entity_fundamental_forces",
         "entity_fundamental_forces"
       ],
       "entered_at": "2026-10-24T12:00:00Z",
@@ -1322,9 +1320,7 @@
       "layer": "verified",
       "description": "Movement and transformation of energy between systems.",
       "primary_parent": "pillar_forms_energy",
-      "parents": [
-        "entity_energy"
-      ],
+      "parents": [],
       "structural_confidence": 0.88,
       "entered_at": "2026-11-04T04:01:15Z",
       "last_verified": "2026-11-04T04:01:15Z",
@@ -3143,26 +3139,6 @@
       "last_verified": "2026-12-21T04:38:43Z"
     },
     {
-      "id": "entity_ice_age",
-      "label": "The Ice Age",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Periods of extensive glaciation and their evidence.",
-      "primary_parent": "entity_geomorphology_detail",
-      "parents": [
-        "region_physical_world",
-        "entity_geomorphology_detail"
-      ],
-      "entered_at": "2026-11-09T00:00:00Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.7,
-      "tags": [],
-      "overview": "Periods of extensive glaciation and their evidence.",
-      "icon": "",
-      "color": "",
-      "last_verified": "2026-12-21T04:38:43Z"
-    },
-    {
       "id": "entity_gases",
       "label": "Gases",
       "node_type": "entity",
@@ -3188,9 +3164,7 @@
       "layer": "verified",
       "description": "Metallic materials and their properties.",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-11-09T00:00:00Z",
       "verification_status": "verified",
       "structural_confidence": 0.7,
@@ -3895,25 +3869,6 @@
       "tags": []
     },
     {
-      "id": "entity_telescope",
-      "label": "Telescope",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Telescope. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_tools_making",
-      "parents": [
-        "entity_tools_making"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Telescope. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_iron",
       "label": "Iron",
       "node_type": "entity",
@@ -4009,25 +3964,6 @@
       "tags": []
     },
     {
-      "id": "entity_transistor",
-      "label": "Transistor",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Transistor. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_computing",
-      "parents": [
-        "entity_computing"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Transistor. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_router",
       "label": "Router",
       "node_type": "entity",
@@ -4061,25 +3997,6 @@
       "verification_status": "unverified",
       "structural_confidence": 0.4,
       "overview": "Lightbulb. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_3d_printer",
-      "label": "3D Printer",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "3D Printer. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_tools_making",
-      "parents": [
-        "entity_tools_making"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "3D Printer. A place to trace. Not written yet.",
       "icon": "",
       "color": "",
       "tags": []
@@ -4309,25 +4226,6 @@
       "verification_status": "unverified",
       "structural_confidence": 0.4,
       "overview": "Wheel. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_welder",
-      "label": "Welder",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Welder. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_tools_making",
-      "parents": [
-        "entity_tools_making"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Welder. A place to trace. Not written yet.",
       "icon": "",
       "color": "",
       "tags": []
@@ -4599,25 +4497,6 @@
       "tags": []
     },
     {
-      "id": "entity_steam_engine",
-      "label": "Steam Engine",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Steam Engine. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_power_electrical",
-      "parents": [
-        "entity_power_electrical"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Steam Engine. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_satellite",
       "label": "Satellite",
       "node_type": "entity",
@@ -4651,25 +4530,6 @@
       "verification_status": "unverified",
       "structural_confidence": 0.4,
       "overview": "Printing Press. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_sewing_machine",
-      "label": "Sewing Machine",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Sewing Machine. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_tools_making",
-      "parents": [
-        "entity_tools_making"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Sewing Machine. A place to trace. Not written yet.",
       "icon": "",
       "color": "",
       "tags": []
@@ -5270,25 +5130,6 @@
       "primary_parent": "entity_communication",
       "parents": [
         "entity_communication"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_multimeter",
-      "label": "Multimeter",
-      "node_type": "entity",
-      "primary_parent": "entity_power_electrical",
-      "parents": [
-        "entity_power_electrical"
       ],
       "description": "",
       "layer": "verified",
@@ -7431,9 +7272,7 @@
       "icon": "",
       "color": "",
       "tags": [],
-      "parents": [
-        "entity_generator"
-      ]
+      "parents": []
     },
     {
       "id": "generac_ultra_15000",
@@ -9021,7 +8860,7 @@
     },
     {
       "id": "margin_of_safety",
-      "label": "Margin Of Saftey",
+      "label": "Margin of Safety",
       "node_type": "concept",
       "primary_parent": "mental_models",
       "confidence": 1,
@@ -9055,7 +8894,7 @@
     },
     {
       "id": "reducto_ad_absurdum",
-      "label": "Reducto Ad Absurdum",
+      "label": "Reductio Ad Absurdum",
       "node_type": "concept",
       "primary_parent": "entity_logic_reasoning",
       "confidence": 1,
@@ -19205,23 +19044,6 @@
       "tags": []
     },
     {
-      "id": "entity_requirements",
-      "label": "Requirements Gathering",
-      "primary_parent": "entity_eng_process",
-      "description": "Naming what a thing must do.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_prototyping",
       "label": "Prototyping and CAD",
       "primary_parent": "entity_eng_process",
@@ -19239,44 +19061,10 @@
       "tags": []
     },
     {
-      "id": "entity_testing_sim",
-      "label": "Testing and Simulation",
-      "primary_parent": "entity_eng_process",
-      "description": "Checking before the real thing.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_failure_analysis",
       "label": "Failure Analysis",
       "primary_parent": "entity_eng_process",
       "description": "Why a thing broke.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_iteration",
-      "label": "Iteration",
-      "primary_parent": "entity_eng_process",
-      "description": "Changing and trying again.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -22826,23 +22614,6 @@
       "tags": []
     },
     {
-      "id": "entity_prototype",
-      "label": "Prototype",
-      "primary_parent": "entity_eng_process",
-      "description": "A first version to test.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_test_revise",
       "label": "Test and Revise",
       "primary_parent": "entity_eng_process",
@@ -23884,23 +23655,6 @@
       "label": "Grounded Theory",
       "primary_parent": "entity_qualitative",
       "description": "Building a claim from the accounts themselves.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_tradeoffs",
-      "label": "Trade-off Analysis",
-      "primary_parent": "entity_eng_process",
-      "description": "What is given up to get something else.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -29949,9 +29703,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_communication",
-      "parents": [
-        "entity_comm_tech"
-      ],
+      "parents": [],
       "entered_at": "2026-12-21T05:13:28Z",
       "last_verified": "2026-12-21T05:13:28Z",
       "verification_status": "verified",
@@ -32268,9 +32020,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
       "verification_status": "verified",
@@ -32287,9 +32037,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
       "verification_status": "verified",
@@ -32306,9 +32054,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
       "verification_status": "verified",
@@ -32325,9 +32071,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
       "verification_status": "verified",
@@ -32344,9 +32088,7 @@
       "layer": "verified",
       "description": "",
       "primary_parent": "entity_materials_branch",
-      "parents": [
-        "entity_materials_science"
-      ],
+      "parents": [],
       "entered_at": "2026-12-22T03:55:56Z",
       "last_verified": "2026-12-22T03:55:56Z",
       "verification_status": "verified",
@@ -42234,25 +41976,6 @@
       "tags": []
     },
     {
-      "id": "entity_bone",
-      "label": "Bone",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_connective",
-      "parents": [
-        "entity_connective"
-      ],
-      "entered_at": "2026-12-22T04:22:31Z",
-      "last_verified": "2026-12-22T04:22:31Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_cartilage",
       "label": "Cartilage",
       "node_type": "entity",
@@ -42280,25 +42003,6 @@
       "primary_parent": "entity_connective",
       "parents": [
         "entity_connective"
-      ],
-      "entered_at": "2026-12-22T04:22:31Z",
-      "last_verified": "2026-12-22T04:22:31Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_skin",
-      "label": "Skin",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_organs",
-      "parents": [
-        "entity_organs"
       ],
       "entered_at": "2026-12-22T04:22:31Z",
       "last_verified": "2026-12-22T04:22:31Z",
@@ -42543,6 +42247,271 @@
       "id": "entity_interior_design",
       "label": "Interior Design",
       "primary_parent": "entity_shelter"
+    },
+    {
+      "id": "entity_pure_substances",
+      "label": "Pure Substances",
+      "primary_parent": "entity_elements_compounds"
+    },
+    {
+      "id": "entity_homogeneous_mixtures",
+      "label": "Homogeneous Mixtures",
+      "primary_parent": "entity_mixtures"
+    },
+    {
+      "id": "entity_heterogeneous_mixtures",
+      "label": "Heterogeneous Mixtures",
+      "primary_parent": "entity_mixtures"
+    },
+    {
+      "id": "entity_melting",
+      "label": "Melting",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_freezing",
+      "label": "Freezing",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_vaporization",
+      "label": "Vaporization",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_condensation",
+      "label": "Condensation",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_sublimation",
+      "label": "Sublimation",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_deposition",
+      "label": "Deposition",
+      "primary_parent": "entity_phase_changes"
+    },
+    {
+      "id": "entity_encoding",
+      "label": "Encoding",
+      "primary_parent": "entity_data"
+    },
+    {
+      "id": "entity_binary",
+      "label": "Binary",
+      "primary_parent": "entity_bits"
+    },
+    {
+      "id": "entity_hexadecimal",
+      "label": "Hexadecimal",
+      "primary_parent": "entity_bits"
+    },
+    {
+      "id": "entity_error_correcting_codes",
+      "label": "Error-Correcting Codes",
+      "primary_parent": "entity_error_detection"
+    },
+    {
+      "id": "entity_universal_turing",
+      "label": "Universal Turing Machine",
+      "primary_parent": "entity_turing_machines"
+    },
+    {
+      "id": "entity_halting_problem",
+      "label": "Halting Problem",
+      "primary_parent": "entity_turing_machines"
+    },
+    {
+      "id": "entity_time_complexity",
+      "label": "Time Complexity",
+      "primary_parent": "entity_algorithm_analysis"
+    },
+    {
+      "id": "entity_space_complexity",
+      "label": "Space Complexity",
+      "primary_parent": "entity_algorithm_analysis"
+    },
+    {
+      "id": "entity_binary_trees",
+      "label": "Binary Trees",
+      "primary_parent": "entity_tree_structures"
+    },
+    {
+      "id": "entity_protocols",
+      "label": "Protocols",
+      "primary_parent": "entity_computer_networking"
+    },
+    {
+      "id": "entity_tcp_ip",
+      "label": "TCP/IP",
+      "primary_parent": "entity_computer_networking"
+    },
+    {
+      "id": "entity_routing",
+      "label": "Routing",
+      "primary_parent": "entity_computer_networking"
+    },
+    {
+      "id": "entity_instruction_set",
+      "label": "Instruction Set",
+      "primary_parent": "entity_cpu_architecture"
+    },
+    {
+      "id": "entity_cache",
+      "label": "Cache",
+      "primary_parent": "entity_cpu_architecture"
+    },
+    {
+      "id": "entity_storage",
+      "label": "Storage",
+      "primary_parent": "entity_memory_hierarchy"
+    },
+    {
+      "id": "entity_search_algorithms",
+      "label": "Search Algorithms",
+      "primary_parent": "entity_artificial_intelligence"
+    },
+    {
+      "id": "entity_knowledge_representation",
+      "label": "Knowledge Representation",
+      "primary_parent": "entity_artificial_intelligence"
+    },
+    {
+      "id": "entity_supervised_learning",
+      "label": "Supervised Learning",
+      "primary_parent": "entity_machine_learning"
+    },
+    {
+      "id": "entity_unsupervised_learning",
+      "label": "Unsupervised Learning",
+      "primary_parent": "entity_machine_learning"
+    },
+    {
+      "id": "entity_reinforcement_learning",
+      "label": "Reinforcement Learning",
+      "primary_parent": "entity_machine_learning"
+    },
+    {
+      "id": "entity_tokenization",
+      "label": "Tokenization",
+      "primary_parent": "entity_nlp"
+    },
+    {
+      "id": "entity_parsing",
+      "label": "Parsing",
+      "primary_parent": "entity_nlp"
+    },
+    {
+      "id": "entity_language_models",
+      "label": "Language Models",
+      "primary_parent": "entity_nlp"
+    },
+    {
+      "id": "entity_supply_demand",
+      "label": "Supply and Demand",
+      "primary_parent": "entity_economy"
+    },
+    {
+      "id": "entity_markets",
+      "label": "Markets",
+      "primary_parent": "entity_economy"
+    },
+    {
+      "id": "entity_money",
+      "label": "Money",
+      "primary_parent": "entity_economy"
+    },
+    {
+      "id": "entity_trades",
+      "label": "Trades",
+      "primary_parent": "entity_occupations"
+    },
+    {
+      "id": "entity_professions",
+      "label": "Professions",
+      "primary_parent": "entity_occupations"
+    },
+    {
+      "id": "entity_production_methods",
+      "label": "Production Methods",
+      "primary_parent": "entity_manufacturing"
+    },
+    {
+      "id": "entity_buildings",
+      "label": "Buildings",
+      "primary_parent": "entity_construction"
+    },
+    {
+      "id": "entity_roads",
+      "label": "Roads",
+      "primary_parent": "entity_construction"
+    },
+    {
+      "id": "entity_utilities",
+      "label": "Utilities",
+      "primary_parent": "entity_construction"
+    },
+    {
+      "id": "entity_team_sports",
+      "label": "Team Sports",
+      "primary_parent": "entity_sports"
+    },
+    {
+      "id": "entity_individual_sports",
+      "label": "Individual Sports",
+      "primary_parent": "entity_sports"
+    },
+    {
+      "id": "entity_criminal_law",
+      "label": "Criminal Law",
+      "primary_parent": "entity_law"
+    },
+    {
+      "id": "entity_civil_law",
+      "label": "Civil Law",
+      "primary_parent": "entity_law"
+    },
+    {
+      "id": "entity_branches_of_government",
+      "label": "Branches of Government",
+      "primary_parent": "entity_government"
+    },
+    {
+      "id": "entity_ethics",
+      "label": "Ethics",
+      "primary_parent": "entity_philosophy"
+    },
+    {
+      "id": "entity_visual_arts",
+      "label": "Visual Arts",
+      "primary_parent": "entity_art"
+    },
+    {
+      "id": "entity_performing_arts",
+      "label": "Performing Arts",
+      "primary_parent": "entity_art"
+    },
+    {
+      "id": "entity_devices",
+      "label": "Devices",
+      "primary_parent": "entity_electronics"
+    },
+    {
+      "id": "entity_generation",
+      "label": "Generation",
+      "primary_parent": "entity_power_electrical"
+    },
+    {
+      "id": "entity_distribution",
+      "label": "Distribution",
+      "primary_parent": "entity_power_electrical"
+    },
+    {
+      "id": "entity_wiring",
+      "label": "Wiring",
+      "primary_parent": "entity_power_electrical"
     }
   ],
   "edges": [
@@ -43282,11 +43251,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_geomorphology_detail",
-      "target": "entity_ice_age",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_states_matter",
       "target": "entity_gases",
       "relation_type": "contains"
@@ -43478,11 +43442,6 @@
     },
     {
       "source": "entity_tools_making",
-      "target": "entity_telescope",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_tools_making",
       "target": "entity_iron",
       "relation_type": "contains"
     },
@@ -43508,22 +43467,12 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_transistor",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing",
       "target": "entity_router",
       "relation_type": "contains"
     },
     {
       "source": "entity_power_electrical",
       "target": "entity_lightbulb",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_tools_making",
-      "target": "entity_3d_printer",
       "relation_type": "contains"
     },
     {
@@ -43584,11 +43533,6 @@
     {
       "source": "entity_land_transport",
       "target": "entity_wheel",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_tools_making",
-      "target": "entity_welder",
       "relation_type": "contains"
     },
     {
@@ -43662,11 +43606,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_power_electrical",
-      "target": "entity_steam_engine",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_air_sea",
       "target": "entity_satellite",
       "relation_type": "contains"
@@ -43674,11 +43613,6 @@
     {
       "source": "entity_communication",
       "target": "entity_printing_press",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_tools_making",
-      "target": "entity_sewing_machine",
       "relation_type": "contains"
     },
     {
@@ -43839,11 +43773,6 @@
     {
       "source": "entity_communication",
       "target": "entity_speakers",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_power_electrical",
-      "target": "entity_multimeter",
       "relation_type": "contains"
     },
     {
@@ -44448,7 +44377,7 @@
     },
     {
       "source": "oceans",
-      "target": "artcic_ocean",
+      "target": "arctic_ocean",
       "relation_type": "contains"
     },
     {
@@ -44543,7 +44472,7 @@
     },
     {
       "source": "entity_atmosphere",
-      "target": "the_stratophere",
+      "target": "the_stratosphere",
       "relation_type": "contains"
     },
     {
@@ -44678,7 +44607,7 @@
     },
     {
       "source": "continents",
-      "target": "antartica",
+      "target": "antarctica",
       "relation_type": "contains"
     },
     {
@@ -44878,7 +44807,7 @@
     },
     {
       "source": "mental_models",
-      "target": "margin_of_saftey",
+      "target": "margin_of_safety",
       "relation_type": "contains"
     },
     {
@@ -48903,11 +48832,6 @@
     },
     {
       "source": "entity_eng_process",
-      "target": "entity_prototype",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_process",
       "target": "entity_test_revise",
       "relation_type": "contains"
     },
@@ -49214,11 +49138,6 @@
     {
       "source": "entity_qualitative",
       "target": "entity_grounded_theory",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_process",
-      "target": "entity_tradeoffs",
       "relation_type": "contains"
     },
     {
@@ -52483,11 +52402,6 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_business_cycles",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_economy",
       "target": "entity_economic_systems",
       "relation_type": "contains"
     },
@@ -54173,22 +54087,12 @@
     },
     {
       "source": "entity_connective",
-      "target": "entity_bone",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_connective",
       "target": "entity_cartilage",
       "relation_type": "contains"
     },
     {
       "source": "entity_connective",
       "target": "entity_blood",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_organs",
-      "target": "entity_skin",
       "relation_type": "contains"
     },
     {

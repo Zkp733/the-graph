@@ -7452,7 +7452,7 @@
     },
     {
       "id": "arctic_ocean",
-      "label": "Artcic Ocean",
+      "label": "Arctic Ocean",
       "node_type": "concept",
       "primary_parent": "oceans",
       "layer": "verified",
@@ -7774,7 +7774,7 @@
       "id": "sea_horses",
       "label": "Sea Horses",
       "node_type": "concept",
-      "primary_parent": "oceans",
+      "primary_parent": "entity_marine_biology",
       "layer": "verified",
       "description": "",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -7806,7 +7806,7 @@
       "id": "seals",
       "label": "Seals",
       "node_type": "concept",
-      "primary_parent": "oceans",
+      "primary_parent": "entity_marine_biology",
       "layer": "verified",
       "description": "",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -8027,7 +8027,7 @@
       "tags": []
     },
     {
-      "id": "the_exophere",
+      "id": "the_exosphere",
       "label": "Exosphere",
       "node_type": "concept",
       "primary_parent": "entity_atmosphere",

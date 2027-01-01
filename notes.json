@@ -3872,12 +3872,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Environmental Science is the trunk under Ecology for how human activity changes the living world. It is the place you open when the job is pollution, restoration, or sustainability.",
-        "Open Pollution for the harm. Open Restoration for the repair. Open Sustainability for the ongoing balance.",
-        "Ecology owns the system. This owns the human impact."
+        "Environmental science is the study of the environment and the impact of human activity. It sits under Ecology.",
+        "Source: Wikipedia, Environmental science. https://en.wikipedia.org/wiki/Environmental_science Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -8049,7 +8048,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 17,
+      "order": 1,
       "group": "jobs"
     },
     {
@@ -8102,7 +8101,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 16,
+      "order": 2,
       "group": "jobs"
     },
     {
@@ -8155,7 +8154,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 3,
       "group": "jobs"
     },
     {
@@ -8207,7 +8206,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 4,
       "group": "jobs"
     },
     {
@@ -8260,7 +8259,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 5,
       "group": "jobs"
     },
     {
@@ -8314,7 +8313,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 6,
       "group": "jobs"
     },
     {
@@ -8385,7 +8384,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 7,
       "group": "jobs"
     },
     {
@@ -8438,7 +8437,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 8,
       "group": "jobs"
     },
     {
@@ -8491,7 +8490,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 9,
       "group": "jobs"
     },
     {
@@ -8545,7 +8544,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 10,
       "group": "jobs"
     },
     {
@@ -8599,7 +8598,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 11,
       "group": "jobs"
     },
     {
@@ -8653,7 +8652,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 12,
       "group": "jobs"
     },
     {
@@ -8707,7 +8706,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 13,
       "group": "jobs"
     },
     {
@@ -8761,7 +8760,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 14,
       "group": "jobs"
     },
     {
@@ -8815,7 +8814,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 15,
       "group": "jobs"
     },
     {
@@ -8869,7 +8868,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 16,
       "group": "jobs"
     },
     {
@@ -8923,7 +8922,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 17,
       "group": "jobs"
     },
     {
@@ -8977,7 +8976,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 18,
       "group": "jobs"
     },
     {
@@ -9031,7 +9030,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 19,
       "group": "jobs"
     },
     {
@@ -9085,7 +9084,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 20,
       "group": "jobs"
     },
     {
@@ -9139,7 +9138,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 21,
       "group": "jobs"
     },
     {
@@ -9193,7 +9192,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 22,
       "group": "jobs"
     },
     {
@@ -9424,7 +9423,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 23,
       "group": "jobs"
     },
     {
@@ -9525,7 +9524,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 24,
       "group": "jobs"
     },
     {
@@ -9755,7 +9754,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 25,
       "group": "jobs"
     },
     {
@@ -9775,7 +9774,7 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1000,
+      "order": 26,
       "group": "jobs"
     },
     {
@@ -30588,8 +30587,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Plasma is a state of matter consisting of ionized gas. It sits under States of Matter.",
-        "Source: Wikipedia, Plasma (physics). https://en.wikipedia.org/wiki/Plasma_(physics) Last checked: 2027-01-01."
+        "Plasma is the liquid part of blood. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 18.1 An Overview of Blood. https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -31774,8 +31773,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "ATP is the cell's primary energy currency. It powers the majority of energy-requiring cellular reactions. It sits under Biological Energy.",
-        "Source: OpenStax Biology 2e, 6.4 ATP: Adenosine Triphosphate. https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate Last checked: 2026-12-31."
+        "ATP is the molecule that stores and transfers energy in cells. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 6.4 ATP: Adenosine Triphosphate. https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -31891,8 +31890,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Supernovae are classified by their spectra. Type Ia is ignited when material is dumped on a white dwarf. Type II is produced when the core of a massive star collapses. It sits under Cosmic Energy.",
-        "Source: OpenStax Astronomy 2e, 23.3 Supernova Observations. https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations Last checked: 2026-12-31."
+        "Supernovae are explosions of stars. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 23.1 The Death of Low-Mass Stars. https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32047,8 +32046,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Dark energy is the component whose mass equivalent supplies about 68% of the critical density of the universe. It has not been detected in laboratories. Observations indicate the expansion of the universe is accelerating. Under it: Evidence for Dark Energy and Dark Energy Models. It sits under Frontiers.",
-        "Source: OpenStax Astronomy 2e, 29.5 What is the Universe Really Made Of? https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of Last checked: 2026-12-31."
+        "Dark energy is a form of energy that drives the accelerated expansion of the universe. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.4 The Cosmic Microwave Background. https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32866,8 +32865,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A phylogenetic tree is a diagram of the proposed evolutionary relationships among organisms. Scientists treat each such tree as a hypothesis about the past. It sits under Bioinformatics.",
-        "Source: OpenStax Biology 2e, 20.1 Organizing Life on Earth. https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth Last checked: 2026-12-31."
+        "Phylogenetics is the study of evolutionary relationships among organisms. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 20.1 Organizing Life on Earth. https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -42720,7 +42719,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Gymnosperms are a diverse group of seed plants whose name means naked seeds. It sits under Botany.",
+        "Gymnosperms are plants that produce seeds without flowers. It sits under Plants.",
         "Source: OpenStax Biology 2e, 26.2 Gymnosperms. https://openstax.org/books/biology-2e/pages/26-2-gymnosperms Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -42733,7 +42732,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Ferns are vascular plants that reproduce by spores and have neither seeds nor flowers. It sits under Botany.",
+        "Ferns are vascular plants that reproduce by spores. It sits under Plants.",
         "Source: OpenStax Biology 2e, 25.4 Seedless Vascular Plants. https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -42837,8 +42836,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Invertebrates are animals that neither develop nor retain a vertebral column. It sits under Zoology.",
-        "Source: Wikipedia, Invertebrate. https://en.wikipedia.org/wiki/Invertebrate Last checked: 2027-01-01."
+        "Invertebrates are animals without a backbone. It sits under Animals.",
+        "Source: OpenStax Biology 2e, 28.1 Phylum Porifera. https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -42850,7 +42849,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Vertebrates are animals belonging to the phylum Chordata. In vertebrates, the notochord is replaced by the vertebral column. It sits under Zoology.",
+        "Vertebrates are animals with a backbone. It sits under Animals.",
         "Source: OpenStax Biology 2e, 29.1 Chordates. https://openstax.org/books/biology-2e/pages/29-1-chordates Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -42876,8 +42875,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Bacteria are prokaryotes, predominantly single-celled organisms that lack a nucleus. It sits under Microbiology.",
-        "Source: OpenStax Biology 2e, 4.2 Prokaryotic Cells. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells Last checked: 2027-01-01."
+        "Bacteria are single-celled prokaryotes. It sits under Prokaryotes.",
+        "Source: OpenStax Biology 2e, 22.1 Prokaryotic Diversity. https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -42889,7 +42888,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Archaea are prokaryotes that form a domain distinct from Bacteria. It sits under Microbiology.",
+        "Archaea are single-celled prokaryotes that are distinct from bacteria. It sits under Prokaryotes.",
         "Source: OpenStax Biology 2e, 22.1 Prokaryotic Diversity. https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -42902,7 +42901,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A protist is a eukaryotic organism that is not an animal, land plant, or fungus. It sits under Microbiology.",
+        "Protists are eukaryotic organisms that are not plants, animals, or fungi. It sits under Eukaryotes.",
         "Source: OpenStax Biology 2e, 23.2 Characteristics of Protists. https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -42928,8 +42927,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Algae are a large and diverse group of photosynthetic organisms, excluding land plants. It sits under Microbiology.",
-        "Source: Wikipedia, Algae. https://en.wikipedia.org/wiki/Algae Last checked: 2027-01-01."
+        "Algae are photosynthetic organisms that are not plants. It sits under Protists.",
+        "Source: OpenStax Biology 2e, 23.3 Groups of Protists. https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -44800,7 +44799,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Enzymes are proteins that catalyze chemical reactions. It sits under Metabolism.",
+        "Enzymes are proteins that catalyze chemical reactions. It sits under Biochemistry.",
         "Source: OpenStax Biology 2e, 6.5 Enzymes. https://openstax.org/books/biology-2e/pages/6-5-enzymes Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -44982,7 +44981,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Lipids are molecules that are insoluble in water and include fats and oils. It sits under Biochemistry.",
+        "Lipids are molecules that are insoluble in water. It sits under Biochemistry.",
         "Source: OpenStax Biology 2e, 3.3 Lipids. https://openstax.org/books/biology-2e/pages/3-3-lipids Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -45034,8 +45033,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The brain is the organ that controls the nervous system. It sits under Neuroscience.",
-        "Source: OpenStax Biology 2e, 35.3 The Central Nervous System. https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system Last checked: 2027-01-01."
+        "The brain is the organ that controls the nervous system. It sits under Nervous System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 12.1 Basic Structure and Function of the Nervous System. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -45075,6 +45074,2593 @@
       "blocks": [
         "Antibodies are proteins that bind to specific antigens. It sits under Immunology.",
         "Source: OpenStax Biology 2e, 42.3 Antibodies. https://openstax.org/books/biology-2e/pages/42-3-antibodies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermoregulation_what_living4b",
+      "nodeId": "entity_thermoregulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Thermoregulation is the process by which the body keeps its temperature within certain boundaries. It sits under Homeostasis.",
+        "Source: OpenStax Anatomy & Physiology 2e, 24.6 Energy and Heat Balance. https://openstax.org/books/anatomy-and-physiology-2e/pages/24-6-energy-and-heat-balance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mutualism_what_living4b",
+      "nodeId": "entity_mutualism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mutualism is a symbiotic relationship in which two species both benefit. It sits under Symbiosis.",
+        "Source: OpenStax Biology 2e, 45.6 Community Ecology. https://openstax.org/books/biology-2e/pages/45-6-community-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parasitism_what_living4b",
+      "nodeId": "entity_parasitism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Parasitism is a relationship in which a parasite lives in or on another organism and gets nutrients from it. It sits under Symbiosis.",
+        "Source: OpenStax Biology 2e, 45.6 Community Ecology. https://openstax.org/books/biology-2e/pages/45-6-community-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commensalism_what_living4b",
+      "nodeId": "entity_commensalism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Commensalism is a relationship in which one species benefits while the other neither benefits nor is harmed. It sits under Symbiosis.",
+        "Source: OpenStax Biology 2e, 45.6 Community Ecology. https://openstax.org/books/biology-2e/pages/45-6-community-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_endosymbiosis_what_living4b",
+      "nodeId": "entity_endosymbiosis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Endosymbiosis is a relationship in which one cell lives inside another. It sits under Symbiosis.",
+        "Source: OpenStax Biology 2e, 23.1 Eukaryotic Origins. https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_beetles_what_living4b",
+      "nodeId": "entity_beetles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Beetles are insects with a chitinous exoskeleton and jointed appendages. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_butterflies_and_moths_what_living4b",
+      "nodeId": "entity_butterflies_and_moths",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Butterflies and moths are winged insects. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bees_and_wasps_what_living4b",
+      "nodeId": "entity_bees_and_wasps",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bees and wasps are insects. Some are eusocial. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ants_what_living4b",
+      "nodeId": "entity_ants",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ants are insects of the subphylum Hexapoda. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flies_what_living4b",
+      "nodeId": "entity_flies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flies are insects of the subphylum Hexapoda. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_insects_what_living4b",
+      "nodeId": "entity_social_insects",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social insects are insects that live in groups and cooperate. It sits under Entomology.",
+        "Source: OpenStax Biology 2e, 45.7 Behavioral Biology. https://openstax.org/books/biology-2e/pages/45-7-behavioral-biology-proximate-and-ultimate-causes-of-behavior Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_avian_flight_what_living4b",
+      "nodeId": "entity_avian_flight",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Avian flight is the way birds fly. It sits under Ornithology.",
+        "Source: OpenStax Biology 2e, 29.5 Birds. https://openstax.org/books/biology-2e/pages/29-5-birds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_feathers_what_living4b",
+      "nodeId": "entity_feathers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Feathers are the light, branching structures that cover birds. It sits under Ornithology.",
+        "Source: OpenStax Biology 2e, 29.5 Birds. https://openstax.org/books/biology-2e/pages/29-5-birds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bird_song_what_living4b",
+      "nodeId": "entity_bird_song",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bird song is the vocal sound birds make. It sits under Ornithology.",
+        "Source: none yet"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nests_what_living4b",
+      "nodeId": "entity_nests",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nests are structures birds build to lay eggs and raise young. It sits under Ornithology.",
+        "Source: none yet"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eggs_what_living4b",
+      "nodeId": "entity_eggs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Eggs are the female reproductive cells. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.2 Anatomy and Physiology of the Ovarian Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_fish_what_living4b",
+      "nodeId": "fish",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fish are aquatic vertebrates. It sits under Vertebrates.",
+        "Source: OpenStax Biology 2e, 29.2 Fishes. https://openstax.org/books/biology-2e/pages/29-2-fishes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_birds_what_living4b",
+      "nodeId": "birds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Birds are feathered, winged vertebrates. It sits under Vertebrates.",
+        "Source: OpenStax Biology 2e, 29.5 Birds. https://openstax.org/books/biology-2e/pages/29-5-birds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mammals_what_living4b",
+      "nodeId": "entity_mammals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mammals are vertebrates that possess hair and mammary glands. It sits under Vertebrates.",
+        "Source: OpenStax Biology 2e, 29.6 Mammals. https://openstax.org/books/biology-2e/pages/29-6-mammals Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reptiles_what_living4b",
+      "nodeId": "entity_reptiles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reptiles are vertebrates distinguished by their terrestrially adapted egg. It sits under Vertebrates.",
+        "Source: OpenStax Biology 2e, 29.4 Reptiles. https://openstax.org/books/biology-2e/pages/29-4-reptiles Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_amphibians_what_living4b",
+      "nodeId": "entity_amphibians",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Amphibians are vertebrate tetrapods that include frogs, salamanders, and caecilians. It sits under Vertebrates.",
+        "Source: OpenStax Biology 2e, 29.3 Amphibians. https://openstax.org/books/biology-2e/pages/29-3-amphibians Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_skin_what_anatomy",
+      "nodeId": "the_skin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The skin is the outer covering of the body. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 5.1 Layers of the Skin. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_musclular_system_what_anatomy",
+      "nodeId": "the_musclular_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The muscular system is the body system made of muscles and tendons. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 10.1 Overview of Muscle Tissues. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_lymphatic_system_what_anatomy",
+      "nodeId": "the_lymphatic_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The lymphatic system carries excess fluids to the bloodstream and filters pathogens. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems. https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_nervous_system_what_anatomy",
+      "nodeId": "the_nervous_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The nervous system senses, processes, and sends signals. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 12.1 Basic Structure and Function of the Nervous System. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_immune_system_what_anatomy",
+      "nodeId": "the_immune_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The immune system is the body's defense against pathogens. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems. https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_skeletal_system_what_anatomy",
+      "nodeId": "the_skeletal_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The skeletal system is composed of bones and cartilage. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 6.1 The Functions of the Skeletal System. https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_hormonal_system_what_anatomy",
+      "nodeId": "the_hormonal_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The hormonal system is the body system of glands that communicate using hormones. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_digestive_system_what_anatomy",
+      "nodeId": "the_digestive_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The digestive system breaks down food and absorbs nutrients. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 23.1 Overview of the Digestive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_circulatory_system_what_anatomy",
+      "nodeId": "the_circulatory_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The circulatory system moves blood through the body. It sits under Human Anatomy.",
+        "Source: OpenStax Biology 2e, 40.1 Overview of the Circulatory System. https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_urinary_system_what_anatomy",
+      "nodeId": "the_urinary_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The urinary system filters the blood and removes waste as urine. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 25.2 Gross Anatomy of Urine Transport. https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_reproductive_system_what_anatomy",
+      "nodeId": "the_reproductive_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The reproductive system produces sex cells and makes reproduction possible. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.1 Anatomy and Physiology of the Testicular Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_respitory_system_what_anatomy",
+      "nodeId": "the_respitory_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The respiratory system moves air into and out of the body and exchanges gases. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_life_stages_what_anatomy",
+      "nodeId": "life_stages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Life stages are the stages of human life from birth to old age. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 28.5 Adjustments of the Infant at Birth and Postnatal Stages. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-5-adjustments-of-the-infant-at-birth-and-postnatal-stages Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_organs_what_anatomy",
+      "nodeId": "entity_organs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An organ is an anatomically distinct structure composed of two or more tissue types. It sits under Tissue & Organ.",
+        "Source: OpenStax Anatomy & Physiology 2e, 1.2 Structural Organization of the Human Body. https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_epithelial_what_anatomy",
+      "nodeId": "entity_epithelial",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Epithelial tissue covers body surfaces and lines cavities and organs. It sits under Tissue & Organ.",
+        "Source: OpenStax Anatomy & Physiology 2e, 4.2 Epithelial Tissue. https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_connective_what_anatomy",
+      "nodeId": "entity_connective",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Connective tissue supports, connects, and protects other tissues and organs. It sits under Tissue & Organ.",
+        "Source: OpenStax Anatomy & Physiology 2e, 4.3 Connective Tissue Supports and Protects. https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_muscle_tissue_what_anatomy",
+      "nodeId": "entity_muscle_tissue",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Muscle tissue is tissue that allows movement. It sits under Tissue & Organ.",
+        "Source: OpenStax Anatomy & Physiology 2e, 4.4 Muscle Tissue and Motion. https://openstax.org/books/anatomy-and-physiology-2e/pages/4-4-muscle-tissue-and-motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nervous_tissue_what_anatomy",
+      "nodeId": "entity_nervous_tissue",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nervous tissue is tissue that sends and receives electrochemical signals. It sits under Tissue & Organ.",
+        "Source: OpenStax Anatomy & Physiology 2e, 4.5 Nervous Tissue Mediates Perception and Response. https://openstax.org/books/anatomy-and-physiology-2e/pages/4-5-nervous-tissue-mediates-perception-and-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_abandoned_what_phys4b",
+      "nodeId": "entity_abandoned",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Abandoned places are locations that are no longer in use. It sits under Cities & Settlements.",
+        "Source: none yet"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_megacities_what_phys4b",
+      "nodeId": "entity_megacities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Megacities are urban areas with a population of more than 10 million. It sits under Cities & Settlements.",
+        "Source: Wikipedia, Megacity. https://en.wikipedia.org/wiki/Megacity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_capital_cities_what_phys4b",
+      "nodeId": "entity_capital_cities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Capital cities are the seats of government of a country or region. It sits under Cities & Settlements.",
+        "Source: Wikipedia, Capital city. https://en.wikipedia.org/wiki/Capital_city Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_informal_settlements_what_phys4b",
+      "nodeId": "entity_informal_settlements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Informal settlements are residential areas that are not planned or regulated. It sits under Cities & Settlements.",
+        "Source: Wikipedia, Informal settlement. https://en.wikipedia.org/wiki/Informal_settlement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_web_mapping_what_phys4b",
+      "nodeId": "entity_web_mapping",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Web mapping is the process of using maps on the internet. It sits under Cartography.",
+        "Source: Wikipedia, Web mapping. https://en.wikipedia.org/wiki/Web_mapping Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geo_regions_what_phys4b",
+      "nodeId": "entity_geo_regions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geographic regions are areas defined by physical or cultural characteristics. It sits under Geography & Place.",
+        "Source: Wikipedia, Region. https://en.wikipedia.org/wiki/Region Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_landmarks_what_phys4b",
+      "nodeId": "entity_landmarks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Landmarks are recognizable features of a place. It sits under Geography & Place.",
+        "Source: Wikipedia, Landmark. https://en.wikipedia.org/wiki/Landmark Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_physical_features_what_phys4b",
+      "nodeId": "entity_physical_features",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Physical features are natural features of the Earth's surface. It sits under Geography & Place.",
+        "Source: Wikipedia, Physical geography. https://en.wikipedia.org/wiki/Physical_geography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_states_and_provinces_what_phys4b",
+      "nodeId": "entity_states_and_provinces",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "States and provinces are administrative divisions of a country. It sits under Geography & Place.",
+        "Source: Wikipedia, Administrative division. https://en.wikipedia.org/wiki/Administrative_division Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dependent_territories_what_phys4b",
+      "nodeId": "entity_dependent_territories",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dependent territories are areas that are not fully independent. It sits under Geography & Place.",
+        "Source: Wikipedia, Dependent territory. https://en.wikipedia.org/wiki/Dependent_territory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_seas_what_phys4b",
+      "nodeId": "entity_seas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Seas are large bodies of salt water. It sits under Geography & Place.",
+        "Source: Wikipedia, Sea. https://en.wikipedia.org/wiki/Sea Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_world_heritage_sites_what_phys4b",
+      "nodeId": "entity_world_heritage_sites",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "World Heritage Sites are places listed by UNESCO for their cultural or natural importance. It sits under Geography & Place.",
+        "Source: Wikipedia, World Heritage Site. https://en.wikipedia.org/wiki/World_Heritage_Site Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_amateur_astronomy_what_phys4b",
+      "nodeId": "entity_amateur_astronomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Amateur astronomy is the hobby of observing the sky. It sits under Observational Astronomy.",
+        "Source: Wikipedia, Amateur astronomy. https://en.wikipedia.org/wiki/Amateur_astronomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_panspermia_what_phys4b",
+      "nodeId": "entity_panspermia",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Panspermia is the hypothesis that life exists throughout the universe and is distributed by meteoroids and other objects. It sits under Astrobiology.",
+        "Source: Wikipedia, Panspermia. https://en.wikipedia.org/wiki/Panspermia Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fermi_paradox_what_phys4b",
+      "nodeId": "entity_fermi_paradox",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Fermi paradox is the apparent contradiction between the high probability of extraterrestrial civilizations and the lack of contact. It sits under Astrobiology.",
+        "Source: Wikipedia, Fermi paradox. https://en.wikipedia.org/wiki/Fermi_paradox Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_planetary_protection_what_phys4b",
+      "nodeId": "entity_planetary_protection",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Planetary protection is the practice of preventing contamination of other planets by Earth life. It sits under Astrobiology.",
+        "Source: Wikipedia, Planetary protection. https://en.wikipedia.org/wiki/Planetary_protection Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_high_energy_what_phys4b",
+      "nodeId": "entity_high_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "High-energy astronomy is the study of astronomical objects that emit high-energy radiation. It sits under Astrophysics.",
+        "Source: Wikipedia, High-energy astronomy. https://en.wikipedia.org/wiki/High-energy_astronomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_models_what_phys4b",
+      "nodeId": "entity_climate_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate models are mathematical models that simulate the Earth's climate. It sits under Climate Systems.",
+        "Source: Wikipedia, Climate model. https://en.wikipedia.org/wiki/Climate_model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geophysics_what_phys4b",
+      "nodeId": "entity_geophysics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geophysics is the study of the Earth's physical properties. It sits under Earth Sciences.",
+        "Source: Wikipedia, Geophysics. https://en.wikipedia.org/wiki/Geophysics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geochemistry_what_phys4b",
+      "nodeId": "entity_geochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geochemistry is the study of the chemical composition of the Earth. It sits under Earth Sciences.",
+        "Source: Wikipedia, Geochemistry. https://en.wikipedia.org/wiki/Geochemistry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_formation_of_the_earth_what_phys4b",
+      "nodeId": "entity_formation_of_the_earth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The formation of the Earth is the process by which the Earth formed from the solar nebula. It sits under Earth History.",
+        "Source: Wikipedia, Formation and evolution of the Solar System. https://en.wikipedia.org/wiki/Formation_and_evolution_of_the_Solar_System Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_great_oxidation_event_what_phys4b",
+      "nodeId": "entity_great_oxidation_event",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Great Oxidation Event was the rise of oxygen in the Earth's atmosphere. It sits under Earth History.",
+        "Source: Wikipedia, Great Oxidation Event. https://en.wikipedia.org/wiki/Great_Oxidation_Event Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wildfires_what_phys4b",
+      "nodeId": "entity_wildfires",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wildfires are uncontrolled fires in wildland areas. It sits under Natural Hazards.",
+        "Source: Wikipedia, Wildfire. https://en.wikipedia.org/wiki/Wildfire Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_droughts_what_phys4b",
+      "nodeId": "entity_droughts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Droughts are prolonged periods of low rainfall. It sits under Natural Hazards.",
+        "Source: Wikipedia, Drought. https://en.wikipedia.org/wiki/Drought Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heat_waves_what_phys4b",
+      "nodeId": "entity_heat_waves",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heat waves are prolonged periods of excessively hot weather. It sits under Natural Hazards.",
+        "Source: Wikipedia, Heat wave. https://en.wikipedia.org/wiki/Heat_wave Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blizzards_what_phys4b",
+      "nodeId": "entity_blizzards",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blizzards are severe snowstorms with strong winds. It sits under Natural Hazards.",
+        "Source: Wikipedia, Blizzard. https://en.wikipedia.org/wiki/Blizzard Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_avalanches_what_phys4b",
+      "nodeId": "entity_avalanches",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Avalanches are rapid flows of snow down a slope. It sits under Natural Hazards.",
+        "Source: Wikipedia, Avalanche. https://en.wikipedia.org/wiki/Avalanche Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tectonic_plates_what_phys4c",
+      "nodeId": "entity_tectonic_plates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tectonic plates are large pieces of the Earth's lithosphere that move slowly over the mantle. It sits under Solid Earth.",
+        "Source: OpenStax Biology 2e, 44.2 Biogeography. https://openstax.org/books/biology-2e/pages/44-2-biogeography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_volcanoes_what_phys4c",
+      "nodeId": "entity_volcanoes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Volcanoes are openings in the Earth's crust that allow molten rock to reach the surface. It sits under Solid Earth.",
+        "Source: Wikipedia, Volcano. https://en.wikipedia.org/wiki/Volcano Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_earthquakes_what_phys4c",
+      "nodeId": "entity_earthquakes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Earthquakes are sudden releases of energy in the Earth's crust. It sits under Solid Earth.",
+        "Source: Wikipedia, Earthquake. https://en.wikipedia.org/wiki/Earthquake Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plate_boundaries_what_phys4c",
+      "nodeId": "entity_plate_boundaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plate boundaries are the edges where tectonic plates meet. It sits under Solid Earth.",
+        "Source: Wikipedia, Plate tectonics. https://en.wikipedia.org/wiki/Plate_tectonics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mountains_what_phys4c",
+      "nodeId": "entity_mountains",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mountains are large landforms that rise above the surrounding terrain. It sits under Physical Features.",
+        "Source: Wikipedia, Mountain. https://en.wikipedia.org/wiki/Mountain Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rivers_what_phys4c",
+      "nodeId": "entity_rivers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rivers are natural streams of water that flow toward an ocean, lake, or another river. It sits under Physical Features.",
+        "Source: Wikipedia, River. https://en.wikipedia.org/wiki/River Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lakes_what_phys4c",
+      "nodeId": "entity_lakes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lakes are bodies of water surrounded by land. It sits under Physical Features.",
+        "Source: Wikipedia, Lake. https://en.wikipedia.org/wiki/Lake Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_deserts_what_phys4c",
+      "nodeId": "entity_deserts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Deserts are regions that receive very little precipitation. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.3 Terrestrial Biomes. https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forests_what_phys4c",
+      "nodeId": "entity_forests",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forests are areas dominated by trees. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.3 Terrestrial Biomes. https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grasslands_what_phys4c",
+      "nodeId": "entity_grasslands",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grasslands are areas dominated by grasses. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.3 Terrestrial Biomes. https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tundra_what_phys4c",
+      "nodeId": "entity_tundra",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tundra is a biome with low temperatures and short growing seasons. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.3 Terrestrial Biomes. https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_coral_reefs_what_phys4c",
+      "nodeId": "entity_coral_reefs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Coral reefs are underwater ecosystems built by corals. It sits under Aquatic Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wetlands_what_phys4c",
+      "nodeId": "entity_wetlands",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wetlands are areas where water covers the soil. It sits under Aquatic Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_estuaries_what_phys4c",
+      "nodeId": "entity_estuaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Estuaries are areas where rivers meet the sea. It sits under Aquatic Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sun_what_phys4c",
+      "nodeId": "entity_sun",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Sun is the star at the center of the Solar System. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 15.1 The Structure and Composition of the Sun. https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_planets_what_phys4c",
+      "nodeId": "entity_planets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Planets are large bodies that orbit a star. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 7.1 Overview of Our Planetary System. https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_moons_what_phys4c",
+      "nodeId": "entity_moons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Moons are natural satellites that orbit planets. It sits under Solar System.",
+        "Source: Wikipedia, Natural satellite. https://en.wikipedia.org/wiki/Natural_satellite Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_asteroids_what_phys4c",
+      "nodeId": "entity_asteroids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Asteroids are rocky objects that orbit the Sun. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 13.1 Asteroids. https://openstax.org/books/astronomy-2e/pages/13-1-asteroids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_comets_what_phys4c",
+      "nodeId": "entity_comets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Comets are icy objects that orbit the Sun. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 13.2 Comets. https://openstax.org/books/astronomy-2e/pages/13-2-comets Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_black_holes_what_phys4c",
+      "nodeId": "entity_black_holes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Black holes are regions of space where gravity is so strong that nothing can escape. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 24.1 Introducing General Relativity. https://openstax.org/books/astronomy-2e/pages/24-1-introducing-general-relativity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nebulae_what_phys4c",
+      "nodeId": "entity_nebulae",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nebulae are clouds of gas and dust in space. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 20.1 Interstellar Matter. https://openstax.org/books/astronomy-2e/pages/20-1-interstellar-matter Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_exoplanets_what_phys4c",
+      "nodeId": "entity_exoplanets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Exoplanets are planets that orbit stars other than the Sun. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 21.4 Planets Beyond the Solar System. https://openstax.org/books/astronomy-2e/pages/21-4-planets-beyond-the-solar-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_microwave_background_what_phys4c",
+      "nodeId": "entity_cosmic_microwave_background",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cosmic microwave background is radiation left over from the Big Bang. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.4 The Cosmic Microwave Background. https://openstax.org/books/astronomy-2e/pages/29-4-the-cosmic-microwave-background Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mitosis_what_living4c",
+      "nodeId": "entity_mitosis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mitosis is the process of cell division that produces two identical daughter cells. It sits under Cell Division.",
+        "Source: OpenStax Biology 2e, 10.2 The Cell Cycle. https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_meiosis_what_living4c",
+      "nodeId": "entity_meiosis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Meiosis is the process of cell division that produces gametes with half the number of chromosomes. It sits under Cell Division.",
+        "Source: OpenStax Biology 2e, 11.1 The Process of Meiosis. https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mendelian_inheritance_what_living4c",
+      "nodeId": "entity_mendelian_inheritance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mendelian inheritance is the pattern of inheritance described by Gregor Mendel. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 12.2 Characteristics and Traits. https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_non_mendelian_inheritance_what_living4c",
+      "nodeId": "entity_non_mendelian_inheritance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Non-Mendelian inheritance is any pattern of inheritance that does not follow Mendel's laws. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 12.3 Laws of Inheritance. https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_epigenetics_what_living4c",
+      "nodeId": "entity_epigenetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Epigenetics is the study of heritable changes in gene expression that do not involve changes to the DNA sequence. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 16.3 Eukaryotic Epigenetic Gene Regulation. https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mutations_what_living4c",
+      "nodeId": "entity_mutations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mutations are changes in the DNA sequence. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 14.6 DNA Repair. https://openstax.org/books/biology-2e/pages/14-6-dna-repair Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gene_flow_what_living4c",
+      "nodeId": "entity_gene_flow",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gene flow is the transfer of genetic material from one population to another. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 19.2 Population Genetics. https://openstax.org/books/biology-2e/pages/19-2-population-genetics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_adaptation_what_living4c",
+      "nodeId": "entity_adaptation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Adaptation is a trait that helps an organism survive and reproduce. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 18.1 Understanding Evolution. https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_coevolution_what_living4c",
+      "nodeId": "entity_coevolution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Coevolution is the process by which two or more species influence each other's evolution. It sits under Evolution.",
+        "Source: Wikipedia, Coevolution. https://en.wikipedia.org/wiki/Coevolution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fossil_record_what_living4c",
+      "nodeId": "entity_fossil_record",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The fossil record is the total collection of fossils. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 18.1 Understanding Evolution. https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_extinction_what_living4c",
+      "nodeId": "entity_extinction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Extinction is the end of a species. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 47.1 The Biodiversity Crisis. https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_anabolism_what_living4c",
+      "nodeId": "entity_anabolism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Anabolism is the set of metabolic pathways that build molecules. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 6.1 Energy and Metabolism. https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_catabolism_what_living4c",
+      "nodeId": "entity_catabolism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Catabolism is the set of metabolic pathways that break down molecules. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 6.1 Energy and Metabolism. https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fermentation_what_living4c",
+      "nodeId": "entity_fermentation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fermentation is a metabolic process that produces energy without oxygen. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 7.5 Metabolism without Oxygen. https://openstax.org/books/biology-2e/pages/7-5-metabolism-without-oxygen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metabolic_pathways_what_living4c",
+      "nodeId": "entity_metabolic_pathways",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Metabolic pathways are sequences of chemical reactions in a cell. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 6.1 Energy and Metabolism. https://openstax.org/books/biology-2e/pages/6-1-energy-and-metabolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_osmoregulation_what_living4c",
+      "nodeId": "entity_osmoregulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Osmoregulation is the process of maintaining the balance of water and salts in the body. It sits under Physiology.",
+        "Source: OpenStax Biology 2e, 41.1 Osmoregulation and Osmotic Balance. https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_endocrine_regulation_what_living4c",
+      "nodeId": "entity_endocrine_regulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Endocrine regulation is the control of body functions by hormones. It sits under Physiology.",
+        "Source: OpenStax Biology 2e, 37.1 Types of Hormones. https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_population_ecology_what_living4c",
+      "nodeId": "entity_population_ecology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Population ecology is the study of populations and how they interact with the environment. It sits under Ecology.",
+        "Source: OpenStax Biology 2e, 45.1 Population Ecology. https://openstax.org/books/biology-2e/pages/45-1-population-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_community_ecology_what_living4c",
+      "nodeId": "entity_community_ecology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Community ecology is the study of interactions between species in a community. It sits under Ecology.",
+        "Source: OpenStax Biology 2e, 45.6 Community Ecology. https://openstax.org/books/biology-2e/pages/45-6-community-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biodiversity_what_living4c",
+      "nodeId": "entity_biodiversity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biodiversity is the variety of life in a particular habitat or ecosystem. It sits under Ecology.",
+        "Source: OpenStax Biology 2e, 47.1 The Biodiversity Crisis. https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_conservation_biology_what_living4c",
+      "nodeId": "entity_conservation_biology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Conservation biology is the study of the conservation of biodiversity. It sits under Ecology.",
+        "Source: OpenStax Biology 2e, 47.1 The Biodiversity Crisis. https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pollution_what_living4c",
+      "nodeId": "entity_pollution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pollution is the introduction of harmful substances into the environment. It sits under Environmental Science.",
+        "Source: Wikipedia, Pollution. https://en.wikipedia.org/wiki/Pollution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prokaryotes_what_living4d",
+      "nodeId": "entity_prokaryotes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prokaryotes are single-celled organisms that lack a nucleus. It sits under Organisms.",
+        "Source: OpenStax Biology 2e, 22.1 Prokaryotic Diversity. https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eukaryotes_what_living4d",
+      "nodeId": "entity_eukaryotes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Eukaryotes are organisms whose cells have a nucleus. It sits under Organisms.",
+        "Source: OpenStax Biology 2e, 23.1 Eukaryotic Origins. https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fungi_what_living4d",
+      "nodeId": "entity_fungi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fungi are eukaryotic organisms that absorb nutrients from their environment. It sits under Eukaryotes.",
+        "Source: OpenStax Biology 2e, 24.1 Characteristics of Fungi. https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plants_what_living4d",
+      "nodeId": "entity_plants",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plants are eukaryotic organisms that produce their own food through photosynthesis. It sits under Eukaryotes.",
+        "Source: OpenStax Biology 2e, 25.1 Early Plant Life. https://openstax.org/books/biology-2e/pages/25-1-early-plant-life Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_animals_what_living4d",
+      "nodeId": "entity_animals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Animals are eukaryotic organisms that consume other organisms for food. It sits under Eukaryotes.",
+        "Source: OpenStax Biology 2e, 27.1 Features of the Animal Kingdom. https://openstax.org/books/biology-2e/pages/27-1-features-of-the-animal-kingdom Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_viruses_what_living4d",
+      "nodeId": "entity_viruses",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Viruses are infectious agents that replicate only inside the cells of other organisms. It sits under Organisms.",
+        "Source: OpenStax Biology 2e, 21.1 Viral Evolution, Morphology, and Classification. https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_insects_what_living4d",
+      "nodeId": "entity_insects",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Insects are arthropods with six legs. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_arachnids_what_living4d",
+      "nodeId": "entity_arachnids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Arachnids are arthropods with eight legs. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crustaceans_what_living4d",
+      "nodeId": "entity_crustaceans",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Crustaceans are arthropods with a hard exoskeleton. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mollusks_what_living4d",
+      "nodeId": "entity_mollusks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mollusks are soft-bodied animals, often with a shell. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.3 Superphylum Lophotrochozoa: Molluscs and Annelids. https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-molluscs-and-annelids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_annelids_what_living4d",
+      "nodeId": "entity_annelids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Annelids are segmented worms. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.3 Superphylum Lophotrochozoa: Molluscs and Annelids. https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-molluscs-and-annelids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cnidarians_what_living4d",
+      "nodeId": "entity_cnidarians",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cnidarians are animals with stinging cells, such as jellyfish. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.2 Phylum Cnidaria. https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_echinoderms_what_living4d",
+      "nodeId": "entity_echinoderms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Echinoderms are marine animals with radial symmetry, such as starfish. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.7 Superphylum Deuterostomia. https://openstax.org/books/biology-2e/pages/28-7-superphylum-deuterostomia Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sponges_what_living4d",
+      "nodeId": "entity_sponges",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sponges are simple animals that filter water for food. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.1 Phylum Porifera. https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_flatworms_what_living4d",
+      "nodeId": "entity_flatworms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Flatworms are simple worms with a flat body. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.3 Superphylum Lophotrochozoa: Molluscs and Annelids. https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-molluscs-and-annelids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_roundworms_what_living4d",
+      "nodeId": "entity_roundworms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Roundworms are unsegmented worms with a cylindrical body. It sits under Invertebrates.",
+        "Source: OpenStax Biology 2e, 28.6 Superphylum Ecdysozoa: Arthropods. https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mosses_what_living4d",
+      "nodeId": "entity_mosses",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mosses are small plants that lack vascular tissue. It sits under Plants.",
+        "Source: OpenStax Biology 2e, 25.3 Bryophytes. https://openstax.org/books/biology-2e/pages/25-3-bryophytes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_angiosperms_what_living4d",
+      "nodeId": "entity_angiosperms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Angiosperms are plants that produce seeds in flowers. It sits under Plants.",
+        "Source: OpenStax Biology 2e, 26.3 Angiosperms. https://openstax.org/books/biology-2e/pages/26-3-angiosperms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heart_what_anatomy2",
+      "nodeId": "entity_heart",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The heart is the organ that pumps blood through the body. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 19.1 Heart Anatomy. https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_arteries_what_anatomy2",
+      "nodeId": "entity_arteries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Arteries are blood vessels that carry blood away from the heart. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 20.1 Structure and Function of Blood Vessels. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_veins_what_anatomy2",
+      "nodeId": "entity_veins",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Veins are blood vessels that carry blood toward the heart. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 20.1 Structure and Function of Blood Vessels. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_capillaries_what_anatomy2",
+      "nodeId": "entity_capillaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Capillaries are the smallest blood vessels where exchange of gases and nutrients occurs. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 20.1 Structure and Function of Blood Vessels. https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lungs_what_anatomy2",
+      "nodeId": "entity_lungs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The lungs are the organs of gas exchange. It sits under Respiratory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trachea_what_anatomy2",
+      "nodeId": "entity_trachea",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The trachea is the tube that carries air to the lungs. It sits under Respiratory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diaphragm_what_anatomy2",
+      "nodeId": "entity_diaphragm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The diaphragm is the muscle that contracts to draw air into the lungs. It sits under Respiratory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stomach_what_anatomy2",
+      "nodeId": "entity_stomach",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The stomach is the organ that digests food. It sits under Digestive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 23.1 Overview of the Digestive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_intestines_what_anatomy2",
+      "nodeId": "entity_intestines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The intestines are the organs that absorb nutrients and water. It sits under Digestive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 23.1 Overview of the Digestive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_liver_what_anatomy2",
+      "nodeId": "entity_liver",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The liver is the organ that processes nutrients and detoxifies the blood. It sits under Digestive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 23.1 Overview of the Digestive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kidneys_what_anatomy2",
+      "nodeId": "entity_kidneys",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The kidneys are the organs that filter the blood and produce urine. It sits under Urinary System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 25.2 Gross Anatomy of Urine Transport. https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bladder_what_anatomy2",
+      "nodeId": "entity_bladder",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The bladder is the organ that stores urine. It sits under Urinary System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 25.2 Gross Anatomy of Urine Transport. https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bones_what_anatomy2",
+      "nodeId": "entity_bones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bones are the rigid structures that form the skeleton. It sits under Skeletal System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 6.1 The Functions of the Skeletal System. https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_joints_what_anatomy2",
+      "nodeId": "entity_joints",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Joints are the connections between bones. It sits under Skeletal System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 9.1 Classification of Joints. https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_muscles_what_anatomy2",
+      "nodeId": "entity_muscles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Muscles are tissues that contract to produce movement. It sits under Muscular System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 10.1 Overview of Muscle Tissues. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tendons_what_anatomy2",
+      "nodeId": "entity_tendons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tendons are tissues that connect muscles to bones. It sits under Muscular System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 10.1 Overview of Muscle Tissues. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spinal_cord_what_anatomy2",
+      "nodeId": "entity_spinal_cord",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The spinal cord is the bundle of nerves that connects the brain to the body. It sits under Nervous System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 12.1 Basic Structure and Function of the Nervous System. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nerves_what_anatomy2",
+      "nodeId": "entity_nerves",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nerves are bundles of fibers that transmit signals. It sits under Nervous System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 12.1 Basic Structure and Function of the Nervous System. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pituitary_gland_what_anatomy2",
+      "nodeId": "entity_pituitary_gland",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The pituitary gland is the gland that controls other glands. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thyroid_what_anatomy2",
+      "nodeId": "entity_thyroid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The thyroid is the gland that regulates metabolism. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_adrenal_glands_what_anatomy2",
+      "nodeId": "entity_adrenal_glands",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The adrenal glands are the glands that produce hormones for stress response. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pancreas_what_anatomy2",
+      "nodeId": "entity_pancreas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The pancreas is the gland that produces insulin and digestive enzymes. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_skin_what_anatomy2",
+      "nodeId": "entity_skin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The skin is the outer covering of the body. It sits under Integumentary System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 5.1 Layers of the Skin. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hair_what_anatomy2",
+      "nodeId": "entity_hair",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hair is the filament that grows from the skin. It sits under Integumentary System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 5.1 Layers of the Skin. https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_teeth_what_anatomy3",
+      "nodeId": "entity_teeth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Teeth are the hard structures in the mouth that break down food. It sits under Digestive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 23.1 Overview of the Digestive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vocal_cords_what_anatomy3",
+      "nodeId": "entity_vocal_cords",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vocal cords are the folds of tissue in the larynx that produce sound. It sits under Respiratory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ear_drum_what_anatomy3",
+      "nodeId": "entity_ear_drum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The ear drum is the membrane that vibrates in response to sound. It sits under Nervous System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 14.1 Sensory Perception. https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_frontal_lobe_what_anatomy3",
+      "nodeId": "entity_frontal_lobe",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The frontal lobe is the part of the brain that controls reasoning and planning. It sits under Nervous System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 12.1 Basic Structure and Function of the Nervous System. https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cartilage_what_anatomy3",
+      "nodeId": "entity_cartilage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cartilage is a flexible connective tissue. It sits under Connective Tissue.",
+        "Source: OpenStax Anatomy & Physiology 2e, 4.3 Connective Tissue Supports and Protects. https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blood_what_anatomy3",
+      "nodeId": "entity_blood",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blood is the fluid that carries oxygen and nutrients. It sits under Connective Tissue.",
+        "Source: OpenStax Anatomy & Physiology 2e, 18.1 An Overview of Blood. https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lymph_nodes_what_anatomy3",
+      "nodeId": "entity_lymph_nodes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lymph nodes are organs that filter lymph and house immune cells. It sits under Lymphatic System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems. https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spleen_what_anatomy3",
+      "nodeId": "entity_spleen",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The spleen is the organ that filters blood and stores immune cells. It sits under Lymphatic System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems. https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thymus_what_anatomy3",
+      "nodeId": "entity_thymus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The thymus is the organ where T cells mature. It sits under Lymphatic System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 21.1 Anatomy of the Lymphatic and Immune Systems. https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_white_blood_cells_what_anatomy3",
+      "nodeId": "entity_white_blood_cells",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "White blood cells are cells that fight infection. It sits under Immune System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 18.1 An Overview of Blood. https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_red_blood_cells_what_anatomy3",
+      "nodeId": "entity_red_blood_cells",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Red blood cells are cells that carry oxygen. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 18.1 An Overview of Blood. https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_platelets_what_anatomy3",
+      "nodeId": "entity_platelets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Platelets are cell fragments that help blood clot. It sits under Circulatory System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 18.1 An Overview of Blood. https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hormones_what_anatomy3",
+      "nodeId": "entity_hormones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hormones are chemical messengers that regulate body functions. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_insulin_what_anatomy3",
+      "nodeId": "entity_insulin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Insulin is the hormone that regulates blood sugar. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_testosterone_what_anatomy3",
+      "nodeId": "entity_testosterone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Testosterone is the hormone that promotes male characteristics. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_estrogen_what_anatomy3",
+      "nodeId": "entity_estrogen",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Estrogen is the hormone that promotes female characteristics. It sits under Endocrine System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 17.1 An Overview of the Endocrine System. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-1-an-overview-of-the-endocrine-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sperm_what_anatomy3",
+      "nodeId": "entity_sperm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sperm are the male reproductive cells. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.1 Anatomy and Physiology of the Testicular Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ovaries_what_anatomy3",
+      "nodeId": "entity_ovaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The ovaries are the organs that produce eggs. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.2 Anatomy and Physiology of the Ovarian Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_testes_what_anatomy3",
+      "nodeId": "entity_testes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The testes are the organs that produce sperm. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.1 Anatomy and Physiology of the Testicular Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_uterus_what_anatomy3",
+      "nodeId": "entity_uterus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The uterus is the organ that houses the developing fetus. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 27.2 Anatomy and Physiology of the Ovarian Reproductive System. https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_placenta_what_anatomy3",
+      "nodeId": "entity_placenta",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The placenta is the organ that connects the fetus to the mother. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 28.1 Fertilization. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_embryo_what_anatomy3",
+      "nodeId": "entity_embryo",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An embryo is the early stage of development of a multicellular organism. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 28.1 Fertilization. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fetus_what_anatomy3",
+      "nodeId": "entity_fetus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A fetus is the later stage of development of a multicellular organism. It sits under Reproductive System.",
+        "Source: OpenStax Anatomy & Physiology 2e, 28.1 Fertilization. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protozoa_what_living4e",
+      "nodeId": "entity_protozoa",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Protozoa are single-celled eukaryotes that are not algae or fungi. It sits under Protists.",
+        "Source: OpenStax Biology 2e, 23.3 Groups of Protists. https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nucleus_what_cell",
+      "nodeId": "entity_nucleus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The nucleus is the organelle that contains the cell's genetic material. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mitochondria_what_cell",
+      "nodeId": "entity_mitochondria",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mitochondria are the organelles that produce energy for the cell. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chloroplasts_what_cell",
+      "nodeId": "entity_chloroplasts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chloroplasts are the organelles that carry out photosynthesis. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ribosomes_what_cell",
+      "nodeId": "entity_ribosomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ribosomes are the organelles that synthesize proteins. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_endoplasmic_reticulum_what_cell",
+      "nodeId": "entity_endoplasmic_reticulum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The endoplasmic reticulum is the organelle that synthesizes and transports proteins and lipids. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_golgi_apparatus_what_cell",
+      "nodeId": "entity_golgi_apparatus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Golgi apparatus is the organelle that modifies and packages proteins. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lysosomes_what_cell",
+      "nodeId": "entity_lysosomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lysosomes are the organelles that break down waste. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vacuoles_what_cell",
+      "nodeId": "entity_vacuoles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vacuoles are the organelles that store water and other substances. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cell_wall_what_cell",
+      "nodeId": "entity_cell_wall",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cell wall is the rigid outer layer of plant and bacterial cells. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.2 Prokaryotic Cells. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cytoplasm_what_cell",
+      "nodeId": "entity_cytoplasm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cytoplasm is the fluid inside the cell. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cytoskeleton_what_cell",
+      "nodeId": "entity_cytoskeleton",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cytoskeleton is the network of fibers that gives the cell shape. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_centrioles_what_cell",
+      "nodeId": "entity_centrioles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Centrioles are the organelles that help organize cell division. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nucleolus_what_cell",
+      "nodeId": "entity_nucleolus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The nucleolus is the structure inside the nucleus that produces ribosomes. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_membrane_what_cell",
+      "nodeId": "entity_nuclear_membrane",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The nuclear membrane is the barrier that surrounds the nucleus. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chromatin_what_cell",
+      "nodeId": "entity_chromatin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chromatin is the material that makes up chromosomes. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_histones_what_cell",
+      "nodeId": "entity_histones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Histones are the proteins that DNA wraps around. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nucleotides_what_cell",
+      "nodeId": "entity_nucleotides",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nucleotides are the building blocks of DNA and RNA. It sits under Cell Structure.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_amino_acids_what_cell",
+      "nodeId": "entity_amino_acids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Amino acids are the building blocks of proteins. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.4 Proteins. https://openstax.org/books/biology-2e/pages/3-4-proteins Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_glucose_what_cell",
+      "nodeId": "entity_glucose",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Glucose is a simple sugar that is a primary energy source. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.2 Carbohydrates. https://openstax.org/books/biology-2e/pages/3-2-carbohydrates Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nucleic_acids_what_cell",
+      "nodeId": "entity_nucleic_acids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nucleic acids are molecules that store and transmit genetic information. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.5 Nucleic Acids. https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vitamins_what_cell",
+      "nodeId": "entity_vitamins",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vitamins are organic compounds that are essential for life. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 34.1 Digestive Systems. https://openstax.org/books/biology-2e/pages/34-1-digestive-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_minerals_what_cell",
+      "nodeId": "entity_minerals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Minerals are inorganic substances that are essential for life. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 34.1 Digestive Systems. https://openstax.org/books/biology-2e/pages/34-1-digestive-systems Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

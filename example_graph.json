@@ -54720,11 +54720,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_materials",
-      "target": "entity_density",
-      "kind": "contains"
-    },
-    {
       "source": "entity_monopolistic_competition",
       "target": "entity_microeconomics"
     },

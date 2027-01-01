@@ -65139,6 +65139,19 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_shielding_what",
+      "nodeId": "entity_shielding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Shielding is the use of materials to block electromagnetic interference or radiation. It protects sensitive circuits from external signals and contains emissions from a device. It sits under Electronics.",
+        "Source: OpenStax University Physics Volume 2, 6.3 Electric Field: Concept of a Field Revisited. https://openstax.org/books/university-physics-volume-2/pages/6-3-electric-field-concept-of-a-field-revisited Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

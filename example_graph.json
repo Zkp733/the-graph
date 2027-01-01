@@ -34598,25 +34598,6 @@
       "tags": []
     },
     {
-      "id": "entity_public_health_2",
-      "label": "Public Health",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_healthcare_systems",
-      "parents": [
-        "entity_healthcare_systems"
-      ],
-      "entered_at": "2026-12-22T04:04:50Z",
-      "last_verified": "2026-12-22T04:04:50Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_pharmaceuticals",
       "label": "Pharmaceuticals",
       "node_type": "entity",
@@ -52339,7 +52320,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_public_health_2",
+      "target": "entity_public_health",
       "relation_type": "contains"
     },
     {
@@ -64684,7 +64665,7 @@
     },
     {
       "source": "entity_healthcare_systems",
-      "target": "entity_public_health_2",
+      "target": "entity_public_health",
       "relation_type": "contains"
     },
     {

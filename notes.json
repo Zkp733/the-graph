@@ -52865,6 +52865,84 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_physics_what_final",
+      "nodeId": "entity_nuclear_physics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear physics covers the composition and properties of atomic nuclei. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 10.1 Properties of Nuclei. https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_field_what_final",
+      "nodeId": "entity_quantum_field",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum field theory is a theoretical framework that combines field theory, special relativity, and quantum mechanics. It sits under Quantum & Particles.",
+        "Source: Wikipedia, Quantum field theory. https://en.wikipedia.org/wiki/Quantum_field_theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atomic_molecular_what_final",
+      "nodeId": "entity_atomic_molecular",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Atomic and molecular physics studies atoms as systems of electrons and an atomic nucleus. It sits under Quantum & Particles.",
+        "Source: Wikipedia, Atomic, molecular, and optical physics. https://en.wikipedia.org/wiki/Atomic,_molecular,_and_optical_physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_entanglement_what_final",
+      "nodeId": "entity_quantum_entanglement",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum entanglement is a phenomenon in which the quantum state of each particle in a group cannot be described independently of the others. It sits under Quantum & Particles.",
+        "Source: Wikipedia, Quantum entanglement. https://en.wikipedia.org/wiki/Quantum_entanglement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_quantum_tunneling_what_final",
+      "nodeId": "entity_quantum_tunneling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quantum tunneling is a phenomenon in which particles pass through a potential energy barrier. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 7.6 The Quantum Tunneling of Particles. https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spin_what_final",
+      "nodeId": "entity_spin",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spin is a fundamental characteristic of all particles, describing their intrinsic angular momentum. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 8.3 Electron Spin. https://openstax.org/books/university-physics-volume-3/pages/8-3-electron-spin Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

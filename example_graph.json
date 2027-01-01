@@ -4102,7 +4102,7 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Garage Door. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_appliances",
+      "primary_parent": "entity_rooms",
       "parents": [
         "entity_appliances"
       ],
@@ -5950,7 +5950,7 @@
       "id": "entity_furniture",
       "label": "Furniture",
       "node_type": "entity",
-      "primary_parent": "entity_interior",
+      "primary_parent": "entity_interior_design",
       "parents": [
         "entity_interior"
       ],
@@ -15070,23 +15070,6 @@
       "label": "Mortgages and Leases",
       "primary_parent": "entity_shelter",
       "description": "How a dwelling is paid for.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_interior",
-      "label": "Interior Design and Furniture",
-      "primary_parent": "entity_shelter",
-      "description": "What is inside a dwelling.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -44696,7 +44679,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "oceans",
+      "source": "entity_marine_biology",
       "target": "sea_horses",
       "relation_type": "contains"
     },
@@ -44706,7 +44689,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "oceans",
+      "source": "entity_marine_biology",
       "target": "seals",
       "relation_type": "contains"
     },

@@ -4135,26 +4135,6 @@
       "tags": []
     },
     {
-      "id": "entity_power_supply",
-      "label": "Power Supply",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Power Supply. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_power_electrical",
-      "parents": [
-        "entity_power_electrical",
-        "entity_power_supplies"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Power Supply. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_metal_grinder",
       "label": "Metal Grinder",
       "node_type": "entity",
@@ -8944,8 +8924,8 @@
       "tags": []
     },
     {
-      "id": "the_musclular_system",
-      "label": "The Musclular System",
+      "id": "the_muscular_system",
+      "label": "Muscular System",
       "node_type": "concept",
       "primary_parent": "entity_human_anatomy",
       "confidence": 1,
@@ -9114,8 +9094,8 @@
       "tags": []
     },
     {
-      "id": "the_respitory_system",
-      "label": "The Respitory System",
+      "id": "the_respiratory_system",
+      "label": "Respiratory System",
       "node_type": "concept",
       "primary_parent": "entity_human_anatomy",
       "confidence": 1,
@@ -26320,40 +26300,6 @@
       "tags": []
     },
     {
-      "id": "entity_innate_imm",
-      "label": "Innate Immunity",
-      "primary_parent": "entity_immunology",
-      "description": "The first, general defense.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_adaptive_imm",
-      "label": "Adaptive Immunity",
-      "primary_parent": "entity_immunology",
-      "description": "The specific, learned defense.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_antigens",
       "label": "Antigens",
       "primary_parent": "entity_immunology",
@@ -26677,23 +26623,6 @@
       "tags": []
     },
     {
-      "id": "entity_urban",
-      "label": "Urban Areas",
-      "primary_parent": "entity_cities",
-      "description": "Cities and metropolitan areas.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_rural",
       "label": "Rural Settlements",
       "primary_parent": "entity_cities",
@@ -26715,40 +26644,6 @@
       "label": "Abandoned Settlements",
       "primary_parent": "entity_cities",
       "description": "Ghost towns and archaeological sites.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_coords",
-      "label": "Coordinate Systems",
-      "primary_parent": "entity_cartography",
-      "description": "Latitude, longitude, and elevation datums.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_projections",
-      "label": "Map Projections",
-      "primary_parent": "entity_cartography",
-      "description": "How a sphere is drawn flat.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -42602,11 +42497,6 @@
       "primary_parent": "entity_biomes"
     },
     {
-      "id": "entity_telescopes_obs",
-      "label": "Telescopes",
-      "primary_parent": "entity_observational_astronomy"
-    },
-    {
       "id": "entity_stars",
       "label": "Stars",
       "primary_parent": "entity_stellar_astronomy"
@@ -42627,21 +42517,6 @@
       "primary_parent": "entity_earth_systems"
     },
     {
-      "id": "entity_crust",
-      "label": "Crust",
-      "primary_parent": "entity_solid_earth"
-    },
-    {
-      "id": "entity_mantle",
-      "label": "Mantle",
-      "primary_parent": "entity_solid_earth"
-    },
-    {
-      "id": "entity_core",
-      "label": "Core",
-      "primary_parent": "entity_solid_earth"
-    },
-    {
       "id": "entity_geological_time_scale",
       "label": "Geological Time Scale",
       "primary_parent": "entity_earth_history_soil"
@@ -42650,21 +42525,6 @@
       "id": "entity_fossils",
       "label": "Fossils",
       "primary_parent": "entity_earth_history_soil"
-    },
-    {
-      "id": "entity_prokaryotic_cells",
-      "label": "Prokaryotic Cells",
-      "primary_parent": "entity_cells"
-    },
-    {
-      "id": "entity_eukaryotic_cells",
-      "label": "Eukaryotic Cells",
-      "primary_parent": "entity_cells"
-    },
-    {
-      "id": "entity_circulatory_system",
-      "label": "Circulatory System",
-      "primary_parent": "entity_physiology"
     },
     {
       "id": "entity_respiratory_system",
@@ -42692,11 +42552,6 @@
       "primary_parent": "entity_molecular_biology"
     },
     {
-      "id": "entity_brain",
-      "label": "Brain",
-      "primary_parent": "entity_neuroscience"
-    },
-    {
       "id": "entity_innate_immunity",
       "label": "Innate Immunity",
       "primary_parent": "entity_immunology"
@@ -42715,6 +42570,41 @@
       "id": "entity_corrective_maintenance",
       "label": "Corrective Maintenance",
       "primary_parent": "entity_reliability_engineering"
+    },
+    {
+      "id": "entity_subpanel",
+      "label": "Subpanel",
+      "primary_parent": "entity_circuits"
+    },
+    {
+      "id": "entity_connectors",
+      "label": "Connectors",
+      "primary_parent": "entity_components"
+    },
+    {
+      "id": "entity_shielding",
+      "label": "Shielding",
+      "primary_parent": "entity_electronics"
+    },
+    {
+      "id": "entity_faradays_law",
+      "label": "Faraday's Law",
+      "primary_parent": "entity_electric_fields"
+    },
+    {
+      "id": "entity_harmonics",
+      "label": "Harmonics",
+      "primary_parent": "entity_signal_processing"
+    },
+    {
+      "id": "entity_density",
+      "label": "Density",
+      "primary_parent": "entity_materials"
+    },
+    {
+      "id": "entity_radar",
+      "label": "Radar",
+      "primary_parent": "entity_doppler_effect"
     }
   ],
   "edges": [
@@ -44760,7 +44650,7 @@
     },
     {
       "source": "entity_atmosphere",
-      "target": "the_exophere",
+      "target": "the_exosphere",
       "relation_type": "contains"
     },
     {

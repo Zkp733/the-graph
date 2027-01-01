@@ -44395,7 +44395,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Map projections are methods of representing the curved surface of the Earth on a flat map. It sits under Cartography.",
+        "Map projections are methods of representing the curved surface of the Earth on a flat map. It sits under Cartography & Spatial Reference.",
         "Source: Wikipedia, Map projection. https://en.wikipedia.org/wiki/Map_projection Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -44408,7 +44408,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Coordinate systems are methods of specifying locations using numbers. It sits under Cartography.",
+        "Coordinate systems are methods of specifying locations using numbers. It sits under Cartography & Spatial Reference.",
         "Source: Wikipedia, Geographic coordinate system. https://en.wikipedia.org/wiki/Geographic_coordinate_system Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -47671,7 +47671,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Telescopes are instruments that collect and focus light to observe distant objects. It sits under Observational Astronomy.",
+        "Telescopes are instruments that collect and focus light to observe distant objects. It sits under Optical Instruments.",
         "Source: OpenStax Astronomy 2e, 6.1 Telescopes. https://openstax.org/books/astronomy-2e/pages/6-1-telescopes Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50195,6 +50195,331 @@
       "blocks": [
         "A walkie-talkie is a handheld two-way radio. It sits under Communication.",
         "Source: Wikipedia, Walkie-talkie. https://en.wikipedia.org/wiki/Walkie-talkie Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prokaryotic_what_pw5",
+      "nodeId": "entity_prokaryotic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prokaryotic cells are cells without a nucleus. It sits under Cell Types.",
+        "Source: OpenStax Biology 2e, 4.2 Prokaryotic Cells. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eukaryotic_what_pw5",
+      "nodeId": "entity_eukaryotic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Eukaryotic cells are cells with a nucleus. It sits under Cell Types.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cell_division_what_pw5",
+      "nodeId": "entity_cell_division",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cell division is the process by which one cell divides to produce new cells. It sits under Cell Cycle.",
+        "Source: OpenStax Biology 2e, 10.1 Cell Division. https://openstax.org/books/biology-2e/pages/10-1-cell-division Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rural_what_pw5",
+      "nodeId": "entity_rural",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A rural settlement is a village or a group of isolated dwellings in the countryside. It sits under Cities & Settlements.",
+        "Source: LibreTexts, Introduction to Human Geography, 12.02 Rural Settlement Patterns. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_suburbs_what_pw5",
+      "nodeId": "entity_suburbs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A suburb is a residential area on the edge of a city. It sits under Cities & Settlements.",
+        "Source: LibreTexts, Introduction to Human Geography, 12.04 Urban Patterns. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ancient_cities_what_pw5",
+      "nodeId": "entity_ancient_cities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An ancient city is a city from the earliest periods of urban life. It sits under Cities & Settlements.",
+        "Source: LibreTexts, Introduction to Human Geography, 12.03 Urbanization. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_urbanization_what_pw5",
+      "nodeId": "entity_urbanization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Urbanization is the growth of towns and cities and the rising share of people who live in them. It sits under Cities & Settlements.",
+        "Source: LibreTexts, Introduction to Human Geography, 12.03 Urbanization. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gis_what_pw5",
+      "nodeId": "entity_gis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A geographic information system (GIS) is a system for capturing, storing, analyzing, and displaying data tied to locations. It sits under Cartography & Spatial Reference.",
+        "Source: LibreTexts, Essentials of Geographic Information Systems, 1.03. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_surveying_what_pw5",
+      "nodeId": "entity_surveying",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Surveying is the measurement of positions on the Earth's surface. It sits under Cartography & Spatial Reference.",
+        "Source: LibreTexts, The Nature of Geographic Information, 05 Land Surveying and GPS. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_satellite_navigation_what_pw5",
+      "nodeId": "entity_satellite_navigation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Satellite navigation uses signals from orbiting satellites to find a position on Earth. It sits under Cartography & Spatial Reference.",
+        "Source: LibreTexts, The Physical Environment, 1.3.06 The Global Positioning System (GPS). Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_freshwater_biomes_what_pw5",
+      "nodeId": "entity_freshwater_biomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Freshwater biomes are aquatic biomes with low salt content. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_marine_biomes_what_pw5",
+      "nodeId": "entity_marine_biomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marine biomes are the biomes of the ocean. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_continents_what_pw5",
+      "nodeId": "continents",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A continent is one of the large, continuous landmasses of the Earth. It sits under Places.",
+        "Source: LibreTexts, The Physical Environment, 2.1.08 The Continents. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_oceans_what_pw5",
+      "nodeId": "oceans",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An ocean is one of the large bodies of salt water that surround the continents. It sits under Places.",
+        "Source: LibreTexts, The Physical Environment, 2.1.09 The Oceans. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_countries_what_pw5",
+      "nodeId": "countries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A country is a formal region in which a government has sovereignty. It sits under Places.",
+        "Source: LibreTexts, Introduction to Human Geography, 8.02 How Political Space Is Organized. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geopolitical_what_pw5",
+      "nodeId": "entity_geopolitical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geopolitical boundaries are the borders that separate political units. It sits under Places.",
+        "Source: LibreTexts, Introduction to Human Geography, 8.04 Boundaries and Boundary Disputes. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protected_what_pw5",
+      "nodeId": "entity_protected",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A protected area is a park, reserve, or other area set aside to conserve wildlife. It sits under Places.",
+        "Source: OpenStax Biology 2e, 47.4 Preserving Biodiversity. https://openstax.org/books/biology-2e/pages/47-4-preserving-biodiversity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wavelengths_what_pw5",
+      "nodeId": "entity_wavelengths",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wavelength bands are the parts of the electromagnetic spectrum. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 5.2 The Electromagnetic Spectrum. https://openstax.org/books/astronomy-2e/pages/5-2-the-electromagnetic-spectrum Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_constellations_what_pw5",
+      "nodeId": "entity_constellations",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A constellation is one of 88 sectors into which astronomers divide the sky. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 2.1 The Sky Above. https://openstax.org/books/astronomy-2e/pages/2-1-the-sky-above Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_celestial_coordinates_what_pw5",
+      "nodeId": "entity_celestial_coordinates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Celestial coordinates are the system astronomers use to give positions on the sky. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 4.1 Earth and Sky. https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gravitational_wave_detectors_what_pw5",
+      "nodeId": "entity_gravitational_wave_detectors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gravitational-wave detectors are instruments that detect gravitational waves. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 24.7 Gravitational Wave Astronomy. https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neutrino_observatories_what_pw5",
+      "nodeId": "entity_neutrino_observatories",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neutrino observatories are detectors built to catch neutrinos. It sits under Observational Astronomy.",
+        "Source: OpenStax Astronomy 2e, 16.4 The Solar Interior: Observations. https://openstax.org/books/astronomy-2e/pages/16-4-the-solar-interior-observations Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_star_formation_what_pw5",
+      "nodeId": "entity_star_formation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Star formation is the process by which stars form from clouds of gas and dust. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 21.1 Star Formation. https://openstax.org/books/astronomy-2e/pages/21-1-star-formation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stellar_class_what_pw5",
+      "nodeId": "entity_stellar_class",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stellar classification is the sorting of stars by their spectra. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 17.3 The Spectra of Stars. https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stellar_remnants_what_pw5",
+      "nodeId": "entity_stellar_remnants",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stellar remnants are what is left after a star ends its life. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 23.1 The Death of Low-Mass Stars. https://openstax.org/books/astronomy-2e/pages/23-1-the-death-of-low-mass-stars Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

@@ -4774,8 +4774,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Civil Society and NGOs is the trunk under Institutions & Governance for organizations that are not government and not firms. It is the place you open when the job is a nonprofit, an advocacy group, or a movement.",
-        "Open Nonprofits for the charity. Open Advocacy for the cause. Open Grassroots for the local.",
+        "Civil Society and NGOs is the trunk under Institutions & Governance for organizations that are not government and not firms. It is the place you open when the job is a nonprofit, an lobbying and activism group, or a movement.",
+        "Open Nonprofits for the charity. Open Lobbying and Activism for the cause. Open Grassroots for the local.",
         "Institutions owns the bodies. This owns the non-state ones."
       ],
       "createdBy": "Grok",
@@ -4789,7 +4789,7 @@
       "label": "The order",
       "blocks": [
         "This is the default order. It is not a law. It changes when the job changes.",
-        "1. The purpose. Charity, advocacy, or movement.",
+        "1. The purpose. Charity, lobbying and activism, or movement.",
         "2. The form. Nonprofit, group, or informal.",
         "3. The funding. Donation, grant, or dues.",
         "4. The reach. Local, national, or global."

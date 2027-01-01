@@ -16685,7 +16685,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_international"
+      ]
     },
     {
       "id": "entity_alliances",
@@ -44388,10 +44391,8 @@
       "id": "entity_guide",
       "label": "Guide",
       "layer": 0,
-      "primary_parent": "region_human_activity",
-      "parents": [
-        "region_human_activity"
-      ]
+      "primary_parent": null,
+      "parents": []
     },
     {
       "id": "entity_media",
@@ -44400,6 +44401,60 @@
       "primary_parent": "pillar_ha_culture",
       "parents": [
         "pillar_ha_culture"
+      ]
+    },
+    {
+      "id": "entity_web_development",
+      "label": "Web Development",
+      "layer": 0,
+      "primary_parent": "entity_web",
+      "parents": [
+        "entity_web"
+      ]
+    },
+    {
+      "id": "entity_data_science",
+      "label": "Data Science",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
+      ]
+    },
+    {
+      "id": "entity_urinary_system",
+      "label": "Urinary System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_lymphatic_system",
+      "label": "Lymphatic System",
+      "layer": 0,
+      "primary_parent": "entity_physiology",
+      "parents": [
+        "entity_physiology"
+      ]
+    },
+    {
+      "id": "entity_materials_science",
+      "label": "Materials Science",
+      "layer": 0,
+      "primary_parent": "entity_materials_branch",
+      "parents": [
+        "entity_materials_branch"
+      ]
+    },
+    {
+      "id": "entity_computer_architecture",
+      "label": "Computer Architecture",
+      "layer": 0,
+      "primary_parent": "entity_computing",
+      "parents": [
+        "entity_computing"
       ]
     }
   ],
@@ -48977,11 +49032,6 @@
     {
       "source": "entity_international",
       "target": "entity_diplomacy",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_international",
-      "target": "entity_un",
       "relation_type": "contains"
     },
     {
@@ -56938,11 +56988,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_international",
-      "target": "entity_nato",
-      "kind": "contains"
-    },
-    {
       "source": "entity_earth",
       "target": "the_mantle",
       "kind": "contains"
@@ -56980,11 +57025,6 @@
     {
       "source": "entity_cell_structure",
       "target": "entity_ribosomes",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_international",
-      "target": "entity_peace",
       "kind": "contains"
     },
     {
@@ -57115,16 +57155,6 @@
     {
       "source": "entity_economics",
       "target": "entity_trade",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_international",
-      "target": "entity_treaties",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_international",
-      "target": "entity_un",
       "kind": "contains"
     },
     {
@@ -57275,11 +57305,6 @@
     {
       "source": "entity_physics",
       "target": "entity_thermodynamics_2",
-      "kind": "contains"
-    },
-    {
-      "source": "region_human_activity",
-      "target": "entity_guide",
       "kind": "contains"
     },
     {
@@ -57860,6 +57885,56 @@
     {
       "source": "entity_reproductive",
       "target": "entity_eggs",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_nato",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_un",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_peace",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_international",
+      "target": "entity_treaties",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_web",
+      "target": "entity_web_development",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_data_science",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_urinary_system",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_lymphatic_system",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_materials_branch",
+      "target": "entity_materials_science",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_computing",
+      "target": "entity_computer_architecture",
       "relation_type": "contains"
     }
   ],

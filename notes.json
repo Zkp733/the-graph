@@ -52540,6 +52540,331 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_stereochemistry_what_me10",
+      "nodeId": "entity_stereochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stereochemistry studies the three-dimensional arrangement of atoms in molecules. It sits under Organic Chemistry.",
+        "Source: Wikipedia, Stereochemistry. https://en.wikipedia.org/wiki/Stereochemistry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_work_energy_what_me10",
+      "nodeId": "entity_work_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Work is done on an object when a force acts on it and it moves through a displacement. It sits under Mechanics.",
+        "Source: OpenStax University Physics Volume 1, 7.1 Work. https://openstax.org/books/university-physics-volume-1/pages/7-1-work Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rotational_motion_what_me10",
+      "nodeId": "entity_rotational_motion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rotational motion is motion in which an object turns. It sits under Mechanics.",
+        "Source: OpenStax University Physics Volume 1, 10.1 Rotational Variables. https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_friction_what_me10",
+      "nodeId": "entity_friction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Friction is a force that opposes relative motion between systems in contact. It sits under Mechanics.",
+        "Source: OpenStax University Physics Volume 1, 6.2 Friction. https://openstax.org/books/university-physics-volume-1/pages/6-2-friction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stress_and_strain_what_me10",
+      "nodeId": "entity_stress_and_strain",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stress and strain describe how forces deform objects. It sits under Mechanics.",
+        "Source: OpenStax University Physics Volume 1, 12.3 Stress, Strain, and Elastic Modulus. https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_temp_specific_heat_what_me10",
+      "nodeId": "entity_temp_specific_heat",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Temperature is measured with a thermometer, and specific heat is the amount of heat needed to change the temperature of 1 kg of a substance by 1 \u00b0C. It sits under Thermodynamics.",
+        "Source: OpenStax University Physics Volume 2, 1.1 Temperature and Thermal Equilibrium. https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermodynamics_stat_what_me10",
+      "nodeId": "entity_thermodynamics_stat",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Statistical mechanics connects the behavior of microscopic particles to the thermodynamic properties of matter in bulk. It sits under Thermodynamics.",
+        "Source: Wikipedia, Statistical mechanics. https://en.wikipedia.org/wiki/Statistical_mechanics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_thermodynamics_non_what_me10",
+      "nodeId": "entity_thermodynamics_non",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Non-equilibrium thermodynamics is the branch of thermodynamics that deals with systems that are not in thermodynamic equilibrium. It sits under Thermodynamics.",
+        "Source: Wikipedia, Non-equilibrium thermodynamics. https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_carnot_what_me10",
+      "nodeId": "entity_carnot",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Carnot limit is the highest efficiency a heat engine can reach when working between two temperatures. It sits under Thermodynamics.",
+        "Source: OpenStax University Physics Volume 2, 4.5 The Carnot Cycle. https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_efficiency_what_me10",
+      "nodeId": "entity_efficiency",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Efficiency is the ratio of useful work output to energy input. It sits under Thermodynamics.",
+        "Source: OpenStax College Physics 2e, 15.3 Introduction to the Second Law of Thermodynamics. https://openstax.org/books/college-physics-2e/pages/15-3-introduction-to-the-second-law-of-thermodynamics-heat-engines-and-their-efficiency Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heat_engines_what_me10",
+      "nodeId": "entity_heat_engines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A heat engine is a device that takes heat from a source and converts part of it into mechanical work. It sits under Thermodynamics.",
+        "Source: OpenStax University Physics Volume 2, 4.2 Heat Engines. https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_free_energy_what_me10",
+      "nodeId": "entity_free_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Free energy is a thermodynamic property defined from a system's enthalpy and entropy. It sits under Thermodynamics.",
+        "Source: OpenStax Chemistry 2e, 16.4 Free Energy. https://openstax.org/books/chemistry-2e/pages/16-4-free-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_acoustics_what_me10",
+      "nodeId": "entity_acoustics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Acoustics is the study of sound. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 1, 17.1 Sound Waves. https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_em_waves_what_me10",
+      "nodeId": "entity_em_waves",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An electromagnetic wave is a combined electric and magnetic field that travels through space. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 2, 16.2 Plane Electromagnetic Waves. https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_interference_what_me10",
+      "nodeId": "entity_interference",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Interference is what happens when two or more waves meet and combine. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 1, 16.5 Interference of Waves. https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diffraction_what_me10",
+      "nodeId": "entity_diffraction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diffraction is the bending of a wave around the edges of an opening or an obstacle. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 3, 4.1 Single-Slit Diffraction. https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_resonance_what_me10",
+      "nodeId": "entity_resonance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Resonance is a phenomenon in which a small driving force, applied at the right frequency, produces a large-amplitude motion. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_standing_waves_what_me10",
+      "nodeId": "entity_standing_waves",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A standing wave is a wave that bounces back and forth within a region and so appears to stay in place. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 1, 16.6 Standing Waves and Resonance. https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_simple_harmonic_motion_what_me10",
+      "nodeId": "entity_simple_harmonic_motion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Simple harmonic motion is a periodic oscillation in which the acceleration is proportional to the displacement. It sits under Waves & Matter.",
+        "Source: OpenStax University Physics Volume 1, 15.1 Simple Harmonic Motion. https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photonics_what_me10",
+      "nodeId": "entity_photonics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Photonics is the science and technology of generating, detecting, and controlling light. It sits under Light & Matter.",
+        "Source: Wikipedia, Photonics. https://en.wikipedia.org/wiki/Photonics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_absorption_what_me10",
+      "nodeId": "entity_absorption",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Absorption is the process in which matter takes in light. It sits under Light & Matter.",
+        "Source: OpenStax University Physics Volume 3, 8.5 Atomic Spectra and X-rays. https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_emission_what_me10",
+      "nodeId": "entity_emission",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Emission is the process in which matter gives off light. It sits under Light & Matter.",
+        "Source: OpenStax University Physics Volume 3, 8.5 Atomic Spectra and X-rays. https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blackbody_radiation_what_me10",
+      "nodeId": "entity_blackbody_radiation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blackbody radiation is the electromagnetic radiation emitted by a blackbody. It sits under Light & Matter.",
+        "Source: OpenStax University Physics Volume 3, 6.1 Blackbody Radiation. https://openstax.org/books/university-physics-volume-3/pages/6-1-blackbody-radiation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mass_energy_what_me10",
+      "nodeId": "entity_mass_energy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mass\u2013energy equivalence is the relation between mass and energy in relativity: E = mc\u00b2. It sits under Relativity & Chaos.",
+        "Source: OpenStax University Physics Volume 3, 5.9 Relativistic Energy. https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_particle_physics_what_me10",
+      "nodeId": "entity_particle_physics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Particle physics studies the fundamental particles and the forces between them. It sits under Quantum & Particles.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

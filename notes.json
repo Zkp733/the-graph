@@ -65455,6 +65455,118 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_religious_charities_what_l3j",
+      "nodeId": "entity_religious_charities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Religious Charities covers aid given by religious bodies. A faith-based organization has values based on faith and beliefs, a mission based on the social values of that faith, and usually draws its leaders, staff, and volunteers from that faith group. It sits under Religious Institutions because religious charities are aid given by religious bodies.",
+        "Where you meet it: a church food pantry, a faith-based shelter, or a religious relief organization.",
+        "No branches sit under it yet. For spreading a religion through organized service \u2192 open Missionary Networks.",
+        "Civil Society and NGOs holds Nonprofits and Charities. Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Methods & Tools holds Qualitative Methods, including Case Studies.",
+        "Source: Wikipedia, Faith-based organization. https://en.wikipedia.org/wiki/Faith-based_organization Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_religious_law_what_l3j",
+      "nodeId": "entity_religious_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Canon and Religious Law covers rules inside a religion. Religious law includes ethical and moral codes taught by religious traditions, such as Christian canon law, Jewish halakha, Islamic sharia, and Hindu law. Canon law is a set of rules made by church leadership for governing a Christian organization or church and its members. It sits under Religious Institutions because it is the rules inside a religion.",
+        "Where you meet it: religious rules about marriage, diet, or worship, or a church court applying canon law.",
+        "No branches sit under it yet. For the relationship between religious bodies and government \u2192 open Religion and the State.",
+        "Law and Legal Systems holds the law of the state. Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Methods & Tools holds Logic and Reasoning.",
+        "Source: Wikipedia, Religious law. https://en.wikipedia.org/wiki/Religious_law Also: Wikipedia, Canon law. https://en.wikipedia.org/wiki/Canon_law Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_religion_and_the_state_what_l3j",
+      "nodeId": "entity_religion_and_the_state",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Religion and the State covers the relationship between religious bodies and government. The separation of church and state is an idea about the political distance between religious organizations and the state, tied to a secular state and to disestablishment. In the United States, the establishment clause forbids the government from favoring one set of religious beliefs over others, or favoring religion over non-religion. It sits under Religious Institutions because it is the relationship between religious bodies and government.",
+        "Where you meet it: debates about prayer in public schools, religious freedom cases, or laws on the role of religion in government.",
+        "No branches sit under it yet. For rules inside a religion \u2192 open Canon and Religious Law.",
+        "Government and the State holds the institutions of government. Rights and Citizenship holds Civil Liberties. Culture & Meaning holds Religion and Spirituality, which covers belief and practice. Methods & Tools holds Logic and Reasoning.",
+        "Source: Wikipedia, Separation of church and state. https://en.wikipedia.org/wiki/Separation_of_church_and_state Also: OpenStax American Government 4e, 4.2 Securing Basic Freedoms. https://openstax.org/books/american-government-4e/pages/4-2-securing-basic-freedoms Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_social_movements_what_l3j",
+      "nodeId": "entity_social_movements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Social Movements are a purposeful form of collective behavior, and most theories about them are called collective action theories. Reform movements seek to change something specific about the social structure, while revolutionary movements seek to change every aspect of society. It sits under Civil Society and NGOs because social movements are organized efforts by people outside the state to bring change.",
+        "Where you meet it: a protest movement, a campaign for reform, or a march organized around a social cause.",
+        "No branches sit under it yet. For action taken to bring about change \u2192 open Activism.",
+        "Social Structures holds Collective Action. Culture & Meaning holds Sociology under Social Science. Methods & Tools holds Qualitative Methods, including Case Studies.",
+        "Source: OpenStax Introduction to Sociology 3e, 21.2 Social Movements. https://openstax.org/books/introduction-sociology-3e/pages/21-2-social-movements Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_corp_governance_what_l3j",
+      "nodeId": "entity_corp_governance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Corporate Governance refers to the mechanisms, processes, practices, and relations by which corporations are controlled and run by their boards of directors, managers, shareholders, and stakeholders. In a corporation, stockholders elect a board of directors to govern and oversee management, and the directors set major goals and policies and hire corporate officers. It sits under Corporations and Organizational Structure because corporate governance is the rules for how a firm is run.",
+        "Where you meet it: a shareholder vote, a board of directors meeting, an annual report, or news about how a company is overseen.",
+        "No branches sit under it yet. For the top leaders of an organization \u2192 open Executive Leadership.",
+        "Work & Production holds Entrepreneurship and Firms and Corporate Finance. Law and Legal Systems holds Regulatory Compliance. Methods & Tools holds Risk Analysis.",
+        "Source: Wikipedia, Corporate governance. https://en.wikipedia.org/wiki/Corporate_governance Also: OpenStax Introduction to Business, 4.3 Corporations: Limiting Your Liability. https://openstax.org/books/introduction-business/pages/4-3-corporations-limiting-your-liability Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_subsidiaries_what_l3j",
+      "nodeId": "entity_subsidiaries",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Subsidiaries are firms owned by another firm. A subsidiary is a company completely or partly owned or controlled by another company, called the parent company or holding company. Unlike regional branches or divisions, subsidiaries are separate entities from their parents, follow the laws of where they are incorporated, and keep their own executive leadership. It sits under Corporations and Organizational Structure because subsidiaries are firms owned by a firm.",
+        "Where you meet it: a brand owned by a larger company, a local company owned by a foreign parent, or a holding company structure.",
+        "No branches sit under it yet. For combining companies \u2192 open Mergers and Acquisitions.",
+        "Work & Production holds Entrepreneurship and Firms and Scaling and Mergers. Methods & Tools holds Systems Thinking.",
+        "Source: Wikipedia, Subsidiary. https://en.wikipedia.org/wiki/Subsidiary Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_organizational_culture_what_l3j",
+      "nodeId": "entity_organizational_culture",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Organizational Culture is the shared values that shape how an organization works. It helps an organization adapt to its surroundings by adopting values that respond to outside threats and opportunities, and it creates unity inside by bringing members together toward common goals. It is described as both the personality and the glue of an organization, and it is generally shaped by the top leader or founder. It sits under Corporations and Organizational Structure because organizational culture is the shared values that shape how an organization works.",
+        "Where you meet it: the way people work together at a job, company values posted in an office, or differences between workplaces.",
+        "No branches sit under it yet. For the leaders who shape an organization \u2192 open Executive Leadership.",
+        "Culture & Meaning holds Values and Norms. Work & Production holds Entrepreneurship and Firms. Methods & Tools holds Qualitative Methods, including Interviews.",
+        "Source: OpenStax Organizational Behavior, 15.5 Corporate Cultures. https://openstax.org/books/organizational-behavior/pages/15-5-corporate-cultures Last checked: 2027-01-01"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

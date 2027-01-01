@@ -55015,11 +55015,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_information_theory",
-      "target": "entity_cryptography",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_logic",
       "target": "entity_formal_languages",
       "relation_type": "contains"
@@ -55482,11 +55477,6 @@
     {
       "source": "entity_anatomy",
       "target": "entity_tissue_organ",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_geomorphology_detail",
-      "target": "entity_ice_age",
       "relation_type": "contains"
     },
     {
@@ -56055,11 +56045,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_power_electrical",
-      "target": "entity_motor",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_appliances",
       "target": "entity_fan",
       "relation_type": "contains"
@@ -56247,11 +56232,6 @@
     {
       "source": "entity_household_utilities",
       "target": "entity_utilities",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_interior",
-      "target": "entity_furniture",
       "relation_type": "contains"
     },
     {
@@ -56655,11 +56635,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "oceans",
-      "target": "artcic_ocean",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_vertebrates",
       "target": "fish",
       "relation_type": "contains"
@@ -56750,11 +56725,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_atmosphere",
-      "target": "the_stratophere",
-      "relation_type": "contains"
-    },
-    {
       "source": "oceans",
       "target": "sea_horses",
       "relation_type": "contains"
@@ -56835,11 +56805,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_atmosphere",
-      "target": "the_exophere",
-      "relation_type": "contains"
-    },
-    {
       "source": "united_states",
       "target": "louisiana",
       "relation_type": "contains"
@@ -56882,11 +56847,6 @@
     {
       "source": "entity_solid_earth",
       "target": "earths_structure",
-      "relation_type": "contains"
-    },
-    {
-      "source": "continents",
-      "target": "antartica",
       "relation_type": "contains"
     },
     {
@@ -57086,11 +57046,6 @@
     },
     {
       "source": "mental_models",
-      "target": "margin_of_saftey",
-      "relation_type": "contains"
-    },
-    {
-      "source": "mental_models",
       "target": "philosophical_razors",
       "relation_type": "contains"
     },
@@ -57107,11 +57062,6 @@
     {
       "source": "entity_human_anatomy",
       "target": "the_skin",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_human_anatomy",
-      "target": "the_musclular_system",
       "relation_type": "contains"
     },
     {
@@ -57161,11 +57111,6 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_respitory_system",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_human_anatomy",
       "target": "life_stages",
       "relation_type": "contains"
     },
@@ -57197,11 +57142,6 @@
     {
       "source": "life_stages",
       "target": "elder_stages",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "vocal_cords",
       "relation_type": "contains"
     },
     {
@@ -57280,21 +57220,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_respitory_system",
-      "target": "lungs",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "trachea",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "diaphragm",
-      "relation_type": "contains"
-    },
-    {
       "source": "the_hormonal_system",
       "target": "thyroid",
       "relation_type": "contains"
@@ -57370,16 +57295,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_musclular_system",
-      "target": "muscles",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_musclular_system",
-      "target": "tendons",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_electromagnetism",
       "target": "electric_fields",
       "relation_type": "contains"
@@ -57417,16 +57332,6 @@
     {
       "source": "entity_information_theory",
       "target": "encoding",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "compression",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "error_correction",
       "relation_type": "contains"
     },
     {
@@ -57567,11 +57472,6 @@
     {
       "source": "business_cycle",
       "target": "recession",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_taxation",
-      "target": "taxes",
       "relation_type": "contains"
     },
     {
@@ -58491,11 +58391,6 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_gdp",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_economy",
       "target": "entity_informal_markets",
       "relation_type": "contains"
     },
@@ -58507,11 +58402,6 @@
     {
       "source": "entity_occupations",
       "target": "entity_trades_crafts",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_occupations",
-      "target": "entity_white_collar",
       "relation_type": "contains"
     },
     {
@@ -59836,11 +59726,6 @@
     },
     {
       "source": "entity_science_culture",
-      "target": "entity_research_ethics",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_science_culture",
       "target": "entity_sci_comm",
       "relation_type": "contains"
     },
@@ -60006,11 +59891,6 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_internet_cloud",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing",
       "target": "entity_cybersecurity",
       "relation_type": "contains"
     },
@@ -60072,31 +59952,6 @@
     {
       "source": "entity_weapons_tech",
       "target": "entity_cyber_warfare",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_requirements",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_prototyping",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_testing_sim",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_failure_analysis",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_iteration",
       "relation_type": "contains"
     },
     {
@@ -60297,11 +60152,6 @@
     {
       "source": "entity_information_theory",
       "target": "entity_channel_capacity",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "entity_compression",
       "relation_type": "contains"
     },
     {
@@ -60712,11 +60562,6 @@
     {
       "source": "entity_software_engineering",
       "target": "entity_version_control",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_software_engineering",
-      "target": "entity_testing",
       "relation_type": "contains"
     },
     {
@@ -61146,11 +60991,6 @@
     },
     {
       "source": "entity_eng_process",
-      "target": "entity_prototype",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_process",
       "target": "entity_test_revise",
       "relation_type": "contains"
     },
@@ -61457,11 +61297,6 @@
     {
       "source": "entity_qualitative",
       "target": "entity_grounded_theory",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_process",
-      "target": "entity_tradeoffs",
       "relation_type": "contains"
     },
     {
@@ -62251,16 +62086,6 @@
     },
     {
       "source": "entity_immunology",
-      "target": "entity_innate_imm",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_immunology",
-      "target": "entity_adaptive_imm",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_immunology",
       "target": "entity_antigens",
       "relation_type": "contains"
     },
@@ -62356,27 +62181,12 @@
     },
     {
       "source": "entity_cities",
-      "target": "entity_urban",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cities",
       "target": "entity_rural",
       "relation_type": "contains"
     },
     {
       "source": "entity_cities",
       "target": "entity_abandoned",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cartography",
-      "target": "entity_coords",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cartography",
-      "target": "entity_projections",
       "relation_type": "contains"
     },
     {
@@ -66421,22 +66231,12 @@
     },
     {
       "source": "entity_connective",
-      "target": "entity_bone",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_connective",
       "target": "entity_cartilage",
       "relation_type": "contains"
     },
     {
       "source": "entity_connective",
       "target": "entity_blood",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_organs",
-      "target": "entity_skin",
       "relation_type": "contains"
     },
     {
@@ -66477,11 +66277,6 @@
     {
       "source": "pillar_info_foundations",
       "target": "entity_signal_processing",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_systems",
-      "target": "entity_security",
       "relation_type": "contains"
     },
     {

@@ -322,7 +322,8 @@
         "The path is fixed and you want the speed: Energy. A pendulum is this.",
         "How quickly the energy is used: Power. Why it changed: Force. Another name for the same motion: Other methods.",
         "One page is enough for the step. Open the next only when the job asks for it."
-      ]
+      ],
+      "tag": "job"
     },
     {
       "id": "note_cm_air",
@@ -1967,7 +1968,8 @@
         "An answer is a link to a node, a page on this node, or a mark that it does not apply. It is not a new node by default.",
         "Empty, and it should not be, means go deeper or add the piece. A leaf is a node where every question is answered or marked."
       ],
-      "updatedBy": "Grok"
+      "updatedBy": "Grok",
+      "tag": "job"
     },
     {
       "id": "note_guide_start_136",
@@ -7483,7 +7485,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 2
+      "order": 2,
+      "tag": "job"
     },
     {
       "id": "note_entity_coding_job:_write_a_small_program",
@@ -7503,7 +7506,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_automobiles_job:_window_tint",
@@ -7531,7 +7535,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_automobiles_job:_car_wrap",
@@ -7558,7 +7563,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 1
+      "order": 1,
+      "tag": "job"
     },
     {
       "id": "note_entity_construction_job:_frame_a_wall",
@@ -7578,7 +7584,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 2
+      "order": 2,
+      "tag": "job"
     },
     {
       "id": "note_entity_construction_job:_hang_a_door",
@@ -7598,7 +7605,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 3
+      "order": 3,
+      "tag": "job"
     },
     {
       "id": "note_entity_neural_what_this_is",
@@ -7634,7 +7642,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_home_maintenance_job:_hvac_filter",
@@ -7654,7 +7663,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_automobiles_product:_window_film",
@@ -7696,7 +7706,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 4
+      "order": 4,
+      "tag": "job"
     },
     {
       "id": "note_entity_electrical_service_panel_brands_and_breakers",
@@ -7734,7 +7745,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 6
+      "order": 6,
+      "tag": "job"
     },
     {
       "id": "note_entity_electrical_service_meter_and_service_entrance",
@@ -7995,7 +8007,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 18,
-      "group": "parts"
+      "group": "parts",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_relays",
@@ -8048,7 +8061,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_mosfet_drivers",
@@ -8101,7 +8115,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 2,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_level_shifters",
@@ -8154,7 +8169,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 3,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_power_supplies_voltage_regulators",
@@ -8206,7 +8222,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 4,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_optocouplers",
@@ -8259,7 +8276,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 5,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_encoders",
@@ -8313,7 +8331,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 6,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_pid_basics",
@@ -8384,7 +8403,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 7,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_solid-state_relays",
@@ -8437,7 +8457,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 8,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_components_fuses",
@@ -8490,7 +8511,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 9,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_grounding",
@@ -8544,7 +8566,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 10,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_decoupling",
@@ -8598,7 +8621,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 11,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_schematic_capture",
@@ -8652,7 +8676,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 12,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_soldering",
@@ -8706,7 +8731,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 13,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_debugging",
@@ -8760,7 +8786,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 14,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_firmware",
@@ -8814,7 +8841,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 15,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_firmware_version_control",
@@ -8868,7 +8896,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 16,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_test_fixtures",
@@ -8922,7 +8951,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 17,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_calibration",
@@ -8976,7 +9006,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 18,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_reliability",
@@ -9030,7 +9061,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 19,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_emc",
@@ -9084,7 +9116,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 20,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_certification",
@@ -9138,7 +9171,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 21,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_field_returns",
@@ -9192,7 +9226,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 22,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_esd",
@@ -9263,7 +9298,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 20,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_power_electrical_job_transfer_switch",
@@ -9283,7 +9319,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 21,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_personal_vehicles_job_job_check_a_used_car",
@@ -9303,7 +9340,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_consumption_job_job_set_a_monthly_budget",
@@ -9323,7 +9361,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_home_maintenance_job_job_seasonal_home_check",
@@ -9343,7 +9382,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_friendships_job_job_start_a_friendship",
@@ -9363,7 +9403,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_small_business_job_job_open_a_small_business",
@@ -9383,7 +9424,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_habits_job_job_build_a_daily_habit",
@@ -9403,7 +9445,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_job_job_add_a_relay",
@@ -9423,7 +9466,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 23,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_power_electrical_job_job_add_a_solar_interconnect",
@@ -9443,7 +9487,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 22,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_home_diy_job_job_replace_a_faucet",
@@ -9464,7 +9509,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_automobiles_job_job_change_the_oil",
@@ -9484,7 +9530,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_habit_formation_job_job_break_a_habit",
@@ -9504,7 +9551,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_job_job_read_a_schematic",
@@ -9524,7 +9572,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 24,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_power_electrical_job_job_size_a_generator",
@@ -9544,7 +9593,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 19,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_home_diy_job_job_hang_a_shelf",
@@ -9564,7 +9614,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_automobiles_job_job_check_the_brakes",
@@ -9584,7 +9635,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_habits_job_job_plan_a_week",
@@ -9604,7 +9656,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_at_a_glance",
@@ -9621,7 +9674,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0,
-      "group": "course"
+      "group": "course",
+      "tag": "job"
     },
     {
       "id": "note_entity_power_electrical_at_a_glance",
@@ -9638,7 +9692,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 0,
-      "group": "course"
+      "group": "course",
+      "tag": "job"
     },
     {
       "id": "note_entity_consumption_at_a_glance",
@@ -9654,7 +9709,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_personal_vehicles_at_a_glance",
@@ -9670,7 +9726,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_home_maintenance_at_a_glance",
@@ -9686,7 +9743,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_friendships_at_a_glance",
@@ -9702,7 +9760,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_habits_at_a_glance",
@@ -9718,7 +9777,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_small_business_at_a_glance",
@@ -9734,7 +9794,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_job_job_cnc_motion",
@@ -9754,7 +9815,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 25,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_electronics_job_job_3d_printer_axis",
@@ -9774,7 +9836,8 @@
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 26,
-      "group": "jobs"
+      "group": "jobs",
+      "tag": "job"
     },
     {
       "id": "note_entity_mechanics_at_a_glance",
@@ -9790,7 +9853,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_ml_at_a_glance",
@@ -9806,7 +9870,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_electrical_service_at_a_glance",
@@ -9822,7 +9887,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_components_at_a_glance",
@@ -9838,7 +9904,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_construction_at_a_glance",
@@ -9854,7 +9921,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_thermodynamics_2_at_a_glance",
@@ -9870,7 +9938,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": -1
+      "order": -1,
+      "tag": "job"
     },
     {
       "id": "note_entity_power_electrical_load_calculation",
@@ -10459,7 +10528,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 0
+      "order": 0,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_what_it_must_do",
@@ -10958,7 +11028,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 60
+      "order": 60,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job:_add_or_move_a_light",
@@ -10977,7 +11048,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 61
+      "order": 61,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_wire_a_dedicated_circuit",
@@ -10996,7 +11068,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 62
+      "order": 62,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_troubleshoot_a_dead_outlet",
@@ -11015,7 +11088,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 63
+      "order": 63,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_whole-house_rewire",
@@ -11034,7 +11108,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 64
+      "order": 64,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_panel_upgrade_with_utility",
@@ -11053,7 +11128,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 65
+      "order": 65,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_ev_charger_install",
@@ -11072,7 +11148,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 66
+      "order": 66,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_job_job_solar_interconnection",
@@ -11091,7 +11168,8 @@
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 67
+      "order": 67,
+      "tag": "job"
     },
     {
       "id": "note_entity_circuits_product:_breakers",
@@ -29257,7 +29335,8 @@
         "status": "supported",
         "source": "OpenStax University Physics 17.7",
         "date": "2026-12-28"
-      }
+      },
+      "tag": "job"
     },
     {
       "id": "note_doppler_sources",
@@ -45496,11 +45575,11 @@
     },
     {
       "id": "note_the_respitory_system_what_anatomy",
-      "nodeId": "the_respitory_system",
+      "nodeId": "the_respiratory_system",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The respiratory system moves air into and out of the body and exchanges gases. It sits under Human Anatomy.",
+        "The respiratory system supplies oxygen to body tissues and removes carbon dioxide. It sits under Human Anatomy.",
         "Source: OpenStax Anatomy & Physiology 2e, 22.1 Organs and Structures of the Respiratory System. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
@@ -50845,6 +50924,1618 @@
       "blocks": [
         "Interstellar molecules are molecules found in the gas between stars. It sits under Astrochemistry.",
         "Source: OpenStax Astronomy 2e, 20.2 Interstellar Gas. https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_dust_what_pw7",
+      "nodeId": "entity_cosmic_dust",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cosmic dust is the tiny solid particles mixed with gas in interstellar space. It sits under Astrochemistry.",
+        "Source: OpenStax Astronomy 2e, 20.3 Cosmic Dust. https://openstax.org/books/astronomy-2e/pages/20-3-cosmic-dust Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_the_sun_what_pw7",
+      "nodeId": "entity_the_sun",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Sun is the star at the center of our solar system. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 15.1 The Structure and Composition of the Sun. https://openstax.org/books/astronomy-2e/pages/15-1-the-structure-and-composition-of-the-sun Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_jupiter_what_pw7",
+      "nodeId": "entity_jupiter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Jupiter is the largest planet in the solar system and a gas giant. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 11.2 The Giant Planets. https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mars_what_pw7",
+      "nodeId": "entity_mars",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mars is the fourth planet from the Sun, a rocky world. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 10.4 The Geology of Mars. https://openstax.org/books/astronomy-2e/pages/10-4-the-geology-of-mars Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_venus_what_pw7",
+      "nodeId": "entity_venus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Venus is the second planet from the Sun, a rocky world with a thick atmosphere. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 10.2 The Geology of Venus. https://openstax.org/books/astronomy-2e/pages/10-2-the-geology-of-venus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_saturn_what_pw7",
+      "nodeId": "entity_saturn",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Saturn is a gas giant known for its prominent ring system. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 11.2 The Giant Planets. https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mercury_what_pw7",
+      "nodeId": "entity_mercury",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mercury is the innermost planet, small and heavily cratered. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 9.5 Mercury. https://openstax.org/books/astronomy-2e/pages/9-5-mercury Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neptune_what_pw7",
+      "nodeId": "entity_neptune",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neptune is an ice giant and the outermost planet in the solar system. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 11.2 The Giant Planets. https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_uranus_what_pw7",
+      "nodeId": "entity_uranus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Uranus is an ice giant with an extreme axial tilt. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 11.2 The Giant Planets. https://openstax.org/books/astronomy-2e/pages/11-2-the-giant-planets Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_small_bodies_what_pw7",
+      "nodeId": "entity_small_bodies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Small solar system bodies are the asteroids, comets, and other small objects that orbit the Sun. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 13.1 Asteroids. https://openstax.org/books/astronomy-2e/pages/13-1-asteroids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dwarf_planets_what_pw7",
+      "nodeId": "entity_dwarf_planets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dwarf planets are round bodies that orbit the Sun but have not cleared their orbits. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 12.4 Pluto and Charon. https://openstax.org/books/astronomy-2e/pages/12-4-pluto-and-charon Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_formation_of_the_solar_system_what_pw7",
+      "nodeId": "entity_formation_of_the_solar_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The formation of the solar system is the process by which the Sun and planets came to be. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 7.4 Origin of the Solar System. https://openstax.org/books/astronomy-2e/pages/7-4-origin-of-the-solar-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_natural_satellites_what_pw7",
+      "nodeId": "entity_natural_satellites",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Natural satellites, or moons, are bodies that orbit planets. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 12.1 Ring and Moon Systems Introduced. https://openstax.org/books/astronomy-2e/pages/12-1-ring-and-moon-systems-introduced Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_planetary_rings_what_pw7",
+      "nodeId": "entity_planetary_rings",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Planetary rings are bands of small particles orbiting a planet. It sits under Solar System.",
+        "Source: OpenStax Astronomy 2e, 12.5 Planetary Rings. https://openstax.org/books/astronomy-2e/pages/12-5-planetary-rings-and-enceladus Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_celestial_mech_what_pw7",
+      "nodeId": "entity_celestial_mech",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Celestial mechanics is the study of the motions of planets, moons, stars, and spacecraft under gravity. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 3.4 Orbits in the Solar System. https://openstax.org/books/astronomy-2e/pages/3-4-orbits-in-the-solar-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gravitational_waves_what_pw7",
+      "nodeId": "entity_gravitational_waves",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gravitational waves are ripples in spacetime. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 24.7 Gravitational Wave Astronomy. https://openstax.org/books/astronomy-2e/pages/24-7-gravitational-wave-astronomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gamma_ray_bursts_what_pw7",
+      "nodeId": "entity_gamma_ray_bursts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gamma-ray bursts are brief, intense flashes of gamma rays from distant sources. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 23.6 The Mystery of the Gamma-Ray Bursts. https://openstax.org/books/astronomy-2e/pages/23-6-the-mystery-of-the-gamma-ray-bursts Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gravitational_lensing_what_pw7",
+      "nodeId": "entity_gravitational_lensing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gravitational lensing is the bending of light by gravity. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 24.3 Tests of General Relativity. https://openstax.org/books/astronomy-2e/pages/24-3-tests-of-general-relativity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_accretion_disks_what_pw7",
+      "nodeId": "entity_accretion_disks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An accretion disk is a disk of matter that spirals inward onto a compact object. It sits under Astrophysics.",
+        "Source: OpenStax Astronomy 2e, 24.6 Evidence for Black Holes. https://openstax.org/books/astronomy-2e/pages/24-6-evidence-for-black-holes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cycles_what_pw7",
+      "nodeId": "entity_cycles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biogeochemical cycles are the recycling of inorganic matter between living organisms and their environment. It sits under Earth Systems.",
+        "Source: OpenStax Biology 2e, 46.3 Biogeochemical Cycles. https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_magnetosphere_what_pw7",
+      "nodeId": "entity_magnetosphere",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The magnetosphere is the region around Earth controlled by Earth's magnetic field. It sits under Earth Systems.",
+        "Source: LibreTexts, Physical Geology, 9.03 Earth's Magnetic Field. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_zones_what_pw7",
+      "nodeId": "entity_climate_zones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate zones are the broad types of climate found across Earth. It sits under Climate Systems.",
+        "Source: LibreTexts, Physical Geography and Natural Disasters, 10.03 Koppen Classification System. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_paleoclimate_what_pw7",
+      "nodeId": "entity_paleoclimate",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Paleoclimatology is the study of past climates. It sits under Climate Systems.",
+        "Source: LibreTexts, Historical Geology, 15.02 Paleoclimatology. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_greenhouse_effect_what_pw7",
+      "nodeId": "entity_greenhouse_effect",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The greenhouse effect is the warming of the atmosphere caused by greenhouse gases. It sits under Climate Systems.",
+        "Source: LibreTexts, The Physical Environment, 3.03 Greenhouse Effect. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_el_ni\u00f1o_southern_oscillation_what_pw7",
+      "nodeId": "entity_el_ni\u00f1o_southern_oscillation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "El Ni\u00f1o\u2013Southern Oscillation is a recurring shift in ocean temperatures and winds in the tropical Pacific. It sits under Climate Systems.",
+        "Source: LibreTexts, Physical Geography and Natural Disasters, 10.05 El Nino and La Nina. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monsoons_what_pw8",
+      "nodeId": "entity_monsoons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monsoons are seasonal reversals of wind that bring wet and dry seasons. It sits under Climate Systems.",
+        "Source: LibreTexts, The Physical Environment, 6.06 Regional Scale Winds. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ice_ages_what_pw8",
+      "nodeId": "entity_ice_ages",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ice ages are periods in Earth's history when large areas were covered by ice sheets. It sits under Climate Systems.",
+        "Source: LibreTexts, Physical Geology, 16.01 Glacial Periods. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_feedbacks_what_pw8",
+      "nodeId": "entity_climate_feedbacks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate feedbacks are processes in which a change in the climate system leads to further changes. It sits under Climate Systems.",
+        "Source: LibreTexts, The Physical Environment, 2.3.05 Feedbacks. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_platforms_what_pw8",
+      "nodeId": "entity_platforms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Platforms and sensors are the satellites, aircraft, drones, and ground instruments that carry remote sensing instruments. It sits under Remote Sensing.",
+        "Source: LibreTexts, Remote Sensing, 1.01 Introduction. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_imagery_what_pw8",
+      "nodeId": "entity_imagery",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Imagery and spectral analysis is reading a scene from the radiation it reflects or emits. It sits under Remote Sensing.",
+        "Source: LibreTexts, Remote Sensing, 1.04 EMR interactions. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photogrammetry_what_pw8",
+      "nodeId": "entity_photogrammetry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Photogrammetry is the use of imaging geometry to measure positions, shapes, and sizes of objects. It sits under Remote Sensing.",
+        "Source: LibreTexts, Remote Sensing, 1.10 Photogrammetry. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sonar_what_pw8",
+      "nodeId": "entity_sonar",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sonar is the use of sound waves to detect objects and measure distances. It sits under Remote Sensing.",
+        "Source: LibreTexts, Introduction to Oceanography, 6.04 Sound. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_seismology_what_pw8",
+      "nodeId": "entity_seismology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Seismology is the study of vibrations within Earth. It sits under Solid Earth.",
+        "Source: LibreTexts, Physical Geology, 9.01 Understanding Earth Through Seismology. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_volcanology_what_pw8",
+      "nodeId": "entity_volcanology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Volcanology is the study of volcanoes and related phenomena. It sits under Solid Earth.",
+        "Source: LibreTexts, Physical Geology, 4.01 Plate Tectonics and Volcanism. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geomorphology_detail_what_pw8",
+      "nodeId": "entity_geomorphology_detail",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Landform processes are the processes that shape the Earth's surface. It sits under Solid Earth.",
+        "Source: LibreTexts, The Physical Environment, 14.02 Forces that Shape the Surface. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_earths_structure_what_pw8",
+      "nodeId": "earths_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Earth's structure is the layered interior of the Earth: the crust, the mantle, and the core. It sits under Solid Earth.",
+        "Source: LibreTexts, Physical Geology, 9.01 Understanding Earth Through Seismology. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mountain_building_what_pw8",
+      "nodeId": "entity_mountain_building",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mountain building is the formation of mountain ranges. It sits under Solid Earth.",
+        "Source: LibreTexts, Historical Geology, 1.04 Magma metamorphism and mountains. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydrothermal_systems_what_pw8",
+      "nodeId": "entity_hydrothermal_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydrothermal systems are places where hot water moves through rock. It sits under Solid Earth.",
+        "Source: LibreTexts, Introduction to Oceanography, 4.11 Hydrothermal Vents. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_paleontology_what_pw8",
+      "nodeId": "entity_paleontology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Paleontology is the study of ancient life through fossils. It sits under Earth History.",
+        "Source: LibreTexts, Historical Geology, 9.01 Is This a Fossil. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stratigraphy_what_pw8",
+      "nodeId": "entity_stratigraphy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stratigraphy is the study of rock layers and their relationships. It sits under Earth History.",
+        "Source: LibreTexts, Historical Geology, 12.04 Basic Principles of Stratigraphy. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geochronology_what_pw8",
+      "nodeId": "entity_geochronology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Geochronology is the dating of Earth materials and events. It sits under Earth History.",
+        "Source: LibreTexts, Physical Geology, 8.04 Isotopic Dating Methods. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geologic_time_what_pw8",
+      "nodeId": "entity_geologic_time",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The geologic time scale divides Earth's history into named intervals. It sits under Earth History.",
+        "Source: LibreTexts, Physical Geology, 8.01 The Geological Time Scale. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mass_extinctions_what_pw8",
+      "nodeId": "entity_mass_extinctions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mass extinctions are episodes in which a large share of species died out. It sits under Earth History.",
+        "Source: LibreTexts, Historical Geology, 11.02 The Big Five. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supercontinents_what_pw8",
+      "nodeId": "entity_supercontinents",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supercontinents are large landmasses formed when most or all of the continents join together. It sits under Earth History.",
+        "Source: LibreTexts, Historical Geology, 6.07 Wilson Cycles. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_snowball_earth_what_pw8",
+      "nodeId": "entity_snowball_earth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Snowball Earth refers to a series of ice ages in the Neoproterozoic era. It sits under Earth History.",
+        "Source: LibreTexts, Historical Geology, 20.01 Introduction. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_soil_science_what_pw8",
+      "nodeId": "entity_soil_science",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Soil science is the study of soil. It sits under Earth Materials.",
+        "Source: LibreTexts, Physical Geology, 5.04 Weathering and the Formation of Soil. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rocks_what_pw8",
+      "nodeId": "entity_rocks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rocks are solid materials made of minerals, grouped as igneous, sedimentary, and metamorphic. It sits under Earth Materials.",
+        "Source: LibreTexts, Physical Geology, 3.01 The Rock Cycle. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sediments_what_pw8",
+      "nodeId": "entity_sediments",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sediments are loose particles of rock, mineral, or organic material. It sits under Earth Materials.",
+        "Source: LibreTexts, Physical Geology, 6.01 Clastic Sedimentary Rocks. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tropical_cyclones_what_pw8",
+      "nodeId": "entity_tropical_cyclones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tropical cyclones are large rotating storm systems that form over warm tropical oceans. It sits under Natural Hazards.",
+        "Source: LibreTexts, Physical Geography and Natural Disasters, 9.05 Hurricanes. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_severe_thunderstorms_what_pw8",
+      "nodeId": "entity_severe_thunderstorms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Severe thunderstorms are thunderstorms that produce dangerous conditions. It sits under Natural Hazards.",
+        "Source: LibreTexts, Physical Geography and Natural Disasters, 9.03 Thunderstorms. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_the_muscular_system_what_ha7",
+      "nodeId": "the_muscular_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The muscular system is made up of the body's muscles. It sits under Human Anatomy.",
+        "Source: OpenStax Anatomy & Physiology 2e, 10.1 Overview of Muscle Tissues. https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fdm_sla_what_ha7",
+      "nodeId": "entity_fdm_sla",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "FDM, SLA and SLS are three 3D printing processes. It sits under 3D Printers.",
+        "Source: Wikipedia, Fused filament fabrication. https://en.wikipedia.org/wiki/Fused_filament_fabrication Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_supply_demand_what_ha7",
+      "nodeId": "supply_demand",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supply and demand is an economic model of price determination in a market. It sits under Microeconomics.",
+        "Source: Wikipedia, Supply and demand. https://en.wikipedia.org/wiki/Supply_and_demand Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_elasticity_what_ha7",
+      "nodeId": "elasticity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Price elasticity of demand measures how sensitive the quantity demanded of a good is to its price. It sits under Microeconomics.",
+        "Source: Wikipedia, Price elasticity of demand. https://en.wikipedia.org/wiki/Price_elasticity_of_demand Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_marginal_cost_what_ha7",
+      "nodeId": "marginal_cost",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Marginal cost is the change in total cost that arises when the quantity produced is increased. It sits under Microeconomics.",
+        "Source: Wikipedia, Marginal cost. https://en.wikipedia.org/wiki/Marginal_cost Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_monopoly_what_ha7",
+      "nodeId": "monopoly",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A monopoly is a market in which one person or company is the only supplier of a particular good or service. It sits under Microeconomics.",
+        "Source: Wikipedia, Monopoly. https://en.wikipedia.org/wiki/Monopoly Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_oligopoly_what_ha7",
+      "nodeId": "oligopoly",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An oligopoly is a market in which pricing control lies in the hands of a few sellers. It sits under Microeconomics.",
+        "Source: Wikipedia, Oligopoly. https://en.wikipedia.org/wiki/Oligopoly Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_gdp_what_ha7",
+      "nodeId": "gdp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gross domestic product (GDP) is a monetary measure of the total market value of all the final goods and services produced. It sits under Macroeconomics.",
+        "Source: Wikipedia, Gross domestic product. https://en.wikipedia.org/wiki/Gross_domestic_product Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_inflation_what_ha7",
+      "nodeId": "inflation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inflation is an increase in the average price of goods and services. It sits under Macroeconomics.",
+        "Source: Wikipedia, Inflation. https://en.wikipedia.org/wiki/Inflation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_monetary_policy_what_ha7",
+      "nodeId": "monetary_policy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Monetary policy is the policy adopted by a nation's monetary authority to affect monetary and financial conditions. It sits under Macroeconomics.",
+        "Source: Wikipedia, Monetary policy. https://en.wikipedia.org/wiki/Monetary_policy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_fiscal_policy_what_ha7",
+      "nodeId": "fiscal_policy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fiscal policy is the use of government revenue collection and expenditure to influence a country's economy. It sits under Macroeconomics.",
+        "Source: Wikipedia, Fiscal policy. https://en.wikipedia.org/wiki/Fiscal_policy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_trade_balance_what_ha7",
+      "nodeId": "trade_balance",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A country's trade balance compares the value of its exports with the value of its imports. It sits under Macroeconomics.",
+        "Source: OpenStax Principles of Economics 3e, 23.1 Measuring Trade Balances. https://openstax.org/books/principles-economics-3e/pages/23-1-measuring-trade-balances Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_aggregate_demand_what_ha7",
+      "nodeId": "aggregate_demand",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aggregate demand is the total demand for final goods and services in an economy. It sits under Macroeconomics.",
+        "Source: Wikipedia, Aggregate demand. https://en.wikipedia.org/wiki/Aggregate_demand Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_aggregate_supply_what_ha7",
+      "nodeId": "aggregate_supply",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aggregate supply is the total supply of goods and services that firms in a national economy plan on selling. It sits under Macroeconomics.",
+        "Source: Wikipedia, Aggregate supply. https://en.wikipedia.org/wiki/Aggregate_supply Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_business_cycle_what_ha7",
+      "nodeId": "business_cycle",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Business cycles are intervals of general expansion followed by recession. It sits under Macroeconomics.",
+        "Source: Wikipedia, Business cycle. https://en.wikipedia.org/wiki/Business_cycle Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_interest_rates_what_ha7",
+      "nodeId": "interest_rates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An interest rate is the amount of interest due per period. It sits under Finance and Banking.",
+        "Source: Wikipedia, Interest rate. https://en.wikipedia.org/wiki/Interest_rate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_furnace_what_ha7",
+      "nodeId": "entity_furnace",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A furnace converts fuel or electricity into heat. It sits under Appliances.",
+        "Source: Wikipedia, Central heating. https://en.wikipedia.org/wiki/Central_heating Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_space_heater_what_ha7",
+      "nodeId": "entity_space_heater",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A space heater is an appliance used to heat a single small- to medium-sized area. It sits under Appliances.",
+        "Source: Wikipedia, Space heater. https://en.wikipedia.org/wiki/Space_heater Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fan_what_ha7",
+      "nodeId": "entity_fan",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A fan is a powered machine that creates airflow. It sits under Appliances.",
+        "Source: Wikipedia, Fan (machine). https://en.wikipedia.org/wiki/Fan_(machine) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grill_what_ha7",
+      "nodeId": "entity_grill",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A barbecue grill is a device that cooks food by applying heat from below. It sits under Appliances.",
+        "Source: Wikipedia, Barbecue grill. https://en.wikipedia.org/wiki/Barbecue_grill Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_garage_door_what_ha7",
+      "nodeId": "entity_garage_door",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A garage door is a large door that gives access to a garage. It sits under Rooms.",
+        "Source: Wikipedia, Garage door. https://en.wikipedia.org/wiki/Garage_door Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computer_room_what_ha7",
+      "nodeId": "entity_computer_room",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A study, also known as a home office, is a room in a house used for paperwork, computer work, or reading. It sits under Rooms.",
+        "Source: Wikipedia, Study (room). https://en.wikipedia.org/wiki/Study_(room) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_home_gym_what_ha7",
+      "nodeId": "entity_home_gym",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A home gym is a room in a home set aside for exercise. It sits under Rooms.",
+        "Source: none yet"
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bathroom_what_ha7",
+      "nodeId": "entity_bathroom",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A bathroom is a room in which people wash their bodies. It sits under Rooms.",
+        "Source: Wikipedia, Bathroom. https://en.wikipedia.org/wiki/Bathroom Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dining_room_what_ha8",
+      "nodeId": "entity_dining_room",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A dining room is a room for eating food. It sits under Rooms.",
+        "Source: Wikipedia, Dining room. https://en.wikipedia.org/wiki/Dining_room Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_basement_what_ha8",
+      "nodeId": "entity_basement",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A basement is any floor level of a building that is largely or completely beneath the ground. It sits under Rooms.",
+        "Source: Wikipedia, Basement. https://en.wikipedia.org/wiki/Basement Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_kitchen_what_ha8",
+      "nodeId": "entity_kitchen",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A kitchen is a room or part of a room used for cooking and food preparation. It sits under Rooms.",
+        "Source: Wikipedia, Kitchen. https://en.wikipedia.org/wiki/Kitchen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_garage_workshop_what_ha8",
+      "nodeId": "entity_garage_workshop",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A residential garage is a walled, roofed structure with a door for storing vehicles. It sits under Rooms.",
+        "Source: Wikipedia, Garage (residential). https://en.wikipedia.org/wiki/Garage_(residential) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_taxes_what_ha8",
+      "nodeId": "taxes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Taxes provide revenue to governments. It sits under Taxation.",
+        "Source: OpenStax Principles of Economics 3e, 30.2 Taxation. https://openstax.org/books/principles-economics-3e/pages/30-2-taxation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_psychology_what_ha8",
+      "nodeId": "entity_psychology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Psychology is the scientific study of the mind and behavior. It sits under Social Science.",
+        "Source: Wikipedia, Psychology. https://en.wikipedia.org/wiki/Psychology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sociology_what_ha8",
+      "nodeId": "entity_sociology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sociology is the scientific study of human society. It sits under Social Science.",
+        "Source: Wikipedia, Sociology. https://en.wikipedia.org/wiki/Sociology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_anthropology_what_ha8",
+      "nodeId": "entity_anthropology",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Anthropology is the scientific study of humanity. It sits under Social Science.",
+        "Source: Wikipedia, Anthropology. https://en.wikipedia.org/wiki/Anthropology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_economics_what_ha8",
+      "nodeId": "entity_economics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Economics is a social science that studies the production, distribution, and consumption of goods and services. It sits under Social Science.",
+        "Source: Wikipedia, Economics. https://en.wikipedia.org/wiki/Economics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_series_circuits_what_ha8",
+      "nodeId": "series_circuits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Components connected in series are connected along a single electrical path. It sits under Circuits.",
+        "Source: Wikipedia, Series and parallel circuits. https://en.wikipedia.org/wiki/Series_and_parallel_circuits Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_parallel_circuits_what_ha8",
+      "nodeId": "parallel_circuits",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "In a parallel connection, components are connected across the same two points. It sits under Circuits.",
+        "Source: Wikipedia, Series and parallel circuits. https://en.wikipedia.org/wiki/Series_and_parallel_circuits Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_voltage_dividers_what_ha8",
+      "nodeId": "voltage_dividers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A voltage divider is a passive linear circuit that produces an output voltage that is a fraction of its input voltage. It sits under Circuits.",
+        "Source: Wikipedia, Voltage divider. https://en.wikipedia.org/wiki/Voltage_divider Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_ohms_law_what_ha8",
+      "nodeId": "ohms_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ohm's law states that the electric current flowing in a conductor is directly proportional to the voltage between its ends. It sits under Circuits.",
+        "Source: Wikipedia, Ohm's law. https://en.wikipedia.org/wiki/Ohm's_law Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_kirchhoffs_laws_what_ha8",
+      "nodeId": "kirchhoffs_laws",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Kirchhoff's circuit laws are two equalities that deal with the current and the voltage in electrical circuits. It sits under Circuits.",
+        "Source: Wikipedia, Kirchhoff's circuit laws. https://en.wikipedia.org/wiki/Kirchhoff's_circuit_laws Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_logic_gates_what_ha8",
+      "nodeId": "entity_logic_gates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A logic gate is a device that performs a Boolean function. It sits under Circuits.",
+        "Source: Wikipedia, Logic gate. https://en.wikipedia.org/wiki/Logic_gate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_subpanel_what_ha8",
+      "nodeId": "entity_subpanel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A subpanel is a smaller distribution board used alongside the main electrical panel. It sits under Circuits.",
+        "Source: Wikipedia, Distribution board. https://en.wikipedia.org/wiki/Distribution_board Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_inductors_what_ha8",
+      "nodeId": "inductors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An inductor is a passive two-terminal electrical component that stores energy in a magnetic field. It sits under Components.",
+        "Source: Wikipedia, Inductor. https://en.wikipedia.org/wiki/Inductor Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_op_amps_what_ha8",
+      "nodeId": "op_amps",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An operational amplifier (op amp) is a DC-coupled electronic amplifier with a differential input. It sits under Components.",
+        "Source: Wikipedia, Operational amplifier. https://en.wikipedia.org/wiki/Operational_amplifier Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_connectors_what_ha8",
+      "nodeId": "entity_connectors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An electrical connector is an electromechanical device that creates an electrical connection. It sits under Components.",
+        "Source: Wikipedia, Electrical connector. https://en.wikipedia.org/wiki/Electrical_connector Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sinkholes_what_ha8",
+      "nodeId": "entity_sinkholes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A sinkhole is a depression or hole in the ground caused by the collapse of the surface. It sits under Natural Hazards.",
+        "Source: LibreTexts, Physical Geography and Natural Disasters, 5.08 Subsidence. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_asteroid_impacts_what_ha8",
+      "nodeId": "entity_asteroid_impacts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Asteroid impacts are collisions of asteroids or other space debris with Earth. It sits under Natural Hazards.",
+        "Source: OpenStax Astronomy 2e, 8.5 Cosmic Influences on the Evolution of Earth. https://openstax.org/books/astronomy-2e/pages/8-5-cosmic-influences-on-the-evolution-of-earth Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cryptography_what_ha8",
+      "nodeId": "entity_cryptography",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cryptography is the practice and study of techniques for secure communication. It sits under Information Theory.",
+        "Source: Wikipedia, Cryptography. https://en.wikipedia.org/wiki/Cryptography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_encoding_what_ha8",
+      "nodeId": "encoding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Encoding is the process of converting information from a source into symbols. It sits under Information Theory.",
+        "Source: Wikipedia, Code. https://en.wikipedia.org/wiki/Code Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_compression_what_ha8",
+      "nodeId": "compression",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Data compression is the process of encoding information using fewer bits. It sits under Information Theory.",
+        "Source: Wikipedia, Data compression. https://en.wikipedia.org/wiki/Data_compression Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_error_correction_what_ha8",
+      "nodeId": "error_correction",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Error detection and correction are techniques that allow digital data to be delivered reliably. It sits under Information Theory.",
+        "Source: Wikipedia, Error detection and correction. https://en.wikipedia.org/wiki/Error_detection_and_correction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_shannon_model_what_me9",
+      "nodeId": "entity_shannon_model",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Shannon's communication model explains communication through five basic components: a source, a transmitter, a channel, a receiver, and a destination. It sits under Information Theory.",
+        "Source: Wikipedia, Shannon\u2013Weaver model. https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mutual_info_what_me9",
+      "nodeId": "entity_mutual_info",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mutual information is a measure of the dependence between two random variables. It sits under Information Theory.",
+        "Source: Wikipedia, Mutual information. https://en.wikipedia.org/wiki/Mutual_information Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_channel_capacity_what_me9",
+      "nodeId": "entity_channel_capacity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Channel capacity is the theoretical maximum rate at which information can be reliably transmitted over a communication channel. It sits under Information Theory.",
+        "Source: Wikipedia, Channel capacity. https://en.wikipedia.org/wiki/Channel_capacity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_databases_what_me9",
+      "nodeId": "entity_databases",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A database is a collection of related data items for a specific business process or problem. It sits under Software Engineering.",
+        "Source: OpenStax Introduction to Computer Science, 8.2 Data Management Systems. https://openstax.org/books/introduction-computer-science/pages/8-2-data-management-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_version_control_what_me9",
+      "nodeId": "entity_version_control",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Version control is the practice of controlling, organizing, and tracking different versions of computer files over time. It sits under Software Engineering.",
+        "Source: Wikipedia, Version control. https://en.wikipedia.org/wiki/Version_control Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_testing_what_me9",
+      "nodeId": "entity_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Testing investigates software to provide information about its quality. It sits under Software Engineering.",
+        "Source: Wikipedia, Software testing. https://en.wikipedia.org/wiki/Software_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_raid_what_me9",
+      "nodeId": "entity_raid",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "RAID is a way of storing data across two or more secondary storage devices. It sits under Secondary Storage.",
+        "Source: Wikipedia, RAID. https://en.wikipedia.org/wiki/RAID Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_journaling_what_me9",
+      "nodeId": "entity_journaling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A journaling file system records planned changes in a data structure called a journal before committing those changes. It sits under File Systems.",
+        "Source: Wikipedia, Journaling file system. https://en.wikipedia.org/wiki/Journaling_file_system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_perceptron_what_me9",
+      "nodeId": "entity_perceptron",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The perceptron is a type of single-layer neural network designed for binary classification. It sits under Artificial Neural Networks and Deep Learning.",
+        "Source: OpenStax Principles of Data Science, 7.1 Introduction to Neural Networks. https://openstax.org/books/principles-data-science/pages/7-1-introduction-to-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_backprop_what_me9",
+      "nodeId": "entity_backprop",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Backpropagation is an algorithm for training neural networks. It sits under Artificial Neural Networks and Deep Learning.",
+        "Source: OpenStax Principles of Data Science, 7.2 Backpropagation. https://openstax.org/books/principles-data-science/pages/7-2-backpropagation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cnn_what_me9",
+      "nodeId": "entity_cnn",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Convolutional neural networks are neural network models developed to process structured, grid-like data such as images. It sits under Artificial Neural Networks and Deep Learning.",
+        "Source: OpenStax Principles of Data Science, 7.4 Convolutional Neural Networks. https://openstax.org/books/principles-data-science/pages/7-4-convolutional-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rnn_what_me9",
+      "nodeId": "entity_rnn",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A recurrent neural network is a neural network with feedback loops. It sits under Artificial Neural Networks and Deep Learning.",
+        "Source: Wikipedia, Recurrent neural network. https://en.wikipedia.org/wiki/Recurrent_neural_network Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transformers_what_me9",
+      "nodeId": "entity_transformers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transformers are a type of neural network architecture that uses a self-attention mechanism. It sits under Artificial Neural Networks and Deep Learning.",
+        "Source: OpenStax Principles of Data Science, 7.5 Natural Language Processing. https://openstax.org/books/principles-data-science/pages/7-5-natural-language-processing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nanomaterials_what_me9",
+      "nodeId": "entity_nanomaterials",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nanomaterials are materials in which a single unit is between 1 and 100 nanometers in size. It sits under Nanotechnology.",
+        "Source: Wikipedia, Nanomaterials. https://en.wikipedia.org/wiki/Nanomaterials Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nanofabrication_what_me9",
+      "nodeId": "entity_nanofabrication",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nanofabrication is the making of structures and devices at the nanometer scale. It sits under Nanotechnology.",
+        "Source: Wikipedia, Nanotechnology. https://en.wikipedia.org/wiki/Nanotechnology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bec_what_me9",
+      "nodeId": "entity_bec",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Bose\u2013Einstein condensate is a state of matter formed when a gas of bosons is cooled to temperatures very close to absolute zero. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Bose\u2013Einstein condensate. https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_superfluids_what_me9",
+      "nodeId": "entity_superfluids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A superfluid is a fluid with zero viscosity. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Superfluidity. https://en.wikipedia.org/wiki/Superfluidity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_qgp_what_me9",
+      "nodeId": "entity_qgp",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Quark\u2013gluon plasma is an interacting assembly of quarks and gluons in which the quarks are no longer confined. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Quark\u2013gluon plasma. https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fermionic_condensates_what_me9",
+      "nodeId": "entity_fermionic_condensates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A fermionic condensate is a superfluid phase formed by fermions at low temperatures. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Fermionic condensate. https://en.wikipedia.org/wiki/Fermionic_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_time_crystals_what_me9",
+      "nodeId": "entity_time_crystals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A time crystal is a quantum system of particles whose properties repeat over time as well as over space. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Time crystal. https://en.wikipedia.org/wiki/Time_crystal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supersolids_what_me9",
+      "nodeId": "entity_supersolids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A supersolid is a spatially ordered material that also has superfluid properties. It sits under Exotic States of Matter.",
+        "Source: Wikipedia, Supersolid. https://en.wikipedia.org/wiki/Supersolid Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_main_group_chemistry_what_me9",
+      "nodeId": "entity_main_group_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Main-group chemistry is the chemistry of the main-group elements. It sits under Inorganic Chemistry.",
+        "Source: OpenStax Chemistry 2e, 18.1 Periodicity. https://openstax.org/books/chemistry-2e/pages/18-1-periodicity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transition_metal_chemistry_what_me9",
+      "nodeId": "entity_transition_metal_chemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transition metal chemistry is the chemistry of the transition metals. It sits under Inorganic Chemistry.",
+        "Source: OpenStax Chemistry 2e, 19.1 Occurrence, Preparation, and Properties of Transition Metals. https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_coordination_compounds_what_me9",
+      "nodeId": "entity_coordination_compounds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A coordination compound has a central metal atom or ion bonded to surrounding atoms, molecules, or ions called ligands. It sits under Inorganic Chemistry.",
+        "Source: OpenStax Chemistry 2e, 19.2 Coordination Chemistry of Transition Metals. https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_organometallic_compounds_what_me9",
+      "nodeId": "entity_organometallic_compounds",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Organometallic compounds contain at least one bond between a metal and a carbon atom. It sits under Inorganic Chemistry.",
+        "Source: Wikipedia, Organometallic chemistry. https://en.wikipedia.org/wiki/Organometallic_chemistry Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

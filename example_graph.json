@@ -9233,7 +9233,7 @@
       "id": "vocal_cords",
       "label": "Vocal Cords",
       "node_type": "concept",
-      "primary_parent": "the_respitory_system",
+      "primary_parent": "the_respiratory_system",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9504,7 +9504,7 @@
       "id": "lungs",
       "label": "Lungs",
       "node_type": "concept",
-      "primary_parent": "the_respitory_system",
+      "primary_parent": "the_respiratory_system",
       "description": "Lungs. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9521,7 +9521,7 @@
       "id": "trachea",
       "label": "Trachea",
       "node_type": "concept",
-      "primary_parent": "the_respitory_system",
+      "primary_parent": "the_respiratory_system",
       "description": "Trachea. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9538,7 +9538,7 @@
       "id": "diaphragm",
       "label": "Diaphragm",
       "node_type": "concept",
-      "primary_parent": "the_respitory_system",
+      "primary_parent": "the_respiratory_system",
       "description": "Diaphragm. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9810,7 +9810,7 @@
       "id": "muscles",
       "label": "Muscles",
       "node_type": "concept",
-      "primary_parent": "the_musclular_system",
+      "primary_parent": "the_muscular_system",
       "description": "Muscles. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9827,7 +9827,7 @@
       "id": "tendons",
       "label": "Tendons",
       "node_type": "concept",
-      "primary_parent": "the_musclular_system",
+      "primary_parent": "the_muscular_system",
       "description": "Tendons. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -42605,6 +42605,56 @@
       "id": "entity_radar",
       "label": "Radar",
       "primary_parent": "entity_doppler_effect"
+    },
+    {
+      "id": "entity_comets",
+      "label": "Comets",
+      "primary_parent": "entity_small_bodies"
+    },
+    {
+      "id": "entity_asteroids",
+      "label": "Asteroids",
+      "primary_parent": "entity_small_bodies"
+    },
+    {
+      "id": "entity_earthquakes",
+      "label": "Earthquakes",
+      "primary_parent": "entity_seismology"
+    },
+    {
+      "id": "entity_volcanoes",
+      "label": "Volcanoes",
+      "primary_parent": "entity_volcanology"
+    },
+    {
+      "id": "entity_black_holes",
+      "label": "Black Holes",
+      "primary_parent": "entity_stellar_remnants"
+    },
+    {
+      "id": "entity_neutron_stars",
+      "label": "Neutron Stars",
+      "primary_parent": "entity_stellar_remnants"
+    },
+    {
+      "id": "entity_white_dwarfs",
+      "label": "White Dwarfs",
+      "primary_parent": "entity_stellar_remnants"
+    },
+    {
+      "id": "entity_earth",
+      "label": "Earth",
+      "primary_parent": "entity_solar_system"
+    },
+    {
+      "id": "entity_fungi",
+      "label": "Fungi",
+      "primary_parent": "entity_mycology"
+    },
+    {
+      "id": "entity_insects",
+      "label": "Insects",
+      "primary_parent": "entity_entomology"
     }
   ],
   "edges": [

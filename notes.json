@@ -50524,6 +50524,331 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "note_entity_binary_stars_what_pw6",
+      "nodeId": "entity_binary_stars",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Binary stars are two stars that orbit each other. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 18.2 Measuring Stellar Masses. https://openstax.org/books/astronomy-2e/pages/18-2-measuring-stellar-masses Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_variable_stars_what_pw6",
+      "nodeId": "entity_variable_stars",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Variable stars are stars whose brightness changes over time. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 19.3 Variable Stars. https://openstax.org/books/astronomy-2e/pages/19-3-variable-stars-one-key-to-cosmic-distances Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_brown_dwarfs_what_pw6",
+      "nodeId": "entity_brown_dwarfs",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Brown dwarfs are objects with masses between those of stars and planets. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 17.3 The Spectra of Stars. https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stellar_structure_what_pw6",
+      "nodeId": "entity_stellar_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stellar structure is the arrangement of a star's interior. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 16.3 The Solar Interior: Theory. https://openstax.org/books/astronomy-2e/pages/16-3-the-solar-interior-theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galaxy_types_what_pw6",
+      "nodeId": "entity_galaxy_types",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galaxy types are the main shapes of galaxies. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.2 Types of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-2-types-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_agn_what_pw6",
+      "nodeId": "entity_agn",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Active galactic nuclei are the unusually bright centers of some galaxies. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 27.1 Quasars. https://openstax.org/books/astronomy-2e/pages/27-1-quasars Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ism_what_pw6",
+      "nodeId": "entity_ism",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The interstellar medium is the gas and dust between the stars. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 20.1 The Interstellar Medium. https://openstax.org/books/astronomy-2e/pages/20-1-the-interstellar-medium Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galaxy_evolution_what_pw6",
+      "nodeId": "entity_galaxy_evolution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galaxy evolution is how galaxies form and change. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 28.5 The Formation and Evolution of Galaxies. https://openstax.org/books/astronomy-2e/pages/28-5-the-formation-and-evolution-of-galaxies-and-structure-in-the-universe Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_supermassive_black_holes_what_pw6",
+      "nodeId": "entity_supermassive_black_holes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Supermassive black holes are black holes with masses of millions or billions of Suns. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 27.2 Supermassive Black Holes. https://openstax.org/books/astronomy-2e/pages/27-2-supermassive-black-holes-what-quasars-really-are Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galaxy_mergers_what_pw6",
+      "nodeId": "entity_galaxy_mergers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galaxy mergers are collisions in which two galaxies combine into one. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 28.2 Galaxy Mergers. https://openstax.org/books/astronomy-2e/pages/28-2-galaxy-mergers-and-active-galactic-nuclei Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_star_clusters_what_pw6",
+      "nodeId": "entity_star_clusters",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Star clusters are groups of stars that formed together. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 22.2 Star Clusters. https://openstax.org/books/astronomy-2e/pages/22-2-star-clusters Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_local_group_what_pw6",
+      "nodeId": "entity_local_group",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Local Group is the small group of galaxies that includes the Milky Way. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 28.3 The Distribution of Galaxies. https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_andromeda_galaxy_what_pw6",
+      "nodeId": "entity_andromeda_galaxy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Andromeda Galaxy is a large spiral galaxy and the nearest large galaxy to the Milky Way. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_composition_what_pw6",
+      "nodeId": "entity_composition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The composition of the universe is the mix of ordinary matter, dark matter, and dark energy. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.5 What Is the Universe Really Made Of?. https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_large_scale_what_pw6",
+      "nodeId": "entity_large_scale",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Large-scale structure is the arrangement of galaxies across the universe. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 28.3 The Distribution of Galaxies. https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_inflation_what_pw6",
+      "nodeId": "entity_cosmic_inflation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cosmic inflation is a proposed sudden, rapid expansion of the universe shortly after the Big Bang. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.6 The Inflationary Universe. https://openstax.org/books/astronomy-2e/pages/29-6-the-inflationary-universe Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_expansion_of_the_universe_what_pw6",
+      "nodeId": "entity_expansion_of_the_universe",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The expansion of the universe is the growing distance between galaxies over time. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 26.5 The Expanding Universe. https://openstax.org/books/astronomy-2e/pages/26-5-the-expanding-universe Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fate_of_the_universe_what_pw6",
+      "nodeId": "entity_fate_of_the_universe",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The fate of the universe is the question of how the universe will change in the distant future. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.5 What Is the Universe Really Made Of?. https://openstax.org/books/astronomy-2e/pages/29-5-what-is-the-universe-really-made-of Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_distance_ladder_what_pw6",
+      "nodeId": "entity_cosmic_distance_ladder",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cosmic distance ladder is the chain of methods used to measure distances to stars and galaxies. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 26.4 The Extragalactic Distance Scale. https://openstax.org/books/astronomy-2e/pages/26-4-the-extragalactic-distance-scale Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_habitability_what_pw6",
+      "nodeId": "entity_habitability",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Habitability is the question of where life could exist. It sits under Astrobiology.",
+        "Source: OpenStax Astronomy 2e, 30.2 Astrobiology. https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_seti_what_pw6",
+      "nodeId": "entity_seti",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The search for extraterrestrial life looks for signs of life beyond Earth. It sits under Astrobiology.",
+        "Source: OpenStax Astronomy 2e, 30.4 The Search for Extraterrestrial Intelligence. https://openstax.org/books/astronomy-2e/pages/30-4-the-search-for-extraterrestrial-intelligence Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_extremophiles_what_pw6",
+      "nodeId": "entity_extremophiles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Extremophiles are organisms that tolerate or thrive in conditions most life would find hostile. It sits under Astrobiology.",
+        "Source: OpenStax Astronomy 2e, 30.2 Astrobiology. https://openstax.org/books/astronomy-2e/pages/30-2-astrobiology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biosignatures_what_pw6",
+      "nodeId": "entity_biosignatures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biosignatures are signs that indicate the presence of life. It sits under Astrobiology.",
+        "Source: OpenStax Astronomy 2e, 30.3 Searching for Life beyond Earth. https://openstax.org/books/astronomy-2e/pages/30-3-searching-for-life-beyond-earth Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cosmic_chem_what_pw6",
+      "nodeId": "entity_cosmic_chem",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cosmic chemical evolution is the process by which elements form and spread through the universe. It sits under Astrochemistry.",
+        "Source: OpenStax Astronomy 2e, 20.5 The Life Cycle of Cosmic Material. https://openstax.org/books/astronomy-2e/pages/20-5-the-life-cycle-of-cosmic-material Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_interstellar_molecules_what_pw6",
+      "nodeId": "entity_interstellar_molecules",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Interstellar molecules are molecules found in the gas between stars. It sits under Astrochemistry.",
+        "Source: OpenStax Astronomy 2e, 20.2 Interstellar Gas. https://openstax.org/books/astronomy-2e/pages/20-2-interstellar-gas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
     }
   ]
 }

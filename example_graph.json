@@ -1105,25 +1105,6 @@
       "tags": []
     },
     {
-      "id": "entity_cryptography",
-      "label": "Cryptography",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Techniques for secure communication in the presence of adversaries.",
-      "primary_parent": "entity_information_theory",
-      "parents": [
-        "entity_information_theory"
-      ],
-      "structural_confidence": 0.84,
-      "entered_at": "2026-10-27T03:00:11Z",
-      "last_verified": "2026-10-27T03:00:11Z",
-      "verification_status": "verified",
-      "overview": "Techniques for secure communication in the presence of adversaries.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_formal_languages",
       "label": "Formal Languages",
       "node_type": "entity",
@@ -9965,40 +9946,6 @@
       "node_type": "concept",
       "primary_parent": "entity_information_theory",
       "description": "Encoding. A part of the field.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "compression",
-      "label": "Compression",
-      "node_type": "concept",
-      "primary_parent": "entity_information_theory",
-      "description": "Compression. A part of the field.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "error_correction",
-      "label": "Error Correction",
-      "node_type": "concept",
-      "primary_parent": "entity_information_theory",
-      "description": "Error Correction. A part of the field.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -21102,23 +21049,6 @@
       "label": "Version Control",
       "primary_parent": "entity_software_engineering",
       "description": "Git and the history of a codebase.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_testing",
-      "label": "Testing",
-      "primary_parent": "entity_software_engineering",
-      "description": "Unit, integration, and end-to-end.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -42673,9 +42603,10 @@
       "label": "Steel",
       "node_type": "entity",
       "layer": "verified",
-      "primary_parent": "entity_metals",
+      "primary_parent": "entity_alloys_mat",
       "parents": [
-        "entity_metals"
+        "entity_metals",
+        "entity_alloys_mat"
       ],
       "entered_at": "2027-01-01T00:00:00Z",
       "last_verified": "2027-01-01T00:00:00Z",
@@ -42743,9 +42674,10 @@
       "label": "Bronze",
       "node_type": "entity",
       "layer": "verified",
-      "primary_parent": "entity_metals",
+      "primary_parent": "entity_alloys_mat",
       "parents": [
-        "entity_metals"
+        "entity_metals",
+        "entity_alloys_mat"
       ],
       "entered_at": "2027-01-01T00:00:00Z",
       "last_verified": "2027-01-01T00:00:00Z",
@@ -42757,9 +42689,10 @@
       "label": "Brass",
       "node_type": "entity",
       "layer": "verified",
-      "primary_parent": "entity_metals",
+      "primary_parent": "entity_alloys_mat",
       "parents": [
-        "entity_metals"
+        "entity_metals",
+        "entity_alloys_mat"
       ],
       "entered_at": "2027-01-01T00:00:00Z",
       "last_verified": "2027-01-01T00:00:00Z",
@@ -43213,11 +43146,6 @@
     {
       "source": "entity_electromagnetism",
       "target": "entity_electromagnetic_spectrum",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "entity_cryptography",
       "relation_type": "contains"
     },
     {
@@ -45523,16 +45451,6 @@
     {
       "source": "entity_information_theory",
       "target": "encoding",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "compression",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "error_correction",
       "relation_type": "contains"
     },
     {
@@ -48778,11 +48696,6 @@
     {
       "source": "entity_software_engineering",
       "target": "entity_version_control",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_software_engineering",
-      "target": "entity_testing",
       "relation_type": "contains"
     },
     {

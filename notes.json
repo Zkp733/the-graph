@@ -60409,6 +60409,2086 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 3
+    },
+    {
+      "id": "note_entity_cryptography_the_order_l4a",
+      "nodeId": "entity_cryptography",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Security goals: cryptography protects confidentiality, data integrity, authentication, and non-repudiation.",
+        "2. Encryption: plaintext is converted into ciphertext and decryption reverses the process.",
+        "3. Keys: a key controls encryption and decryption.",
+        "4. Symmetric-key cryptography: the sender and receiver share a key.",
+        "5. Public-key cryptography: a public key for encryption and a related private key for decryption.",
+        "Source: Wikipedia, Cryptography. https://en.wikipedia.org/wiki/Cryptography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_cryptography_the_pieces_l4a",
+      "nodeId": "entity_cryptography",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Plaintext: readable information before encryption.",
+        "Ciphertext: unintelligible form of a message produced by encryption.",
+        "Key: information used to encrypt or decrypt a message.",
+        "Symmetric-key encryption: protects messages using a key shared by the sender and receiver.",
+        "Public-key encryption: uses a publishable public key and a related private key.",
+        "Source: Wikipedia, Cryptography. https://en.wikipedia.org/wiki/Cryptography Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_encoding_the_order_l4a",
+      "nodeId": "encoding",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Information: the letter, word, sound, image, or other information to convert.",
+        "2. Code: the system of rules that converts that information into another form.",
+        "3. Encoding: convert information from its source into symbols for communication or storage.",
+        "4. Decoding: convert the symbols back into a form the recipient understands.",
+        "Source: Wikipedia, Code. https://en.wikipedia.org/wiki/Code Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_encoding_the_pieces_l4a",
+      "nodeId": "encoding",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Information source: supplies the information to be encoded.",
+        "Code: system of rules for converting information into another form.",
+        "Encoding: converts information into symbols for communication or storage.",
+        "Decoding: converts encoded symbols back into a form the recipient understands.",
+        "Source: Wikipedia, Code. https://en.wikipedia.org/wiki/Code Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_compression_the_order_l4a",
+      "nodeId": "compression",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Original data: the information represented by a number of bits.",
+        "2. Compression goal: encode information using fewer bits than the original representation.",
+        "3. Lossless compression: remove statistical redundancy while preserving all information.",
+        "4. Lossy compression: remove unnecessary or less important information.",
+        "Source: Wikipedia, Data compression. https://en.wikipedia.org/wiki/Data_compression Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_compression_the_pieces_l4a",
+      "nodeId": "compression",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Encoder: performs data compression.",
+        "Compressed data: represents information using fewer bits than the original representation.",
+        "Decoder: performs decompression.",
+        "Lossless compression: reduces the number of bits without losing information.",
+        "Lossy compression: reduces the number of bits by removing unnecessary or less important information.",
+        "Source: Wikipedia, Data compression. https://en.wikipedia.org/wiki/Data_compression Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_error_correction_the_order_l4a",
+      "nodeId": "error_correction",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Channel noise: errors can enter digital data during transmission.",
+        "2. Redundancy: extra data is added to a message.",
+        "3. Detection versus correction: finding errors vs reconstructing the original data.",
+        "4. Forward error correction: the receiver can recover data without asking the sender to retransmit it.",
+        "Source: Wikipedia, Error detection and correction. https://en.wikipedia.org/wiki/Error_detection_and_correction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_error_correction_the_pieces_l4a",
+      "nodeId": "error_correction",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Channel noise: introduces errors into data sent from a source to a receiver.",
+        "Redundancy: extra data that lets receivers check consistency and recover corrupted data.",
+        "Parity bit: extra bit that makes the number of set bits in a group even or odd.",
+        "Forward error correction: adds redundant data so the receiver can recover from a limited number of errors.",
+        "Source: Wikipedia, Error detection and correction. https://en.wikipedia.org/wiki/Error_detection_and_correction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_shannon_model_the_order_l4a",
+      "nodeId": "entity_shannon_model",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Information source: where the original message is produced.",
+        "2. Transmitter: the message is translated into a signal.",
+        "3. Channel: the path between transmitter and receiver.",
+        "4. Receiver: the signal is translated back into the message.",
+        "5. Destination: where the message is delivered.",
+        "Source: Wikipedia, Shannon\u2013Weaver model. https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_shannon_model_the_pieces_l4a",
+      "nodeId": "entity_shannon_model",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Information source: produces the original message.",
+        "Transmitter: translates the message into a signal.",
+        "Channel: carries the signal from the transmitter to the receiver.",
+        "Receiver: translates the signal back into the original message.",
+        "Noise: unintended interference that makes the original message harder to reconstruct.",
+        "Source: Wikipedia, Shannon\u2013Weaver model. https://en.wikipedia.org/wiki/Shannon%E2%80%93Weaver_model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_mutual_info_the_order_l4a",
+      "nodeId": "entity_mutual_info",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Random variables: two random variables to compare.",
+        "2. Entropy: describes the expected amount of information held in a random variable.",
+        "3. Shared information: observing one variable can provide information about the other.",
+        "4. Independence: mutual information is zero when the variables are independent.",
+        "Source: Wikipedia, Mutual information. https://en.wikipedia.org/wiki/Mutual_information Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_mutual_info_the_pieces_l4a",
+      "nodeId": "entity_mutual_info",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Random variables: the two variables whose dependence is measured.",
+        "Entropy: measures the expected amount of information held in a random variable.",
+        "Conditional entropy: entropy of one random variable given another.",
+        "Symmetry: mutual information is unchanged when the two variables are swapped.",
+        "Source: Wikipedia, Mutual information. https://en.wikipedia.org/wiki/Mutual_information Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_channel_capacity_the_order_l4a",
+      "nodeId": "entity_channel_capacity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Communication channel: the channel whose transmission limit is to be found.",
+        "2. Input and output: model the noisy channel by the probability of its output given its input.",
+        "3. Mutual information: measure the dependence between the channel input and output.",
+        "4. Transmission rates: rates below capacity allow reliable transmission.",
+        "Source: Wikipedia, Channel capacity. https://en.wikipedia.org/wiki/Channel_capacity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_channel_capacity_the_pieces_l4a",
+      "nodeId": "entity_channel_capacity",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Communication channel: carries encoded information from an encoder to a decoder.",
+        "Noisy channel: changes or disturbs transmitted sequences.",
+        "Input distribution: distribution that is varied to maximize mutual information.",
+        "Transmission rate: amount of information sent per unit of time.",
+        "Source: Wikipedia, Channel capacity. https://en.wikipedia.org/wiki/Channel_capacity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_databases_the_order_l4a",
+      "nodeId": "entity_databases",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Data: raw facts vs information that has meaning.",
+        "2. Database: related data items for a specific business process or problem.",
+        "3. Data model: describes the structure of the database, operations, and constraints.",
+        "4. Database management system: software defines, creates, uses, and maintains a database.",
+        "Source: OpenStax Introduction to Computer Science, 8.2 Data Management Systems. https://openstax.org/books/introduction-computer-science/pages/8-2-data-management-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_databases_the_pieces_l4a",
+      "nodeId": "entity_databases",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Database: collection of related data items for a specific business process or problem.",
+        "Data model: describes database structure, operations, and constraints.",
+        "Database management system: software used to store, retrieve, edit, and maintain data.",
+        "Data manipulation language: creates, updates, and deletes data.",
+        "Source: OpenStax Introduction to Computer Science, 8.2 Data Management Systems. https://openstax.org/books/introduction-computer-science/pages/8-2-data-management-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_version_control_the_order_l4a",
+      "nodeId": "entity_version_control",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Versions: different versions of computer files are tracked over time.",
+        "2. History: view older versions and restore a previous version.",
+        "3. Working copy: edit a copy of the files outside the revision control system.",
+        "4. Commit: check changes into the repository so that they are recorded.",
+        "5. Branches and merging: separate lines of development that can be combined.",
+        "Source: Wikipedia, Version control. https://en.wikipedia.org/wiki/Version_control Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_version_control_the_pieces_l4a",
+      "nodeId": "entity_version_control",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Repository: stores the versions managed by the revision control system.",
+        "Working copy: copy of files outside revision control that a user can edit.",
+        "Commit: records a set of changes to a file or collection of files.",
+        "Branch: allows a separate version of files to be edited independently.",
+        "Merge: combines changes from different versions.",
+        "Source: Wikipedia, Version control. https://en.wikipedia.org/wiki/Version_control Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_testing_the_order_l4a",
+      "nodeId": "entity_testing",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Testing goals: determine whether software meets its intended objectives.",
+        "2. Test cases: specify inputs and the expected results.",
+        "3. Unit testing: test isolated parts of the software.",
+        "4. Integration testing: test multiple components together.",
+        "5. System testing: test the complete software system.",
+        "Source: Wikipedia, Software testing. https://en.wikipedia.org/wiki/Software_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_testing_the_pieces_l4a",
+      "nodeId": "entity_testing",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Test case: specifies an input and an expected result.",
+        "Unit test: checks the behavior of isolated source code.",
+        "Integration test: checks interactions between combined components.",
+        "System test: checks a complete software system.",
+        "Test automation: uses separate software to control test execution.",
+        "Source: Wikipedia, Software testing. https://en.wikipedia.org/wiki/Software_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_raid_the_order_l4a",
+      "nodeId": "entity_raid",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Disk array: RAID coordinates two or more secondary storage devices.",
+        "2. Levels: RAID configurations by performance, redundancy, and minimum number of drives.",
+        "3. RAID 0: striping distributes data across drives without redundancy.",
+        "4. RAID 1: mirroring writes identical data to two or more drives.",
+        "5. RAID 5: striping is combined with parity distributed among drives.",
+        "Source: Wikipedia, RAID. https://en.wikipedia.org/wiki/RAID Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_raid_the_pieces_l4a",
+      "nodeId": "entity_raid",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Disk array: coordinates multiple secondary storage devices.",
+        "Striping: distributes data across multiple drives.",
+        "Mirroring: writes identical data to two or more drives.",
+        "Parity: provides extra data that can be used to recover data after a drive failure.",
+        "RAID level: defines the roles and relationships of the devices in an array.",
+        "Source: Wikipedia, RAID. https://en.wikipedia.org/wiki/RAID Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_journaling_the_order_l4a",
+      "nodeId": "entity_journaling",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Multiple writes: updating files and directories can require several separate writes.",
+        "2. Interrupted updates: a crash between writes can leave the file system in an invalid state.",
+        "3. Journal: record intended changes before committing them to the main file system.",
+        "4. Recovery: replay completed journal entries after a crash or power failure.",
+        "Source: Wikipedia, Journaling file system. https://en.wikipedia.org/wiki/Journaling_file_system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_journaling_the_pieces_l4a",
+      "nodeId": "entity_journaling",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Journal: data structure that records changes not yet committed.",
+        "Main file system: stores the files and directories to which journaled changes are applied.",
+        "Physical journal: logs an advance copy of every block that will later be written.",
+        "Logical journal: stores only changes to file metadata in the journal.",
+        "Recovery: replays recorded changes after a crash to restore the file system.",
+        "Source: Wikipedia, Journaling file system. https://en.wikipedia.org/wiki/Journaling_file_system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_perceptron_the_order_l4a",
+      "nodeId": "entity_perceptron",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Binary classification: a perceptron produces an output representing true or false.",
+        "2. Inputs: values that the perceptron uses to make a prediction.",
+        "3. Weights and bias: multiply inputs by weights and add a bias.",
+        "4. Learning rule: update weights and bias according to the error.",
+        "Source: OpenStax Principles of Data Science, 7.1 Introduction to Neural Networks. https://openstax.org/books/principles-data-science/pages/7-1-introduction-to-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_perceptron_the_pieces_l4a",
+      "nodeId": "entity_perceptron",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Input: supplies the values used to calculate a prediction.",
+        "Weight: determines the strength of a connection by multiplying an incoming signal.",
+        "Bias: value added to the weighted input.",
+        "Error: difference between the desired output and the predicted output.",
+        "Learning rate: small positive constant controlling how much the weights and bias change.",
+        "Source: OpenStax Principles of Data Science, 7.1 Introduction to Neural Networks. https://openstax.org/books/principles-data-science/pages/7-1-introduction-to-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_backprop_the_order_l4a",
+      "nodeId": "entity_backprop",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Training data: classified data and the corresponding target values.",
+        "2. Forward pass: send input through the network layer by layer.",
+        "3. Loss: measure the difference between predicted output and target values.",
+        "4. Backward pass: propagate the error backward through the network.",
+        "5. Parameter update: adjust weights and biases to reduce error.",
+        "Source: OpenStax Principles of Data Science, 7.2 Backpropagation. https://openstax.org/books/principles-data-science/pages/7-2-backpropagation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_backprop_the_pieces_l4a",
+      "nodeId": "entity_backprop",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Training data: classified examples used to train the network.",
+        "Weights and biases: adjustable parameters changed during training.",
+        "Forward pass: calculates the network's output from its input.",
+        "Loss function: combines predicted output and target values into a measure of error.",
+        "Backward pass: recursively propagates error backward through each layer.",
+        "Source: OpenStax Principles of Data Science, 7.2 Backpropagation. https://openstax.org/books/principles-data-science/pages/7-2-backpropagation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_cnn_the_order_l4a",
+      "nodeId": "entity_cnn",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Grid-like data: structured data such as an image.",
+        "2. Filters: filters detect features such as edges.",
+        "3. Convolutional layer: apply filters to produce feature maps.",
+        "4. Pooling layer: reduce the spatial dimensions of feature maps.",
+        "5. Fully connected layer: use the extracted features for classification or regression.",
+        "Source: OpenStax Principles of Data Science, 7.4 Convolutional Neural Networks. https://openstax.org/books/principles-data-science/pages/7-4-convolutional-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_cnn_the_pieces_l4a",
+      "nodeId": "entity_cnn",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Input image: grid-like data processed by the convolutional neural network.",
+        "Filter: detects structural features or patterns in the input.",
+        "Convolutional layer: applies filters and produces feature maps.",
+        "Pooling layer: reduces spatial dimensions while retaining important information.",
+        "Fully connected layer: connects every neuron in one layer to every neuron in the next.",
+        "Source: OpenStax Principles of Data Science, 7.4 Convolutional Neural Networks. https://openstax.org/books/principles-data-science/pages/7-4-convolutional-neural-networks Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_rnn_the_order_l4a",
+      "nodeId": "entity_rnn",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Sequential data: data such as text, speech, or time series, where order matters.",
+        "2. Feedback connections: the output of one time step is fed back as input at the next time step.",
+        "3. Hidden state: the network updates its memory using the current input and previous hidden state.",
+        "4. Gated networks: long short-term memory networks and gated recurrent units.",
+        "Source: Wikipedia, Recurrent neural network. https://en.wikipedia.org/wiki/Recurrent_neural_network Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_rnn_the_pieces_l4a",
+      "nodeId": "entity_rnn",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Sequence: ordered input such as text, speech, or a time series.",
+        "Recurrent unit: basic building block that maintains and updates a hidden state.",
+        "Hidden state: memory updated at each time step.",
+        "Backpropagation through time: standard method for propagating errors when training a recurrent network.",
+        "Long short-term memory: recurrent architecture designed to handle long-term dependencies.",
+        "Source: Wikipedia, Recurrent neural network. https://en.wikipedia.org/wiki/Recurrent_neural_network Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_transformers_the_order_l4a",
+      "nodeId": "entity_transformers",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Tokenization: convert input text into a sequence of token identifiers.",
+        "2. Embedding: convert each token identifier into a vector.",
+        "3. Positional encoding: add information about token position or order.",
+        "4. Self-attention: each token uses information from other tokens in the context.",
+        "5. Encoder and decoder: the original encoder\u2013decoder architecture.",
+        "Source: Wikipedia, Transformer (deep learning). https://en.wikipedia.org/wiki/Transformer_(deep_learning) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_transformers_the_pieces_l4a",
+      "nodeId": "entity_transformers",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Token: element of an input sequence represented by an identifier.",
+        "Embedding layer: converts token identifiers into vectors.",
+        "Positional encoding: supplies information about token position or order.",
+        "Self-attention: lets each token incorporate information from other tokens in its context.",
+        "Encoder: processes all input tokens together through successive layers.",
+        "Decoder: processes output tokens using masked self-attention and cross-attention.",
+        "Source: Wikipedia, Transformer (deep learning). https://en.wikipedia.org/wiki/Transformer_(deep_learning) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_protons_the_order_l4b",
+      "nodeId": "entity_protons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Location: protons are in the small nucleus at the center of an atom.",
+        "2. Charge and mass: protons are positively charged and much heavier than electrons.",
+        "3. Atomic number: count the protons in a nucleus to identify the element.",
+        "4. Neutral atoms: compare the number of protons with the number of electrons.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_protons_the_pieces_l4b",
+      "nodeId": "entity_protons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Proton: positively charged particle found in an atomic nucleus.",
+        "Nucleus: holds the protons and neutrons and contains most of an atom's mass.",
+        "Atomic number: gives the number of protons, which determines the identity of an element.",
+        "Mass number: gives the total number of protons and neutrons in an atom.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_neutrons_the_order_l4b",
+      "nodeId": "entity_neutrons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Location: neutrons are together with protons in an atomic nucleus.",
+        "2. Charge and mass: neutrons have no electric charge and are slightly heavier than protons.",
+        "3. Mass number: add protons and neutrons to find an atom's mass number.",
+        "4. Isotopes: atoms of the same element that contain different numbers of neutrons.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_neutrons_the_pieces_l4b",
+      "nodeId": "entity_neutrons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Neutron: uncharged particle in the nucleus that contributes to an atom's mass.",
+        "Proton: positively charged nuclear particle whose number identifies the element.",
+        "Mass number: sum of the numbers of protons and neutrons.",
+        "Isotope: one of the forms of an element distinguished by its number of neutrons.",
+        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_electrons_the_order_l4b",
+      "nodeId": "entity_electrons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Discrete energies: electrons in an atom can occupy only certain energy levels.",
+        "2. Atomic orbitals: an electron is described by the probability of finding it in different regions around the nucleus.",
+        "3. Quantum numbers: three quantum numbers define an orbital and a fourth describes electron spin.",
+        "4. Pauli exclusion principle: no two electrons in the same atom can have the same four quantum numbers.",
+        "Source: OpenStax Chemistry 2e, 6.3 Development of Quantum Theory. https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_electrons_the_pieces_l4b",
+      "nodeId": "entity_electrons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Energy level: one of the discrete energies an electron can have in an atom.",
+        "Atomic orbital: region of an atom in which an electron is most likely to reside.",
+        "Principal quantum number: defines the location of an electron's energy level.",
+        "Spin: intrinsic property of an electron described by its fourth quantum number.",
+        "Source: OpenStax Chemistry 2e, 6.3 Development of Quantum Theory. https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_nanomaterials_the_order_l4b",
+      "nodeId": "entity_nanomaterials",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Nanoscale: materials with at least one dimension between 1 and 100 nanometers.",
+        "2. Definition: discrete nano-objects vs materials with internal or surface structure at the nanoscale.",
+        "3. Distinctive properties: nanoscale structure can change optical, electronic, thermal, or mechanical behavior.",
+        "4. Methods: top-down (break larger materials) and bottom-up (assemble atoms or molecules).",
+        "Source: Wikipedia, Nanomaterials. https://en.wikipedia.org/wiki/Nanomaterials Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_nanomaterials_the_pieces_l4b",
+      "nodeId": "entity_nanomaterials",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Nanoscale: length range of approximately 1 to 100 nanometers.",
+        "Nano-object: discrete piece of material with an external dimension at the nanoscale.",
+        "Nanostructured material: material with internal or surface structure at the nanoscale.",
+        "Top-down method: uses force to break bulk material into nanoparticles.",
+        "Bottom-up method: assembles atoms or molecules into nanostructured arrays.",
+        "Source: Wikipedia, Nanomaterials. https://en.wikipedia.org/wiki/Nanomaterials Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_nanofabrication_the_order_l4b",
+      "nodeId": "entity_nanofabrication",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Nanoscale: the range between 1 and 100 nanometers in which structures are to be made.",
+        "2. Bottom-up fabrication: arrange smaller components into more complex structures.",
+        "3. Top-down fabrication: use lithography to reduce a bulk material to a nanoscale pattern.",
+        "4. Observation and manipulation: scanning probe microscopes observe and move nanoscale structures.",
+        "Source: Wikipedia, Nanotechnology. https://en.wikipedia.org/wiki/Nanotechnology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_nanofabrication_the_pieces_l4b",
+      "nodeId": "entity_nanofabrication",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Bottom-up approach: builds complex structures from smaller components.",
+        "Top-down approach: creates smaller devices using larger tools or by reducing larger materials.",
+        "Molecular self-assembly: uses interactions between molecules to form organized structures.",
+        "Lithography: creates nanoscale patterns in a bulk material.",
+        "Scanning probe microscope: observes nanoscale surfaces and can manipulate nanostructures.",
+        "Source: Wikipedia, Nanotechnology. https://en.wikipedia.org/wiki/Nanotechnology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_alloys_mat_the_order_l4b",
+      "nodeId": "entity_alloys_mat",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Definition: metals are mixed with other elements to form alloys.",
+        "2. Composition: the amounts of the constituent elements, usually as mass percentages.",
+        "3. Substitutional alloys: atoms of one element replace some atoms of another.",
+        "4. Interstitial alloys: smaller atoms fit into spaces between atoms of the base metal.",
+        "5. Properties: alloying changes strength, hardness, or resistance to corrosion.",
+        "Source: Wikipedia, Alloy. https://en.wikipedia.org/wiki/Alloy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_alloys_mat_the_pieces_l4b",
+      "nodeId": "entity_alloys_mat",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Base metal: main metal into which other elements are mixed.",
+        "Substitutional alloy: forms when atoms of one element replace atoms of another element.",
+        "Interstitial alloy: forms when smaller atoms occupy spaces between the atoms of the base metal.",
+        "Solid solution: homogeneous alloy consisting of a single phase.",
+        "Alloying element: additional element that changes properties such as strength or corrosion resistance.",
+        "Source: Wikipedia, Alloy. https://en.wikipedia.org/wiki/Alloy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_bec_the_order_l4b",
+      "nodeId": "entity_bec",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Bosons: a dilute gas of bosons.",
+        "2. Cooling: cool the gas using methods such as laser cooling followed by evaporative cooling.",
+        "3. Critical temperature: the temperature below which condensation occurs.",
+        "4. Ground state: a large fraction of the bosons occupy the lowest quantum state.",
+        "Source: Wikipedia, Bose\u2013Einstein condensate. https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_bec_the_pieces_l4b",
+      "nodeId": "entity_bec",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Boson: type of particle that forms a Bose\u2013Einstein condensate when a dilute gas is sufficiently cooled.",
+        "Laser cooling: precools many atomic gases before their final cooling.",
+        "Critical temperature: temperature below which Bose\u2013Einstein condensation occurs.",
+        "Ground state: lowest quantum state, occupied by a large fraction of the condensed bosons.",
+        "Source: Wikipedia, Bose\u2013Einstein condensate. https://en.wikipedia.org/wiki/Bose%E2%80%93Einstein_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_superfluids_the_order_l4b",
+      "nodeId": "entity_superfluids",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Zero viscosity: a superfluid can flow without losing kinetic energy.",
+        "2. Liquid helium: cooling helium to very low temperatures produces a superfluid.",
+        "3. Vortices: stirring a superfluid creates vortices that continue rotating.",
+        "4. Helium isotopes: superfluidity in helium-4 and helium-3.",
+        "Source: Wikipedia, Superfluidity. https://en.wikipedia.org/wiki/Superfluidity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_superfluids_the_pieces_l4b",
+      "nodeId": "entity_superfluids",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Viscosity: property that is zero in a superfluid, allowing flow without loss of kinetic energy.",
+        "Helium-4: isotope of helium in which superfluidity was discovered.",
+        "Helium-3: another isotope of helium that can become a superfluid at cryogenic temperatures.",
+        "Vortex: rotating structure that continues to rotate in a stirred superfluid.",
+        "Source: Wikipedia, Superfluidity. https://en.wikipedia.org/wiki/Superfluidity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_qgp_the_order_l4b",
+      "nodeId": "entity_qgp",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Normal matter: quarks confined within particles such as protons and neutrons.",
+        "2. Deconfinement: quarks and gluons cease to be confined at sufficiently high energy densities.",
+        "3. Early universe: scientists study this plasma to understand matter shortly after the Big Bang.",
+        "4. Laboratory production: create the plasma by colliding atomic nuclei at very high speeds.",
+        "Source: Wikipedia, Quark\u2013gluon plasma. https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_qgp_the_pieces_l4b",
+      "nodeId": "entity_qgp",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Quark: particle normally confined in hadrons but deconfined in quark\u2013gluon plasma.",
+        "Gluon: particle that interacts with quarks in the plasma.",
+        "Energy density: determines whether matter is extreme enough to form quark\u2013gluon plasma.",
+        "Heavy-ion collision: creates quark\u2013gluon plasma by colliding large atomic nuclei at high energy.",
+        "Source: Wikipedia, Quark\u2013gluon plasma. https://en.wikipedia.org/wiki/Quark%E2%80%93gluon_plasma Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_superconductivity_the_order_l4b",
+      "nodeId": "entity_superconductivity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Resistance: the resistance of an ordinary metal changes as it cools.",
+        "2. Critical temperature: resistance drops to zero below a material's critical temperature.",
+        "3. Meissner effect: superconductors exclude magnetic fields.",
+        "4. Types: Type I and Type II superconductors and their critical magnetic fields.",
+        "Source: OpenStax University Physics Volume 2, 9.6 Superconductors. https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_superconductivity_the_pieces_l4b",
+      "nodeId": "entity_superconductivity",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Critical temperature: temperature below which a material becomes superconducting.",
+        "Persistent current: electric current that continues through a superconductor without an applied voltage.",
+        "Meissner effect: exclusion of magnetic fields from a superconductor.",
+        "Cooper pair: pair of electrons described by the BCS theory of superconductivity.",
+        "Source: OpenStax University Physics Volume 2, 9.6 Superconductors. https://openstax.org/books/university-physics-volume-2/pages/9-6-superconductors Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_degenerate_matter_the_order_l4b",
+      "nodeId": "entity_degenerate_matter",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Stellar core: a star's core contracts once nuclear reactions stop.",
+        "2. Electron degeneracy: degenerate electrons support the core against gravity, as in a white dwarf.",
+        "3. Neutron formation: extreme density forces electrons to combine with protons to form neutrons.",
+        "4. Neutron degeneracy: neutrons provide stronger resistance to further compression and can form a neutron star.",
+        "Source: OpenStax Astronomy 2e, 23.2 Evolution of Massive Stars: An Explosive Finish. https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_degenerate_matter_the_pieces_l4b",
+      "nodeId": "entity_degenerate_matter",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Degenerate electrons: electrons that resist being crowded together and support a dense stellar core.",
+        "White dwarf: compact stellar object supported by degenerate electrons.",
+        "Degenerate neutrons: neutrons that strongly resist compression and exert more force than degenerate electrons.",
+        "Neutron star: dense remnant composed mainly of neutrons.",
+        "Source: OpenStax Astronomy 2e, 23.2 Evolution of Massive Stars: An Explosive Finish. https://openstax.org/books/astronomy-2e/pages/23-2-evolution-of-massive-stars-an-explosive-finish Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_fermionic_condensates_the_order_l4b",
+      "nodeId": "entity_fermionic_condensates",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Fermions: particles called fermions compared with bosons.",
+        "2. Exclusion principle: fermions cannot occupy the same quantum state as one another.",
+        "3. Pairing: fermions can form pairs known as Cooper pairs.",
+        "4. Condensation: cool the system enough for paired fermions to form a condensate.",
+        "Source: Wikipedia, Fermionic condensate. https://en.wikipedia.org/wiki/Fermionic_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_fermionic_condensates_the_pieces_l4b",
+      "nodeId": "entity_fermionic_condensates",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Fermion: particle subject to the Pauli exclusion principle.",
+        "Cooper pair: bound pair of fermions that allows condensation.",
+        "Superfluid phase: state in which the condensate can flow at high velocities without dissipating energy.",
+        "Helium-3: fermionic isotope of helium that can form a superfluid at low temperatures.",
+        "Source: Wikipedia, Fermionic condensate. https://en.wikipedia.org/wiki/Fermionic_condensate Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_time_crystals_the_order_l4b",
+      "nodeId": "entity_time_crystals",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Ordinary crystals: structures that repeat periodically in space.",
+        "2. Time-translation symmetry: physical laws do not change when time is shifted.",
+        "3. Time crystals: quantum properties can repeat over time.",
+        "4. Discrete time crystals: periodically driven systems that respond at a fraction of the driving frequency.",
+        "Source: Wikipedia, Time crystal. https://en.wikipedia.org/wiki/Time_crystal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_time_crystals_the_pieces_l4b",
+      "nodeId": "entity_time_crystals",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Conventional crystal: material whose structure repeats periodically in space.",
+        "Time-translation symmetry: invariance of physical laws under shifts in time.",
+        "Periodic driving: repeated external influence applied to a discrete time crystal.",
+        "Discrete time crystal: driven system that oscillates with a period that is a multiple of the driving period.",
+        "Source: Wikipedia, Time crystal. https://en.wikipedia.org/wiki/Time_crystal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_supersolids_the_order_l4b",
+      "nodeId": "entity_supersolids",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Spatial order: a solid, whose particles form an ordered structure.",
+        "2. Superfluidity: a superfluid flows with zero viscosity.",
+        "3. Combined behavior: a supersolid is a material with both properties.",
+        "4. Ultracold gases: Bose\u2013Einstein condensates formed supersolid patterns.",
+        "Source: Wikipedia, Supersolid. https://en.wikipedia.org/wiki/Supersolid Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_supersolids_the_pieces_l4b",
+      "nodeId": "entity_supersolids",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Solid structure: spatially ordered arrangement of particles.",
+        "Superfluidity: allows the material to flow with zero viscosity.",
+        "Bose\u2013Einstein condensate: ultracold state used in experiments that produced supersolids.",
+        "Dipolar interaction: interaction between atoms that can produce supersolid order without an external lattice.",
+        "Source: Wikipedia, Supersolid. https://en.wikipedia.org/wiki/Supersolid Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_alkali_metals_the_order_l4b",
+      "nodeId": "entity_alkali_metals",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Group 1: the alkali metals, from lithium through francium.",
+        "2. Outer electron: each alkali metal has one electron in its outermost s orbital.",
+        "3. Positive ions: these metals lose that electron to form +1 ions.",
+        "4. Reactivity: reactivity increases down the group as the outer electron becomes easier to remove.",
+        "Source: Wikipedia, Alkali metal. https://en.wikipedia.org/wiki/Alkali_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_alkali_metals_the_pieces_l4b",
+      "nodeId": "entity_alkali_metals",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Group 1: column of the periodic table containing hydrogen and the alkali metals.",
+        "Valence electron: single outer electron that an alkali metal readily loses.",
+        "Cation: positively charged ion formed when an alkali metal loses its outer electron.",
+        "Ionization energy: energy associated with removing an electron; it decreases down the group.",
+        "Source: Wikipedia, Alkali metal. https://en.wikipedia.org/wiki/Alkali_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_alkaline_earth_metals_the_order_l4b",
+      "nodeId": "entity_alkaline_earth_metals",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Group 2: beryllium, magnesium, calcium, strontium, barium, and radium.",
+        "2. Outer electrons: these elements have two electrons in their outer s orbital.",
+        "3. Positive ions: they lose both outer electrons to form +2 ions.",
+        "4. Comparison: alkaline earth metals are generally less reactive than alkali metals.",
+        "Source: Wikipedia, Alkaline earth metal. https://en.wikipedia.org/wiki/Alkaline_earth_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_alkaline_earth_metals_the_pieces_l4b",
+      "nodeId": "entity_alkaline_earth_metals",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Group 2: column of the periodic table containing the six alkaline earth metals.",
+        "Outer s orbital: holds two electrons in an alkaline earth metal atom.",
+        "Cation: +2 ion formed when an alkaline earth metal loses two electrons.",
+        "Radium: radioactive alkaline earth metal whose chemistry is less well established.",
+        "Source: Wikipedia, Alkaline earth metal. https://en.wikipedia.org/wiki/Alkaline_earth_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_transition_metals_the_order_l4b",
+      "nodeId": "entity_transition_metals",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Position: the transition metals in the d-block, between groups 3 and 12.",
+        "2. Definitions: the broad d-block definition vs the definition based on partially filled d subshells.",
+        "3. Physical properties: electrical and thermal conductivity and the hardness of most transition metals.",
+        "4. Oxidation states: many transition metals form compounds in several oxidation states.",
+        "Source: Wikipedia, Transition metal. https://en.wikipedia.org/wiki/Transition_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_transition_metals_the_pieces_l4b",
+      "nodeId": "entity_transition_metals",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "d-block: region of the periodic table containing the transition metals.",
+        "d subshell: electron subshell whose partial filling is used to define transition metals.",
+        "Oxidation state: chemical state; most transition metals form compounds in two or more different oxidation states.",
+        "Coordination complex: compound formed when a transition metal binds to ligands, often with visible color.",
+        "Source: Wikipedia, Transition metal. https://en.wikipedia.org/wiki/Transition_metal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_lanthanides_the_order_l4b",
+      "nodeId": "entity_lanthanides",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Position: the lanthanides, from lanthanum through lutetium.",
+        "2. f orbitals: most of the series corresponds to filling the 4f orbitals.",
+        "3. Trivalent ions: all lanthanides form +3 ions.",
+        "4. Ionic size: the radius of the +3 ions decreases from lanthanum to lutetium.",
+        "Source: Wikipedia, Lanthanide. https://en.wikipedia.org/wiki/Lanthanide Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_lanthanides_the_pieces_l4b",
+      "nodeId": "entity_lanthanides",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Lanthanide series: fifteen metallic elements from lanthanum through lutetium.",
+        "4f orbital: orbital that fills across most of the lanthanide series.",
+        "Trivalent cation: +3 ion formed by every lanthanide element.",
+        "Ionic radius: size of an ion, which steadily decreases across the lanthanide +3 ions.",
+        "Source: Wikipedia, Lanthanide. https://en.wikipedia.org/wiki/Lanthanide Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_actinides_the_order_l4b",
+      "nodeId": "entity_actinides",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Position: the actinides, beginning with actinium and usually ending with lawrencium.",
+        "2. 5f orbitals: the series mostly corresponds to filling the 5f orbitals.",
+        "3. Radioactivity: every actinide is radioactive and releases energy through radioactive decay.",
+        "4. Occurrence: naturally occurring thorium and uranium vs actinides produced synthetically.",
+        "Source: Wikipedia, Actinide. https://en.wikipedia.org/wiki/Actinide Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_actinides_the_pieces_l4b",
+      "nodeId": "entity_actinides",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Actinium: first element of the actinide series, which gives the series its name.",
+        "5f orbital: orbital whose filling characterizes most actinides.",
+        "Uranium and thorium: naturally occurring actinides with relatively long half-lives.",
+        "Plutonium: synthetically produced actinide used in nuclear reactors.",
+        "Source: Wikipedia, Actinide. https://en.wikipedia.org/wiki/Actinide Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_halogens_the_order_l4b",
+      "nodeId": "entity_halogens",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Group 17: fluorine, chlorine, bromine, iodine, astatine, and tennessine.",
+        "2. Valence electrons: halogens have seven electrons in their outer energy level.",
+        "3. Gaining electrons: halogens gain an electron by reacting with other elements to satisfy the octet rule.",
+        "4. Salts: halogens are called salt formers, using reactions with metals as examples.",
+        "Source: Wikipedia, Halogen. https://en.wikipedia.org/wiki/Halogen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_halogens_the_pieces_l4b",
+      "nodeId": "entity_halogens",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Group 17: column of the periodic table containing the halogens.",
+        "Valence electron: one of the seven outer electrons of a halogen.",
+        "Diatomic molecule: molecule of two identical atoms formed by the stable halogen elements.",
+        "Salt: compound produced when a halogen reacts with a metal.",
+        "Source: Wikipedia, Halogen. https://en.wikipedia.org/wiki/Halogen Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_noble_gases_the_order_l4b",
+      "nodeId": "entity_noble_gases",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Group 18: helium, neon, argon, krypton, xenon, and radon.",
+        "2. Physical state: these elements are colorless, odorless gases made of single atoms under standard conditions.",
+        "3. Outer shells: full valence shells explain their low chemical reactivity.",
+        "4. Exceptions to inertness: compounds formed by some noble gases, particularly xenon.",
+        "Source: Wikipedia, Noble gas. https://en.wikipedia.org/wiki/Noble_gas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_noble_gases_the_pieces_l4b",
+      "nodeId": "entity_noble_gases",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Group 18: column of the periodic table containing the noble gases.",
+        "Monatomic gas: gas consisting of separate individual atoms.",
+        "Valence shell: outer electron shell, which is full in a noble gas atom.",
+        "Noble gas compound: compound formed by a noble gas, most commonly xenon.",
+        "Source: Wikipedia, Noble gas. https://en.wikipedia.org/wiki/Noble_gas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_metalloids_the_order_l4b",
+      "nodeId": "entity_metalloids",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Classes of elements: metals, nonmetals, and elements with intermediate properties.",
+        "2. Location: metalloids in a diagonal region between metals and nonmetals.",
+        "3. Common metalloids: boron, silicon, germanium, arsenic, antimony, and tellurium.",
+        "4. Semiconductors: metalloids and their compounds are used in electronic devices.",
+        "Source: Wikipedia, Metalloid. https://en.wikipedia.org/wiki/Metalloid Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_metalloids_the_pieces_l4b",
+      "nodeId": "entity_metalloids",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Metal: class of elements; metalloids share some of its properties.",
+        "Nonmetal: class of elements; metalloids also share some of its properties.",
+        "Metalloid: element with a mixture of metallic and nonmetallic properties.",
+        "Semiconductor: material used in electronic components, often containing metalloids or their compounds.",
+        "Source: Wikipedia, Metalloid. https://en.wikipedia.org/wiki/Metalloid Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_superheavy_elements_the_order_l4b",
+      "nodeId": "entity_superheavy_elements",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Definition: superheavy elements, beginning at atomic number 104 after lawrencium.",
+        "2. Synthesis: these elements have only been produced synthetically in laboratories.",
+        "3. Radioactivity: superheavy elements are radioactive and cannot be collected as macroscopic samples.",
+        "4. Island of stability: predictions that certain superheavy nuclei may resist decay longer.",
+        "Source: Wikipedia, Superheavy element. https://en.wikipedia.org/wiki/Superheavy_element Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_superheavy_elements_the_pieces_l4b",
+      "nodeId": "entity_superheavy_elements",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Transactinide: another name for an element with atomic number 104 or higher.",
+        "Nuclear fusion: joins two nuclei and may produce a heavier element.",
+        "Relativistic effects: alter electron orbitals and influence the chemistry of superheavy elements.",
+        "Island of stability: predicted region where some superheavy nuclei are more stable against spontaneous fission.",
+        "Source: Wikipedia, Superheavy element. https://en.wikipedia.org/wiki/Superheavy_element Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_ionic_the_order_l4b",
+      "nodeId": "entity_ionic",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Ions: atoms or molecules with an electric charge.",
+        "2. Cations and anions: atoms lose electrons to form cations or gain electrons to form anions.",
+        "3. Ionic bond: the electrostatic attraction between positive and negative ions.",
+        "4. Crystal lattice: ions arrange themselves so that each attracts surrounding oppositely charged ions.",
+        "Source: OpenStax Chemistry 2e, 7.1 Ionic Bonding. https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_ionic_the_pieces_l4b",
+      "nodeId": "entity_ionic",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Cation: positive ion formed when a neutral atom loses electrons.",
+        "Anion: negative ion formed when a neutral atom gains electrons.",
+        "Ionic bond: electrostatic attraction between oppositely charged ions.",
+        "Crystal structure: regular arrangement of ions held together by attractions in all directions.",
+        "Source: OpenStax Chemistry 2e, 7.1 Ionic Bonding. https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_covalent_the_order_l4b",
+      "nodeId": "entity_covalent",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Atoms with similar attraction: atoms that have similar tendencies to attract electrons.",
+        "2. Overlapping orbitals: atomic orbitals overlap as two atoms approach.",
+        "3. Shared electrons: shared electrons interact with both nuclei and form a covalent bond.",
+        "4. Electronegativity: each atom's tendency to attract electrons is used to assess bond polarity.",
+        "Source: OpenStax Chemistry 2e, 7.2 Covalent Bonding. https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_covalent_the_pieces_l4b",
+      "nodeId": "entity_covalent",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Covalent bond: bond formed when atoms share electrons.",
+        "Bonding electrons: shared electrons that interact with both atomic nuclei.",
+        "Pure covalent bond: covalent bond in which electrons are shared equally.",
+        "Polar covalent bond: covalent bond in which electrons are shared unequally, creating partial charges.",
+        "Source: OpenStax Chemistry 2e, 7.2 Covalent Bonding. https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_metallic_bond_the_order_l4c",
+      "nodeId": "entity_metallic_bond",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Metal ions: metal atoms contribute their valence electrons, leaving positively charged ions.",
+        "2. Delocalized electrons: these electrons are shared across the metal rather than belonging to one atom.",
+        "3. Attraction: metallic bonding is the attraction between positive metal ions and delocalized electrons.",
+        "4. Conductivity: mobile electrons allow metals to conduct electricity.",
+        "Source: Wikipedia, Metallic bonding. https://en.wikipedia.org/wiki/Metallic_bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_metallic_bond_the_pieces_l4c",
+      "nodeId": "entity_metallic_bond",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Metal ion: positively charged ion formed when a metal atom gives up its valence electrons.",
+        "Delocalized electrons: electrons shared across the metal that carry electric current.",
+        "Electrostatic attraction: holds positive metal ions and delocalized electrons together in a metallic bond.",
+        "Metallic bonding: gives metals their characteristic electrical conductivity, malleability, and ductility.",
+        "Source: Wikipedia, Metallic bonding. https://en.wikipedia.org/wiki/Metallic_bonding Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_intermolecular_forces_the_order_l4c",
+      "nodeId": "entity_intermolecular_forces",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Between molecules: attractions between molecules vs bonds within a molecule.",
+        "2. Dispersion forces: temporary and induced dipoles create London dispersion forces.",
+        "3. Dipole\u2013dipole attractions: the positive end of one polar molecule attracts the negative end of another.",
+        "4. Hydrogen bonding: a particularly strong attraction between polar molecules.",
+        "Source: OpenStax Chemistry 2e, 10.1 Intermolecular Forces. https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_intermolecular_forces_the_pieces_l4c",
+      "nodeId": "entity_intermolecular_forces",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Intermolecular force: attraction between molecules that can cause gases to form liquids or solids.",
+        "London dispersion force: attraction caused by temporary and induced dipoles.",
+        "Dipole\u2013dipole attraction: attraction between permanent dipoles of polar molecules.",
+        "Hydrogen bond: strong intermolecular attraction that is still much weaker than a covalent bond.",
+        "Source: OpenStax Chemistry 2e, 10.1 Intermolecular Forces. https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_molecular_geometry_the_order_l4c",
+      "nodeId": "entity_molecular_geometry",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Lewis structure: draw the Lewis structure to identify bonds and lone electron pairs.",
+        "2. Electron regions: count the regions of electron density around the central atom.",
+        "3. Electron-pair geometry: the arrangement of all electron regions, including lone pairs.",
+        "4. Molecular structure: the arrangement of the atoms themselves.",
+        "Source: OpenStax Chemistry 2e, 7.6 Molecular Structure and Polarity. https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_molecular_geometry_the_pieces_l4c",
+      "nodeId": "entity_molecular_geometry",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Central atom: atom around which bonds and lone pairs are examined.",
+        "Lewis structure: shows the bonds and lone electron pairs needed to predict molecular shape.",
+        "Electron-pair geometry: arrangement of all electron-density regions around a central atom.",
+        "Molecular structure: three-dimensional arrangement of the atoms in a molecule.",
+        "Source: OpenStax Chemistry 2e, 7.6 Molecular Structure and Polarity. https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_charged_leptons_the_order_l4c",
+      "nodeId": "entity_charged_leptons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Leptons: leptons do not feel the strong force.",
+        "2. Electron: the lightest charged lepton.",
+        "3. Muon: much heavier than the electron.",
+        "4. Tau: even heavier than the muon.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_charged_leptons_the_pieces_l4c",
+      "nodeId": "entity_charged_leptons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Electron: lightest charged lepton.",
+        "Muon: negatively charged lepton much heavier than the electron.",
+        "Tau: charged lepton heavier than the muon.",
+        "Neutrino: neutral lepton paired with the electron, muon, or tau.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_neutrinos_the_order_l4c",
+      "nodeId": "entity_neutrinos",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Basic properties: neutrinos are electrically neutral elementary particles with very small masses.",
+        "2. Flavors: electron, muon, and tau neutrinos.",
+        "3. Interactions: neutrinos interact through the weak interaction and gravity.",
+        "4. Oscillation: neutrinos can change from one flavor to another as they travel.",
+        "Source: Wikipedia, Neutrino. https://en.wikipedia.org/wiki/Neutrino Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_neutrinos_the_pieces_l4c",
+      "nodeId": "entity_neutrinos",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Neutrino: electrically neutral particle that interacts only through the weak interaction and gravity.",
+        "Electron neutrino: neutrino flavor associated with the electron.",
+        "Muon neutrino: neutrino flavor associated with the muon.",
+        "Neutrino oscillation: change in the mixture of neutrino flavors as a neutrino travels.",
+        "Source: Wikipedia, Neutrino. https://en.wikipedia.org/wiki/Neutrino Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_gauge_bosons_the_order_l4c",
+      "nodeId": "entity_gauge_bosons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Standard Model: particle interactions are described by exchanging force-carrying bosons.",
+        "2. Photon: exchanging photons transmits the electromagnetic force.",
+        "3. W and Z bosons: these particles carry the weak nuclear force.",
+        "4. Gluon: quarks exchange gluons in the strong interaction.",
+        "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_gauge_bosons_the_pieces_l4c",
+      "nodeId": "entity_gauge_bosons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Force carrier: boson exchanged between particles to transmit an interaction.",
+        "Photon: carries the electromagnetic force.",
+        "W and Z bosons: carry the weak nuclear force.",
+        "Gluon: carries the strong interaction between quarks.",
+        "Source: OpenStax University Physics Volume 3, 11.5 The Standard Model. https://openstax.org/books/university-physics-volume-3/pages/11-5-the-standard-model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_higgs_boson_the_order_l4c",
+      "nodeId": "entity_higgs_boson",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Question of mass: why some elementary particles have mass.",
+        "2. Higgs mechanism: a mechanism by which particles acquire mass.",
+        "3. Higgs field: the Higgs field has a nonzero value throughout space.",
+        "4. Higgs boson: a quantum excitation of the Higgs field.",
+        "Source: Wikipedia, Higgs boson. https://en.wikipedia.org/wiki/Higgs_boson Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_higgs_boson_the_pieces_l4c",
+      "nodeId": "entity_higgs_boson",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Higgs field: field present throughout space whose interactions give mass to elementary particles.",
+        "Higgs mechanism: process through which elementary particles acquire mass from the Higgs field.",
+        "Higgs boson: particle produced by a quantum excitation of the Higgs field.",
+        "Large Hadron Collider: particle accelerator where experiments discovered the Higgs boson.",
+        "Source: Wikipedia, Higgs boson. https://en.wikipedia.org/wiki/Higgs_boson Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_hydrocarbons_the_order_l4c",
+      "nodeId": "entity_hydrocarbons",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Definition: hydrocarbons are organic compounds containing only carbon and hydrogen.",
+        "2. Alkanes: saturated hydrocarbons with only single bonds between carbon atoms.",
+        "3. Alkenes and alkynes: unsaturated hydrocarbons with double or triple bonds.",
+        "4. Aromatic hydrocarbons: compounds such as benzene.",
+        "Source: OpenStax Chemistry 2e, 20.1 Hydrocarbons. https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_hydrocarbons_the_pieces_l4c",
+      "nodeId": "entity_hydrocarbons",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Hydrocarbon: compound composed only of carbon and hydrogen.",
+        "Alkane: saturated hydrocarbon containing only single bonds between carbon atoms.",
+        "Alkene: unsaturated hydrocarbon containing at least one carbon\u2013carbon double bond.",
+        "Aromatic hydrocarbon: hydrocarbon with an aromatic ring structure, such as benzene.",
+        "Source: OpenStax Chemistry 2e, 20.1 Hydrocarbons. https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_functional_groups_the_order_l4c",
+      "nodeId": "entity_functional_groups",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Definition: a functional group is a part of a molecule responsible for characteristic chemical reactions.",
+        "2. Common behavior: the same functional group tends to undergo similar reactions in different molecules.",
+        "3. Oxygen groups: groups containing oxygen, such as alcohols and carbonyl compounds.",
+        "4. Nitrogen and sulfur: functional groups containing nitrogen or sulfur.",
+        "Source: Wikipedia, Functional group. https://en.wikipedia.org/wiki/Functional_group Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_functional_groups_the_pieces_l4c",
+      "nodeId": "entity_functional_groups",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Functional group: part of a molecule that causes its characteristic chemical reactions.",
+        "Hydrocarbyl group: functional group containing only carbon and hydrogen.",
+        "Alcohol group: oxygen-containing functional group.",
+        "Carbonyl group: oxygen-containing functional group whose electron-withdrawing behavior affects a compound's reactivity.",
+        "Source: Wikipedia, Functional group. https://en.wikipedia.org/wiki/Functional_group Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_radioactive_decay_the_order_l4c",
+      "nodeId": "entity_radioactive_decay",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Unstable nuclei: a radioactive parent nuclide that changes into a daughter nuclide.",
+        "2. Alpha decay: emitting an alpha particle removes two protons and two neutrons.",
+        "3. Beta decay: a neutron can change into a proton while emitting a beta particle.",
+        "4. Half-life: each radioactive nuclide has a characteristic half-life.",
+        "Source: OpenStax Chemistry 2e, 21.3 Radioactive Decay. https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_radioactive_decay_the_pieces_l4c",
+      "nodeId": "entity_radioactive_decay",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Parent nuclide: original radioactive nucleus that undergoes decay.",
+        "Daughter nuclide: nucleus produced by radioactive decay.",
+        "Alpha particle: particle consisting of two protons and two neutrons.",
+        "Half-life: time required for half of a quantity of a radioactive nuclide to decay.",
+        "Source: OpenStax Chemistry 2e, 21.3 Radioactive Decay. https://openstax.org/books/chemistry-2e/pages/21-3-radioactive-decay Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_chemical_kinetics_the_order_l4c",
+      "nodeId": "entity_chemical_kinetics",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Reaction rate: the change in the amount of reactant or product per unit time.",
+        "2. Measurement: track a property that reflects the amount of a reactant or product over time.",
+        "3. Average rate: the average rate over a time interval.",
+        "4. Instantaneous rate: the rate at a specific moment.",
+        "Source: OpenStax Chemistry 2e, 12.1 Chemical Reaction Rates. https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_chemical_kinetics_the_pieces_l4c",
+      "nodeId": "entity_chemical_kinetics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Reactant: substance consumed during a reaction.",
+        "Product: substance produced during a reaction.",
+        "Reaction rate: change in the amount of a reactant or product per unit time.",
+        "Instantaneous rate: reaction rate at a specific moment.",
+        "Source: OpenStax Chemistry 2e, 12.1 Chemical Reaction Rates. https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_electrochemistry_the_order_l4c",
+      "nodeId": "entity_electrochemistry",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Spontaneous redox: a spontaneous reaction that transfers electrons.",
+        "2. Half-cells: separate the oxidation and reduction reactions into two half-cells.",
+        "3. Electrodes: the anode is the site of oxidation and the cathode is the site of reduction.",
+        "4. Salt bridge: ion movement between connected half-cells maintains charge balance.",
+        "Source: OpenStax Chemistry 2e, 17.2 Galvanic Cells. https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_electrochemistry_the_pieces_l4c",
+      "nodeId": "entity_electrochemistry",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Galvanic cell: device that produces electrical energy from a spontaneous redox reaction.",
+        "Anode: electrode at which oxidation occurs.",
+        "Cathode: electrode at which reduction occurs.",
+        "Salt bridge: connects half-cells and allows ions to move to maintain charge balance.",
+        "Source: OpenStax Chemistry 2e, 17.2 Galvanic Cells. https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_chemical_equilibrium_the_order_l4c",
+      "nodeId": "entity_chemical_equilibrium",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Reversible reactions: reactions can proceed in both forward and reverse directions.",
+        "2. Forward and reverse rates: the rates of the two opposing processes.",
+        "3. Equilibrium: the condition in which forward and reverse rates are equal.",
+        "4. Constant concentrations: reactant and product concentrations remain constant at equilibrium.",
+        "Source: OpenStax Chemistry 2e, 13.1 Chemical Equilibria. https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_chemical_equilibrium_the_pieces_l4c",
+      "nodeId": "entity_chemical_equilibrium",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Reversible reaction: reaction that can proceed in both forward and reverse directions.",
+        "Forward reaction: converts reactants into products.",
+        "Reverse reaction: converts products back into reactants.",
+        "Chemical equilibrium: dynamic state in which forward and reverse reactions proceed at equal rates.",
+        "Source: OpenStax Chemistry 2e, 13.1 Chemical Equilibria. https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_redox_reactions_the_order_l4c",
+      "nodeId": "entity_redox_reactions",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Electron transfer: reactions in which electrons are transferred between substances.",
+        "2. Oxidation numbers: values that describe the electronic environment of atoms.",
+        "3. Oxidation and reduction: an increase or decrease in oxidation number.",
+        "4. Half-reactions: split a redox reaction into oxidation and reduction half-reactions.",
+        "Source: OpenStax Chemistry 2e, 17.1 Review of Redox Chemistry. https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_redox_reactions_the_pieces_l4c",
+      "nodeId": "entity_redox_reactions",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Redox reaction: reaction involving changes in the oxidation numbers of one or more elements.",
+        "Oxidation: process in which an element's oxidation number increases.",
+        "Reduction: process in which an element's oxidation number decreases.",
+        "Half-reaction: equation representing either the oxidation or the reduction part of a redox reaction.",
+        "Source: OpenStax Chemistry 2e, 17.1 Review of Redox Chemistry. https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_gravity_the_order_l4c",
+      "nodeId": "entity_gravity",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Falling objects: early ideas about why objects fall toward the ground.",
+        "2. Newton's law: masses attract one another through gravity.",
+        "3. Mass and distance: gravitational force increases with the masses and decreases with the square of the distance.",
+        "4. General relativity: Einstein described gravity as mass warping space and time.",
+        "Source: OpenStax University Physics Volume 1, 13.1 Newton's Law of Universal Gravitation. https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_gravity_the_pieces_l4c",
+      "nodeId": "entity_gravity",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Gravitational force: attractive force between masses.",
+        "Mass: property of an object that determines the gravitational force.",
+        "Distance: separation between masses; gravitational force varies inversely with its square.",
+        "Spacetime: space and time, whose curvature by mass describes gravity in general relativity.",
+        "Source: OpenStax University Physics Volume 1, 13.1 Newton's Law of Universal Gravitation. https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_strong_force_the_order_l4c",
+      "nodeId": "entity_strong_force",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Fundamental forces: the strong nuclear force compared with the other fundamental forces.",
+        "2. Nuclear binding: the strong force binds protons and neutrons in atomic nuclei.",
+        "3. Quarks: the strong force binds quarks together into hadrons.",
+        "4. Gluons: quarks interact by exchanging gluons.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_strong_force_the_pieces_l4c",
+      "nodeId": "entity_strong_force",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Strong nuclear force: very strong, short-range attractive force that binds atomic nuclei.",
+        "Quark: elementary particle that participates in the strong interaction.",
+        "Hadron: particle made of quarks bound together by the strong force.",
+        "Gluon: boson exchanged between quarks to carry the strong force.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_weak_force_the_order_l4c",
+      "nodeId": "entity_weak_force",
+      "title": "The order",
+      "label": "The order",
+      "blocks": [
+        "This is the default learning path. It is not a law.",
+        "1. Fundamental forces: the weak nuclear force compared with the stronger nuclear force.",
+        "2. Particle decay: the weak force causes decays of particles.",
+        "3. Neutrino interactions: neutrinos participate in the weak force.",
+        "4. Electroweak unification: the weak and electromagnetic forces are unified as the electroweak force.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 2
+    },
+    {
+      "id": "note_entity_weak_force_the_pieces_l4c",
+      "nodeId": "entity_weak_force",
+      "title": "The pieces",
+      "label": "The pieces",
+      "blocks": [
+        "Weak nuclear force: short-range force responsible for many particle decays and neutrino interactions.",
+        "W and Z bosons: particles that carry the weak nuclear force.",
+        "Neutrino: particle that interacts through the weak force.",
+        "Electroweak force: unified description combining the electromagnetic and weak forces.",
+        "Source: OpenStax University Physics Volume 3, 11.1 Introduction to Particle Physics. https://openstax.org/books/university-physics-volume-3/pages/11-1-introduction-to-particle-physics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 3
+    },
+    {
+      "id": "note_entity_steel_what_this_is_metal",
+      "nodeId": "entity_steel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Steel is an alloy of iron and carbon, often with other elements. It is stronger and harder than pure iron and is the most widely used metal. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aluminum_what_this_is_metal",
+      "nodeId": "entity_aluminum",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aluminum is a light, corrosion-resistant metal. It is the most abundant metal in Earth's crust and is used in construction, packaging, and transportation. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_copper_what_this_is_metal",
+      "nodeId": "entity_copper",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Copper is a reddish metal that conducts heat and electricity well. It is used in electrical wiring, plumbing, and alloys such as bronze and brass. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gold_what_this_is_metal",
+      "nodeId": "entity_gold",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gold is a dense, soft, yellow metal that resists corrosion. It is used in jewelry, electronics, and as a store of value. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_silver_what_this_is_metal",
+      "nodeId": "entity_silver",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Silver is a soft, white metal with the highest electrical and thermal conductivity of any metal. It is used in jewelry, electronics, and photography. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bronze_what_this_is_metal",
+      "nodeId": "entity_bronze",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bronze is an alloy of copper and tin. It is harder than pure copper and was one of the first alloys used by humans. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_brass_what_this_is_metal",
+      "nodeId": "entity_brass",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Brass is an alloy of copper and zinc. It is stronger than copper and is used in fittings, instruments, and decorative items. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_titanium_what_this_is_metal",
+      "nodeId": "entity_titanium",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Titanium is a light, strong, corrosion-resistant metal. It is used in aerospace, medical implants, and chemical processing. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nickel_what_this_is_metal",
+      "nodeId": "entity_nickel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nickel is a hard, silvery metal that resists corrosion. It is used in stainless steel, batteries, and plating. Source: OpenStax Chemistry 2e. Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
     }
   ]
 }

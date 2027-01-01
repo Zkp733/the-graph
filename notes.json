@@ -3843,12 +3843,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Logic & Formal Systems is the trunk under Models of Computation for the formal rules of valid reasoning. It is the place you open when the job is a proof, a language, or a system of rules.",
-        "Open First-Order Logic for the common system. Open Formal Languages for the strings. Open Axiomatic Method for how a system is built.",
-        "Mathematics owns the calculation. This owns the proof."
+        "Logic is the field of valid reasoning. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Logic. https://en.wikipedia.org/wiki/Logic Last checked: 2027-01-01."
       ],
       "createdBy": "Grok",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 0
     },
     {
@@ -30272,13 +30271,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Chemical bonding is how atoms join to make compounds and molecules.",
-        "Under it: Ionic Bonding, Covalent Bonding, Metallic Bonding, Intermolecular Forces, and Molecular Geometry.",
-        "It lives under Elements and Compounds because bonding is how compounds form.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "Chemical bonding is the attraction between atoms that allows the formation of chemical compounds. It sits under Elements and Compounds.",
+        "Source: OpenStax Chemistry 2e, 7.1 Ionic Bonding. https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -30287,13 +30284,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The periodic table organizes the elements by atomic number and recurring properties.",
-        "Under it: the groups \u2014 alkali metals, alkaline earth metals, transition metals, lanthanides, actinides, halogens, noble gases, metalloids, and superheavy elements.",
-        "It lives under Elements and Compounds because it is how we organize elements.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "The periodic table is a tabular arrangement of the chemical elements ordered by atomic number. It sits under Elements and Compounds.",
+        "Source: OpenStax Chemistry 2e, 6.1 Electronic Structure of Atoms. https://openstax.org/books/chemistry-2e/pages/6-1-electronic-structure-of-atoms Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -30554,11 +30549,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A gas has no fixed shape or volume. Particles are far apart and move freely.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "Gases are a state of matter with no definite shape or volume. It sits under States of Matter.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -30567,11 +30562,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A liquid has a fixed volume but no fixed shape. Particles are close but can move past each other.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "Liquids are a state of matter with a definite volume but no definite shape. It sits under States of Matter.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -30580,11 +30575,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A solid has a fixed shape and volume. Particles are locked in place and only vibrate.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "Solids are a state of matter with a definite shape and volume. It sits under States of Matter.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -30593,11 +30588,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Plasma is an ionized gas. It conducts electricity and responds to magnetic fields. It is the state; plasma physics is the field that studies it.",
-        "Source: page pass. Last checked: 2026-12-31."
+        "Plasma is a state of matter consisting of ionized gas. It sits under States of Matter.",
+        "Source: Wikipedia, Plasma (physics). https://en.wikipedia.org/wiki/Plasma_(physics) Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -31129,8 +31124,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "An electron is a negatively charged particle; electrons occupy almost all of an atom's volume, surrounding the nucleus. It is a leaf with no nodes under it, and it sits under Electron Shells and Orbitals because shells and orbitals describe where an atom's electrons are.",
-        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+        "Electrons are negatively charged subatomic particles that occupy the space outside the nucleus. It sits under Atomic Structure.",
+        "Source: OpenStax Chemistry 2e, 2.2 Evolution of Atomic Theory. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -31142,8 +31137,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A neutron is an uncharged particle in the nucleus; protons and neutrons are much heavier than electrons, and the nucleus contains most of an atom's mass. It is a leaf with no nodes under it, and it sits under Atomic Nucleus because neutrons are one of the two kinds of particle in the nucleus.",
-        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+        "Neutrons are neutral subatomic particles found in the nucleus of an atom. It sits under Atomic Structure.",
+        "Source: OpenStax Chemistry 2e, 2.2 Evolution of Atomic Theory. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -31155,8 +31150,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A proton is a positively charged particle in the nucleus; protons and neutrons are much heavier than electrons, and the nucleus contains most of an atom's mass. It is a leaf with no nodes under it, and it sits under Atomic Nucleus because protons are one of the two kinds of particle in the nucleus.",
-        "Source: OpenStax Chemistry 2e, 2.3 Atomic Structure and Symbolism. https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism Last checked: 2026-12-31."
+        "Protons are positively charged subatomic particles found in the nucleus of an atom. It sits under Atomic Structure.",
+        "Source: OpenStax Chemistry 2e, 2.2 Evolution of Atomic Theory. https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32494,8 +32489,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A data type is the format a language uses to represent data. Typical types are integer, floating-point, and string. It sits under Data & Representation.",
-        "Source: OpenStax Introduction to Python Programming, 1.5 Number Basics. https://openstax.org/books/introduction-python-programming/pages/1-5-number-basics Last checked: 2026-12-31."
+        "Primitive types are the basic data types built into a programming language. It sits under Data & Representation.",
+        "Source: Wikipedia, Data type. https://en.wikipedia.org/wiki/Data_type Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32520,8 +32515,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Serialization puts structured data into a form that can be stored or sent. JSON is human-readable text. XML organizes data with tags. Protocol Buffers are a compact binary form. It sits under Data & Representation.",
-        "Source: OpenStax Foundations of Information Systems, 3.1. https://openstax.org/books/foundations-information-systems/pages/3-1-data-types-database-management-systems-and-tools-for-managing-data Last checked: 2026-12-31."
+        "Serialization is the process of converting a data structure into a format that can be stored or transmitted. It sits under Data & Representation.",
+        "Source: Wikipedia, Serialization. https://en.wikipedia.org/wiki/Serialization Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32546,8 +32541,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Two's complement is the standard way computers store signed integers. A number whose leftmost bit is 1 is negative. It sits under Bits and Binary Representation.",
-        "Source: OpenStax Introduction to Computer Science, 5.3. https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation Last checked: 2026-12-31."
+        "Two's complement is a method of representing signed integers in binary. It sits under Bits and Binary Representation.",
+        "Source: Wikipedia, Two's complement. https://en.wikipedia.org/wiki/Two%27s_complement Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32624,8 +32619,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A parity bit is an extra bit stored with each data item so the total number of 1 bits is odd or even. A mismatch shows an error. It sits under Error Detection and Correction.",
-        "Source: Gordon College CS 311, Error Detecting and Correcting Codes. https://www.math-cs.gordon.edu/courses/cs311/lectures-2003/error_correcting_codes.html Last checked: 2026-12-31."
+        "Parity is a method of error detection that adds a bit to make the number of 1s even or odd. It sits under Error Detection and Correction.",
+        "Source: Wikipedia, Parity bit. https://en.wikipedia.org/wiki/Parity_bit Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -32637,8 +32632,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A checksum is an error check that uses a summing algorithm. A cyclic redundancy check (CRC) uses more powerful mathematics. It sits under Error Detection and Correction.",
-        "Source: LibreTexts, Computer Networks (Peterson and Davie), 2.4 Error Detection. https://eng.libretexts.org/Bookshelves/Computer_Science/Networks/Computer_Networks_-_A_Systems_Approach_(Peterson_and_Davie)/02%3A_Direct_Connections/2.04%3A_Error_Detection Last checked: 2026-12-31."
+        "Checksums are values computed from data to detect errors. It sits under Error Detection and Correction.",
+        "Source: Wikipedia, Checksum. https://en.wikipedia.org/wiki/Checksum Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -33313,8 +33308,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Asymptotic notation describes how a function behaves as its input grows. Big-O is an upper bound. Big-Omega is a lower bound. Big-Theta is a tight bound. It sits under Algorithm Analysis.",
-        "Source: University of Hawai\u02bbi ICS 311 Review, Chapter 3 Notes: Growth of Functions. http://courses.ics.hawaii.edu/ReviewICS311/morea/030.growth/reading-notes.html Last checked: 2026-12-31."
+        "Big O notation is a mathematical notation that describes the limiting behavior of a function. It sits under Algorithm Analysis.",
+        "Source: Wikipedia, Big O notation. https://en.wikipedia.org/wiki/Big_O_notation Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -33547,11 +33542,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Service roles provide a service rather than a product. Retail, hospitality, and healthcare are service roles. It sits under Occupations.",
-        "Source: none yet; standard labor reference. Last checked: 2026-12-31."
+        "Service roles are occupations that provide services rather than goods. It sits under Occupations.",
+        "Source: Wikipedia, Service (economics). https://en.wikipedia.org/wiki/Service_(economics) Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -33612,11 +33607,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Crop Cultivation is the growing of plants for food or fiber. Soil, water, and climate set the limits. It sits under Agriculture and Food Production.",
-        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+        "Crop cultivation is the growing of plants for food or other uses. It sits under Agriculture and Food Production.",
+        "Source: OpenStax Biology 2e, 31.1 Nutritional Requirements of Plants. https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -33625,11 +33620,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Livestock and Pastoralism is the raising of animals for food or fiber. Cattle, sheep, and poultry are livestock. It sits under Agriculture and Food Production.",
-        "Source: none yet; standard agriculture reference. Last checked: 2026-12-31."
+        "Livestock are domesticated animals raised for food or other products. It sits under Agriculture and Food Production.",
+        "Source: Wikipedia, Livestock. https://en.wikipedia.org/wiki/Livestock Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -33924,8 +33919,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Synapses are specialized junctions where one neuron receives messages from another. At a chemical synapse the sending neuron releases neurotransmitters. It sits under Biological Neural Computation.",
-        "Source: OpenStax Biology 2e, 35.2 How Neurons Communicate. https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate Last checked: 2026-12-31."
+        "Synapses are junctions where neurons communicate with other cells. It sits under Neuroscience.",
+        "Source: OpenStax Biology 2e, 35.2 How Neurons Communicate. https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -34041,8 +34036,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A heap is a special kind of binary tree used to implement a priority queue. The smallest value is at the root. It sits under Tree Structures.",
-        "Source: Pat Morin, Open Data Structures, Chapter 10 Heaps. https://opendatastructures.org/ods-python.pdf Last checked: 2026-12-31."
+        "A heap is a tree-based data structure that satisfies the heap property. It sits under Tree Structures.",
+        "Source: Wikipedia, Heap (data structure). https://en.wikipedia.org/wiki/Heap_(data_structure) Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -34743,8 +34738,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Pipelining divides the processor's work on each instruction into phases. Different phases work on different instructions at the same time. It sits under CPU Architecture.",
-        "Source: OpenStax Introduction to Computer Science, 5.6 Processor Architectures. https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures Last checked: 2026-12-31."
+        "Pipelining is a technique that allows multiple instructions to be processed simultaneously. It sits under CPU Architecture.",
+        "Source: Wikipedia, Instruction pipelining. https://en.wikipedia.org/wiki/Instruction_pipelining Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -34795,8 +34790,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Random access memory allows the processor to access any part of the memory in any order. DRAM is used for main memory. SRAM is used for cache. It sits under Memory Hierarchy.",
-        "Source: OpenStax Introduction to Computer Science, 5.5 Memory Hierarchy. https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy Last checked: 2026-12-31."
+        "RAM is a type of computer memory that can be read and changed in any order. It sits under Memory Hierarchy.",
+        "Source: Wikipedia, Random-access memory. https://en.wikipedia.org/wiki/Random-access_memory Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -34821,8 +34816,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "A register is a memory unit that functions at very high speed. In x86 assembly, any instruction uses only the 16 registers shown in the programmer's view. It sits under Memory Hierarchy.",
-        "Source: OpenStax Introduction to Computer Science, 5.4 Machine-Level Program Representation. https://openstax.org/books/introduction-computer-science/pages/5-4-machine-level-program-representation Last checked: 2026-12-31."
+        "Registers are small, fast storage locations inside a processor. It sits under Memory Hierarchy.",
+        "Source: Wikipedia, Processor register. https://en.wikipedia.org/wiki/Processor_register Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -35432,11 +35427,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Food Processing and Preservation turns raw food into a form that lasts longer. Canning, freezing, and drying are methods. It sits under Agriculture and Food Production.",
-        "Source: none yet; standard food science reference. Last checked: 2026-12-31."
+        "Food processing is the transformation of raw ingredients into food products. It sits under Agriculture and Food Production.",
+        "Source: Wikipedia, Food processing. https://en.wikipedia.org/wiki/Food_processing Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36290,11 +36285,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Perception is the process of organizing and interpreting sensory information. It turns raw sensation into a usable picture of the world. It sits under Cognition & Mind.",
-        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+        "Perception is the process of organizing and interpreting sensory information. It sits under Cognition & Mind.",
+        "Source: OpenStax Psychology 2e, 5.1 Sensation versus Perception. https://openstax.org/books/psychology-2e/pages/5-1-sensation-versus-perception Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36303,11 +36298,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Memory is the component that stores data for a computer. RAM and storage are types. It sits under Computing.",
-        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+        "Memory is the process of encoding, storing, and retrieving information. It sits under Cognition & Mind.",
+        "Source: OpenStax Psychology 2e, 8.1 How Memory Functions. https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36407,11 +36402,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Decision-making is the process of choosing among alternatives. Expected value and heuristics are tools. It sits under Cognition & Mind.",
-        "Source: none yet; standard decision theory reference. Last checked: 2026-12-31."
+        "Decision making is the process of choosing among alternatives. It sits under Cognition & Mind.",
+        "Source: Wikipedia, Decision-making. https://en.wikipedia.org/wiki/Decision-making Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -36589,8 +36584,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "The judicial system is the court system that interprets, defends, and applies the law. The U.S. judiciary is a dual court system with trial, appellate, and supreme courts. It sits under Law and Legal Systems.",
-        "Source: OpenStax Introduction to Political Science, 11.1 What Is the Judiciary?. https://openstax.org/books/introduction-political-science/pages/11-1-what-is-the-judiciary Last checked: 2026-12-31."
+        "Courts are institutions that resolve disputes and administer justice. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Court. https://en.wikipedia.org/wiki/Court Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -36771,8 +36766,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Public policy is the relatively stable set of purposive governmental actions that address matters of concern to some part of society. It sits under Government and the State.",
-        "Source: OpenStax American Government 4e, 16.1 What Is Public Policy?. https://openstax.org/books/american-government-4e/pages/16-1-what-is-public-policy Last checked: 2026-12-31."
+        "Public policy is the course of action taken by government. It sits under Government and the State.",
+        "Source: Wikipedia, Public policy. https://en.wikipedia.org/wiki/Public_policy Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -37603,11 +37598,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Writing Systems are the ways a language is recorded. Alphabets, syllabaries, and logographies are types. It sits under Language and Writing.",
-        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+        "Writing systems are methods of visually representing verbal communication. It sits under Language and Writing.",
+        "Source: Wikipedia, Writing system. https://en.wikipedia.org/wiki/Writing_system Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37616,11 +37611,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Translation is the conversion of text or speech from one language into another. It sits under Language and Writing.",
-        "Source: none yet; standard linguistics reference. Last checked: 2026-12-31."
+        "Translation is the process of synthesizing a protein from an RNA template. It sits under Molecular Biology.",
+        "Source: OpenStax Biology 2e, 15.5 Ribosomes and Protein Synthesis. https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37694,11 +37689,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Major World Religions are the faiths with the largest numbers of adherents. Christianity, Islam, Hinduism, and Buddhism are among them. It sits under Religion and Spirituality.",
-        "Source: none yet; standard religious studies reference. Last checked: 2026-12-31."
+        "World religions are the major religious traditions practiced around the world. It sits under Religion and Spirituality.",
+        "Source: Wikipedia, Major religious groups. https://en.wikipedia.org/wiki/Major_religious_groups Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -37915,8 +37910,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Metaphysics is the field of philosophy concerned with identifying that which is real. It sits under Philosophy and Ethics.",
-        "Source: OpenStax Introduction to Philosophy, Introduction to Chapter 6: Metaphysics. https://openstax.org/books/introduction-philosophy/pages/6-introduction Last checked: 2026-12-31."
+        "Metaphysics is the field of the fundamental nature of reality. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Metaphysics. https://en.wikipedia.org/wiki/Metaphysics Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",
@@ -38994,11 +38989,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Circuits are paths through which electric current can flow. Series and parallel are types. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+        "Circuits are paths through which electric current flows. It sits under Electronics.",
+        "Source: Wikipedia, Electrical network. https://en.wikipedia.org/wiki/Electrical_network Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -39007,11 +39002,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Components are the parts that make up an electronic circuit. Resistors, capacitors, and transistors are components. It sits under Electronics.",
-        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+        "Components are the parts that make up an electronic device. It sits under Electronics.",
+        "Source: Wikipedia, Electronic component. https://en.wikipedia.org/wiki/Electronic_component Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Grok",
+      "updatedBy": "Lee",
       "order": 1
     },
     {
@@ -43351,6 +43346,1735 @@
       "blocks": [
         "A chronic disease is a long-lasting health condition. It sits under Disease and Pathogens.",
         "Source: OpenStax Microbiology, 15.1 Characteristics of Infectious Disease. https://openstax.org/books/microbiology/pages/15-1-characteristics-of-infectious-disease Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pure_substances_what_matter4",
+      "nodeId": "entity_pure_substances",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pure substances are materials with a constant composition and consistent properties. It sits under Elements and Compounds.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_homogeneous_mixtures_what_matter4",
+      "nodeId": "entity_homogeneous_mixtures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Homogeneous mixtures are mixtures that are uniform in composition throughout. It sits under Mixtures.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heterogeneous_mixtures_what_matter4",
+      "nodeId": "entity_heterogeneous_mixtures",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heterogeneous mixtures are mixtures that are not uniform in composition. It sits under Mixtures.",
+        "Source: OpenStax Chemistry 2e, 1.2 Phases and Classification of Matter. https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_melting_what_matter4",
+      "nodeId": "entity_melting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Melting is the phase change from solid to liquid. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_freezing_what_matter4",
+      "nodeId": "entity_freezing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Freezing is the phase change from liquid to solid. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vaporization_what_matter4",
+      "nodeId": "entity_vaporization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vaporization is the phase change from liquid to gas. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_condensation_what_matter4",
+      "nodeId": "entity_condensation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Condensation is the phase change from gas to liquid. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sublimation_what_matter4",
+      "nodeId": "entity_sublimation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sublimation is the phase change from solid to gas. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_deposition_what_matter4",
+      "nodeId": "entity_deposition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Deposition is the phase change from gas to solid. It sits under Phase Changes.",
+        "Source: OpenStax Chemistry 2e, 10.3 Phase Transitions. https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_binary_what_info4",
+      "nodeId": "entity_binary",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Binary is a base-2 numeral system that uses only two digits, 0 and 1. It sits under Bits and Binary Representation.",
+        "Source: Wikipedia, Binary number. https://en.wikipedia.org/wiki/Binary_number Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hexadecimal_what_info4",
+      "nodeId": "entity_hexadecimal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hexadecimal is a base-16 numeral system that uses sixteen distinct symbols. It sits under Bits and Binary Representation.",
+        "Source: Wikipedia, Hexadecimal. https://en.wikipedia.org/wiki/Hexadecimal Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_error_correcting_codes_what_info4",
+      "nodeId": "entity_error_correcting_codes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Error-correcting codes are methods that allow the detection and correction of errors in data. It sits under Error Detection and Correction.",
+        "Source: Wikipedia, Error correction code. https://en.wikipedia.org/wiki/Error_correction_code Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dfa_what_info4",
+      "nodeId": "entity_dfa",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A deterministic finite automaton is a finite state machine that accepts or rejects strings. It sits under Finite Automata.",
+        "Source: Wikipedia, Deterministic finite automaton. https://en.wikipedia.org/wiki/Deterministic_finite_automaton Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nfa_what_info4",
+      "nodeId": "entity_nfa",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A nondeterministic finite automaton is a finite state machine that can be in multiple states at once. It sits under Finite Automata.",
+        "Source: Wikipedia, Nondeterministic finite automaton. https://en.wikipedia.org/wiki/Nondeterministic_finite_automaton Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_time_complexity_what_info4",
+      "nodeId": "entity_time_complexity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Time complexity is the amount of time an algorithm takes to run as a function of the input size. It sits under Algorithm Analysis.",
+        "Source: Wikipedia, Time complexity. https://en.wikipedia.org/wiki/Time_complexity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_space_complexity_what_info4",
+      "nodeId": "entity_space_complexity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Space complexity is the amount of memory an algorithm uses as a function of the input size. It sits under Algorithm Analysis.",
+        "Source: Wikipedia, Space complexity. https://en.wikipedia.org/wiki/Space_complexity Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_binary_trees_what_info4",
+      "nodeId": "entity_binary_trees",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A binary tree is a tree data structure in which each node has at most two children. It sits under Tree Structures.",
+        "Source: Wikipedia, Binary tree. https://en.wikipedia.org/wiki/Binary_tree Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_balanced_trees_what_info4",
+      "nodeId": "entity_balanced_trees",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A balanced tree is a tree data structure that keeps its height small to ensure efficient operations. It sits under Tree Structures.",
+        "Source: Wikipedia, Self-balancing binary search tree. https://en.wikipedia.org/wiki/Self-balancing_binary_search_tree Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protocols_what_info4",
+      "nodeId": "entity_protocols",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Protocols are rules that govern the exchange of data between devices. It sits under Computer Networking.",
+        "Source: Wikipedia, Communication protocol. https://en.wikipedia.org/wiki/Communication_protocol Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_routing_what_info4",
+      "nodeId": "entity_routing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Routing is the process of selecting a path for traffic in a network. It sits under Computer Networking.",
+        "Source: Wikipedia, Routing. https://en.wikipedia.org/wiki/Routing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_instruction_set_what_info4",
+      "nodeId": "entity_instruction_set",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An instruction set is the set of instructions that a processor can execute. It sits under CPU Architecture.",
+        "Source: Wikipedia, Instruction set architecture. https://en.wikipedia.org/wiki/Instruction_set_architecture Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cache_what_info4",
+      "nodeId": "entity_cache",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cache is a small, fast memory that stores frequently accessed data. It sits under CPU Architecture.",
+        "Source: Wikipedia, Cache (computing). https://en.wikipedia.org/wiki/Cache_(computing) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_storage_what_info4",
+      "nodeId": "entity_storage",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Storage is a device or medium that retains data for later use. It sits under Memory Hierarchy.",
+        "Source: Wikipedia, Computer data storage. https://en.wikipedia.org/wiki/Computer_data_storage Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_search_algorithms_what_info4",
+      "nodeId": "entity_search_algorithms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Search algorithms are methods for finding an item in a collection of items. It sits under Artificial Intelligence.",
+        "Source: Wikipedia, Search algorithm. https://en.wikipedia.org/wiki/Search_algorithm Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tokenization_what_info4",
+      "nodeId": "entity_tokenization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tokenization is the process of breaking text into smaller units called tokens. It sits under Natural Language Processing.",
+        "Source: Wikipedia, Tokenization (lexical analysis). https://en.wikipedia.org/wiki/Tokenization_(lexical_analysis) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_parsing_what_info4",
+      "nodeId": "entity_parsing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Parsing is the process of analyzing a string of symbols according to the rules of a formal grammar. It sits under Natural Language Processing.",
+        "Source: Wikipedia, Parsing. https://en.wikipedia.org/wiki/Parsing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_language_models_what_info4",
+      "nodeId": "entity_language_models",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Language models are statistical models that predict the likelihood of a sequence of words. It sits under Natural Language Processing.",
+        "Source: Wikipedia, Language model. https://en.wikipedia.org/wiki/Language_model Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_markets_what_human4",
+      "nodeId": "entity_markets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Markets are systems where buyers and sellers interact to exchange goods and services. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 3.1 Demand, Supply, and Equilibrium. https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_money_what_human4",
+      "nodeId": "entity_money",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Money is a medium of exchange, a unit of account, and a store of value. It sits under Economy & Exchange.",
+        "Source: OpenStax Principles of Economics 3e, 27.1 Defining Money by Its Functions. https://openstax.org/books/principles-economics-3e/pages/27-1-defining-money-by-its-functions Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_trades_what_human4",
+      "nodeId": "entity_trades",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Trades are skilled occupations that involve manual work. It sits under Occupations.",
+        "Source: Wikipedia, Trade (occupation). https://en.wikipedia.org/wiki/Trade_(occupation) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_professions_what_human4",
+      "nodeId": "entity_professions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Professions are occupations that require specialized education and training. It sits under Occupations.",
+        "Source: Wikipedia, Profession. https://en.wikipedia.org/wiki/Profession Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_production_methods_what_human4",
+      "nodeId": "entity_production_methods",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Production methods are the techniques used to manufacture goods. It sits under Manufacturing.",
+        "Source: Wikipedia, Production (economics). https://en.wikipedia.org/wiki/Production_(economics) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_buildings_what_human4",
+      "nodeId": "entity_buildings",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Buildings are structures with walls and a roof. It sits under Construction and Infrastructure.",
+        "Source: Wikipedia, Building. https://en.wikipedia.org/wiki/Building Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_roads_what_human4",
+      "nodeId": "entity_roads",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Roads are pathways for vehicles and pedestrians. It sits under Construction and Infrastructure.",
+        "Source: Wikipedia, Road. https://en.wikipedia.org/wiki/Road Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_utilities_what_human4",
+      "nodeId": "entity_utilities",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Utilities are services such as electricity, water, and gas. It sits under Construction and Infrastructure.",
+        "Source: Wikipedia, Public utility. https://en.wikipedia.org/wiki/Public_utility Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_team_sports_what_human4",
+      "nodeId": "entity_team_sports",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Team sports are sports that involve organized groups of players. It sits under Sports.",
+        "Source: Wikipedia, Team sport. https://en.wikipedia.org/wiki/Team_sport Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_individual_sports_what_human4",
+      "nodeId": "entity_individual_sports",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Individual sports are sports that involve single competitors. It sits under Sports.",
+        "Source: Wikipedia, Individual sport. https://en.wikipedia.org/wiki/Individual_sport Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_criminal_law_what_human4",
+      "nodeId": "entity_criminal_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Criminal law is the body of law that relates to crime. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Criminal law. https://en.wikipedia.org/wiki/Criminal_law Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_civil_law_what_human4",
+      "nodeId": "entity_civil_law",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Civil law is the body of law that relates to private rights and remedies. It sits under Law and Legal Systems.",
+        "Source: Wikipedia, Civil law (common law). https://en.wikipedia.org/wiki/Civil_law_(common_law) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_branches_of_government_what_human4",
+      "nodeId": "entity_branches_of_government",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Branches of government are the divisions of government into legislative, executive, and judicial. It sits under Government and the State.",
+        "Source: Wikipedia, Separation of powers. https://en.wikipedia.org/wiki/Separation_of_powers Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_grammar_what_human4",
+      "nodeId": "entity_grammar",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Grammar is the set of rules that govern the structure of sentences. It sits under Language and Writing.",
+        "Source: Wikipedia, Grammar. https://en.wikipedia.org/wiki/Grammar Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rituals_what_human4",
+      "nodeId": "entity_rituals",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rituals are formalized actions performed in a set manner. It sits under Religion and Spirituality.",
+        "Source: Wikipedia, Ritual. https://en.wikipedia.org/wiki/Ritual Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ethics_what_human4",
+      "nodeId": "entity_ethics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ethics is the field of moral principles that govern behavior. It sits under Philosophy and Ethics.",
+        "Source: Wikipedia, Ethics. https://en.wikipedia.org/wiki/Ethics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_visual_arts_what_human4",
+      "nodeId": "entity_visual_arts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Visual arts are art forms that create works that are primarily visual. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Visual arts. https://en.wikipedia.org/wiki/Visual_arts Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_performing_arts_what_human4",
+      "nodeId": "entity_performing_arts",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Performing arts are art forms in which artists use their bodies or voices. It sits under Art and Aesthetics.",
+        "Source: Wikipedia, Performing arts. https://en.wikipedia.org/wiki/Performing_arts Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_devices_what_human4",
+      "nodeId": "entity_devices",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Devices are pieces of equipment that perform a function. It sits under Electronics.",
+        "Source: Wikipedia, Electronic device. https://en.wikipedia.org/wiki/Electronic_device Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_generation_what_human4",
+      "nodeId": "entity_generation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Generation is the production of electricity. It sits under Power & Electrical.",
+        "Source: Wikipedia, Electric power industry. https://en.wikipedia.org/wiki/Electric_power_industry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_distribution_what_human4",
+      "nodeId": "entity_distribution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Distribution is the delivery of electricity to consumers. It sits under Power & Electrical.",
+        "Source: Wikipedia, Electric power distribution. https://en.wikipedia.org/wiki/Electric_power_distribution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wiring_what_human4",
+      "nodeId": "entity_wiring",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wiring is the installation of electrical conductors. It sits under Power & Electrical.",
+        "Source: Wikipedia, Electrical wiring. https://en.wikipedia.org/wiki/Electrical_wiring Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_descriptive_statistics_what_methods4",
+      "nodeId": "entity_descriptive_statistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Descriptive statistics are methods that summarize data. It sits under Statistics & Inference.",
+        "Source: OpenStax Introductory Statistics 2e, 2.1 Stem-and-Leaf Graphs. https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inferential_statistics_what_methods4",
+      "nodeId": "entity_inferential_statistics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inferential statistics are methods that draw conclusions about a population from a sample. It sits under Statistics & Inference.",
+        "Source: OpenStax Introductory Statistics 2e, 1.1 Definitions of Statistics, Probability, and Key Terms. https://openstax.org/books/introductory-statistics-2e/pages/1-1-definitions-of-statistics-probability-and-key-terms Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_linear_algebra_what_methods4",
+      "nodeId": "entity_linear_algebra",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Linear algebra is the field of vector spaces and linear mappings. It sits under Algebra.",
+        "Source: Wikipedia, Linear algebra. https://en.wikipedia.org/wiki/Linear_algebra Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_abstract_algebra_what_methods4",
+      "nodeId": "entity_abstract_algebra",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Abstract algebra is the field of algebraic structures such as groups, rings, and fields. It sits under Algebra.",
+        "Source: Wikipedia, Abstract algebra. https://en.wikipedia.org/wiki/Abstract_algebra Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_euclidean_geometry_what_methods4",
+      "nodeId": "entity_euclidean_geometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Euclidean geometry is the study of plane and solid figures based on axioms. It sits under Geometry.",
+        "Source: Wikipedia, Euclidean geometry. https://en.wikipedia.org/wiki/Euclidean_geometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_analytic_geometry_what_methods4",
+      "nodeId": "entity_analytic_geometry",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Analytic geometry is the study of geometry using a coordinate system. It sits under Geometry.",
+        "Source: Wikipedia, Analytic geometry. https://en.wikipedia.org/wiki/Analytic_geometry Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_differential_calculus_what_methods4",
+      "nodeId": "entity_differential_calculus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Differential calculus is the field of rates of change and slopes of curves. It sits under Calculus.",
+        "Source: OpenStax Calculus Volume 1, 3.1 Defining the Derivative. https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_integral_calculus_what_methods4",
+      "nodeId": "entity_integral_calculus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Integral calculus is the field of accumulation and areas under curves. It sits under Calculus.",
+        "Source: OpenStax Calculus Volume 1, 5.1 Approximating Areas. https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_base_units_what_methods4",
+      "nodeId": "entity_base_units",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Base units are the fundamental units of measurement in the SI system. It sits under SI Units.",
+        "Source: Wikipedia, International System of Units. https://en.wikipedia.org/wiki/International_System_of_Units Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_derived_units_what_methods4",
+      "nodeId": "entity_derived_units",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Derived units are units formed by combining base units. It sits under SI Units.",
+        "Source: Wikipedia, SI derived unit. https://en.wikipedia.org/wiki/SI_derived_unit Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_linnaean_taxonomy_what_methods4",
+      "nodeId": "entity_linnaean_taxonomy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Linnaean taxonomy is a system of classifying organisms into hierarchical ranks. It sits under Hierarchical Taxonomies.",
+        "Source: Wikipedia, Linnaean taxonomy. https://en.wikipedia.org/wiki/Linnaean_taxonomy Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dewey_decimal_what_methods4",
+      "nodeId": "entity_dewey_decimal",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dewey Decimal is a system for classifying library materials. It sits under Hierarchical Taxonomies.",
+        "Source: Wikipedia, Dewey Decimal Classification. https://en.wikipedia.org/wiki/Dewey_Decimal_Classification Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_generalization_what_methods4",
+      "nodeId": "entity_generalization",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Generalization is the process of forming a general concept from specific instances. It sits under Inductive Reasoning.",
+        "Source: Wikipedia, Generalization. https://en.wikipedia.org/wiki/Generalization Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_structured_interviews_what_methods4",
+      "nodeId": "entity_structured_interviews",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Structured interviews are interviews that follow a fixed set of questions. It sits under Interviews.",
+        "Source: Wikipedia, Structured interview. https://en.wikipedia.org/wiki/Structured_interview Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_unstructured_interviews_what_methods4",
+      "nodeId": "entity_unstructured_interviews",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Unstructured interviews are interviews that do not follow a fixed set of questions. It sits under Interviews.",
+        "Source: Wikipedia, Unstructured interview. https://en.wikipedia.org/wiki/Unstructured_interview Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_3d_modeling_what_methods4",
+      "nodeId": "entity_3d_modeling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "3D modeling is the process of creating a three-dimensional representation of an object. It sits under Prototyping and CAD.",
+        "Source: Wikipedia, 3D modeling. https://en.wikipedia.org/wiki/3D_modeling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_simulation_what_methods4",
+      "nodeId": "entity_simulation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Simulation is the imitation of a real-world process over time. It sits under Prototyping and CAD.",
+        "Source: Wikipedia, Simulation. https://en.wikipedia.org/wiki/Simulation Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_root_cause_what_methods4",
+      "nodeId": "entity_root_cause",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Root cause is the fundamental reason for a problem. It sits under The 5 Whys.",
+        "Source: Wikipedia, Root cause analysis. https://en.wikipedia.org/wiki/Root_cause_analysis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_corrective_action_what_methods4",
+      "nodeId": "entity_corrective_action",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Corrective action is the action taken to eliminate the cause of a problem. It sits under The 5 Whys.",
+        "Source: Wikipedia, Corrective and preventive action. https://en.wikipedia.org/wiki/Corrective_and_preventive_action Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_real_time_pcr_what_methods4",
+      "nodeId": "entity_real_time_pcr",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Real-time PCR is a method that monitors the amplification of DNA in real time. It sits under PCR.",
+        "Source: Wikipedia, Real-time polymerase chain reaction. https://en.wikipedia.org/wiki/Real-time_polymerase_chain_reaction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_digital_pcr_what_methods4",
+      "nodeId": "entity_digital_pcr",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Digital PCR is a method that divides a sample into many partitions for amplification. It sits under PCR.",
+        "Source: Wikipedia, Digital polymerase chain reaction. https://en.wikipedia.org/wiki/Digital_polymerase_chain_reaction Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_random_sampling_what_methods4",
+      "nodeId": "entity_random_sampling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Random sampling is a method of selecting a sample where each member has an equal chance of being chosen. It sits under Sampling Methods.",
+        "Source: OpenStax Introductory Statistics 2e, 1.2 Data, Sampling, and Variation in Data and Sampling. https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stratified_sampling_what_methods4",
+      "nodeId": "entity_stratified_sampling",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stratified sampling is a method of selecting a sample by dividing the population into subgroups. It sits under Sampling Methods.",
+        "Source: Wikipedia, Stratified sampling. https://en.wikipedia.org/wiki/Stratified_sampling Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_randomized_controlled_trials_what_methods4",
+      "nodeId": "entity_randomized_controlled_trials",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Randomized controlled trials are experiments that randomly assign participants to treatment and control groups. It sits under Clinical Trials.",
+        "Source: Wikipedia, Randomized controlled trial. https://en.wikipedia.org/wiki/Randomized_controlled_trial Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cohort_studies_what_methods4",
+      "nodeId": "entity_cohort_studies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cohort studies are studies that follow a group of people over time. It sits under Clinical Trials.",
+        "Source: Wikipedia, Cohort study. https://en.wikipedia.org/wiki/Cohort_study Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ultrasonic_testing_what_methods4",
+      "nodeId": "entity_ultrasonic_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ultrasonic testing is a method of detecting flaws using high-frequency sound waves. It sits under Non-Destructive Testing.",
+        "Source: Wikipedia, Ultrasonic testing. https://en.wikipedia.org/wiki/Ultrasonic_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radiographic_testing_what_methods4",
+      "nodeId": "entity_radiographic_testing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radiographic testing is a method of detecting flaws using X-rays or gamma rays. It sits under Non-Destructive Testing.",
+        "Source: Wikipedia, Radiographic testing. https://en.wikipedia.org/wiki/Radiographic_testing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chain_termination_what_methods4",
+      "nodeId": "entity_chain_termination",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chain termination is a method of DNA sequencing that uses modified nucleotides to stop DNA synthesis. It sits under Sanger Sequencing.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrophoresis_what_methods4",
+      "nodeId": "entity_electrophoresis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrophoresis is a method of separating molecules by size using an electric field. It sits under Sanger Sequencing.",
+        "Source: Wikipedia, Gel electrophoresis. https://en.wikipedia.org/wiki/Gel_electrophoresis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_urban_areas_what_physliving4",
+      "nodeId": "entity_urban_areas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Urban areas are regions with high population density and built infrastructure. It sits under Cities & Settlements.",
+        "Source: Wikipedia, Urban area. https://en.wikipedia.org/wiki/Urban_area Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rural_areas_what_physliving4",
+      "nodeId": "entity_rural_areas",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Rural areas are regions with low population density and open land. It sits under Cities & Settlements.",
+        "Source: Wikipedia, Rural area. https://en.wikipedia.org/wiki/Rural_area Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_map_projections_what_physliving4",
+      "nodeId": "entity_map_projections",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Map projections are methods of representing the curved surface of the Earth on a flat map. It sits under Cartography.",
+        "Source: Wikipedia, Map projection. https://en.wikipedia.org/wiki/Map_projection Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_coordinate_systems_what_physliving4",
+      "nodeId": "entity_coordinate_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Coordinate systems are methods of specifying locations using numbers. It sits under Cartography.",
+        "Source: Wikipedia, Geographic coordinate system. https://en.wikipedia.org/wiki/Geographic_coordinate_system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_terrestrial_biomes_what_physliving4",
+      "nodeId": "entity_terrestrial_biomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Terrestrial biomes are large regions of land with similar climate and vegetation. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.3 Terrestrial Biomes. https://openstax.org/books/biology-2e/pages/44-3-terrestrial-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aquatic_biomes_what_physliving4",
+      "nodeId": "entity_aquatic_biomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aquatic biomes are large regions of water with similar conditions. It sits under Biomes.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stars_what_physliving4",
+      "nodeId": "entity_stars",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stars are luminous spheres of plasma held together by gravity. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 18.1 A Stellar Census. https://openstax.org/books/astronomy-2e/pages/18-1-a-stellar-census Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stellar_evolution_what_physliving4",
+      "nodeId": "entity_stellar_evolution",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stellar evolution is the process by which a star changes over time. It sits under Stellar Astronomy.",
+        "Source: OpenStax Astronomy 2e, 22.1 Evolution from the Main Sequence to Red Giants. https://openstax.org/books/astronomy-2e/pages/22-1-evolution-from-the-main-sequence-to-red-giants Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galaxies_what_physliving4",
+      "nodeId": "entity_galaxies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galaxies are large systems of stars, gas, and dust held together by gravity. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 26.1 The Discovery of Galaxies. https://openstax.org/books/astronomy-2e/pages/26-1-the-discovery-of-galaxies Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_galaxy_clusters_what_physliving4",
+      "nodeId": "entity_galaxy_clusters",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Galaxy clusters are groups of galaxies held together by gravity. It sits under Galactic Astronomy.",
+        "Source: OpenStax Astronomy 2e, 28.3 The Distribution of Galaxies in Space. https://openstax.org/books/astronomy-2e/pages/28-3-the-distribution-of-galaxies-in-space Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_big_bang_what_physliving4",
+      "nodeId": "entity_big_bang",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Big Bang is the theory that the universe began from a hot, dense state. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 29.1 The Age of the Universe. https://openstax.org/books/astronomy-2e/pages/29-1-the-age-of-the-universe Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dark_matter_what_physliving4",
+      "nodeId": "entity_dark_matter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Dark matter is matter that does not emit light but has gravitational effects. It sits under Cosmology.",
+        "Source: OpenStax Astronomy 2e, 28.4 The Challenge of Dark Matter. https://openstax.org/books/astronomy-2e/pages/28-4-the-challenge-of-dark-matter Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_atmosphere_what_physliving4",
+      "nodeId": "entity_atmosphere",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The atmosphere is the layer of gases surrounding a planet. It sits under Earth Systems.",
+        "Source: OpenStax Biology 2e, 44.4 Aquatic Biomes. https://openstax.org/books/biology-2e/pages/44-4-aquatic-biomes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydrosphere_what_physliving4",
+      "nodeId": "entity_hydrosphere",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The hydrosphere is the total amount of water on a planet. It sits under Earth Systems.",
+        "Source: Wikipedia, Hydrosphere. https://en.wikipedia.org/wiki/Hydrosphere Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lithosphere_what_physliving4",
+      "nodeId": "entity_lithosphere",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The lithosphere is the rigid outer layer of a planet. It sits under Earth Systems.",
+        "Source: Wikipedia, Lithosphere. https://en.wikipedia.org/wiki/Lithosphere Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biosphere_what_physliving4",
+      "nodeId": "entity_biosphere",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The biosphere is the global sum of all ecosystems. It sits under Earth Systems.",
+        "Source: OpenStax Biology 2e, 44.1 The Scope of Ecology. https://openstax.org/books/biology-2e/pages/44-1-the-scope-of-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_weather_what_physliving4",
+      "nodeId": "entity_weather",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Weather is the state of the atmosphere at a particular time and place. It sits under Climate Systems.",
+        "Source: Wikipedia, Weather. https://en.wikipedia.org/wiki/Weather Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_climate_change_what_physliving4",
+      "nodeId": "entity_climate_change",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Climate change is a long-term shift in global or regional climate patterns. It sits under Climate Systems.",
+        "Source: OpenStax Biology 2e, 44.5 Climate and the Effects of Global Climate Change. https://openstax.org/books/biology-2e/pages/44-5-climate-and-the-effects-of-global-climate-change Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crust_what_physliving4",
+      "nodeId": "entity_crust",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The crust is the outermost layer of the Earth. It sits under Solid Earth.",
+        "Source: Wikipedia, Crust (geology). https://en.wikipedia.org/wiki/Crust_(geology) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mantle_what_physliving4",
+      "nodeId": "entity_mantle",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The mantle is the layer of the Earth between the crust and the core. It sits under Solid Earth.",
+        "Source: Wikipedia, Mantle (geology). https://en.wikipedia.org/wiki/Mantle_(geology) Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_core_what_physliving4",
+      "nodeId": "entity_core",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The core is the innermost layer of the Earth. It sits under Solid Earth.",
+        "Source: Wikipedia, Earth's inner core. https://en.wikipedia.org/wiki/Earth%27s_inner_core Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_geological_time_scale_what_physliving4",
+      "nodeId": "entity_geological_time_scale",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The geological time scale is a system of chronological dating that relates geological strata to time. It sits under Earth History.",
+        "Source: Wikipedia, Geologic time scale. https://en.wikipedia.org/wiki/Geologic_time_scale Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fossils_what_physliving4",
+      "nodeId": "entity_fossils",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fossils are the preserved remains or traces of organisms. It sits under Earth History.",
+        "Source: OpenStax Biology 2e, 18.1 Understanding Evolution. https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prokaryotic_cells_what_physliving4",
+      "nodeId": "entity_prokaryotic_cells",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prokaryotic cells are cells that lack a nucleus and other membrane-bound organelles. It sits under Cells.",
+        "Source: OpenStax Biology 2e, 4.2 Prokaryotic Cells. https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_eukaryotic_cells_what_physliving4",
+      "nodeId": "entity_eukaryotic_cells",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Eukaryotic cells are cells that have a nucleus and other membrane-bound organelles. It sits under Cells.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cell_membrane_what_physliving4",
+      "nodeId": "entity_cell_membrane",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The cell membrane is the barrier that separates the interior of a cell from the outside. It sits under Cells.",
+        "Source: OpenStax Biology 2e, 5.1 Components and Structure. https://openstax.org/books/biology-2e/pages/5-1-components-and-structure Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_organelles_what_physliving4",
+      "nodeId": "entity_organelles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Organelles are specialized structures within a cell that perform specific functions. It sits under Cells.",
+        "Source: OpenStax Biology 2e, 4.3 Eukaryotic Cells. https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_dna_what_physliving4",
+      "nodeId": "entity_dna",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "DNA is the molecule that carries genetic information. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 14.2 DNA Structure and Sequencing. https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rna_what_physliving4",
+      "nodeId": "entity_rna",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "RNA is a molecule that carries genetic information and helps in protein synthesis. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 15.1 The Genetic Code. https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genes_what_physliving4",
+      "nodeId": "entity_genes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genes are segments of DNA that code for proteins or RNA. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 12.1 Mendel's Experiments and the Laws of Probability. https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chromosomes_what_physliving4",
+      "nodeId": "entity_chromosomes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chromosomes are structures that carry genes. It sits under Genetics & Heredity.",
+        "Source: OpenStax Biology 2e, 13.1 Chromosomal Theory and Genetic Linkage. https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cellular_respiration_what_physliving4",
+      "nodeId": "entity_cellular_respiration",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cellular respiration is the process by which cells convert glucose into energy. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 7.1 Energy in Living Systems. https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_photosynthesis_what_physliving4",
+      "nodeId": "entity_photosynthesis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Photosynthesis is the process by which plants convert light into chemical energy. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 8.1 Overview of Photosynthesis. https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_enzymes_what_physliving4",
+      "nodeId": "entity_enzymes",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Enzymes are proteins that catalyze chemical reactions. It sits under Metabolism.",
+        "Source: OpenStax Biology 2e, 6.5 Enzymes. https://openstax.org/books/biology-2e/pages/6-5-enzymes Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_natural_selection_what_physliving4",
+      "nodeId": "entity_natural_selection",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Natural selection is the process by which organisms better adapted to their environment survive and reproduce. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 18.1 Understanding Evolution. https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_genetic_drift_what_physliving4",
+      "nodeId": "entity_genetic_drift",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Genetic drift is the random change in allele frequencies in a population. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 19.2 Population Genetics. https://openstax.org/books/biology-2e/pages/19-2-population-genetics Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_speciation_what_physliving4",
+      "nodeId": "entity_speciation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Speciation is the process by which new species arise. It sits under Evolution.",
+        "Source: OpenStax Biology 2e, 18.2 Formation of New Species. https://openstax.org/books/biology-2e/pages/18-2-formation-of-new-species Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_homeostasis_what_physliving4",
+      "nodeId": "entity_homeostasis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Homeostasis is the maintenance of a stable internal environment. It sits under Physiology.",
+        "Source: OpenStax Biology 2e, 33.1 Animal Form and Function. https://openstax.org/books/biology-2e/pages/33-1-animal-form-and-function Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_circulatory_system_what_physliving4",
+      "nodeId": "entity_circulatory_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The circulatory system is the system that transports blood throughout the body. It sits under Physiology.",
+        "Source: OpenStax Biology 2e, 40.1 Overview of the Circulatory System. https://openstax.org/books/biology-2e/pages/40-1-overview-of-the-circulatory-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_respiratory_system_what_physliving4",
+      "nodeId": "entity_respiratory_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The respiratory system is the system that exchanges gases between the body and the environment. It sits under Physiology.",
+        "Source: OpenStax Biology 2e, 39.1 Systems of Gas Exchange. https://openstax.org/books/biology-2e/pages/39-1-systems-of-gas-exchange Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_food_chains_what_physliving4",
+      "nodeId": "entity_food_chains",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Food chains are sequences of organisms that transfer energy from one to another. It sits under Ecosystems.",
+        "Source: OpenStax Biology 2e, 46.1 Ecology of Ecosystems. https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nutrient_cycles_what_physliving4",
+      "nodeId": "entity_nutrient_cycles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nutrient cycles are the movement of nutrients through ecosystems. It sits under Ecosystems.",
+        "Source: OpenStax Biology 2e, 46.3 Biogeochemical Cycles. https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_predation_what_physliving4",
+      "nodeId": "entity_predation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Predation is the interaction where one organism kills and eats another. It sits under Ecological Interactions.",
+        "Source: OpenStax Biology 2e, 45.1 Population Ecology. https://openstax.org/books/biology-2e/pages/45-1-population-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_competition_what_physliving4",
+      "nodeId": "entity_competition",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Competition is the interaction where organisms compete for the same resources. It sits under Ecological Interactions.",
+        "Source: OpenStax Biology 2e, 45.1 Population Ecology. https://openstax.org/books/biology-2e/pages/45-1-population-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_symbiosis_what_physliving4",
+      "nodeId": "entity_symbiosis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Symbiosis is a close interaction between two different species. It sits under Ecological Interactions.",
+        "Source: OpenStax Biology 2e, 45.6 Community Ecology. https://openstax.org/books/biology-2e/pages/45-6-community-ecology Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_proteins_what_physliving4",
+      "nodeId": "entity_proteins",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Proteins are large molecules made of amino acids that perform many functions in cells. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.4 Proteins. https://openstax.org/books/biology-2e/pages/3-4-proteins Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_carbohydrates_what_physliving4",
+      "nodeId": "entity_carbohydrates",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Carbohydrates are molecules made of carbon, hydrogen, and oxygen that provide energy. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.2 Carbohydrates. https://openstax.org/books/biology-2e/pages/3-2-carbohydrates Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lipids_what_physliving4",
+      "nodeId": "entity_lipids",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Lipids are molecules that are insoluble in water and include fats and oils. It sits under Biochemistry.",
+        "Source: OpenStax Biology 2e, 3.3 Lipids. https://openstax.org/books/biology-2e/pages/3-3-lipids Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gene_expression_what_physliving4",
+      "nodeId": "entity_gene_expression",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gene expression is the process by which information from a gene is used to synthesize a functional product. It sits under Molecular Biology.",
+        "Source: OpenStax Biology 2e, 16.1 Regulation of Gene Expression. https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transcription_what_physliving4",
+      "nodeId": "entity_transcription",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Transcription is the process of copying DNA into RNA. It sits under Molecular Biology.",
+        "Source: OpenStax Biology 2e, 15.2 Prokaryotic Transcription. https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_neurons_what_physliving4",
+      "nodeId": "entity_neurons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Neurons are cells that transmit electrical signals in the nervous system. It sits under Neuroscience.",
+        "Source: OpenStax Biology 2e, 35.1 Neurons and Glial Cells. https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_brain_what_physliving4",
+      "nodeId": "entity_brain",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The brain is the organ that controls the nervous system. It sits under Neuroscience.",
+        "Source: OpenStax Biology 2e, 35.3 The Central Nervous System. https://openstax.org/books/biology-2e/pages/35-3-the-central-nervous-system Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_innate_immunity_what_physliving4",
+      "nodeId": "entity_innate_immunity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Innate immunity is the body's first line of defense against pathogens. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.1 Innate Immune Response. https://openstax.org/books/biology-2e/pages/42-1-innate-immune-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_adaptive_immunity_what_physliving4",
+      "nodeId": "entity_adaptive_immunity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Adaptive immunity is the body's specific response to pathogens. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.2 Adaptive Immune Response. https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response Last checked: 2027-01-01."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Lee",
+      "order": 1
+    },
+    {
+      "id": "note_entity_antibodies_what_physliving4",
+      "nodeId": "entity_antibodies",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Antibodies are proteins that bind to specific antigens. It sits under Immunology.",
+        "Source: OpenStax Biology 2e, 42.3 Antibodies. https://openstax.org/books/biology-2e/pages/42-3-antibodies Last checked: 2027-01-01."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Lee",

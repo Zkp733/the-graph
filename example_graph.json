@@ -42294,11 +42294,6 @@
       "primary_parent": "entity_phase_changes"
     },
     {
-      "id": "entity_encoding",
-      "label": "Encoding",
-      "primary_parent": "entity_data"
-    },
-    {
       "id": "entity_binary",
       "label": "Binary",
       "primary_parent": "entity_bits"
@@ -42311,57 +42306,42 @@
     {
       "id": "entity_error_correcting_codes",
       "label": "Error-Correcting Codes",
-      "primary_parent": "entity_error_detection"
-    },
-    {
-      "id": "entity_universal_turing",
-      "label": "Universal Turing Machine",
-      "primary_parent": "entity_turing_machines"
-    },
-    {
-      "id": "entity_halting_problem",
-      "label": "Halting Problem",
-      "primary_parent": "entity_turing_machines"
+      "primary_parent": "entity_error_correction"
     },
     {
       "id": "entity_time_complexity",
       "label": "Time Complexity",
-      "primary_parent": "entity_algorithm_analysis"
+      "primary_parent": "entity_algo_analysis"
     },
     {
       "id": "entity_space_complexity",
       "label": "Space Complexity",
-      "primary_parent": "entity_algorithm_analysis"
+      "primary_parent": "entity_algo_analysis"
     },
     {
       "id": "entity_binary_trees",
       "label": "Binary Trees",
-      "primary_parent": "entity_tree_structures"
+      "primary_parent": "entity_trees_ds"
     },
     {
       "id": "entity_protocols",
       "label": "Protocols",
-      "primary_parent": "entity_computer_networking"
-    },
-    {
-      "id": "entity_tcp_ip",
-      "label": "TCP/IP",
-      "primary_parent": "entity_computer_networking"
+      "primary_parent": "entity_networking"
     },
     {
       "id": "entity_routing",
       "label": "Routing",
-      "primary_parent": "entity_computer_networking"
+      "primary_parent": "entity_networking"
     },
     {
       "id": "entity_instruction_set",
       "label": "Instruction Set",
-      "primary_parent": "entity_cpu_architecture"
+      "primary_parent": "entity_cpu_arch"
     },
     {
       "id": "entity_cache",
       "label": "Cache",
-      "primary_parent": "entity_cpu_architecture"
+      "primary_parent": "entity_cpu_arch"
     },
     {
       "id": "entity_storage",
@@ -42371,27 +42351,7 @@
     {
       "id": "entity_search_algorithms",
       "label": "Search Algorithms",
-      "primary_parent": "entity_artificial_intelligence"
-    },
-    {
-      "id": "entity_knowledge_representation",
-      "label": "Knowledge Representation",
-      "primary_parent": "entity_artificial_intelligence"
-    },
-    {
-      "id": "entity_supervised_learning",
-      "label": "Supervised Learning",
-      "primary_parent": "entity_machine_learning"
-    },
-    {
-      "id": "entity_unsupervised_learning",
-      "label": "Unsupervised Learning",
-      "primary_parent": "entity_machine_learning"
-    },
-    {
-      "id": "entity_reinforcement_learning",
-      "label": "Reinforcement Learning",
-      "primary_parent": "entity_machine_learning"
+      "primary_parent": "entity_ai"
     },
     {
       "id": "entity_tokenization",
@@ -42407,11 +42367,6 @@
       "id": "entity_language_models",
       "label": "Language Models",
       "primary_parent": "entity_nlp"
-    },
-    {
-      "id": "entity_supply_demand",
-      "label": "Supply and Demand",
-      "primary_parent": "entity_economy"
     },
     {
       "id": "entity_markets",
@@ -42512,6 +42467,261 @@
       "id": "entity_wiring",
       "label": "Wiring",
       "primary_parent": "entity_power_electrical"
+    },
+    {
+      "id": "entity_descriptive_statistics",
+      "label": "Descriptive Statistics",
+      "primary_parent": "entity_statistics"
+    },
+    {
+      "id": "entity_inferential_statistics",
+      "label": "Inferential Statistics",
+      "primary_parent": "entity_statistics"
+    },
+    {
+      "id": "entity_euclidean_geometry",
+      "label": "Euclidean Geometry",
+      "primary_parent": "entity_geometry"
+    },
+    {
+      "id": "entity_analytic_geometry",
+      "label": "Analytic Geometry",
+      "primary_parent": "entity_geometry"
+    },
+    {
+      "id": "entity_differential_calculus",
+      "label": "Differential Calculus",
+      "primary_parent": "entity_calculus"
+    },
+    {
+      "id": "entity_integral_calculus",
+      "label": "Integral Calculus",
+      "primary_parent": "entity_calculus"
+    },
+    {
+      "id": "entity_base_units",
+      "label": "Base Units",
+      "primary_parent": "entity_si_units"
+    },
+    {
+      "id": "entity_derived_units",
+      "label": "Derived Units",
+      "primary_parent": "entity_si_units"
+    },
+    {
+      "id": "entity_linnaean_taxonomy",
+      "label": "Linnaean Taxonomy",
+      "primary_parent": "entity_hierarchical_tax"
+    },
+    {
+      "id": "entity_dewey_decimal",
+      "label": "Dewey Decimal",
+      "primary_parent": "entity_hierarchical_tax"
+    },
+    {
+      "id": "entity_generalization",
+      "label": "Generalization",
+      "primary_parent": "entity_inductive"
+    },
+    {
+      "id": "entity_structured_interviews",
+      "label": "Structured Interviews",
+      "primary_parent": "entity_interviews"
+    },
+    {
+      "id": "entity_unstructured_interviews",
+      "label": "Unstructured Interviews",
+      "primary_parent": "entity_interviews"
+    },
+    {
+      "id": "entity_3d_modeling",
+      "label": "3D Modeling",
+      "primary_parent": "entity_prototyping"
+    },
+    {
+      "id": "entity_simulation",
+      "label": "Simulation",
+      "primary_parent": "entity_prototyping"
+    },
+    {
+      "id": "entity_root_cause",
+      "label": "Root Cause",
+      "primary_parent": "entity_five_whys"
+    },
+    {
+      "id": "entity_corrective_action",
+      "label": "Corrective Action",
+      "primary_parent": "entity_five_whys"
+    },
+    {
+      "id": "entity_real_time_pcr",
+      "label": "Real-Time PCR",
+      "primary_parent": "entity_pcr"
+    },
+    {
+      "id": "entity_digital_pcr",
+      "label": "Digital PCR",
+      "primary_parent": "entity_pcr"
+    },
+    {
+      "id": "entity_random_sampling",
+      "label": "Random Sampling",
+      "primary_parent": "entity_sampling_methods"
+    },
+    {
+      "id": "entity_stratified_sampling",
+      "label": "Stratified Sampling",
+      "primary_parent": "entity_sampling_methods"
+    },
+    {
+      "id": "entity_ultrasonic_testing",
+      "label": "Ultrasonic Testing",
+      "primary_parent": "entity_ndt"
+    },
+    {
+      "id": "entity_radiographic_testing",
+      "label": "Radiographic Testing",
+      "primary_parent": "entity_ndt"
+    },
+    {
+      "id": "entity_chain_termination",
+      "label": "Chain Termination",
+      "primary_parent": "entity_sanger_sequencing"
+    },
+    {
+      "id": "entity_electrophoresis",
+      "label": "Electrophoresis",
+      "primary_parent": "entity_sanger_sequencing"
+    },
+    {
+      "id": "entity_urban_areas",
+      "label": "Urban Areas",
+      "primary_parent": "entity_cities"
+    },
+    {
+      "id": "entity_rural_areas",
+      "label": "Rural Areas",
+      "primary_parent": "entity_cities"
+    },
+    {
+      "id": "entity_map_projections",
+      "label": "Map Projections",
+      "primary_parent": "entity_cartography"
+    },
+    {
+      "id": "entity_coordinate_systems",
+      "label": "Coordinate Systems",
+      "primary_parent": "entity_cartography"
+    },
+    {
+      "id": "entity_aquatic_biomes",
+      "label": "Aquatic Biomes",
+      "primary_parent": "entity_biomes"
+    },
+    {
+      "id": "entity_telescopes_obs",
+      "label": "Telescopes",
+      "primary_parent": "entity_observational_astronomy"
+    },
+    {
+      "id": "entity_stars",
+      "label": "Stars",
+      "primary_parent": "entity_stellar_astronomy"
+    },
+    {
+      "id": "entity_galaxies",
+      "label": "Galaxies",
+      "primary_parent": "entity_galactic_astronomy"
+    },
+    {
+      "id": "entity_galaxy_clusters",
+      "label": "Galaxy Clusters",
+      "primary_parent": "entity_galactic_astronomy"
+    },
+    {
+      "id": "entity_lithosphere",
+      "label": "Lithosphere",
+      "primary_parent": "entity_earth_systems"
+    },
+    {
+      "id": "entity_crust",
+      "label": "Crust",
+      "primary_parent": "entity_solid_earth"
+    },
+    {
+      "id": "entity_mantle",
+      "label": "Mantle",
+      "primary_parent": "entity_solid_earth"
+    },
+    {
+      "id": "entity_core",
+      "label": "Core",
+      "primary_parent": "entity_solid_earth"
+    },
+    {
+      "id": "entity_geological_time_scale",
+      "label": "Geological Time Scale",
+      "primary_parent": "entity_earth_history"
+    },
+    {
+      "id": "entity_fossils",
+      "label": "Fossils",
+      "primary_parent": "entity_earth_history"
+    },
+    {
+      "id": "entity_prokaryotic_cells",
+      "label": "Prokaryotic Cells",
+      "primary_parent": "entity_cells"
+    },
+    {
+      "id": "entity_eukaryotic_cells",
+      "label": "Eukaryotic Cells",
+      "primary_parent": "entity_cells"
+    },
+    {
+      "id": "entity_circulatory_system",
+      "label": "Circulatory System",
+      "primary_parent": "entity_physiology"
+    },
+    {
+      "id": "entity_respiratory_system",
+      "label": "Respiratory System",
+      "primary_parent": "entity_physiology"
+    },
+    {
+      "id": "entity_food_chains",
+      "label": "Food Chains",
+      "primary_parent": "entity_ecosystems"
+    },
+    {
+      "id": "entity_nutrient_cycles",
+      "label": "Nutrient Cycles",
+      "primary_parent": "entity_ecosystems"
+    },
+    {
+      "id": "entity_competition",
+      "label": "Competition",
+      "primary_parent": "entity_ecological_interactions"
+    },
+    {
+      "id": "entity_transcription",
+      "label": "Transcription",
+      "primary_parent": "entity_molecular_biology"
+    },
+    {
+      "id": "entity_brain",
+      "label": "Brain",
+      "primary_parent": "entity_neuroscience"
+    },
+    {
+      "id": "entity_innate_immunity",
+      "label": "Innate Immunity",
+      "primary_parent": "entity_immunology"
+    },
+    {
+      "id": "entity_adaptive_immunity",
+      "label": "Adaptive Immunity",
+      "primary_parent": "entity_immunology"
     }
   ],
   "edges": [
@@ -54178,6 +54388,551 @@
     {
       "source": "entity_electronics",
       "target": "entity_em_security",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_labor",
+      "target": "entity_division_labor",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_economy",
+      "target": "entity_markets_money",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_waste_management",
+      "target": "entity_recycling",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_eng_process",
+      "target": "entity_prototyping",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_eng_process",
+      "target": "entity_failure_analysis",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_quality_control",
+      "target": "entity_qa_standards",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_power_electrical",
+      "target": "entity_electrical_service",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_renewables",
+      "target": "entity_solar_power",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_renewables",
+      "target": "entity_wind_power",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_renewables",
+      "target": "entity_hydropower",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_renewables",
+      "target": "entity_geothermal_power",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interior_design",
+      "target": "entity_lighting",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interior_design",
+      "target": "entity_color_schemes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interior_design",
+      "target": "entity_flooring",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interior_design",
+      "target": "entity_window_treatments",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interior_design",
+      "target": "entity_decor",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_shelter",
+      "target": "entity_interior_design",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_elements_compounds",
+      "target": "entity_pure_substances",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_mixtures",
+      "target": "entity_homogeneous_mixtures",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_mixtures",
+      "target": "entity_heterogeneous_mixtures",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_melting",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_freezing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_vaporization",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_condensation",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_sublimation",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_phase_changes",
+      "target": "entity_deposition",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_bits",
+      "target": "entity_binary",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_bits",
+      "target": "entity_hexadecimal",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_error_correction",
+      "target": "entity_error_correcting_codes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_algo_analysis",
+      "target": "entity_time_complexity",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_algo_analysis",
+      "target": "entity_space_complexity",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_trees_ds",
+      "target": "entity_binary_trees",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_networking",
+      "target": "entity_protocols",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_networking",
+      "target": "entity_routing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cpu_arch",
+      "target": "entity_instruction_set",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cpu_arch",
+      "target": "entity_cache",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_memory_hierarchy",
+      "target": "entity_storage",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_ai",
+      "target": "entity_search_algorithms",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_nlp",
+      "target": "entity_tokenization",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_nlp",
+      "target": "entity_parsing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_nlp",
+      "target": "entity_language_models",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_economy",
+      "target": "entity_markets",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_economy",
+      "target": "entity_money",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_occupations",
+      "target": "entity_trades",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_occupations",
+      "target": "entity_professions",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_manufacturing",
+      "target": "entity_production_methods",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_construction",
+      "target": "entity_buildings",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_construction",
+      "target": "entity_roads",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_construction",
+      "target": "entity_utilities",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sports",
+      "target": "entity_team_sports",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sports",
+      "target": "entity_individual_sports",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_law",
+      "target": "entity_criminal_law",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_law",
+      "target": "entity_civil_law",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_government",
+      "target": "entity_branches_of_government",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_philosophy",
+      "target": "entity_ethics",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_art",
+      "target": "entity_visual_arts",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_art",
+      "target": "entity_performing_arts",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_electronics",
+      "target": "entity_devices",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_power_electrical",
+      "target": "entity_generation",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_power_electrical",
+      "target": "entity_distribution",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_power_electrical",
+      "target": "entity_wiring",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_statistics",
+      "target": "entity_descriptive_statistics",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_statistics",
+      "target": "entity_inferential_statistics",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_geometry",
+      "target": "entity_euclidean_geometry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_geometry",
+      "target": "entity_analytic_geometry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_calculus",
+      "target": "entity_differential_calculus",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_calculus",
+      "target": "entity_integral_calculus",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_si_units",
+      "target": "entity_base_units",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_si_units",
+      "target": "entity_derived_units",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_hierarchical_tax",
+      "target": "entity_linnaean_taxonomy",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_hierarchical_tax",
+      "target": "entity_dewey_decimal",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_inductive",
+      "target": "entity_generalization",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interviews",
+      "target": "entity_structured_interviews",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_interviews",
+      "target": "entity_unstructured_interviews",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_prototyping",
+      "target": "entity_3d_modeling",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_prototyping",
+      "target": "entity_simulation",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_five_whys",
+      "target": "entity_root_cause",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_five_whys",
+      "target": "entity_corrective_action",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_pcr",
+      "target": "entity_real_time_pcr",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_pcr",
+      "target": "entity_digital_pcr",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sampling_methods",
+      "target": "entity_random_sampling",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sampling_methods",
+      "target": "entity_stratified_sampling",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_ndt",
+      "target": "entity_ultrasonic_testing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_ndt",
+      "target": "entity_radiographic_testing",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sanger_sequencing",
+      "target": "entity_chain_termination",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_sanger_sequencing",
+      "target": "entity_electrophoresis",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cities",
+      "target": "entity_urban_areas",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cities",
+      "target": "entity_rural_areas",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cartography",
+      "target": "entity_map_projections",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cartography",
+      "target": "entity_coordinate_systems",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_biomes",
+      "target": "entity_aquatic_biomes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_observational_astronomy",
+      "target": "entity_telescopes_obs",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_astronomy",
+      "target": "entity_stars",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_galaxies",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_galaxy_clusters",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_earth_systems",
+      "target": "entity_lithosphere",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "entity_crust",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "entity_mantle",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "entity_core",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_prokaryotic_cells",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_cells",
+      "target": "entity_eukaryotic_cells",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_circulatory_system",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_physiology",
+      "target": "entity_respiratory_system",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_ecosystems",
+      "target": "entity_food_chains",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_ecosystems",
+      "target": "entity_nutrient_cycles",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_molecular_biology",
+      "target": "entity_transcription",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_neuroscience",
+      "target": "entity_brain",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_immunology",
+      "target": "entity_innate_immunity",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_immunology",
+      "target": "entity_adaptive_immunity",
       "relation_type": "contains"
     }
   ],

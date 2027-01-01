@@ -42544,7 +42544,10 @@
     {
       "id": "entity_competition",
       "label": "Competition",
-      "primary_parent": "entity_ecological_interactions"
+      "primary_parent": "entity_ecology",
+      "parents": [
+        "entity_ecology"
+      ]
     },
     {
       "id": "entity_transcription",
@@ -42569,7 +42572,10 @@
     {
       "id": "entity_corrective_maintenance",
       "label": "Corrective Maintenance",
-      "primary_parent": "entity_reliability_engineering"
+      "primary_parent": "entity_engineering_branch",
+      "parents": [
+        "entity_engineering_branch"
+      ]
     },
     {
       "id": "entity_subpanel",
@@ -42589,7 +42595,10 @@
     {
       "id": "entity_faradays_law",
       "label": "Faraday's Law",
-      "primary_parent": "entity_electric_fields"
+      "primary_parent": "electric_fields",
+      "parents": [
+        "electric_fields"
+      ]
     },
     {
       "id": "entity_harmonics",
@@ -42599,7 +42608,10 @@
     {
       "id": "entity_density",
       "label": "Density",
-      "primary_parent": "entity_materials"
+      "primary_parent": "entity_materials_branch",
+      "parents": [
+        "entity_materials_branch"
+      ]
     },
     {
       "id": "entity_radar",
@@ -42655,6 +42667,286 @@
       "id": "entity_insects",
       "label": "Insects",
       "primary_parent": "entity_entomology"
+    },
+    {
+      "id": "entity_steel",
+      "label": "Steel",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_aluminum",
+      "label": "Aluminum",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_copper",
+      "label": "Copper",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_gold",
+      "label": "Gold",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_silver",
+      "label": "Silver",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_bronze",
+      "label": "Bronze",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_brass",
+      "label": "Brass",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_titanium",
+      "label": "Titanium",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_nickel",
+      "label": "Nickel",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_metals",
+      "parents": [
+        "entity_metals"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_heart",
+      "label": "Heart",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_organs",
+      "parents": [
+        "entity_organs"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_lungs",
+      "label": "Lungs",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_organs",
+      "parents": [
+        "entity_organs"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_liver",
+      "label": "Liver",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_organs",
+      "parents": [
+        "entity_organs"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_kidneys",
+      "label": "Kidneys",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_organs",
+      "parents": [
+        "entity_organs"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_brain",
+      "label": "Brain",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_organs",
+      "parents": [
+        "entity_organs"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_endangered_species",
+      "label": "Endangered Species",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_species",
+      "parents": [
+        "entity_species"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_keystone_species",
+      "label": "Keystone Species",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_species",
+      "parents": [
+        "entity_species"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_invasive_species",
+      "label": "Invasive Species",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_species",
+      "parents": [
+        "entity_species"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_commercial_banks",
+      "label": "Commercial Banks",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_banks",
+      "parents": [
+        "entity_banks"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_investment_banks",
+      "label": "Investment Banks",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_banks",
+      "parents": [
+        "entity_banks"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
+    },
+    {
+      "id": "entity_stock_markets",
+      "label": "Stock and Bond Markets",
+      "node_type": "entity",
+      "layer": "verified",
+      "primary_parent": "entity_markets",
+      "parents": [
+        "entity_markets"
+      ],
+      "entered_at": "2027-01-01T00:00:00Z",
+      "last_verified": "2027-01-01T00:00:00Z",
+      "verification_status": "verified",
+      "structural_confidence": 1.0
     }
   ],
   "edges": [
@@ -43654,11 +43946,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_power_electrical",
-      "target": "entity_power_supply",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_tools_making",
       "target": "entity_metal_grinder",
       "relation_type": "contains"
@@ -44111,11 +44398,6 @@
     {
       "source": "entity_rooms",
       "target": "entity_basement",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_interior",
-      "target": "entity_furniture",
       "relation_type": "contains"
     },
     {
@@ -44975,11 +45257,6 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_musclular_system",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_human_anatomy",
       "target": "the_lymphatic_system",
       "relation_type": "contains"
     },
@@ -45025,11 +45302,6 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_respitory_system",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_human_anatomy",
       "target": "life_stages",
       "relation_type": "contains"
     },
@@ -45061,11 +45333,6 @@
     {
       "source": "life_stages",
       "target": "elder_stages",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "vocal_cords",
       "relation_type": "contains"
     },
     {
@@ -45144,21 +45411,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_respitory_system",
-      "target": "lungs",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "trachea",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_respitory_system",
-      "target": "diaphragm",
-      "relation_type": "contains"
-    },
-    {
       "source": "the_hormonal_system",
       "target": "thyroid",
       "relation_type": "contains"
@@ -45231,16 +45483,6 @@
     {
       "source": "the_skeletal_system",
       "target": "joints",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_musclular_system",
-      "target": "muscles",
-      "relation_type": "contains"
-    },
-    {
-      "source": "the_musclular_system",
-      "target": "tendons",
       "relation_type": "contains"
     },
     {
@@ -46766,11 +47008,6 @@
     {
       "source": "entity_shelter",
       "target": "entity_mortgages",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_shelter",
-      "target": "entity_interior",
       "relation_type": "contains"
     },
     {
@@ -50070,16 +50307,6 @@
     },
     {
       "source": "entity_immunology",
-      "target": "entity_innate_imm",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_immunology",
-      "target": "entity_adaptive_imm",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_immunology",
       "target": "entity_antigens",
       "relation_type": "contains"
     },
@@ -50175,27 +50402,12 @@
     },
     {
       "source": "entity_cities",
-      "target": "entity_urban",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cities",
       "target": "entity_rural",
       "relation_type": "contains"
     },
     {
       "source": "entity_cities",
       "target": "entity_abandoned",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cartography",
-      "target": "entity_coords",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cartography",
-      "target": "entity_projections",
       "relation_type": "contains"
     },
     {
@@ -54779,11 +54991,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_observational_astronomy",
-      "target": "entity_telescopes_obs",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_stellar_astronomy",
       "target": "entity_stars",
       "relation_type": "contains"
@@ -54804,36 +55011,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_solid_earth",
-      "target": "entity_crust",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_solid_earth",
-      "target": "entity_mantle",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_solid_earth",
-      "target": "entity_core",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cells",
-      "target": "entity_prokaryotic_cells",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cells",
-      "target": "entity_eukaryotic_cells",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_physiology",
-      "target": "entity_circulatory_system",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_physiology",
       "target": "entity_respiratory_system",
       "relation_type": "contains"
@@ -54851,11 +55028,6 @@
     {
       "source": "entity_molecular_biology",
       "target": "entity_transcription",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_neuroscience",
-      "target": "entity_brain",
       "relation_type": "contains"
     },
     {

@@ -2381,9 +2381,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Power & Electrical is the trunk under Technology & Tools for making, moving, and using electricity. It is the place you open when the job is power.",
-        "Open Electrical Service for getting power into a building. Open Generator for making it. Open Motor for using it to move something. Open Battery for storing it.",
-        "Circuits owns the path. Electronics owns the parts on a board. This owns the machines that make and use the power."
+        "Power and Electrical is the technology of generating, transmitting, and using electrical energy. It sits under Technology & Tools.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -2775,9 +2774,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Air & Sea is the trunk under Technology & Tools for vehicles that move through air or water. It is the place you open when the job is a ship, a plane, a rocket, or a drone.",
-        "Open Airplanes for flight. Open Jets for the engine. Open Rocket for space. Open Cruise Ship for the large vessel.",
-        "Land Transport owns the ground. This owns what leaves the ground or the shore."
+        "Air and Sea is the technology of moving people and goods by air or water. It sits under Technology & Tools.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -2853,9 +2851,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Computing is the trunk under Technology & Tools for the machines and parts that process information. It is the place you open when the job is a computer, a part, or a network device.",
-        "Open Computers for the machine. Open Transistor for the switch. Open Router for the network. Open Data Center for the scale.",
-        "Information & Computation owns the field. This owns the hardware."
+        "Computing is the technology of processing information. It sits under Technology & Tools.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -2946,9 +2943,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Land Transport is the trunk under Technology & Tools for vehicles that move on the ground. It is the place you open when the job is a car, a train, a bus, or the parts that make them move.",
-        "Open Wheel for the basic part. Open Transmission for how power reaches the wheels. Open Train for rail. Open Bus for the large road vehicle.",
-        "Air & Sea owns what leaves the ground. This owns what stays on it."
+        "Land Transport is the technology of moving people and goods on land. It sits under Technology & Tools.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -3008,9 +3004,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Tools & Making is the trunk under Technology & Tools for the tools and materials people use to make things. It is the place you open when the job is a tool, a material, or a process of making.",
-        "Open Stone Tools for the early. Open Iron for the metal. Open 3D Printer for the modern. Open Gunpowder for the chemical.",
-        "Engineering owns the design. This owns the tool and the material in the hand."
+        "Tools and Making is the practice of creating objects with tools. It sits under Technology & Tools.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -4088,9 +4083,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Technology & Society is the trunk under Technology & Tools for how technology changes what people do. It is the place you open when the job is the effect, not the tool.",
-        "Open Industrial Revolution for the historical shift. Open Automation for the current one. Open Ethics for the questions.",
-        "Technology owns the tools. This owns the social effect."
+        "Technology and Society is the study of how technology affects society. It sits under Technology & Tools.",
+        "Source: none yet; standard sociology of technology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -4748,9 +4742,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Communication is the trunk under Technology & Tools for how messages move. It is the place you open when the job is a phone, a network, or a signal.",
-        "Open Mobile Phones for the hand. Open Internet for the network. Open Telegraph for the early.",
-        "Information owns the field. This owns the device."
+        "Communication is the technology of transmitting information. It sits under Technology & Tools.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -5140,9 +5133,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Medical Technology is the trunk under Technology & Tools for tools used in care. It is the place you open when the job is a vaccine, an image, or a surgical tool.",
-        "Open Vaccines for the prevention. Open Imaging for the picture. Open Surgical for the operation.",
-        "Healthcare owns the system. This owns the tool."
+        "Medical Technology is the technology used in medicine. It sits under Technology & Tools.",
+        "Source: none yet; standard medical engineering reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -6279,9 +6271,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Robotics and Control is the trunk under Intelligent & Biological Computation for machines that move and decide. It is the place you open when the job is a robot, a controller, or a path.",
-        "Open SLAM for the map. Open PID for the control. Open Path Planning for the route.",
-        "AI owns the decision. This owns the motion."
+        "Robotics is the field of designing and building robots. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard robotics reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -6898,36 +6889,6 @@
         "2. The detection. Parity, checksum, or CRC.",
         "3. The correction. What fixes it.",
         "4. The cost. How much extra data."
-      ],
-      "createdBy": "Grok",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_eng_design_what_this_is",
-      "nodeId": "entity_eng_design",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Engineering and Design Process is the trunk under Methods for how a design moves from need to tested thing. It is the place you open when the job is a requirement, a prototype, or a test.",
-        "Open Requirements for the need. Open Prototyping for the first build. Open Testing for the check.",
-        "Methods owns the how. This owns the design loop."
-      ],
-      "createdBy": "Grok",
-      "updatedBy": "Grok",
-      "order": 0
-    },
-    {
-      "id": "note_entity_eng_design_the_order",
-      "nodeId": "entity_eng_design",
-      "title": "The order",
-      "label": "The order",
-      "blocks": [
-        "This is the default order. It is not a law. It changes when the job changes.",
-        "1. The need. What it must do.",
-        "2. The prototype. The first build.",
-        "3. The test. Does it meet the need.",
-        "4. The revise. What changes."
       ],
       "createdBy": "Grok",
       "updatedBy": "Grok",
@@ -15482,71 +15443,6 @@
       "content": "Association is joining a network. It is used in Wi-Fi. It establishes a connection between a device and an access point.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a comms branch when that branch is built. The page stays here until then."
     },
     {
-      "id": "note_electric_fields_authentication",
-      "nodeId": "entity_security",
-      "title": "Authentication",
-      "label": "Authentication",
-      "blocks": [
-        "Authentication verifies identity. It is used in networks and in systems. It prevents unauthorized access.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 229
-    },
-    {
-      "id": "note_electric_fields_encryption",
-      "nodeId": "entity_security",
-      "title": "Encryption",
-      "label": "Encryption",
-      "blocks": [
-        "Encryption hides data so only authorized parties can read it. It is used in communication and in storage. It requires keys.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 230
-    },
-    {
-      "id": "note_electric_fields_key_exchange",
-      "nodeId": "entity_security",
-      "title": "Key exchange",
-      "label": "Key exchange",
-      "blocks": [
-        "Key exchange establishes a shared secret between parties. It is used in encryption. It must be secure.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 231
-    },
-    {
-      "id": "note_electric_fields_public_key",
-      "nodeId": "entity_security",
-      "title": "Public key",
-      "label": "Public key",
-      "blocks": [
-        "A public key is a key that can be shared openly. It is used with a private key. It is used in encryption and in signatures.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 232
-    },
-    {
-      "id": "note_electric_fields_private_key",
-      "nodeId": "entity_security",
-      "title": "Private key",
-      "label": "Private key",
-      "blocks": [
-        "A private key is a key that must be kept secret. It is used with a public key. It is used in decryption and in signatures.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 233
-    },
-    {
       "id": "note_electric_fields_digital_signature",
       "nodeId": "entity_em_security",
       "title": "Digital signature",
@@ -15563,123 +15459,6 @@
       "content": "A digital signature proves the origin and integrity of a message. It uses a private key. It is verified with a public key.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a security branch when that branch is built. The page stays here until then."
     },
     {
-      "id": "note_electric_fields_certificate",
-      "nodeId": "entity_security",
-      "title": "Certificate",
-      "label": "Certificate",
-      "blocks": [
-        "A certificate binds a public key to an identity. It is signed by a trusted authority. It is used in secure communication.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 235
-    },
-    {
-      "id": "note_electric_fields_certificate_authority",
-      "nodeId": "entity_security",
-      "title": "Certificate authority",
-      "label": "Certificate authority",
-      "blocks": [
-        "A certificate authority issues and signs certificates. It is trusted by others. It is part of public key infrastructure.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 236
-    },
-    {
-      "id": "note_electric_fields_public_key_infrastructure",
-      "nodeId": "entity_security",
-      "title": "Public key infrastructure",
-      "label": "Public key infrastructure",
-      "blocks": [
-        "Public key infrastructure is the system of certificates, authorities, and keys. It enables secure communication. It is used on the web.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 237
-    },
-    {
-      "id": "note_electric_fields_tls",
-      "nodeId": "entity_security",
-      "title": "TLS",
-      "label": "TLS",
-      "blocks": [
-        "TLS is a protocol that secures communication. It uses certificates and encryption. It is used on the web.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 238
-    },
-    {
-      "id": "note_electric_fields_ssl",
-      "nodeId": "entity_security",
-      "title": "SSL",
-      "label": "SSL",
-      "blocks": [
-        "SSL is the predecessor of TLS. It is deprecated. It was used to secure web communication.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 239
-    },
-    {
-      "id": "note_electric_fields_vpn",
-      "nodeId": "entity_security",
-      "title": "VPN",
-      "label": "VPN",
-      "blocks": [
-        "A VPN creates a secure tunnel over a public network. It encrypts traffic. It is used for privacy and for remote access.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 240
-    },
-    {
-      "id": "note_electric_fields_firewall",
-      "nodeId": "entity_security",
-      "title": "Firewall",
-      "label": "Firewall",
-      "blocks": [
-        "A firewall filters network traffic. It blocks unauthorized access. It is used for security.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 241
-    },
-    {
-      "id": "note_electric_fields_intrusion_detection",
-      "nodeId": "entity_security",
-      "title": "Intrusion detection",
-      "label": "Intrusion detection",
-      "blocks": [
-        "Intrusion detection monitors for attacks. It alerts when suspicious activity is found. It is used for security.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 242
-    },
-    {
-      "id": "note_electric_fields_intrusion_prevention",
-      "nodeId": "entity_security",
-      "title": "Intrusion prevention",
-      "label": "Intrusion prevention",
-      "blocks": [
-        "Intrusion prevention blocks attacks. It is active, not just monitoring. It is used for security.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 243
-    },
-    {
       "id": "note_electric_fields_access_control",
       "nodeId": "entity_control_systems",
       "title": "Access control",
@@ -15692,58 +15471,6 @@
       "updatedBy": "Grok",
       "order": 244,
       "group": "other"
-    },
-    {
-      "id": "note_electric_fields_authorization",
-      "nodeId": "entity_security",
-      "title": "Authorization",
-      "label": "Authorization",
-      "blocks": [
-        "Authorization decides what an authenticated user can do. It is separate from authentication. It is used for security.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 245
-    },
-    {
-      "id": "note_electric_fields_audit_log",
-      "nodeId": "entity_security",
-      "title": "Audit log",
-      "label": "Audit log",
-      "blocks": [
-        "An audit log records actions for later review. It is used for security and for compliance. It must be protected.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 246
-    },
-    {
-      "id": "note_electric_fields_hash",
-      "nodeId": "entity_security",
-      "title": "Hash",
-      "label": "Hash",
-      "blocks": [
-        "A hash is a fixed-size value computed from data. It is used for integrity and for indexing. A small change in data changes the hash.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 247
-    },
-    {
-      "id": "note_electric_fields_salt",
-      "nodeId": "entity_security",
-      "title": "Salt",
-      "label": "Salt",
-      "blocks": [
-        "A salt is random data added before hashing. It prevents rainbow table attacks. It is used in password storage.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 248
     },
     {
       "id": "note_electric_fields_rainbow_table",
@@ -15778,84 +15505,6 @@
       "content": "Brute force tries all possible values. It is used in password cracking and in optimization. It is slow for large spaces.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a security branch when that branch is built. The page stays here until then."
     },
     {
-      "id": "note_electric_fields_dictionary_attack",
-      "nodeId": "entity_security",
-      "title": "Dictionary attack",
-      "label": "Dictionary attack",
-      "blocks": [
-        "A dictionary attack tries common words as passwords. It is faster than brute force for weak passwords. It is defeated by strong passwords.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 251
-    },
-    {
-      "id": "note_electric_fields_two_factor_authentication",
-      "nodeId": "entity_security",
-      "title": "Two-factor authentication",
-      "label": "Two-factor authentication",
-      "blocks": [
-        "Two-factor authentication requires two forms of proof. It is stronger than a password alone. It is used for security.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 252
-    },
-    {
-      "id": "note_electric_fields_biometric",
-      "nodeId": "entity_security",
-      "title": "Biometric",
-      "label": "Biometric",
-      "blocks": [
-        "A biometric uses a physical trait for authentication. It is convenient but cannot be changed if compromised. It is used for access.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 253
-    },
-    {
-      "id": "note_electric_fields_token",
-      "nodeId": "entity_security",
-      "title": "Token",
-      "label": "Token",
-      "blocks": [
-        "A token is a physical or digital object used for authentication. It is something you have. It is used with something you know.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 254
-    },
-    {
-      "id": "note_electric_fields_session",
-      "nodeId": "entity_security",
-      "title": "Session",
-      "label": "Session",
-      "blocks": [
-        "A session is a period of authenticated access. It has a start and an end. It is used in web and in systems.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 255
-    },
-    {
-      "id": "note_electric_fields_session_hijacking",
-      "nodeId": "entity_security",
-      "title": "Session hijacking",
-      "label": "Session hijacking",
-      "blocks": [
-        "Session hijacking takes over an active session. It is an attack. It is prevented by secure tokens and by HTTPS.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 256
-    },
-    {
       "id": "note_electric_fields_cross_site_scripting",
       "nodeId": "entity_em_security",
       "title": "Cross-site scripting",
@@ -15870,19 +15519,6 @@
       "order": 257,
       "group": "security",
       "content": "Cross-site scripting injects script into a web page. It is an attack. It is prevented by input validation.\n\nStatus: condensed.\n\nNote: this topic will likely become its own node under a security branch when that branch is built. The page stays here until then."
-    },
-    {
-      "id": "note_electric_fields_sql_injection",
-      "nodeId": "entity_security",
-      "title": "SQL injection",
-      "label": "SQL injection",
-      "blocks": [
-        "SQL injection injects SQL into a query. It is an attack. It is prevented by parameterized queries.",
-        "Status: condensed."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 258
     },
     {
       "id": "note_electric_fields_magnetic_flux",
@@ -33126,19 +32762,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_security_what_sys",
-      "nodeId": "entity_security",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Security is the protection of systems and data from unauthorized access or change. It covers authentication, encryption, and access control. It sits under Systems & Architecture.",
-        "Source: none yet; standard security reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_evolutionary_what_int",
       "nodeId": "entity_evolutionary",
       "title": "What this is",
@@ -33282,19 +32905,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_energy_systems_what_ha",
-      "nodeId": "entity_energy_systems",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Energy Systems are the networks that generate, transmit, and distribute energy. A grid connects power plants to users. It sits under Work & Production.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_occupations_what_ha",
       "nodeId": "entity_occupations",
       "title": "What this is",
@@ -33302,19 +32912,6 @@
       "blocks": [
         "Occupations are the kinds of work people do for a living. They range from trades to professional roles. It sits under Work & Production.",
         "Source: none yet; standard labor reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_energy_sources_what_ha",
-      "nodeId": "entity_energy_sources",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Energy Sources are the materials or processes that supply usable energy. Coal, oil, gas, nuclear, solar, and wind are sources. It sits under Work & Production.",
-        "Source: none yet; standard energy reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -33443,7 +33040,7 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Electronics is the use of circuits that control the flow of electrons. Components include resistors, capacitors, and transistors. It sits under Technology & Tools.",
+        "Electronics is the technology of controlling the flow of electrons. It sits under Technology & Tools.",
         "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
@@ -34353,11 +33950,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Cloud computing is a model for enabling on-demand network access to a shared pool of computing resources. NIST lists five essential characteristics. It sits under Distributed Systems.",
-        "Source: OpenStax Foundations of Information Systems, 7.1 Fundamentals of Cloud Computing. https://openstax.org/books/foundations-information-systems/pages/7-1-fundamentals-of-cloud-computing Last checked: 2026-12-31."
+        "Cloud Computing is the delivery of computing services over the internet. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Lee",
+      "updatedBy": "Grok",
       "order": 1
     },
     {
@@ -34366,11 +33963,11 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Blockchain is a way of recording transactions that uses a chain of blocks. Once a block is full, it is linked to the previous one. It sits under Distributed Systems.",
-        "Source: OpenStax Introduction to Computer Science, 2.3 Evolving Architectures. https://openstax.org/books/introduction-computer-science/pages/2-3-evolving-architectures-into-useable-products Last checked: 2026-12-31."
+        "Blockchain is a distributed ledger technology. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
-      "updatedBy": "Lee",
+      "updatedBy": "Grok",
       "order": 1
     },
     {
@@ -35726,19 +35323,6 @@
       "order": 1
     },
     {
-      "id": "note_entity_business_cycles_what_wp2",
-      "nodeId": "entity_business_cycles",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "Business Cycles are the rise and fall of economic activity over time. Expansion and recession are phases. It sits under Economy & Exchange.",
-        "Source: none yet; standard macroeconomics reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
       "id": "note_entity_economic_systems_what_wp2",
       "nodeId": "entity_economic_systems",
       "title": "What this is",
@@ -36097,19 +35681,6 @@
       "blocks": [
         "Hydrogen is a fuel that releases energy when it combines with oxygen. It can be made from water or natural gas. It sits under Energy Production.",
         "Source: none yet; standard energy reference. Last checked: 2026-12-31."
-      ],
-      "createdBy": "Hunter",
-      "updatedBy": "Grok",
-      "order": 1
-    },
-    {
-      "id": "note_entity_electric_grid_what_wp3",
-      "nodeId": "entity_electric_grid",
-      "title": "What this is",
-      "label": "What this is",
-      "blocks": [
-        "The Electric Grid is the network that moves electricity from generators to users. Transmission lines and substations are parts. It sits under Energy Production.",
-        "Source: none yet; standard power engineering reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -36732,8 +36303,8 @@
       "title": "What this is",
       "label": "What this is",
       "blocks": [
-        "Memory is the system that stores and retrieves information. Encoding, storage, and retrieval are the stages. It sits under Cognition & Mind.",
-        "Source: none yet; OpenStax Psychology. Last checked: 2026-12-31."
+        "Memory is the component that stores data for a computer. RAM and storage are types. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
@@ -40023,6 +39594,2671 @@
       "blocks": [
         "A Smartphone is a mobile phone with advanced computing capabilities. It sits under Communication.",
         "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_air_conditioner_what_tech3",
+      "nodeId": "entity_air_conditioner",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Air Conditioner is a device that cools and dehumidifies air. It sits under Power & Electrical.",
+        "Source: none yet; standard HVAC reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_leyden_jar_what_tech3",
+      "nodeId": "entity_leyden_jar",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Leyden Jar was an early device for storing electric charge. It is a precursor to the capacitor. It sits under Power & Electrical.",
+        "Source: none yet; standard history of science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_multimeter_what_tech3",
+      "nodeId": "entity_multimeter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Multimeter is an instrument that measures voltage, current, and resistance. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gas_powered_engine_what_tech3",
+      "nodeId": "entity_gas_powered_engine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Gas-Powered Engine is an internal combustion engine that burns gasoline. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bus_what_tech3",
+      "nodeId": "entity_bus",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Bus is a large vehicle designed to carry many passengers. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_car_lift_what_tech3",
+      "nodeId": "entity_car_lift",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Car Lift is a device that raises a vehicle for maintenance. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wheel_what_tech3",
+      "nodeId": "entity_wheel",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Wheel is a circular component that rotates around an axle. It is a fundamental machine. It sits under Land Transport.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_transmission_what_tech3",
+      "nodeId": "entity_transmission",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Transmission is a device that transfers power from an engine to the wheels. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_train_what_tech3",
+      "nodeId": "entity_train",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Train is a series of connected vehicles that run on rails. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_farm_equipment_what_tech3",
+      "nodeId": "entity_farm_equipment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Farm Equipment is machinery used in agriculture. Tractors and combines are examples. It sits under Land Transport.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commercial_trucks_what_tech3",
+      "nodeId": "entity_commercial_trucks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Commercial Trucks are large vehicles used for transporting goods. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cruise_ship_what_tech3",
+      "nodeId": "entity_cruise_ship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Cruise Ship is a large vessel designed for passenger leisure travel. It sits under Air & Sea.",
+        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_commercial_aircraft_what_tech3",
+      "nodeId": "entity_commercial_aircraft",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Commercial Aircraft are airplanes used for passenger or cargo transport. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_powered_flight_what_tech3",
+      "nodeId": "entity_powered_flight",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Powered Flight is flight using an engine. It began with the Wright brothers. It sits under Air & Sea.",
+        "Source: none yet; standard aviation history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_airplane_what_tech3",
+      "nodeId": "entity_airplane",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Airplane is a powered aircraft with fixed wings. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_jet_what_tech3",
+      "nodeId": "entity_jet",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Jet is an aircraft powered by a jet engine. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rocket_what_tech3",
+      "nodeId": "entity_rocket",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Rocket is a vehicle that propels itself by expelling exhaust. It sits under Air & Sea.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_satellite_what_tech3",
+      "nodeId": "entity_satellite",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Satellite is an object that orbits a planet or star. Artificial satellites are used for communication and observation. It sits under Air & Sea.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_drone_what_tech3",
+      "nodeId": "entity_drone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Drone is an unmanned aerial vehicle. It sits under Air & Sea.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_submarines_what_tech3",
+      "nodeId": "entity_submarines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Submarines are vessels that can operate underwater. It sits under Air & Sea.",
+        "Source: none yet; standard naval reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_blimps_what_tech3",
+      "nodeId": "entity_blimps",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Blimps are non-rigid airships. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_helicopters_what_tech3",
+      "nodeId": "entity_helicopters",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Helicopters are aircraft that use rotating wings for lift. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telephone_what_tech3",
+      "nodeId": "entity_telephone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Telephone is a device for transmitting voice over distance. It sits under Communication.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radio_what_tech3",
+      "nodeId": "entity_radio",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radio is the technology of transmitting signals by electromagnetic waves. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_television_what_tech3",
+      "nodeId": "entity_television",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Television is the technology of transmitting moving images and sound. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tractor_what_tech4",
+      "nodeId": "entity_tractor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Tractor is a vehicle designed for pulling or pushing agricultural machinery. It sits under Land Transport.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_combine_what_tech4",
+      "nodeId": "entity_combine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Combine is a machine that harvests grain crops. It sits under Land Transport.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_motorcycle_what_tech4",
+      "nodeId": "entity_motorcycle",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Motorcycle is a two-wheeled motor vehicle. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bicycle_what_tech4",
+      "nodeId": "entity_bicycle",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Bicycle is a human-powered two-wheeled vehicle. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ship_what_tech4",
+      "nodeId": "entity_ship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Ship is a large vessel for water transport. It sits under Air & Sea.",
+        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_submarine_what_tech4",
+      "nodeId": "entity_submarine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Submarine is a vessel that can operate underwater. It sits under Air & Sea.",
+        "Source: none yet; standard naval reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_helicopter_what_tech4",
+      "nodeId": "entity_helicopter",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Helicopter is an aircraft that uses rotating wings for lift. It sits under Air & Sea.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spacecraft_what_tech4",
+      "nodeId": "entity_spacecraft",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Spacecraft is a vehicle designed to operate in space. It sits under Air & Sea.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telegraph_what_tech4",
+      "nodeId": "entity_telegraph",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Telegraph is a device for transmitting messages over long distances using electrical signals. It sits under Communication.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fiber_optics_what_tech4",
+      "nodeId": "entity_fiber_optics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fiber Optics is the technology of transmitting data through optical fibers. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wifi_what_tech4",
+      "nodeId": "entity_wifi",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wi-Fi is a technology for wireless local area networking. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bluetooth_what_tech4",
+      "nodeId": "entity_bluetooth",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bluetooth is a short-range wireless technology standard. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_5g_what_tech4",
+      "nodeId": "entity_5g",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "5G is the fifth generation of cellular network technology. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cpu_what_tech4",
+      "nodeId": "entity_cpu",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A CPU is the central processing unit of a computer. It executes instructions. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gpu_what_tech4",
+      "nodeId": "entity_gpu",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A GPU is a graphics processing unit. It is designed for parallel processing. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_operating_system_what_tech4",
+      "nodeId": "entity_operating_system",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Operating System is software that manages computer hardware and software resources. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_programming_language_what_tech4",
+      "nodeId": "entity_programming_language",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Programming Language is a formal language for writing instructions for a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_database_what_tech4",
+      "nodeId": "entity_database",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Database is an organized collection of data. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_artificial_intelligence_what_tech4",
+      "nodeId": "entity_artificial_intelligence",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Artificial Intelligence is the simulation of human intelligence by machines. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_machine_learning_what_tech4",
+      "nodeId": "entity_machine_learning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Machine Learning is a method of data analysis that automates analytical model building. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cybersecurity_what_tech4",
+      "nodeId": "entity_cybersecurity",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cybersecurity is the protection of computer systems from attack. It sits under Computing.",
+        "Source: none yet; standard security reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_internet_of_things_what_tech4",
+      "nodeId": "entity_internet_of_things",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Internet of Things is the network of physical devices connected to the internet. It sits under Computing.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rv_what_tech5",
+      "nodeId": "entity_rv",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An RV is a recreational vehicle designed for living quarters. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tanks_what_tech5",
+      "nodeId": "entity_tanks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tanks are armored fighting vehicles. It sits under Land Transport.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aircraft_carrier_what_tech5",
+      "nodeId": "entity_aircraft_carrier",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Aircraft Carrier is a warship that serves as a seagoing airbase. It sits under Air & Sea.",
+        "Source: none yet; standard naval reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mobile_phones_what_tech5",
+      "nodeId": "entity_mobile_phones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mobile Phones are portable telephones that can make calls over a radio link. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electric_telegraph_what_tech5",
+      "nodeId": "entity_electric_telegraph",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Electric Telegraph is a device for transmitting messages using electrical signals. It sits under Communication.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_printing_press_what_tech5",
+      "nodeId": "entity_printing_press",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "The Printing Press is a device for producing printed text. It enabled mass communication. It sits under Communication.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_speakers_what_tech5",
+      "nodeId": "entity_speakers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Speakers are devices that convert electrical signals into sound. It sits under Communication.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_microphone_what_tech5",
+      "nodeId": "entity_microphone",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Microphone is a device that converts sound into an electrical signal. It sits under Communication.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_communication_satellites_what_tech5",
+      "nodeId": "entity_communication_satellites",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Communication Satellites are satellites used for telecommunications. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_em_comms_what_tech5",
+      "nodeId": "entity_em_comms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electromagnetic Communications is the transmission of information using electromagnetic waves. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tablets_what_tech5",
+      "nodeId": "entity_tablets",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tablets are portable computers with a touchscreen. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_router_what_tech5",
+      "nodeId": "entity_router",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Router is a device that forwards data packets between computer networks. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_graphics_card_what_tech5",
+      "nodeId": "entity_graphics_card",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Graphics Card is a hardware component that renders images. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_keyboard_what_tech5",
+      "nodeId": "entity_keyboard",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Keyboard is an input device for entering text. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_data_center_what_tech5",
+      "nodeId": "entity_data_center",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Data Center is a facility that houses computer systems and associated components. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_microprocessor_what_tech5",
+      "nodeId": "entity_microprocessor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Microprocessor is a computer processor on a single integrated circuit. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_game_console_what_tech5",
+      "nodeId": "entity_game_console",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Game Console is a specialized computer for playing video games. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mouse_what_tech5",
+      "nodeId": "entity_mouse",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Mouse is a pointing device for a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_monitor_what_tech5",
+      "nodeId": "entity_monitor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Monitor is a display device for a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hard_drive_what_tech5",
+      "nodeId": "entity_hard_drive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Hard Drive is a data storage device. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_solid_state_drive_what_tech5",
+      "nodeId": "entity_solid_state_drive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Solid State Drive is a data storage device that uses flash memory. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_motherboard_what_tech5",
+      "nodeId": "entity_motherboard",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Motherboard is the main circuit board of a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_power_supply_unit_what_tech5",
+      "nodeId": "entity_power_supply_unit",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Power Supply Unit is a device that supplies power to a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_network_switch_what_tech5",
+      "nodeId": "entity_network_switch",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Network Switch is a device that connects devices on a computer network. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_server_what_tech5",
+      "nodeId": "entity_server",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Server is a computer that provides services to other computers. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_smartphones_what_tech6",
+      "nodeId": "entity_smartphones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Smartphones are mobile phones with advanced computing capabilities. It sits under Mobile Phones.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_headphones_what_tech6",
+      "nodeId": "entity_headphones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Headphones are a pair of small speakers worn over the ears. It sits under Speakers.",
+        "Source: none yet; standard electronics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radio_tv_what_tech6",
+      "nodeId": "entity_radio_tv",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radio and Television are broadcast technologies for transmitting audio and video. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fiber_what_tech6",
+      "nodeId": "entity_fiber",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Fiber Optics is the technology of transmitting data through optical fibers. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computers_what_tech6",
+      "nodeId": "entity_computers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computers are devices that process data according to instructions. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_logarithms_what_tech6",
+      "nodeId": "entity_logarithms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Logarithms are the inverse of exponents. They are used in computation and information theory. It sits under Computing.",
+        "Source: none yet; standard mathematics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_generators_what_tech6",
+      "nodeId": "generators",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Generators are devices that convert mechanical energy into electrical energy. It sits under Power & Electrical.",
+        "Source: none yet; standard electrical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_home_daily_what_tech6",
+      "nodeId": "entity_home_daily",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Home and Daily is the technology used in the home. It sits under Technology & Tools.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_invention_what_tech6",
+      "nodeId": "entity_invention",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Invention is the creation of a new device or process. It sits under Technology & Society.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_innovation_what_tech6",
+      "nodeId": "entity_innovation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Innovation is the improvement of an existing device or process. It sits under Technology & Society.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_patent_what_tech6",
+      "nodeId": "entity_patent",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Patent is a legal right granted for an invention. It sits under Technology & Society.",
+        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_open_source_what_tech6",
+      "nodeId": "entity_open_source",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Open Source is software whose source code is available for modification. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_proprietary_what_tech6",
+      "nodeId": "entity_proprietary",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Proprietary software is software whose source code is not available. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_algorithm_what_tech6",
+      "nodeId": "entity_algorithm",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Algorithm is a step-by-step procedure for solving a problem. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_data_structure_what_tech6",
+      "nodeId": "entity_data_structure",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Data Structure is a way of organizing data. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_protocol_what_tech6",
+      "nodeId": "entity_protocol",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Protocol is a set of rules for communication between devices. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_radios_what_tech7",
+      "nodeId": "entity_radios",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Radios are devices that receive radio signals. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telephones_what_tech7",
+      "nodeId": "entity_telephones",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Telephones are devices for transmitting voice over distance. It sits under Communication.",
+        "Source: none yet; standard communications reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_virtual_reality_headset_what_tech7",
+      "nodeId": "entity_virtual_reality_headset",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Virtual Reality Headset is a device that displays a simulated environment. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hardware_what_tech7",
+      "nodeId": "entity_hardware",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hardware is the physical components of a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_software_os_what_tech7",
+      "nodeId": "entity_software_os",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Software and Operating Systems are the programs that run on a computer. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_internet_cloud_what_tech7",
+      "nodeId": "entity_internet_cloud",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Internet and Cloud Computing is the network of computers and the delivery of services over it. It sits under Computing.",
+        "Source: none yet; standard computer science reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gun_what_tech7",
+      "nodeId": "entity_gun",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Gun is a weapon that propels a projectile. It sits under Tools & Making.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_stone_tools_what_tech7",
+      "nodeId": "entity_stone_tools",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Stone Tools are tools made from stone. They are among the earliest human tools. It sits under Tools & Making.",
+        "Source: none yet; standard archaeology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telescope_what_tech7",
+      "nodeId": "entity_telescope",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Telescope is an instrument for observing distant objects. It sits under Tools & Making.",
+        "Source: none yet; standard astronomy reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_iron_what_tech7",
+      "nodeId": "entity_iron",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Iron is a metal used in tools and construction. It sits under Tools & Making.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gunpowder_what_tech7",
+      "nodeId": "entity_gunpowder",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gunpowder is an explosive mixture. It is used in firearms and fireworks. It sits under Tools & Making.",
+        "Source: none yet; standard chemistry reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lie_detector_what_tech7",
+      "nodeId": "entity_lie_detector",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Lie Detector is a device that measures physiological responses. It sits under Tools & Making.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_3d_printer_what_tech7",
+      "nodeId": "entity_3d_printer",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A 3D Printer is a device that builds objects layer by layer. It sits under Tools & Making.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_metal_grinder_what_tech7",
+      "nodeId": "entity_metal_grinder",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Metal Grinder is a tool for shaping metal. It sits under Tools & Making.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wood_saw_what_tech7",
+      "nodeId": "entity_wood_saw",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Wood Saw is a tool for cutting wood. It sits under Tools & Making.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_welder_what_tech7",
+      "nodeId": "entity_welder",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Welder is a tool for joining metal. It sits under Tools & Making.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sewing_machine_what_tech7",
+      "nodeId": "entity_sewing_machine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Sewing Machine is a device for stitching fabric. It sits under Tools & Making.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_robot_what_tech7",
+      "nodeId": "entity_robot",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Robot is a machine that can perform tasks automatically. It sits under Tools & Making.",
+        "Source: none yet; standard robotics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_control_systems_what_tech7",
+      "nodeId": "entity_control_systems",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Control Systems are systems that manage the behavior of other systems. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_systems_engineering_what_tech7",
+      "nodeId": "entity_systems_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Systems Engineering is the discipline of designing and managing complex systems. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_reliability_what_tech7",
+      "nodeId": "entity_reliability",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Reliability Engineering is the discipline of ensuring that systems perform as intended. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mechatronics_what_tech7",
+      "nodeId": "entity_mechatronics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mechatronics is the combination of mechanical, electrical, and computer engineering. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_civil_engineering_what_tech7",
+      "nodeId": "entity_civil_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Civil Engineering is the discipline of designing and building infrastructure. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mechanical_engineering_what_tech7",
+      "nodeId": "entity_mechanical_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Mechanical Engineering is the discipline of designing and building machines. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electrical_engineering_what_tech7",
+      "nodeId": "entity_electrical_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electrical Engineering is the discipline of designing and building electrical systems. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aerospace_engineering_what_tech8",
+      "nodeId": "entity_aerospace_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aerospace Engineering is the discipline of designing and building aircraft and spacecraft. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_biomedical_engineering_what_tech8",
+      "nodeId": "entity_biomedical_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Biomedical Engineering is the discipline of applying engineering to medicine. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_engineering_what_tech8",
+      "nodeId": "entity_chemical_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chemical Engineering is the discipline of designing processes for chemical production. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_industrial_engineering_what_tech8",
+      "nodeId": "entity_industrial_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Industrial Engineering is the discipline of optimizing systems and processes. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_environmental_engineering_what_tech8",
+      "nodeId": "entity_environmental_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Environmental Engineering is the discipline of protecting the environment. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_materials_engineering_what_tech8",
+      "nodeId": "entity_materials_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Materials Engineering is the discipline of designing and developing materials. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_engineering_what_tech8",
+      "nodeId": "entity_nuclear_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear Engineering is the discipline of applying nuclear science. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_computer_engineering_what_tech8",
+      "nodeId": "entity_computer_engineering",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Computer Engineering is the discipline of designing computer hardware and software. It sits under Engineering.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_controlled_fire_what_tech8",
+      "nodeId": "entity_controlled_fire",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Controlled Fire is the use of fire for heat, light, and cooking. It sits under Fire and Energy Harnessing.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_control_of_fire_what_tech8",
+      "nodeId": "entity_control_of_fire",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Control of Fire is the ability to start and manage fire. It sits under Fire and Energy Harnessing.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_animal_power_what_tech8",
+      "nodeId": "entity_animal_power",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Animal Power is the use of animals for work. It sits under Fire and Energy Harnessing.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_water_wheels_what_tech8",
+      "nodeId": "entity_water_wheels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Water Wheels are devices that convert flowing water into mechanical work. It sits under Fire and Energy Harnessing.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_plows_what_tech8",
+      "nodeId": "entity_plows",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Plows and Irrigation are tools for agriculture. A plow turns soil. Irrigation supplies water. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_tractors_what_tech8",
+      "nodeId": "entity_tractors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Tractors and Harvesters are machines for agriculture. A tractor pulls. A harvester gathers. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_fertilizers_what_tech8",
+      "nodeId": "entity_fertilizers",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Synthetic Fertilizers and Pesticides are chemicals used in agriculture. Fertilizers add nutrients. Pesticides kill pests. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gmos_what_tech8",
+      "nodeId": "entity_gmos",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "GMOs and Selective Breeding are methods of improving crops. GMOs are genetically modified. Selective breeding is traditional. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydroponics_what_tech8",
+      "nodeId": "entity_hydroponics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydroponics is the method of growing plants without soil. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_precision_ag_what_tech8",
+      "nodeId": "entity_precision_ag",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Precision Agriculture and Drones is the use of technology to optimize farming. Drones are used for monitoring. It sits under Agriculture Technology.",
+        "Source: none yet; standard agricultural engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_smelting_what_tech8",
+      "nodeId": "entity_smelting",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Smelting and Refining are processes for extracting metal from ore. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_alloys_what_tech8",
+      "nodeId": "entity_alloys",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bronze, Iron and Steel Alloys are mixtures of metals. Bronze is copper and tin. Steel is iron and carbon. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_forging_what_tech8",
+      "nodeId": "entity_forging",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Forging and Casting are methods of shaping metal. Forging is hammering. Casting is pouring into a mold. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_welding_what_tech8",
+      "nodeId": "entity_welding",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Welding is the process of joining metal by melting. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_heat_treatment_what_tech8",
+      "nodeId": "entity_heat_treatment",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Heat Treatment is the process of heating and cooling metal to change its properties. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ironmaking_and_steelmaking_what_tech8",
+      "nodeId": "entity_ironmaking_and_steelmaking",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Ironmaking and Steelmaking are the processes of producing iron and steel. It sits under Metallurgy.",
+        "Source: none yet; standard materials reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_simple_machines_what_tech8",
+      "nodeId": "entity_simple_machines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Simple Machines are the basic devices that change the direction or magnitude of a force. Lever, pulley, and wheel are simple machines. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_lever_what_tech9",
+      "nodeId": "entity_lever",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Lever is a simple machine that pivots around a fulcrum. It sits under Simple Machines.",
+        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pulley_what_tech9",
+      "nodeId": "entity_pulley",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Pulley is a simple machine that uses a wheel and rope to change the direction of a force. It sits under Simple Machines.",
+        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gear_what_tech9",
+      "nodeId": "entity_gear",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Gear is a toothed wheel that transmits torque. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_clock_what_tech9",
+      "nodeId": "entity_clock",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Clock is a device for measuring time. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_engine_what_tech9",
+      "nodeId": "entity_engine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Engine is a machine that converts energy into mechanical work. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_turbine_what_tech9",
+      "nodeId": "entity_turbine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Turbine is a machine that converts the energy of a fluid into mechanical work. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cnc_what_tech9",
+      "nodeId": "entity_cnc",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CNC is computer numerical control. It is used in machining. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard manufacturing reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydraulics_what_tech9",
+      "nodeId": "entity_hydraulics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydraulics is the use of fluid pressure to transmit force. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pneumatics_what_tech9",
+      "nodeId": "entity_pneumatics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pneumatics is the use of compressed air to transmit force. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_locomotive_what_tech9",
+      "nodeId": "entity_locomotive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Locomotive is a vehicle that pulls a train. It sits under Land Transport.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_automobile_what_tech9",
+      "nodeId": "entity_automobile",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Automobile is a road vehicle powered by an engine. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ev_what_tech9",
+      "nodeId": "entity_ev",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An EV is an electric vehicle. It is powered by electricity. It sits under Land Transport.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_sailing_what_tech9",
+      "nodeId": "entity_sailing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sailing is the use of wind to propel a vessel. It sits under Air & Sea.",
+        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_steamship_what_tech9",
+      "nodeId": "entity_steamship",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Steamship is a vessel powered by a steam engine. It sits under Air & Sea.",
+        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spacecraft_tech_what_tech9",
+      "nodeId": "entity_spacecraft_tech",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spacecraft Technology is the technology of vehicles designed for space. It sits under Air & Sea.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vaccine_what_tech9",
+      "nodeId": "entity_vaccine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "A Vaccine is a biological preparation that provides immunity. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_antibiotic_what_tech9",
+      "nodeId": "entity_antibiotic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "An Antibiotic is a medicine that kills bacteria. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_xray_what_tech9",
+      "nodeId": "entity_xray",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "X-ray is a form of electromagnetic radiation used for imaging. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_mri_what_tech9",
+      "nodeId": "entity_mri",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "MRI is magnetic resonance imaging. It uses magnetic fields to image the body. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prosthetics_what_tech9",
+      "nodeId": "entity_prosthetics",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prosthetics are artificial devices that replace missing body parts. It sits under Medical Technology.",
+        "Source: none yet; standard medical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crispr_what_tech9",
+      "nodeId": "entity_crispr",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CRISPR is a gene editing technology. It sits under Medical Technology.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_telemedicine_what_tech9",
+      "nodeId": "entity_telemedicine",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Telemedicine is the delivery of healthcare at a distance. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_weapons_what_tech9",
+      "nodeId": "entity_weapons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Weapons are devices designed to inflict harm. It sits under Technology & Tools.",
+        "Source: none yet; standard technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_clocks_what_tech10",
+      "nodeId": "entity_clocks",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Clocks and Precision Mechanics are devices for measuring time and the mechanisms that make them precise. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_engines_what_tech10",
+      "nodeId": "entity_engines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Engines and Turbines are machines that convert energy into mechanical work. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_hydraulic_what_tech10",
+      "nodeId": "entity_hydraulic",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Hydraulic and Pneumatic Systems are systems that use fluid or air pressure to transmit force. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gears_and_transmissions_what_tech10",
+      "nodeId": "entity_gears_and_transmissions",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gears and Transmissions are devices that transmit and modify torque. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_electric_motors_what_tech10",
+      "nodeId": "entity_electric_motors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Electric Motors are devices that convert electrical energy into mechanical energy. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard electrical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_pumps_and_compressors_what_tech10",
+      "nodeId": "entity_pumps_and_compressors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Pumps and Compressors are devices that move fluids. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bearings_what_tech10",
+      "nodeId": "entity_bearings",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bearings are components that reduce friction between moving parts. It sits under Machines and Mechanisms.",
+        "Source: none yet; standard mechanical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_wheels_what_tech10",
+      "nodeId": "entity_wheels",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Wheels and Axles are simple machines that reduce friction in transport. It sits under Transportation Technology.",
+        "Source: none yet; standard physics reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_ships_what_tech10",
+      "nodeId": "entity_ships",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Sailing and Steamships are vessels powered by wind or steam. It sits under Transportation Technology.",
+        "Source: none yet; standard maritime reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_rail_what_tech10",
+      "nodeId": "entity_rail",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Locomotives and Rail are vehicles and tracks for rail transport. It sits under Transportation Technology.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_automobiles_what_tech10",
+      "nodeId": "entity_automobiles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Automobiles and EVs are road vehicles powered by engines or electricity. It sits under Transportation Technology.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_aviation_what_tech10",
+      "nodeId": "entity_aviation",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Aviation is the technology of flight. It sits under Transportation Technology.",
+        "Source: none yet; standard aviation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_spaceflight_what_tech10",
+      "nodeId": "entity_spaceflight",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Spaceflight is the technology of traveling beyond the atmosphere. It sits under Transportation Technology.",
+        "Source: none yet; standard aerospace reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_bicycles_what_tech10",
+      "nodeId": "entity_bicycles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Bicycles are human-powered two-wheeled vehicles. It sits under Transportation Technology.",
+        "Source: none yet; standard transportation reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_autonomous_vehicles_what_tech10",
+      "nodeId": "entity_autonomous_vehicles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Autonomous Vehicles are vehicles that can operate without a human driver. It sits under Transportation Technology.",
+        "Source: none yet; standard automotive reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_vaccines_what_tech10",
+      "nodeId": "entity_vaccines",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Vaccines and Antibiotics are medicines that prevent or treat disease. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diagnostic_imaging_what_tech10",
+      "nodeId": "entity_diagnostic_imaging",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diagnostic Imaging is the use of technology to image the body. X-ray and MRI are methods. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_surgical_what_tech10",
+      "nodeId": "entity_surgical",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Surgical Tools and Robotics are tools used in surgery. It sits under Medical Technology.",
+        "Source: none yet; standard medical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_implantable_medical_devices_what_tech10",
+      "nodeId": "entity_implantable_medical_devices",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Implantable Medical Devices are devices placed inside the body. It sits under Medical Technology.",
+        "Source: none yet; standard medical engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diagnostic_tests_what_tech10",
+      "nodeId": "entity_diagnostic_tests",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diagnostic Tests are tests used to identify disease. It sits under Medical Technology.",
+        "Source: none yet; standard medical reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_melee_what_tech10",
+      "nodeId": "entity_melee",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Melee and Siege Weapons are weapons used in close combat or to attack fortifications. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_firearms_what_tech10",
+      "nodeId": "entity_firearms",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Firearms and Artillery are weapons that use gunpowder. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_armor_what_tech10",
+      "nodeId": "entity_armor",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Armor and Fortifications are protective equipment and structures. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_missiles_what_tech10",
+      "nodeId": "entity_missiles",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Missiles and Drones are guided weapons and unmanned vehicles. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_nuclear_weapons_what_tech10",
+      "nodeId": "entity_nuclear_weapons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Nuclear Weapons are weapons that use nuclear reactions. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cyber_warfare_what_tech10",
+      "nodeId": "entity_cyber_warfare",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cyber Warfare is the use of digital attacks against computer systems. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard security reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_chemical_and_biological_weapons_what_tech10",
+      "nodeId": "entity_chemical_and_biological_weapons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Chemical and Biological Weapons are weapons that use chemicals or biological agents. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_edged_weapons_what_tech10",
+      "nodeId": "entity_edged_weapons",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Edged Weapons are weapons with a sharp edge. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard military history reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_explosives_what_tech10",
+      "nodeId": "entity_explosives",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Explosives are substances that release energy rapidly. It sits under Weapons and Defense Technology.",
+        "Source: none yet; standard chemistry reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_requirements_what_tech10",
+      "nodeId": "entity_requirements",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Requirements Gathering is the process of defining what a system must do. It sits under Engineering and Design Process.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_prototyping_what_tech10",
+      "nodeId": "entity_prototyping",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Prototyping and CAD is the process of making models and using computer-aided design. It sits under Engineering and Design Process.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_testing_sim_what_tech10",
+      "nodeId": "entity_testing_sim",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Testing and Simulation is the process of verifying that a design works. It sits under Engineering and Design Process.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_failure_analysis_what_tech10",
+      "nodeId": "entity_failure_analysis",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Failure Analysis is the process of determining why a system failed. It sits under Engineering and Design Process.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_iteration_what_tech10",
+      "nodeId": "entity_iteration",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Iteration is the process of repeating a design cycle to improve it. It sits under Engineering and Design Process.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_inventors_what_tech10",
+      "nodeId": "entity_inventors",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Inventors are people who create new devices or processes. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard history of technology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_diffusion_what_tech10",
+      "nodeId": "entity_diffusion",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Diffusion of Innovations is the process by which a technology spreads. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard sociology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_disruptive_what_tech10",
+      "nodeId": "entity_disruptive",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Disruptive Technology is technology that displaces established technology. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_patents_what_tech10",
+      "nodeId": "entity_patents",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Patents and Intellectual Property are legal rights granted for inventions. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard law reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_technical_standards_what_tech10",
+      "nodeId": "entity_technical_standards",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Technical Standards are agreed specifications for technology. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard engineering reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_research_and_development_what_tech10",
+      "nodeId": "entity_research_and_development",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Research and Development is the process of creating new technology. It sits under Technological Change and Innovation.",
+        "Source: none yet; standard business reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_crispr_gene_editing_what_tech10",
+      "nodeId": "entity_crispr_gene_editing",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "CRISPR Gene Editing is a technology for editing genes. It sits under Genetic Engineering.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_recombinant_dna_what_tech10",
+      "nodeId": "entity_recombinant_dna",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Recombinant DNA is DNA that has been combined from different sources. It sits under Genetic Engineering.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_cloning_what_tech10",
+      "nodeId": "entity_cloning",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Cloning is the process of creating a genetically identical copy. It sits under Genetic Engineering.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
+      ],
+      "createdBy": "Hunter",
+      "updatedBy": "Grok",
+      "order": 1
+    },
+    {
+      "id": "note_entity_gene_therapy_what_tech10",
+      "nodeId": "entity_gene_therapy",
+      "title": "What this is",
+      "label": "What this is",
+      "blocks": [
+        "Gene Therapy is the treatment of disease by modifying genes. It sits under Genetic Engineering.",
+        "Source: none yet; standard biotechnology reference. Last checked: 2026-12-31."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",

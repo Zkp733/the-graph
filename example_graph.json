@@ -4257,25 +4257,6 @@
       "tags": []
     },
     {
-      "id": "entity_jets",
-      "label": "Jets",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Jets. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_air_sea",
-      "parents": [
-        "entity_air_sea"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Jets. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_car_lift",
       "label": "Car Lift",
       "node_type": "entity",
@@ -4480,25 +4461,6 @@
       "verification_status": "unverified",
       "structural_confidence": 0.4,
       "overview": "Dishwasher. A place to trace. Not written yet.",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_airplanes",
-      "label": "Airplanes",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "Airplanes. Named from the Anytype export. Not written yet.",
-      "primary_parent": "entity_air_sea",
-      "parents": [
-        "entity_air_sea"
-      ],
-      "entered_at": "2026-11-26T00:00:00Z",
-      "last_verified": "2026-11-26T00:00:00Z",
-      "verification_status": "unverified",
-      "structural_confidence": 0.4,
-      "overview": "Airplanes. A place to trace. Not written yet.",
       "icon": "",
       "color": "",
       "tags": []
@@ -5359,25 +5321,6 @@
       "tags": []
     },
     {
-      "id": "entity_processor",
-      "label": "Processor",
-      "node_type": "entity",
-      "primary_parent": "entity_computing",
-      "parents": [
-        "entity_computing"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_motor",
       "label": "Motor",
       "node_type": "entity",
@@ -5924,63 +5867,6 @@
         "Under Armour",
         "Victoria Secret"
       ],
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_rockets",
-      "label": "Rockets",
-      "node_type": "entity",
-      "primary_parent": "entity_air_sea",
-      "parents": [
-        "entity_air_sea"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_buses",
-      "label": "Buses",
-      "node_type": "entity",
-      "primary_parent": "entity_land_transport",
-      "parents": [
-        "entity_land_transport"
-      ],
-      "description": "",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_rvs",
-      "label": "RVs",
-      "node_type": "entity",
-      "primary_parent": "entity_land_transport",
-      "parents": [
-        "entity_land_transport"
-      ],
-      "description": "",
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
       "last_verified": "2026-12-21T04:38:43Z",
@@ -7726,7 +7612,7 @@
       "tags": []
     },
     {
-      "id": "artcic_ocean",
+      "id": "arctic_ocean",
       "label": "Artcic Ocean",
       "node_type": "concept",
       "primary_parent": "oceans",
@@ -8030,7 +7916,7 @@
       "tags": []
     },
     {
-      "id": "the_stratophere",
+      "id": "the_stratosphere",
       "label": "Stratosphere",
       "node_type": "concept",
       "primary_parent": "entity_atmosphere",
@@ -8462,7 +8348,7 @@
       "tags": []
     },
     {
-      "id": "antartica",
+      "id": "antarctica",
       "label": "Antarctica",
       "node_type": "concept",
       "primary_parent": "continents",
@@ -9134,7 +9020,7 @@
       "tags": []
     },
     {
-      "id": "margin_of_saftey",
+      "id": "margin_of_safety",
       "label": "Margin Of Saftey",
       "node_type": "concept",
       "primary_parent": "mental_models",
@@ -13526,23 +13412,6 @@
       "label": "Weapons and Defense Technology",
       "primary_parent": "pillar_ha_tech",
       "description": "Tools for force.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_eng_design",
-      "label": "Engineering and Design Process",
-      "primary_parent": "pillar_ha_tech",
-      "description": "The method for designing. The home is Engineering Design Process under Methods. This is the cross-link from Technology, not a second copy.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -19338,7 +19207,7 @@
     {
       "id": "entity_requirements",
       "label": "Requirements Gathering",
-      "primary_parent": "entity_eng_design",
+      "primary_parent": "entity_eng_process",
       "description": "Naming what a thing must do.",
       "node_type": "concept",
       "confidence": 5,
@@ -19355,7 +19224,7 @@
     {
       "id": "entity_prototyping",
       "label": "Prototyping and CAD",
-      "primary_parent": "entity_eng_design",
+      "primary_parent": "entity_eng_process",
       "description": "A first version, drawn or built.",
       "node_type": "concept",
       "confidence": 5,
@@ -19372,7 +19241,7 @@
     {
       "id": "entity_testing_sim",
       "label": "Testing and Simulation",
-      "primary_parent": "entity_eng_design",
+      "primary_parent": "entity_eng_process",
       "description": "Checking before the real thing.",
       "node_type": "concept",
       "confidence": 5,
@@ -19389,7 +19258,7 @@
     {
       "id": "entity_failure_analysis",
       "label": "Failure Analysis",
-      "primary_parent": "entity_eng_design",
+      "primary_parent": "entity_eng_process",
       "description": "Why a thing broke.",
       "node_type": "concept",
       "confidence": 5,
@@ -19406,7 +19275,7 @@
     {
       "id": "entity_iteration",
       "label": "Iteration",
-      "primary_parent": "entity_eng_design",
+      "primary_parent": "entity_eng_process",
       "description": "Changing and trying again.",
       "node_type": "concept",
       "confidence": 5,
@@ -20088,23 +19957,6 @@
       "label": "Channel Capacity",
       "primary_parent": "entity_information_theory",
       "description": "How much a channel can carry.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_compression",
-      "label": "Lossless vs Lossy Compression",
-      "primary_parent": "entity_information_theory",
-      "description": "Huffman, LZW, and compression that drops detail.",
       "node_type": "concept",
       "confidence": 5,
       "layer": "verified",
@@ -35693,25 +35545,6 @@
       "tags": []
     },
     {
-      "id": "entity_control_of_fire",
-      "label": "Control of Fire",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_fire_harness",
-      "parents": [
-        "entity_fire_harness"
-      ],
-      "entered_at": "2026-12-22T04:04:50Z",
-      "last_verified": "2026-12-22T04:04:50Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_animal_power",
       "label": "Animal Power",
       "node_type": "entity",
@@ -42596,14 +42429,6 @@
       "primary_parent": "pillar_info_foundations"
     },
     {
-      "id": "entity_security",
-      "label": "Security",
-      "parents": [
-        "pillar_systems"
-      ],
-      "primary_parent": "pillar_systems"
-    },
-    {
       "id": "entity_operating_systems",
       "label": "Operating Systems",
       "parents": [
@@ -42713,6 +42538,11 @@
       "id": "entity_decor",
       "label": "Decor",
       "primary_parent": "entity_interior_design"
+    },
+    {
+      "id": "entity_interior_design",
+      "label": "Interior Design",
+      "primary_parent": "entity_shelter"
     }
   ],
   "edges": [
@@ -43742,11 +43572,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_air_sea",
-      "target": "entity_jets",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_land_transport",
       "target": "entity_car_lift",
       "relation_type": "contains"
@@ -43799,11 +43624,6 @@
     {
       "source": "entity_appliances",
       "target": "entity_dishwasher",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_air_sea",
-      "target": "entity_airplanes",
       "relation_type": "contains"
     },
     {
@@ -44032,11 +43852,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_computing",
-      "target": "entity_processor",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_power_electrical",
       "target": "entity_motor",
       "relation_type": "contains"
@@ -44164,21 +43979,6 @@
     {
       "source": "pillar_ha_daily",
       "target": "entity_clothing",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_air_sea",
-      "target": "entity_rockets",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_land_transport",
-      "target": "entity_buses",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_land_transport",
-      "target": "entity_rvs",
       "relation_type": "contains"
     },
     {
@@ -46363,11 +46163,6 @@
     },
     {
       "source": "pillar_ha_tech",
-      "target": "entity_eng_design",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_ha_tech",
       "target": "entity_tech_change",
       "relation_type": "contains"
     },
@@ -48067,31 +47862,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_eng_design",
-      "target": "entity_requirements",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_prototyping",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_testing_sim",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_failure_analysis",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_eng_design",
-      "target": "entity_iteration",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_manufacturing",
       "target": "entity_qa_standards",
       "relation_type": "contains"
@@ -48289,11 +48059,6 @@
     {
       "source": "entity_information_theory",
       "target": "entity_channel_capacity",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_information_theory",
-      "target": "entity_compression",
       "relation_type": "contains"
     },
     {
@@ -52643,11 +52408,6 @@
     },
     {
       "source": "entity_fire_harness",
-      "target": "entity_control_of_fire",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_fire_harness",
       "target": "entity_animal_power",
       "relation_type": "contains"
     },
@@ -54469,11 +54229,6 @@
     {
       "source": "pillar_info_foundations",
       "target": "entity_signal_processing",
-      "relation_type": "contains"
-    },
-    {
-      "source": "pillar_systems",
-      "target": "entity_security",
       "relation_type": "contains"
     },
     {

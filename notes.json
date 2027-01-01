@@ -1402,7 +1402,7 @@
     },
     {
       "id": "note_pillar_forms_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_kinetic",
       "title": "Kinetic vs Potential",
       "label": "Kinetic vs Potential",
       "createdBy": "Grok",
@@ -12432,7 +12432,7 @@
     },
     {
       "id": "note_electric_fields_doppler",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_doppler_effect",
       "title": "Doppler effect",
       "label": "Doppler effect",
       "blocks": [
@@ -12450,7 +12450,7 @@
     },
     {
       "id": "note_electric_fields_standing_waves",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_standing_waves",
       "title": "Standing waves",
       "label": "Standing waves",
       "blocks": [
@@ -12466,7 +12466,7 @@
     },
     {
       "id": "note_electric_fields_resonance",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_resonance",
       "title": "Resonance",
       "label": "Resonance",
       "blocks": [
@@ -16773,7 +16773,7 @@
     },
     {
       "id": "note_electric_fields_standing_wave_ratio",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_standing_waves",
       "title": "Standing wave ratio",
       "label": "Standing wave ratio",
       "blocks": [
@@ -17243,7 +17243,7 @@
     },
     {
       "id": "note_electric_fields_doppler_spread",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_doppler_effect",
       "title": "Doppler spread",
       "label": "Doppler spread",
       "blocks": [
@@ -23021,7 +23021,7 @@
     },
     {
       "id": "note_pillar_matter_class_decomposition",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_decomposition",
       "title": "Decomposition",
       "label": "Decomposition",
       "blocks": [
@@ -24973,7 +24973,7 @@
     },
     {
       "id": "note_pillar_matter_class_mutation",
-      "nodeId": "entity_atomic_structure",
+      "nodeId": "entity_mutation",
       "title": "Mutation",
       "label": "Mutation",
       "blocks": [
@@ -25309,7 +25309,7 @@
     },
     {
       "id": "note_pillar_matter_class_chromatography",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Chromatography",
       "label": "Chromatography",
       "blocks": [
@@ -27262,7 +27262,7 @@
     },
     {
       "id": "note_pillar_matter_class_chromatography_types",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Chromatography types",
       "label": "Chromatography types",
       "blocks": [
@@ -27278,7 +27278,7 @@
     },
     {
       "id": "note_pillar_matter_class_paper_chromatography",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Paper chromatography",
       "label": "Paper chromatography",
       "blocks": [
@@ -27294,7 +27294,7 @@
     },
     {
       "id": "note_pillar_matter_class_thin_layer_chromatography",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Thin-layer chromatography",
       "label": "Thin-layer chromatography",
       "blocks": [
@@ -27310,7 +27310,7 @@
     },
     {
       "id": "note_pillar_matter_class_column_chromatography",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Column chromatography",
       "label": "Column chromatography",
       "blocks": [
@@ -27326,7 +27326,7 @@
     },
     {
       "id": "note_pillar_matter_class_gas_chromatography",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_chromatography",
       "title": "Gas chromatography",
       "label": "Gas chromatography",
       "blocks": [
@@ -27502,7 +27502,7 @@
     },
     {
       "id": "note_pillar_matter_class_plasmid",
-      "nodeId": "entity_analytical_chemistry",
+      "nodeId": "entity_plasmids",
       "title": "Plasmid",
       "label": "Plasmid",
       "blocks": [
@@ -27729,7 +27729,7 @@
     },
     {
       "id": "note_pillar_forms_energy_kinetic_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_kinetic",
       "title": "Kinetic energy",
       "label": "Kinetic energy",
       "blocks": [
@@ -27761,7 +27761,7 @@
     },
     {
       "id": "note_pillar_forms_energy_thermal_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_thermal",
       "title": "Thermal energy",
       "label": "Thermal energy",
       "blocks": [
@@ -27777,7 +27777,7 @@
     },
     {
       "id": "note_pillar_forms_energy_mechanical_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_mechanical",
       "title": "Mechanical energy",
       "label": "Mechanical energy",
       "blocks": [
@@ -27793,7 +27793,7 @@
     },
     {
       "id": "note_pillar_forms_energy_electrical_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_electrical",
       "title": "Electrical energy",
       "label": "Electrical energy",
       "blocks": [
@@ -27809,7 +27809,7 @@
     },
     {
       "id": "note_pillar_forms_energy_radiant_energy",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_radiant",
       "title": "Radiant energy",
       "label": "Radiant energy",
       "blocks": [
@@ -28529,7 +28529,7 @@
     },
     {
       "id": "note_pillar_forms_energy_geothermal",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_thermal",
       "title": "Geothermal",
       "label": "Geothermal",
       "blocks": [
@@ -28673,7 +28673,7 @@
     },
     {
       "id": "note_pillar_forms_energy_thermal_storage",
-      "nodeId": "pillar_forms_energy",
+      "nodeId": "entity_thermal",
       "title": "Thermal storage",
       "label": "Thermal storage",
       "blocks": [

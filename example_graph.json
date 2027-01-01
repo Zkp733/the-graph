@@ -1411,10 +1411,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "Our star; site of nuclear fusion that produces the light and energy reaching Earth. Photons take a long random walk from core to surface.",
-      "primary_parent": "entity_solar_system",
+      "primary_parent": "entity_stellar_astronomy",
       "parents": [
-        "region_physical_world",
-        "entity_solar_system"
+        "entity_stellar_astronomy"
       ],
       "structural_confidence": 0.9,
       "tags": [
@@ -7924,7 +7923,7 @@
       "id": "the_mantle",
       "label": "The Mantle",
       "node_type": "concept",
-      "primary_parent": "earths_structure",
+      "primary_parent": "entity_solid_earth",
       "layer": "verified",
       "description": "",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -7934,7 +7933,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_solid_earth"
+      ]
     },
     {
       "id": "earths_atmosphere",
@@ -8180,7 +8182,7 @@
       "id": "the_core",
       "label": "The Core",
       "node_type": "concept",
-      "primary_parent": "earths_structure",
+      "primary_parent": "entity_solid_earth",
       "layer": "verified",
       "description": "",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -8190,7 +8192,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_solid_earth"
+      ]
     },
     {
       "id": "montana",
@@ -8598,7 +8603,7 @@
       "id": "the_crust",
       "label": "The Crust",
       "node_type": "concept",
-      "primary_parent": "earths_structure",
+      "primary_parent": "entity_solid_earth",
       "confidence": 1,
       "needsCheck": false,
       "layer": "verified",
@@ -8610,7 +8615,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_solid_earth"
+      ]
     },
     {
       "id": "maine",
@@ -9005,23 +9013,6 @@
       "tags": []
     },
     {
-      "id": "the_circulatory_system",
-      "label": "The Circulatory System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The circulatory system. The parts that move blood. It holds the heart, the vessels, and the path the blood takes.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "the_urinary_system",
       "label": "The Urinary System",
       "node_type": "concept",
@@ -9045,23 +9036,6 @@
       "primary_parent": "entity_human_anatomy",
       "confidence": 1,
       "description": "The reproductive system. The parts that make new life. It holds the organs, the cells, and the process.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_respiratory_system",
-      "label": "Respiratory System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The respiratory system. The parts that move air. It holds the lungs, the airways, and the path the air takes.",
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
       "last_verified": "2026-12-21T04:38:43Z",
@@ -9195,7 +9169,7 @@
       "id": "vocal_cords",
       "label": "Vocal Cords",
       "node_type": "concept",
-      "primary_parent": "the_respiratory_system",
+      "primary_parent": "entity_respiratory",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9378,40 +9352,6 @@
       "tags": []
     },
     {
-      "id": "series_circuits",
-      "label": "Series Circuits",
-      "node_type": "concept",
-      "primary_parent": "entity_circuits",
-      "description": "Series Circuits. A basic part of electronics.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "parallel_circuits",
-      "label": "Parallel Circuits",
-      "node_type": "concept",
-      "primary_parent": "entity_circuits",
-      "description": "Parallel Circuits. A basic part of electronics.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "voltage_dividers",
       "label": "Voltage Dividers",
       "node_type": "concept",
@@ -9466,7 +9406,7 @@
       "id": "lungs",
       "label": "Lungs",
       "node_type": "concept",
-      "primary_parent": "the_respiratory_system",
+      "primary_parent": "entity_respiratory",
       "description": "Lungs. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9483,7 +9423,7 @@
       "id": "trachea",
       "label": "Trachea",
       "node_type": "concept",
-      "primary_parent": "the_respiratory_system",
+      "primary_parent": "entity_respiratory",
       "description": "Trachea. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9500,7 +9440,7 @@
       "id": "diaphragm",
       "label": "Diaphragm",
       "node_type": "concept",
-      "primary_parent": "the_respiratory_system",
+      "primary_parent": "entity_respiratory",
       "description": "Diaphragm. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9568,7 +9508,7 @@
       "id": "heart",
       "label": "Heart",
       "node_type": "concept",
-      "primary_parent": "the_circulatory_system",
+      "primary_parent": "entity_circulatory",
       "description": "Heart. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9585,7 +9525,7 @@
       "id": "arteries",
       "label": "Arteries",
       "node_type": "concept",
-      "primary_parent": "the_circulatory_system",
+      "primary_parent": "entity_circulatory",
       "description": "Arteries. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9602,7 +9542,7 @@
       "id": "veins",
       "label": "Veins",
       "node_type": "concept",
-      "primary_parent": "the_circulatory_system",
+      "primary_parent": "entity_circulatory",
       "description": "Veins. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9825,23 +9765,6 @@
       "node_type": "concept",
       "primary_parent": "entity_electromagnetism",
       "description": "Magnetic Fields. A part of the field.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "adaptation",
-      "label": "Adaptation",
-      "node_type": "concept",
-      "primary_parent": "entity_evolution",
-      "description": "Adaptation. A part of the field.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -10080,23 +10003,6 @@
       "node_type": "concept",
       "primary_parent": "entity_macroeconomics",
       "description": "Inflation. A part of economics.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "unemployment",
-      "label": "Unemployment",
-      "node_type": "concept",
-      "primary_parent": "entity_labor",
-      "description": "Unemployment. A part of economics.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -15881,23 +15787,6 @@
       "tags": []
     },
     {
-      "id": "entity_constitutions",
-      "label": "Constitutions",
-      "primary_parent": "entity_law",
-      "description": "The founding rules of a state.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_courts",
       "label": "Courts and Judges",
       "primary_parent": "entity_law",
@@ -19147,7 +19036,7 @@
     {
       "id": "entity_supernovae",
       "label": "Supernovae",
-      "primary_parent": "entity_cosmic_energy",
+      "primary_parent": "entity_astrophysics",
       "description": "The end of a massive star, releasing energy.",
       "node_type": "concept",
       "confidence": 5,
@@ -19159,7 +19048,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_astrophysics"
+      ]
     },
     {
       "id": "entity_cosmic_rays",
@@ -24910,7 +24802,7 @@
     {
       "id": "entity_bacteria",
       "label": "Bacteria",
-      "primary_parent": "entity_microbiology",
+      "primary_parent": "entity_prokaryotes",
       "description": "Single-celled organisms without a nucleus.",
       "node_type": "concept",
       "confidence": 5,
@@ -24922,12 +24814,15 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_prokaryotes"
+      ]
     },
     {
       "id": "entity_archaea",
       "label": "Archaea",
-      "primary_parent": "entity_microbiology",
+      "primary_parent": "entity_prokaryotes",
       "description": "A domain of single-celled life.",
       "node_type": "concept",
       "confidence": 5,
@@ -24939,7 +24834,10 @@
       "overview": "",
       "icon": "",
       "color": "",
-      "tags": []
+      "tags": [],
+      "parents": [
+        "entity_prokaryotes"
+      ]
     },
     {
       "id": "entity_comparative_anatomy",
@@ -29342,25 +29240,6 @@
     {
       "id": "entity_integrated_circuits",
       "label": "Integrated Circuits",
-      "node_type": "entity",
-      "layer": "verified",
-      "description": "",
-      "primary_parent": "entity_electronics",
-      "parents": [
-        "entity_electronics"
-      ],
-      "entered_at": "2026-12-21T05:13:28Z",
-      "last_verified": "2026-12-21T05:13:28Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "entity_power_supplies",
-      "label": "Power Supplies",
       "node_type": "entity",
       "layer": "verified",
       "description": "",
@@ -40926,9 +40805,9 @@
       "node_type": "entity",
       "layer": "verified",
       "description": "",
-      "primary_parent": "entity_ornithology",
+      "primary_parent": "entity_reproductive",
       "parents": [
-        "entity_ornithology"
+        "entity_reproductive"
       ],
       "entered_at": "2026-12-22T04:22:31Z",
       "last_verified": "2026-12-22T04:22:31Z",
@@ -42192,17 +42071,17 @@
     {
       "id": "entity_stars",
       "label": "Stars",
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_stellar_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_stellar_astronomy"
       ]
     },
     {
       "id": "entity_galaxies",
       "label": "Galaxies",
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_galactic_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_galactic_astronomy"
       ]
     },
     {
@@ -42226,11 +42105,6 @@
       "primary_parent": "entity_earth_history_soil"
     },
     {
-      "id": "entity_respiratory_system",
-      "label": "Respiratory System",
-      "primary_parent": "entity_physiology"
-    },
-    {
       "id": "entity_food_chains",
       "label": "Food Chains",
       "primary_parent": "entity_ecosystems"
@@ -42243,9 +42117,9 @@
     {
       "id": "entity_competition",
       "label": "Competition",
-      "primary_parent": "entity_ecology",
+      "primary_parent": "entity_community_ecology",
       "parents": [
-        "entity_ecology"
+        "entity_community_ecology"
       ]
     },
     {
@@ -42360,7 +42234,10 @@
     {
       "id": "entity_fungi",
       "label": "Fungi",
-      "primary_parent": "entity_mycology"
+      "primary_parent": "entity_eukaryotes",
+      "parents": [
+        "entity_eukaryotes"
+      ]
     },
     {
       "id": "entity_insects",
@@ -42557,9 +42434,9 @@
       "label": "Brain",
       "node_type": "entity",
       "layer": "verified",
-      "primary_parent": "entity_organs",
+      "primary_parent": "entity_nervous",
       "parents": [
-        "entity_organs"
+        "entity_nervous"
       ],
       "entered_at": "2027-01-01T00:00:00Z",
       "last_verified": "2027-01-01T00:00:00Z",
@@ -42699,15 +42576,6 @@
       ]
     },
     {
-      "id": "entity_eukaryotic_cells",
-      "label": "Eukaryotic Cells",
-      "layer": 0,
-      "primary_parent": "entity_cells",
-      "parents": [
-        "entity_cells"
-      ]
-    },
-    {
       "id": "entity_aesthetics",
       "label": "Aesthetics",
       "layer": 0,
@@ -42717,21 +42585,12 @@
       ]
     },
     {
-      "id": "entity_population_ecology",
-      "label": "Population Ecology",
-      "layer": 0,
-      "primary_parent": "entity_ecology",
-      "parents": [
-        "entity_ecology"
-      ]
-    },
-    {
       "id": "entity_main_sequence",
       "label": "Main Sequence",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_stellar_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_stellar_astronomy"
       ]
     },
     {
@@ -42981,9 +42840,9 @@
       "id": "entity_red_giants",
       "label": "Red Giants",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_stellar_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_stellar_astronomy"
       ]
     },
     {
@@ -43008,9 +42867,9 @@
       "id": "entity_animals",
       "label": "Animals",
       "layer": 0,
-      "primary_parent": "entity_zoology",
+      "primary_parent": "entity_eukaryotes",
       "parents": [
-        "entity_zoology"
+        "entity_eukaryotes"
       ]
     },
     {
@@ -43215,9 +43074,9 @@
       "id": "entity_elliptical_galaxies",
       "label": "Elliptical Galaxies",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_galactic_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_galactic_astronomy"
       ]
     },
     {
@@ -43233,9 +43092,9 @@
       "id": "entity_plate_boundaries",
       "label": "Plate Boundaries",
       "layer": 0,
-      "primary_parent": "entity_geology",
+      "primary_parent": "entity_solid_earth",
       "parents": [
-        "entity_geology"
+        "entity_solid_earth"
       ]
     },
     {
@@ -43269,18 +43128,18 @@
       "id": "entity_radio_telescopes",
       "label": "Radio Telescopes",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_observational_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_observational_astronomy"
       ]
     },
     {
       "id": "entity_tectonic_plates",
       "label": "Tectonic Plates",
       "layer": 0,
-      "primary_parent": "entity_geology",
+      "primary_parent": "entity_solid_earth",
       "parents": [
-        "entity_geology"
+        "entity_solid_earth"
       ]
     },
     {
@@ -43401,15 +43260,6 @@
       ]
     },
     {
-      "id": "entity_united_nations",
-      "label": "United Nations",
-      "layer": 0,
-      "primary_parent": "entity_international",
-      "parents": [
-        "entity_international"
-      ]
-    },
-    {
       "id": "entity_atheism",
       "label": "Atheism",
       "layer": 0,
@@ -43458,9 +43308,9 @@
       "id": "entity_blender",
       "label": "Blender",
       "layer": 0,
-      "primary_parent": "entity_software",
+      "primary_parent": "entity_software_branch",
       "parents": [
-        "entity_software"
+        "entity_software_branch"
       ]
     },
     {
@@ -43491,21 +43341,12 @@
       ]
     },
     {
-      "id": "entity_sun",
-      "label": "Sun",
-      "layer": 0,
-      "primary_parent": "entity_astronomy",
-      "parents": [
-        "entity_astronomy"
-      ]
-    },
-    {
       "id": "entity_plants",
       "label": "Plants",
       "layer": 0,
-      "primary_parent": "entity_botany",
+      "primary_parent": "entity_eukaryotes",
       "parents": [
-        "entity_botany"
+        "entity_eukaryotes"
       ]
     },
     {
@@ -43581,15 +43422,6 @@
       ]
     },
     {
-      "id": "entity_prokaryotic_cells",
-      "label": "Prokaryotic Cells",
-      "layer": 0,
-      "primary_parent": "entity_cells",
-      "parents": [
-        "entity_cells"
-      ]
-    },
-    {
       "id": "entity_water_heater",
       "label": "Water Heater",
       "layer": 0,
@@ -43641,33 +43473,6 @@
       "primary_parent": "entity_communication",
       "parents": [
         "entity_communication"
-      ]
-    },
-    {
-      "id": "entity_circulatory_system",
-      "label": "Circulatory System",
-      "layer": 0,
-      "primary_parent": "entity_physiology",
-      "parents": [
-        "entity_physiology"
-      ]
-    },
-    {
-      "id": "entity_conservation_biology",
-      "label": "Conservation Biology",
-      "layer": 0,
-      "primary_parent": "entity_ecology",
-      "parents": [
-        "entity_ecology"
-      ]
-    },
-    {
-      "id": "the_musclular_system",
-      "label": "The Musclular System",
-      "layer": 0,
-      "primary_parent": "entity_muscular",
-      "parents": [
-        "entity_muscular"
       ]
     },
     {
@@ -43761,15 +43566,6 @@
       ]
     },
     {
-      "id": "entity_mutations",
-      "label": "Mutations",
-      "layer": 0,
-      "primary_parent": "entity_genetics",
-      "parents": [
-        "entity_genetics"
-      ]
-    },
-    {
       "id": "entity_lymph_nodes",
       "label": "Lymph Nodes",
       "layer": 0,
@@ -43782,9 +43578,9 @@
       "id": "entity_habitable_zone",
       "label": "Habitable Zone",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_solar_system",
       "parents": [
-        "entity_astronomy"
+        "entity_solar_system"
       ]
     },
     {
@@ -43824,15 +43620,6 @@
       ]
     },
     {
-      "id": "entity_mantle",
-      "label": "Mantle",
-      "layer": 0,
-      "primary_parent": "entity_earth",
-      "parents": [
-        "entity_earth"
-      ]
-    },
-    {
       "id": "entity_fiscal_policy",
       "label": "Fiscal Policy",
       "layer": 0,
@@ -43845,9 +43632,9 @@
       "id": "entity_andromeda",
       "label": "Andromeda",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_galactic_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_galactic_astronomy"
       ]
     },
     {
@@ -43890,9 +43677,9 @@
       "id": "entity_estuaries",
       "label": "Estuaries",
       "layer": 0,
-      "primary_parent": "entity_hydrology",
+      "primary_parent": "entity_aquatic_biomes",
       "parents": [
-        "entity_hydrology"
+        "entity_aquatic_biomes"
       ]
     },
     {
@@ -44085,15 +43872,6 @@
       ]
     },
     {
-      "id": "entity_core",
-      "label": "Core",
-      "layer": 0,
-      "primary_parent": "entity_earth",
-      "parents": [
-        "entity_earth"
-      ]
-    },
-    {
       "id": "entity_scikit_learn",
       "label": "Scikit Learn",
       "layer": 0,
@@ -44142,9 +43920,9 @@
       "id": "entity_spiral_galaxies",
       "label": "Spiral Galaxies",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_galactic_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_galactic_astronomy"
       ]
     },
     {
@@ -44211,15 +43989,6 @@
       ]
     },
     {
-      "id": "entity_laws_of_thermodynamics",
-      "label": "Laws Of Thermodynamics",
-      "layer": 0,
-      "primary_parent": "entity_thermodynamics",
-      "parents": [
-        "entity_thermodynamics"
-      ]
-    },
-    {
       "id": "entity_sql",
       "label": "Sql",
       "layer": 0,
@@ -44262,15 +44031,6 @@
       "primary_parent": "entity_hydrology",
       "parents": [
         "entity_hydrology"
-      ]
-    },
-    {
-      "id": "entity_crust",
-      "label": "Crust",
-      "layer": 0,
-      "primary_parent": "entity_earth",
-      "parents": [
-        "entity_earth"
       ]
     },
     {
@@ -44358,9 +44118,9 @@
       "id": "entity_irregular_galaxies",
       "label": "Irregular Galaxies",
       "layer": 0,
-      "primary_parent": "entity_astronomy",
+      "primary_parent": "entity_galactic_astronomy",
       "parents": [
-        "entity_astronomy"
+        "entity_galactic_astronomy"
       ]
     },
     {
@@ -44535,15 +44295,6 @@
       ]
     },
     {
-      "id": "entity_software",
-      "label": "Software",
-      "layer": 0,
-      "primary_parent": "entity_computing",
-      "parents": [
-        "entity_computing"
-      ]
-    },
-    {
       "id": "entity_programming_languages",
       "label": "Programming Languages",
       "layer": 0,
@@ -44631,15 +44382,6 @@
       "primary_parent": "entity_earth_sciences",
       "parents": [
         "entity_earth_sciences"
-      ]
-    },
-    {
-      "id": "entity_thermodynamics",
-      "label": "Thermodynamics",
-      "layer": 0,
-      "primary_parent": "entity_physics",
-      "parents": [
-        "entity_physics"
       ]
     },
     {
@@ -44995,11 +44737,6 @@
     {
       "source": "entity_relativity_chaos",
       "target": "entity_relativity",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_solar_system",
-      "target": "entity_the_sun",
       "relation_type": "contains"
     },
     {
@@ -46673,11 +46410,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "earths_structure",
-      "target": "the_mantle",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_atmosphere",
       "target": "earths_atmosphere",
       "relation_type": "contains"
@@ -46750,11 +46482,6 @@
     {
       "source": "united_states",
       "target": "alaska",
-      "relation_type": "contains"
-    },
-    {
-      "source": "earths_structure",
-      "target": "the_core",
       "relation_type": "contains"
     },
     {
@@ -46878,11 +46605,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "earths_structure",
-      "target": "the_crust",
-      "relation_type": "contains"
-    },
-    {
       "source": "united_states",
       "target": "maine",
       "relation_type": "contains"
@@ -46994,7 +46716,7 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_circulatory_system",
+      "target": "entity_circulatory",
       "relation_type": "contains"
     },
     {
@@ -47094,12 +46816,12 @@
     },
     {
       "source": "entity_circuits",
-      "target": "series_circuits",
+      "target": "entity_series_circuits",
       "relation_type": "contains"
     },
     {
       "source": "entity_circuits",
-      "target": "parallel_circuits",
+      "target": "entity_parallel_circuits",
       "relation_type": "contains"
     },
     {
@@ -47133,17 +46855,17 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_circulatory_system",
+      "source": "entity_circulatory",
       "target": "heart",
       "relation_type": "contains"
     },
     {
-      "source": "the_circulatory_system",
+      "source": "entity_circulatory",
       "target": "arteries",
       "relation_type": "contains"
     },
     {
-      "source": "the_circulatory_system",
+      "source": "entity_circulatory",
       "target": "veins",
       "relation_type": "contains"
     },
@@ -47204,7 +46926,7 @@
     },
     {
       "source": "entity_evolution",
-      "target": "adaptation",
+      "target": "entity_adaptation",
       "relation_type": "contains"
     },
     {
@@ -47279,7 +47001,7 @@
     },
     {
       "source": "entity_labor",
-      "target": "unemployment",
+      "target": "entity_unemployment",
       "relation_type": "contains"
     },
     {
@@ -48984,7 +48706,7 @@
     },
     {
       "source": "entity_law",
-      "target": "entity_constitutions",
+      "target": "entity_constitution",
       "relation_type": "contains"
     },
     {
@@ -49965,11 +49687,6 @@
     {
       "source": "entity_metabolism",
       "target": "entity_photosynthesis",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_cosmic_energy",
-      "target": "entity_supernovae",
       "relation_type": "contains"
     },
     {
@@ -51663,16 +51380,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_microbiology",
-      "target": "entity_bacteria",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_microbiology",
-      "target": "entity_archaea",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_anatomy",
       "target": "entity_comparative_anatomy",
       "relation_type": "contains"
@@ -52909,7 +52616,7 @@
     },
     {
       "source": "entity_electronics",
-      "target": "entity_power_supplies",
+      "target": "entity_power_supply",
       "relation_type": "contains"
     },
     {
@@ -55963,11 +55670,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_ornithology",
-      "target": "entity_eggs",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_virology",
       "target": "entity_retroviruses",
       "relation_type": "contains"
@@ -56704,7 +56406,7 @@
     },
     {
       "source": "entity_physiology",
-      "target": "entity_respiratory_system",
+      "target": "entity_respiratory",
       "relation_type": "contains"
     },
     {
@@ -56778,32 +56480,32 @@
       "kind": "contains"
     },
     {
-      "source": "entity_monopolistic_competition",
-      "target": "entity_microeconomics"
+      "source": "entity_microeconomics",
+      "target": "entity_monopolistic_competition"
     },
     {
-      "source": "entity_garage_door",
-      "target": "entity_rooms"
+      "source": "entity_rooms",
+      "target": "entity_garage_door"
     },
     {
-      "source": "entity_furniture",
-      "target": "entity_interior_design"
+      "source": "entity_interior_design",
+      "target": "entity_furniture"
     },
     {
-      "source": "entity_subpanel",
-      "target": "entity_circuits"
+      "source": "entity_circuits",
+      "target": "entity_subpanel"
     },
     {
-      "source": "entity_connectors",
-      "target": "entity_components"
+      "source": "entity_components",
+      "target": "entity_connectors"
     },
     {
-      "source": "entity_shielding",
-      "target": "entity_electronics"
+      "source": "entity_electronics",
+      "target": "entity_shielding"
     },
     {
-      "source": "entity_corrective_maintenance",
-      "target": "entity_engineering_branch"
+      "source": "entity_engineering_branch",
+      "target": "entity_corrective_maintenance"
     },
     {
       "source": "entity_evolution",
@@ -56813,11 +56515,6 @@
     {
       "source": "entity_botany",
       "target": "entity_angiosperms",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_zoology",
-      "target": "entity_animals",
       "kind": "contains"
     },
     {
@@ -56847,7 +56544,7 @@
     },
     {
       "source": "entity_physiology",
-      "target": "entity_circulatory_system",
+      "target": "entity_circulatory",
       "kind": "contains"
     },
     {
@@ -56862,7 +56559,7 @@
     },
     {
       "source": "entity_ecology",
-      "target": "entity_conservation_biology",
+      "target": "entity_conservation_bio",
       "kind": "contains"
     },
     {
@@ -56893,11 +56590,6 @@
     {
       "source": "entity_religion",
       "target": "entity_confucianism",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_andromeda",
       "kind": "contains"
     },
     {
@@ -56956,16 +56648,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_astronomy",
-      "target": "entity_stars",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_galaxies",
-      "kind": "contains"
-    },
-    {
       "source": "entity_invertebrates",
       "target": "entity_crustaceans",
       "kind": "contains"
@@ -56992,7 +56674,7 @@
     },
     {
       "source": "entity_cells",
-      "target": "entity_eukaryotic_cells",
+      "target": "entity_cell_types",
       "kind": "contains"
     },
     {
@@ -57047,17 +56729,12 @@
     },
     {
       "source": "entity_earth",
-      "target": "entity_core",
+      "target": "the_core",
       "kind": "contains"
     },
     {
       "source": "entity_earth",
-      "target": "entity_crust",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_elliptical_galaxies",
+      "target": "the_crust",
       "kind": "contains"
     },
     {
@@ -57121,16 +56798,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_astronomy",
-      "target": "entity_stars",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_galaxies",
-      "kind": "contains"
-    },
-    {
       "source": "entity_brain",
       "target": "entity_frontal_lobe",
       "kind": "contains"
@@ -57186,18 +56853,8 @@
       "kind": "contains"
     },
     {
-      "source": "entity_astronomy",
-      "target": "entity_habitable_zone",
-      "kind": "contains"
-    },
-    {
       "source": "entity_cosmology",
       "target": "entity_hubble_constant",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_irregular_galaxies",
       "kind": "contains"
     },
     {
@@ -57232,7 +56889,7 @@
     },
     {
       "source": "entity_genetics",
-      "target": "entity_mutations",
+      "target": "entity_mutation",
       "kind": "contains"
     },
     {
@@ -57286,13 +56943,8 @@
       "kind": "contains"
     },
     {
-      "source": "entity_astronomy",
-      "target": "entity_main_sequence",
-      "kind": "contains"
-    },
-    {
       "source": "entity_earth",
-      "target": "entity_mantle",
+      "target": "the_mantle",
       "kind": "contains"
     },
     {
@@ -57306,13 +56958,8 @@
       "kind": "contains"
     },
     {
-      "source": "entity_botany",
-      "target": "entity_plants",
-      "kind": "contains"
-    },
-    {
       "source": "entity_ecology",
-      "target": "entity_population_ecology",
+      "target": "entity_ecology_pop",
       "kind": "contains"
     },
     {
@@ -57322,7 +56969,7 @@
     },
     {
       "source": "entity_cells",
-      "target": "entity_prokaryotic_cells",
+      "target": "entity_cell_types",
       "kind": "contains"
     },
     {
@@ -57376,16 +57023,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_astronomy",
-      "target": "entity_radio_telescopes",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_red_giants",
-      "kind": "contains"
-    },
-    {
       "source": "entity_circuits",
       "target": "entity_parallel_circuits",
       "kind": "contains"
@@ -57422,12 +57059,7 @@
     },
     {
       "source": "entity_astronomy",
-      "target": "entity_spiral_galaxies",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_sun",
+      "target": "entity_the_sun",
       "kind": "contains"
     },
     {
@@ -57492,7 +57124,7 @@
     },
     {
       "source": "entity_international",
-      "target": "entity_united_nations",
+      "target": "entity_un",
       "kind": "contains"
     },
     {
@@ -57587,7 +57219,7 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_software",
+      "target": "entity_software_branch",
       "kind": "contains"
     },
     {
@@ -57642,7 +57274,7 @@
     },
     {
       "source": "entity_physics",
-      "target": "entity_thermodynamics",
+      "target": "entity_thermodynamics_2",
       "kind": "contains"
     },
     {
@@ -57827,7 +57459,7 @@
     },
     {
       "source": "entity_muscular",
-      "target": "the_musclular_system",
+      "target": "the_muscular_system",
       "kind": "contains"
     },
     {
@@ -57846,7 +57478,7 @@
       "kind": "contains"
     },
     {
-      "source": "entity_software",
+      "source": "entity_software_branch",
       "target": "entity_blender",
       "kind": "contains"
     },
@@ -57951,11 +57583,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_hydrology",
-      "target": "entity_estuaries",
-      "kind": "contains"
-    },
-    {
       "source": "entity_geology",
       "target": "entity_fossil_record",
       "kind": "contains"
@@ -57986,23 +57613,13 @@
       "kind": "contains"
     },
     {
-      "source": "entity_geology",
-      "target": "entity_plate_boundaries",
-      "kind": "contains"
-    },
-    {
       "source": "entity_hydrology",
       "target": "entity_rivers",
       "kind": "contains"
     },
     {
-      "source": "entity_geology",
-      "target": "entity_tectonic_plates",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_thermodynamics",
-      "target": "entity_laws_of_thermodynamics",
+      "source": "entity_thermodynamics_2",
+      "target": "entity_thermodynamic_laws",
       "kind": "contains"
     },
     {
@@ -58019,6 +57636,231 @@
       "source": "entity_media",
       "target": "entity_film",
       "kind": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_earth",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_organs",
+      "target": "entity_heart",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_organs",
+      "target": "entity_lungs",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_organs",
+      "target": "entity_liver",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_organs",
+      "target": "entity_kidneys",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_remnants",
+      "target": "entity_black_holes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_remnants",
+      "target": "entity_neutron_stars",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_remnants",
+      "target": "entity_white_dwarfs",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_small_bodies",
+      "target": "entity_comets",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_small_bodies",
+      "target": "entity_asteroids",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_heat_engines",
+      "target": "entity_carnot",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_heat_engines",
+      "target": "entity_efficiency",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_earth_history_soil",
+      "target": "entity_geological_time_scale",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_earth_history_soil",
+      "target": "entity_fossils",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_relativity",
+      "target": "entity_mass_energy",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_seismology",
+      "target": "entity_earthquakes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_volcanology",
+      "target": "entity_volcanoes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_entomology",
+      "target": "entity_insects",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_signal_processing",
+      "target": "entity_harmonics",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_astronomy",
+      "target": "entity_stars",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_galaxies",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_astronomy",
+      "target": "entity_the_sun",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_astronomy",
+      "target": "entity_main_sequence",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_stellar_astronomy",
+      "target": "entity_red_giants",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_andromeda",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_spiral_galaxies",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_elliptical_galaxies",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_galactic_astronomy",
+      "target": "entity_irregular_galaxies",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_observational_astronomy",
+      "target": "entity_radio_telescopes",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solar_system",
+      "target": "entity_habitable_zone",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "the_crust",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "the_mantle",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "the_core",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "entity_tectonic_plates",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_solid_earth",
+      "target": "entity_plate_boundaries",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_nervous",
+      "target": "entity_brain",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_astrophysics",
+      "target": "entity_supernovae",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_aquatic_biomes",
+      "target": "entity_estuaries",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_community_ecology",
+      "target": "entity_competition",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_eukaryotes",
+      "target": "entity_plants",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_eukaryotes",
+      "target": "entity_animals",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_eukaryotes",
+      "target": "entity_fungi",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_prokaryotes",
+      "target": "entity_bacteria",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_prokaryotes",
+      "target": "entity_archaea",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_reproductive",
+      "target": "entity_eggs",
+      "relation_type": "contains"
     }
   ],
   "links": [

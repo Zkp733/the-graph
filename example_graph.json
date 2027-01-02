@@ -42144,12 +42144,10 @@
     },
     {
       "id": "guide_start",
-      "label": "Guide Start",
+      "label": "How to use this",
       "layer": 0,
-      "primary_parent": "entity_guide",
-      "parents": [
-        "entity_guide"
-      ],
+      "primary_parent": null,
+      "parents": [],
       "node_type": "guide"
     },
     {
@@ -42219,16 +42217,6 @@
       "primary_parent": "entity_trade",
       "parents": [
         "entity_trade"
-      ],
-      "node_type": "entity"
-    },
-    {
-      "id": "entity_political_parties",
-      "label": "Political Parties",
-      "layer": 0,
-      "primary_parent": "entity_government",
-      "parents": [
-        "entity_government"
       ],
       "node_type": "entity"
     },
@@ -43223,16 +43211,6 @@
       "node_type": "entity"
     },
     {
-      "id": "entity_monarchy",
-      "label": "Monarchy",
-      "layer": 0,
-      "primary_parent": "entity_government",
-      "parents": [
-        "entity_government"
-      ],
-      "node_type": "entity"
-    },
-    {
       "id": "entity_estuaries",
       "label": "Estuaries",
       "layer": 0,
@@ -43653,16 +43631,6 @@
       "node_type": "entity"
     },
     {
-      "id": "entity_democracy",
-      "label": "Democracy",
-      "layer": 0,
-      "primary_parent": "entity_government",
-      "parents": [
-        "entity_government"
-      ],
-      "node_type": "entity"
-    },
-    {
       "id": "entity_labor_unions",
       "label": "Labor Unions",
       "layer": 0,
@@ -43689,16 +43657,6 @@
       "primary_parent": "entity_skeletal",
       "parents": [
         "entity_skeletal"
-      ],
-      "node_type": "entity"
-    },
-    {
-      "id": "entity_republic",
-      "label": "Republic",
-      "layer": 0,
-      "primary_parent": "entity_government",
-      "parents": [
-        "entity_government"
       ],
       "node_type": "entity"
     },
@@ -43756,9 +43714,9 @@
       "id": "entity_voting",
       "label": "Voting",
       "layer": 0,
-      "primary_parent": "entity_democracy",
+      "primary_parent": "entity_democracies",
       "parents": [
-        "entity_democracy"
+        "entity_democracies"
       ],
       "node_type": "entity"
     },
@@ -44010,14 +43968,6 @@
       "parents": [
         "entity_earth_sciences"
       ],
-      "node_type": "entity"
-    },
-    {
-      "id": "entity_guide",
-      "label": "Guide",
-      "layer": 0,
-      "primary_parent": null,
-      "parents": [],
       "node_type": "entity"
     },
     {
@@ -46404,11 +46354,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_nervous",
-      "target": "entity_frontal_lobe",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_endocrine",
       "target": "entity_pituitary_gland",
       "relation_type": "contains"
@@ -46416,11 +46361,6 @@
     {
       "source": "entity_digestive",
       "target": "entity_teeth",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_nervous",
-      "target": "entity_ear_drum",
       "relation_type": "contains"
     },
     {
@@ -46495,11 +46435,6 @@
     },
     {
       "source": "entity_circulatory",
-      "target": "entity_heart",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_circulatory",
       "target": "entity_arteries",
       "relation_type": "contains"
     },
@@ -46521,16 +46456,6 @@
     {
       "source": "entity_digestive",
       "target": "entity_liver",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_urinary_system",
-      "target": "entity_kidneys",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_urinary_system",
-      "target": "entity_bladder",
       "relation_type": "contains"
     },
     {
@@ -46576,16 +46501,6 @@
     {
       "source": "entity_physiology",
       "target": "reproduction",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_hydrosphere",
-      "target": "entity_rivers",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_hydrosphere",
-      "target": "entity_lakes",
       "relation_type": "contains"
     },
     {
@@ -56179,7 +56094,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_democracy",
+      "source": "entity_democracies",
       "target": "entity_voting",
       "relation_type": "contains"
     },
@@ -56240,7 +56155,7 @@
     },
     {
       "source": "entity_government",
-      "target": "entity_democracy",
+      "target": "entity_democracies",
       "relation_type": "contains"
     },
     {
@@ -56389,18 +56304,13 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_government",
-      "target": "entity_legislatures",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_labor",
       "target": "entity_minimum_wage",
       "relation_type": "contains"
     },
     {
       "source": "entity_government",
-      "target": "entity_monarchy",
+      "target": "entity_monarchies",
       "relation_type": "contains"
     },
     {
@@ -56435,7 +56345,7 @@
     },
     {
       "source": "entity_government",
-      "target": "entity_political_parties",
+      "target": "entity_parties",
       "relation_type": "contains"
     },
     {
@@ -56455,7 +56365,7 @@
     },
     {
       "source": "entity_government",
-      "target": "entity_republic",
+      "target": "entity_republics",
       "relation_type": "contains"
     },
     {
@@ -56491,11 +56401,6 @@
     {
       "source": "entity_economics",
       "target": "entity_taxes",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_astronomy",
-      "target": "entity_the_sun",
       "relation_type": "contains"
     },
     {
@@ -56684,18 +56589,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_endocrine",
-      "target": "entity_adrenal_glands",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_excretory",
       "target": "entity_bladder",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_skeletal",
-      "target": "entity_bones",
       "relation_type": "contains"
     },
     {
@@ -56734,16 +56629,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_digestive",
-      "target": "entity_intestines",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_skeletal",
-      "target": "entity_joints",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_immune",
       "target": "entity_lymph_nodes",
       "relation_type": "contains"
@@ -56764,16 +56649,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_endocrine",
-      "target": "entity_pancreas",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_endocrine",
-      "target": "entity_pituitary_gland",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_reproductive",
       "target": "entity_placenta",
       "relation_type": "contains"
@@ -56789,23 +56664,8 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_nervous",
-      "target": "entity_spinal_cord",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_immune",
       "target": "entity_spleen",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_digestive",
-      "target": "entity_stomach",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_digestive",
-      "target": "entity_teeth",
       "relation_type": "contains"
     },
     {
@@ -56826,11 +56686,6 @@
     {
       "source": "entity_immune",
       "target": "entity_thymus",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_endocrine",
-      "target": "entity_thyroid",
       "relation_type": "contains"
     },
     {
@@ -57004,7 +56859,7 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_guide",
+      "source": "guide_start",
       "target": "guide_start",
       "relation_type": "contains"
     },

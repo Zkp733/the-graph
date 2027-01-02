@@ -2828,7 +2828,7 @@
     },
     {
       "id": "note_entity_energy_what_this_is",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -2842,7 +2842,7 @@
     },
     {
       "id": "note_entity_energy_the_order",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -5715,7 +5715,7 @@
     },
     {
       "id": "note_entity_os_what_this_is",
-      "nodeId": "entity_os",
+      "nodeId": "entity_operating_systems",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -5729,7 +5729,7 @@
     },
     {
       "id": "note_entity_os_the_order",
-      "nodeId": "entity_os",
+      "nodeId": "entity_operating_systems",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -6915,7 +6915,7 @@
     },
     {
       "id": "note_entity_eng_design_what_this_is",
-      "nodeId": "entity_eng_design",
+      "nodeId": "entity_eng_process",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -6929,7 +6929,7 @@
     },
     {
       "id": "note_entity_eng_design_the_order",
-      "nodeId": "entity_eng_design",
+      "nodeId": "entity_eng_process",
       "title": "The order",
       "label": "The order",
       "blocks": [
@@ -8015,7 +8015,7 @@
     },
     {
       "id": "note_entity_power_supplies_power_supplies",
-      "nodeId": "entity_power_supplies",
+      "nodeId": "entity_power_supply",
       "title": "Power supplies",
       "label": "Power supplies",
       "blocks": [
@@ -8210,7 +8210,7 @@
     },
     {
       "id": "note_entity_power_supplies_voltage_regulators",
-      "nodeId": "entity_power_supplies",
+      "nodeId": "entity_power_supply",
       "title": "Voltage regulators",
       "label": "Voltage regulators",
       "blocks": [
@@ -14670,7 +14670,7 @@
     },
     {
       "id": "note_entity_home_improvement_winter_vehicle",
-      "nodeId": "entity_home_improvement",
+      "nodeId": "entity_shelter",
       "title": "Winter vehicle care",
       "label": "Winter vehicle care",
       "blocks": [
@@ -14686,7 +14686,7 @@
     },
     {
       "id": "note_entity_home_improvement_frozen_pipes",
-      "nodeId": "entity_home_improvement",
+      "nodeId": "entity_shelter",
       "title": "Keeping pipes from freezing",
       "label": "Keeping pipes from freezing",
       "blocks": [
@@ -31756,7 +31756,7 @@
     },
     {
       "id": "note_pillar_forms_energy_renewable_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Renewable energy",
       "label": "Renewable energy",
       "blocks": [
@@ -31772,7 +31772,7 @@
     },
     {
       "id": "note_pillar_forms_energy_non-renewable_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Non-renewable energy",
       "label": "Non-renewable energy",
       "blocks": [
@@ -31788,7 +31788,7 @@
     },
     {
       "id": "note_pillar_forms_energy_fossil_fuel",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Fossil fuel",
       "label": "Fossil fuel",
       "blocks": [
@@ -31804,7 +31804,7 @@
     },
     {
       "id": "note_pillar_forms_energy_solar_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Solar energy",
       "label": "Solar energy",
       "blocks": [
@@ -31820,7 +31820,7 @@
     },
     {
       "id": "note_pillar_forms_energy_wind_energy",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Wind energy",
       "label": "Wind energy",
       "blocks": [
@@ -31836,7 +31836,7 @@
     },
     {
       "id": "note_pillar_forms_energy_hydroelectric",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Hydroelectric",
       "label": "Hydroelectric",
       "blocks": [
@@ -31868,7 +31868,7 @@
     },
     {
       "id": "note_pillar_forms_energy_biomass",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Biomass",
       "label": "Biomass",
       "blocks": [
@@ -31900,7 +31900,7 @@
     },
     {
       "id": "note_pillar_forms_energy_battery",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Battery",
       "label": "Battery",
       "blocks": [
@@ -31916,7 +31916,7 @@
     },
     {
       "id": "note_pillar_forms_energy_fuel_cell",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Fuel cell",
       "label": "Fuel cell",
       "blocks": [
@@ -31932,7 +31932,7 @@
     },
     {
       "id": "note_pillar_forms_energy_capacitor",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Capacitor",
       "label": "Capacitor",
       "blocks": [
@@ -31948,7 +31948,7 @@
     },
     {
       "id": "note_pillar_forms_energy_flywheel",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Flywheel",
       "label": "Flywheel",
       "blocks": [
@@ -31964,7 +31964,7 @@
     },
     {
       "id": "note_pillar_forms_energy_pumped_storage",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Pumped storage",
       "label": "Pumped storage",
       "blocks": [
@@ -31980,7 +31980,7 @@
     },
     {
       "id": "note_pillar_forms_energy_compressed_air",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Compressed air",
       "label": "Compressed air",
       "blocks": [
@@ -32060,7 +32060,7 @@
     },
     {
       "id": "note_pillar_forms_energy_grid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Grid",
       "label": "Grid",
       "blocks": [
@@ -32076,7 +32076,7 @@
     },
     {
       "id": "note_pillar_forms_energy_baseload",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Baseload",
       "label": "Baseload",
       "blocks": [
@@ -32092,7 +32092,7 @@
     },
     {
       "id": "note_pillar_forms_energy_peak_load",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Peak load",
       "label": "Peak load",
       "blocks": [
@@ -32108,7 +32108,7 @@
     },
     {
       "id": "note_pillar_forms_energy_load_following",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Load following",
       "label": "Load following",
       "blocks": [
@@ -32124,7 +32124,7 @@
     },
     {
       "id": "note_pillar_forms_energy_frequency_regulation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Frequency regulation",
       "label": "Frequency regulation",
       "blocks": [
@@ -32140,7 +32140,7 @@
     },
     {
       "id": "note_pillar_forms_energy_transmission",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Transmission",
       "label": "Transmission",
       "blocks": [
@@ -32156,7 +32156,7 @@
     },
     {
       "id": "note_pillar_forms_energy_distribution",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Distribution",
       "label": "Distribution",
       "blocks": [
@@ -32172,7 +32172,7 @@
     },
     {
       "id": "note_pillar_forms_energy_transformer",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Transformer",
       "label": "Transformer",
       "blocks": [
@@ -32188,7 +32188,7 @@
     },
     {
       "id": "note_pillar_forms_energy_substation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Substation",
       "label": "Substation",
       "blocks": [
@@ -32204,7 +32204,7 @@
     },
     {
       "id": "note_pillar_forms_energy_smart_grid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Smart grid",
       "label": "Smart grid",
       "blocks": [
@@ -32220,7 +32220,7 @@
     },
     {
       "id": "note_pillar_forms_energy_demand_response",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Demand response",
       "label": "Demand response",
       "blocks": [
@@ -32236,7 +32236,7 @@
     },
     {
       "id": "note_pillar_forms_energy_microgrid",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Microgrid",
       "label": "Microgrid",
       "blocks": [
@@ -32252,7 +32252,7 @@
     },
     {
       "id": "note_pillar_forms_energy_distributed_generation",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Distributed generation",
       "label": "Distributed generation",
       "blocks": [
@@ -32268,7 +32268,7 @@
     },
     {
       "id": "note_pillar_forms_energy_net_metering",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Net metering",
       "label": "Net metering",
       "blocks": [
@@ -32284,7 +32284,7 @@
     },
     {
       "id": "note_pillar_forms_energy_capacity_factor",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Capacity factor",
       "label": "Capacity factor",
       "blocks": [
@@ -32300,7 +32300,7 @@
     },
     {
       "id": "note_pillar_forms_energy_curtailment",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Curtailment",
       "label": "Curtailment",
       "blocks": [
@@ -32316,7 +32316,7 @@
     },
     {
       "id": "note_pillar_forms_energy_intermittency",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Intermittency",
       "label": "Intermittency",
       "blocks": [
@@ -32332,7 +32332,7 @@
     },
     {
       "id": "note_pillar_forms_energy_inverter",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Inverter",
       "label": "Inverter",
       "blocks": [
@@ -32348,7 +32348,7 @@
     },
     {
       "id": "note_pillar_forms_energy_rectifier",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Rectifier",
       "label": "Rectifier",
       "blocks": [
@@ -32428,7 +32428,7 @@
     },
     {
       "id": "note_pillar_forms_energy_harmonics",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Harmonics",
       "label": "Harmonics",
       "blocks": [
@@ -32460,7 +32460,7 @@
     },
     {
       "id": "note_pillar_forms_energy_voltage_sag",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Voltage sag",
       "label": "Voltage sag",
       "blocks": [
@@ -32476,7 +32476,7 @@
     },
     {
       "id": "note_pillar_forms_energy_voltage_swell",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Voltage swell",
       "label": "Voltage swell",
       "blocks": [
@@ -32492,7 +32492,7 @@
     },
     {
       "id": "note_pillar_forms_energy_flicker",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Flicker",
       "label": "Flicker",
       "blocks": [
@@ -32508,7 +32508,7 @@
     },
     {
       "id": "note_pillar_forms_energy_blackout",
-      "nodeId": "entity_energy",
+      "nodeId": "pillar_forms_energy",
       "title": "Blackout",
       "label": "Blackout",
       "blocks": [
@@ -35951,7 +35951,7 @@
     },
     {
       "id": "note_unemployment_what_wp3",
-      "nodeId": "unemployment",
+      "nodeId": "entity_unemployment",
       "title": "What this is",
       "updatedAt": null
     },
@@ -36323,7 +36323,7 @@
     },
     {
       "id": "note_entity_constitutions_what_inst",
-      "nodeId": "entity_constitutions",
+      "nodeId": "entity_constitution",
       "title": "What this is",
       "updatedAt": null
     },
@@ -40025,19 +40025,19 @@
     },
     {
       "id": "note_entity_crust_what_physliving4",
-      "nodeId": "entity_crust",
+      "nodeId": "the_crust",
       "title": "What this is",
       "updatedAt": null
     },
     {
       "id": "note_entity_mantle_what_physliving4",
-      "nodeId": "entity_mantle",
+      "nodeId": "the_mantle",
       "title": "What this is",
       "updatedAt": null
     },
     {
       "id": "note_entity_core_what_physliving4",
-      "nodeId": "entity_core",
+      "nodeId": "the_core",
       "title": "What this is",
       "updatedAt": null
     },
@@ -40727,7 +40727,7 @@
     },
     {
       "id": "note_entity_sun_what_phys4c",
-      "nodeId": "entity_sun",
+      "nodeId": "entity_the_sun",
       "title": "What this is",
       "updatedAt": null
     },
@@ -41747,7 +41747,7 @@
     },
     {
       "id": "note_entity_legislature_what_gov",
-      "nodeId": "entity_legislature",
+      "nodeId": "entity_legislatures",
       "title": "What this is",
       "updatedAt": null
     },
@@ -41807,7 +41807,7 @@
     },
     {
       "id": "note_entity_united_nations_what_gov",
-      "nodeId": "entity_united_nations",
+      "nodeId": "entity_un",
       "title": "What this is",
       "updatedAt": null
     },
@@ -43409,13 +43409,13 @@
     },
     {
       "id": "note_series_circuits_what_ha8",
-      "nodeId": "series_circuits",
+      "nodeId": "entity_series_circuits",
       "title": "What this is",
       "updatedAt": null
     },
     {
       "id": "note_parallel_circuits_what_ha8",
-      "nodeId": "parallel_circuits",
+      "nodeId": "entity_parallel_circuits",
       "title": "What this is",
       "updatedAt": null
     },
@@ -47783,7 +47783,7 @@
     },
     {
       "id": "note_entity_laws_of_thermodynamics_what_this_is_fix",
-      "nodeId": "entity_laws_of_thermodynamics",
+      "nodeId": "entity_thermodynamic_laws",
       "title": "What this is",
       "updatedAt": null
     },

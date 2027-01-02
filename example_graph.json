@@ -24174,23 +24174,6 @@
       "tags": []
     },
     {
-      "id": "entity_organ_systems",
-      "label": "Organ Systems",
-      "primary_parent": "entity_physiology",
-      "description": "How organs work together. Cross-link to Human Body.",
-      "node_type": "concept",
-      "confidence": 5,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "entity_social_behavior",
       "label": "Social Behavior",
       "primary_parent": "entity_behavior",
@@ -44122,7 +44105,8 @@
     {
       "source": "pillar_systems",
       "target": "entity_telecommunications",
-      "type": "contains"
+      "type": "contains",
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth_sciences",
@@ -50995,11 +50979,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_physiology",
-      "target": "entity_organ_systems",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_behavior",
       "target": "entity_social_behavior",
       "relation_type": "contains"
@@ -56092,1040 +56071,1047 @@
     {
       "source": "entity_metals",
       "target": "entity_silver",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metals",
       "target": "entity_nickel",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metals",
       "target": "entity_copper",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metals",
       "target": "entity_aluminum",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metals",
       "target": "entity_gold",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metals",
       "target": "entity_titanium",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_alloys_mat",
       "target": "entity_steel",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_alloys_mat",
       "target": "entity_brass",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_alloys_mat",
       "target": "entity_bronze",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_microeconomics",
-      "target": "entity_monopolistic_competition"
+      "target": "entity_monopolistic_competition",
+      "relation_type": "contains"
     },
     {
       "source": "entity_rooms",
-      "target": "entity_garage_door"
+      "target": "entity_garage_door",
+      "relation_type": "contains"
     },
     {
       "source": "entity_interior_design",
-      "target": "entity_furniture"
+      "target": "entity_furniture",
+      "relation_type": "contains"
     },
     {
       "source": "entity_circuits",
-      "target": "entity_subpanel"
+      "target": "entity_subpanel",
+      "relation_type": "contains"
     },
     {
       "source": "entity_components",
-      "target": "entity_connectors"
+      "target": "entity_connectors",
+      "relation_type": "contains"
     },
     {
       "source": "entity_electronics",
-      "target": "entity_shielding"
+      "target": "entity_shielding",
+      "relation_type": "contains"
     },
     {
       "source": "entity_engineering_branch",
-      "target": "entity_corrective_maintenance"
+      "target": "entity_corrective_maintenance",
+      "relation_type": "contains"
     },
     {
       "source": "entity_botany",
       "target": "entity_angiosperms",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_annelids",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_arachnids",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_centrioles",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_chloroplasts",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_chromatin",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_circulatory",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_cnidarians",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_ecology",
       "target": "entity_community_ecology",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_data_compression",
       "target": "compression",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_philosophy",
       "target": "entity_aesthetics",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_religion",
       "target": "entity_agnosticism",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_religion",
       "target": "entity_atheism",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_branches_of_government",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_religion",
       "target": "entity_confucianism",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_division",
       "target": "entity_meiosis",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_division",
       "target": "entity_mitosis",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_blood",
       "target": "entity_red_blood_cells",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_blood",
       "target": "entity_white_blood_cells",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_blood",
       "target": "entity_platelets",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_databases",
       "target": "entity_sql",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_democracy",
       "target": "entity_voting",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_inventors",
       "target": "entity_georg_ohm",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_solar_system",
       "target": "entity_moons",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_solar_system",
       "target": "entity_planets",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_crustaceans",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_echinoderms",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_development",
       "target": "entity_embryo",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_endoplasmic_reticulum",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cells",
       "target": "entity_eukaryotes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_development",
       "target": "entity_fetus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_flatworms",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_law",
       "target": "entity_contract_law",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_democracy",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_dictatorship",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_economic_growth",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_international",
       "target": "entity_european_union",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_executive",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_fiscal_policy",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth",
       "target": "the_core",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth",
       "target": "the_crust",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_dryer",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_brain",
       "target": "entity_frontal_lobe",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_metabolism",
       "target": "entity_glucose",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_golgi_apparatus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_histones",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_version_control",
       "target": "entity_git",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_government_spending",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_inequality",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_inflation",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_interest_rates",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_judiciary",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_labor",
       "target": "entity_labor_unions",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cosmology",
       "target": "entity_hubble_constant",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_heater",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_lysosomes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_genetics",
       "target": "entity_mendelian_inheritance",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_mitochondria",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_mollusks",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_botany",
       "target": "entity_mosses",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_genetics",
       "target": "entity_non_mendelian_inheritance",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_nuclear_membrane",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_nucleolus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_operating_systems",
       "target": "entity_linux",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_operating_systems",
       "target": "entity_macos",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_legislature",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_labor",
       "target": "entity_minimum_wage",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_monarchy",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_monetary_policy",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth",
       "target": "the_mantle",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_literature",
       "target": "entity_mystery",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_genetics",
       "target": "entity_nucleotides",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cells",
       "target": "entity_prokaryotes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_microbiology",
       "target": "entity_protozoa",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_ribosomes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_political_parties",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_poverty",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_law",
       "target": "entity_property_rights",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_recession",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_government",
       "target": "entity_republic",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_oven",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_roundworms",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_invertebrates",
       "target": "entity_sponges",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_software_testing",
       "target": "entity_testing",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_supply_and_demand",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_trade",
       "target": "entity_tariffs",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_taxes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_astronomy",
       "target": "entity_the_sun",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_communication",
       "target": "entity_telegraph",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_literature",
       "target": "entity_science_fiction",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_religion",
       "target": "entity_shinto",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_literature",
       "target": "entity_thriller",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cell_structure",
       "target": "entity_vacuoles",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_microbiology",
       "target": "entity_viruses",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_nutrition",
       "target": "entity_vitamins",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_operating_systems",
       "target": "entity_windows",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_error_correction",
       "target": "error_correction",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_trade",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_military",
       "target": "entity_war",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_international",
       "target": "entity_world_trade_organization",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_toaster",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_appliances",
       "target": "entity_water_heater",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_endocrine",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_excretory",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_skeletal",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_sensory",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_integumentary",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_immune",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_digestive",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_muscular",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_nervous",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_reproductive",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_mobile",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_cloud",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_software_branch",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_programming_languages",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_security",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_web",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_devops",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_runtime",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_computing",
       "target": "entity_libraries",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_economics",
       "target": "entity_finance",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth_sciences",
       "target": "entity_hydrology",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth_sciences",
       "target": "entity_geology",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_earth_sciences",
       "target": "entity_meteorology",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_adrenal_glands",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_excretory",
       "target": "entity_bladder",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_skeletal",
       "target": "entity_bones",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_circulatory",
       "target": "entity_capillaries",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_respiratory",
       "target": "entity_diaphragm",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_sensory",
       "target": "entity_ear_drum",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_endocrine_regulation",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_estrogen",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_integumentary",
       "target": "entity_hair",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_insulin",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_digestive",
       "target": "entity_intestines",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_skeletal",
       "target": "entity_joints",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_immune",
       "target": "entity_lymph_nodes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_muscular",
       "target": "entity_muscles",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_nervous",
       "target": "entity_nerves",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_reproductive",
       "target": "entity_ovaries",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_pancreas",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_pituitary_gland",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_reproductive",
       "target": "entity_placenta",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_integumentary",
       "target": "entity_skin",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_reproductive",
       "target": "entity_sperm",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_nervous",
       "target": "entity_spinal_cord",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_immune",
       "target": "entity_spleen",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_digestive",
       "target": "entity_stomach",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_digestive",
       "target": "entity_teeth",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_muscular",
       "target": "entity_tendons",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_reproductive",
       "target": "entity_testes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_testosterone",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_immune",
       "target": "entity_thymus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_endocrine",
       "target": "entity_thyroid",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_respiratory",
       "target": "entity_trachea",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_reproductive",
       "target": "entity_uterus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_respiratory",
       "target": "entity_vocal_cords",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_muscular",
       "target": "entity_muscular",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_mobile",
       "target": "entity_android",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cloud",
       "target": "entity_aws",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cloud",
       "target": "entity_azure",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_software_branch",
       "target": "entity_blender",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_programming_languages",
       "target": "entity_c_plus_plus",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_security",
       "target": "entity_cryptography",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_web",
       "target": "entity_css",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_devops",
       "target": "entity_docker",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_cloud",
       "target": "entity_gcp",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_web",
       "target": "entity_html",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_mobile",
       "target": "entity_ios",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_programming_languages",
       "target": "entity_java",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_programming_languages",
       "target": "entity_javascript",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_devops",
       "target": "entity_kubernetes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_runtime",
       "target": "entity_nodejs",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_libraries",
       "target": "entity_numpy",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_libraries",
       "target": "entity_pandas",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_programming_languages",
       "target": "entity_python",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_libraries",
       "target": "entity_pytorch",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_web",
       "target": "entity_react",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_libraries",
       "target": "entity_scikit_learn",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_libraries",
       "target": "entity_tensorflow",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_finance",
       "target": "entity_central_banks",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_finance",
       "target": "entity_stock_markets",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_geology",
       "target": "entity_fossil_record",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_geology",
       "target": "entity_glaciers",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_meteorology",
       "target": "entity_hurricanes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_geology",
       "target": "entity_ice_caps",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_hydrology",
       "target": "entity_lakes",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_geology",
       "target": "entity_mountains",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_hydrology",
       "target": "entity_rivers",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_guide",
       "target": "guide_start",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "pillar_ha_culture",
       "target": "entity_media",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_media",
       "target": "entity_film",
-      "kind": "contains"
+      "relation_type": "contains"
     },
     {
       "source": "entity_solar_system",

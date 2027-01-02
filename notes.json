@@ -65538,6 +65538,302 @@
       "createdBy": "Hunter",
       "updatedBy": "Lee",
       "order": 1
+    },
+    {
+      "id": "page_pillar_interact_the_order_21db7e",
+      "nodeId": "pillar_interact",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with what changes: phase changes and heat transfer.",
+        "Then the mechanisms: forces, fields, waves, and energy conversion.",
+        "Then the systems that only appear when many parts interact: emergence and nonlinear change.",
+        "This order is the default. It changes if the job is a specific device or a specific calculation.",
+        "Source: OpenStax University Physics."
+      ],
+      "content": "Start with what changes: phase changes and heat transfer.\n\nThen the mechanisms: forces, fields, waves, and energy conversion.\n\nThen the systems that only appear when many parts interact: emergence and nonlinear change.\n\nThis order is the default. It changes if the job is a specific device or a specific calculation.\n\nSource: OpenStax University Physics.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_pillar_conservation_the_order_10642c",
+      "nodeId": "pillar_conservation",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with the two big rules: mass is conserved and energy is conserved.",
+        "Then the laws of thermodynamics in order: zeroth, first, second, third.",
+        "Then the specific conserved quantities: momentum, angular momentum, charge.",
+        "The order is the default learning path. It changes when the job is a specific calculation or device.",
+        "Source: OpenStax University Physics Volume 2, Chemistry 2e."
+      ],
+      "content": "Start with the two big rules: mass is conserved and energy is conserved.\n\nThen the laws of thermodynamics in order: zeroth, first, second, third.\n\nThen the specific conserved quantities: momentum, angular momentum, charge.\n\nThe order is the default learning path. It changes when the job is a specific calculation or device.\n\nSource: OpenStax University Physics Volume 2, Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_frontiers_the_order_59ecdb",
+      "nodeId": "entity_frontiers",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with the open questions that are already named in the graph: dark matter, dark energy, quantum gravity.",
+        "Then the approaches that try to answer them.",
+        "Then the experimental limits that currently constrain them.",
+        "String theory and other candidate frameworks live under the approaches, not as a separate region.",
+        "Source: OpenStax College Physics; standard particle physics references."
+      ],
+      "content": "Start with the open questions that are already named in the graph: dark matter, dark energy, quantum gravity.\n\nThen the approaches that try to answer them.\n\nThen the experimental limits that currently constrain them.\n\nString theory and other candidate frameworks live under the approaches, not as a separate region.\n\nSource: OpenStax College Physics; standard particle physics references.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_chemistry_the_pieces_db0a37",
+      "nodeId": "entity_chemistry",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Atomic structure, bonding, reactions, states of matter, and the periodic table.",
+        "The branches of chemistry (organic, inorganic, physical, analytical, biochemistry) are ways of organizing the same material for different jobs.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "Atomic structure, bonding, reactions, states of matter, and the periodic table.\n\nThe branches of chemistry (organic, inorganic, physical, analytical, biochemistry) are ways of organizing the same material for different jobs.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_physics_the_pieces_5e7e60",
+      "nodeId": "entity_physics",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Mechanics, thermodynamics, electromagnetism, optics, waves, relativity, and quantum mechanics.",
+        "Each is a way of describing how matter and energy behave under different conditions.",
+        "Source: OpenStax University Physics."
+      ],
+      "content": "Mechanics, thermodynamics, electromagnetism, optics, waves, relativity, and quantum mechanics.\n\nEach is a way of describing how matter and energy behave under different conditions.\n\nSource: OpenStax University Physics.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_thermodynamic_laws_the_order_457d2e",
+      "nodeId": "entity_thermodynamic_laws",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Zeroth law first: temperature is well-defined.",
+        "Then the first law: energy is conserved.",
+        "Then the second law: entropy increases in isolated systems.",
+        "Then the third law: absolute zero is unreachable.",
+        "Source: OpenStax University Physics Volume 2, section 3.3 and following."
+      ],
+      "content": "Zeroth law first: temperature is well-defined.\n\nThen the first law: energy is conserved.\n\nThen the second law: entropy increases in isolated systems.\n\nThen the third law: absolute zero is unreachable.\n\nSource: OpenStax University Physics Volume 2, section 3.3 and following.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_thermodynamic_laws_the_pieces_027541",
+      "nodeId": "entity_thermodynamic_laws",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "The four laws, the definition of temperature, heat, work, and internal energy.",
+        "The second law introduces entropy and the direction of spontaneous change.",
+        "Source: OpenStax University Physics Volume 2."
+      ],
+      "content": "The four laws, the definition of temperature, heat, work, and internal energy.\n\nThe second law introduces entropy and the direction of spontaneous change.\n\nSource: OpenStax University Physics Volume 2.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_atomic_structure_the_order_98f746",
+      "nodeId": "entity_atomic_structure",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with protons, neutrons, and electrons.",
+        "Then the nucleus and electron shells.",
+        "Then the periodic table and how electron configuration determines chemical behavior.",
+        "Source: OpenStax Chemistry 2e, chapters 2\u20136."
+      ],
+      "content": "Start with protons, neutrons, and electrons.\n\nThen the nucleus and electron shells.\n\nThen the periodic table and how electron configuration determines chemical behavior.\n\nSource: OpenStax Chemistry 2e, chapters 2\u20136.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_atomic_structure_the_pieces_e0016d",
+      "nodeId": "entity_atomic_structure",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Subatomic particles, atomic number, mass number, isotopes, electron configuration, and the periodic trends that follow from them.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "Subatomic particles, atomic number, mass number, isotopes, electron configuration, and the periodic trends that follow from them.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_materials_branch_the_order_e39eea",
+      "nodeId": "entity_materials_branch",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with pure substances and mixtures.",
+        "Then the states of matter and phase changes.",
+        "Then the properties that matter for a job: density, strength, conductivity, reactivity.",
+        "Source: OpenStax Chemistry 2e, chapter 1 and 10."
+      ],
+      "content": "Start with pure substances and mixtures.\n\nThen the states of matter and phase changes.\n\nThen the properties that matter for a job: density, strength, conductivity, reactivity.\n\nSource: OpenStax Chemistry 2e, chapter 1 and 10.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_materials_branch_the_pieces_97636f",
+      "nodeId": "entity_materials_branch",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Elements, compounds, mixtures, states of matter, and the macroscopic properties that come from microscopic structure.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "Elements, compounds, mixtures, states of matter, and the macroscopic properties that come from microscopic structure.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_states_matter_the_order_923d2f",
+      "nodeId": "entity_states_matter",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Solids, liquids, gases, then plasma.",
+        "Then the phase changes that connect them.",
+        "Source: OpenStax Chemistry 2e, section 1.2 and chapter 10."
+      ],
+      "content": "Solids, liquids, gases, then plasma.\n\nThen the phase changes that connect them.\n\nSource: OpenStax Chemistry 2e, section 1.2 and chapter 10.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_states_matter_the_pieces_12dfd3",
+      "nodeId": "entity_states_matter",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "The four states and the transitions between them. Particle arrangement, shape, and volume define each state.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "The four states and the transitions between them. Particle arrangement, shape, and volume define each state.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_elements_compounds_the_order_1b27d9",
+      "nodeId": "entity_elements_compounds",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Elements first (one type of atom).",
+        "Then compounds (chemically bonded elements).",
+        "Then how they differ from mixtures.",
+        "Source: OpenStax Chemistry 2e, section 1.2."
+      ],
+      "content": "Elements first (one type of atom).\n\nThen compounds (chemically bonded elements).\n\nThen how they differ from mixtures.\n\nSource: OpenStax Chemistry 2e, section 1.2.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_elements_compounds_the_pieces_ddd5ea",
+      "nodeId": "entity_elements_compounds",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Pure substances split into elements and compounds. Mixtures are a separate category.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "Pure substances split into elements and compounds. Mixtures are a separate category.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_mixtures_the_order_fdb18b",
+      "nodeId": "entity_mixtures",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Homogeneous mixtures first (uniform throughout).",
+        "Then heterogeneous mixtures (distinct parts visible).",
+        "Then how to separate them.",
+        "Source: OpenStax Chemistry 2e, section 1.2."
+      ],
+      "content": "Homogeneous mixtures first (uniform throughout).\n\nThen heterogeneous mixtures (distinct parts visible).\n\nThen how to separate them.\n\nSource: OpenStax Chemistry 2e, section 1.2.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_mixtures_the_pieces_6f1280",
+      "nodeId": "entity_mixtures",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Solutions, suspensions, colloids, and the methods used to separate them.",
+        "Source: OpenStax Chemistry 2e."
+      ],
+      "content": "Solutions, suspensions, colloids, and the methods used to separate them.\n\nSource: OpenStax Chemistry 2e.",
+      "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
     }
   ]
 }

@@ -39713,17 +39713,6 @@
       "verification_status": "unreviewed"
     },
     {
-      "id": "entity_inflation",
-      "label": "Inflation",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
       "id": "entity_skin",
       "label": "Skin",
       "layer": "unreviewed",
@@ -39856,17 +39845,6 @@
       "verification_status": "unreviewed"
     },
     {
-      "id": "entity_monetary_policy",
-      "label": "Monetary Policy",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
       "id": "entity_adrenal_glands",
       "label": "Adrenal Glands",
       "layer": "unreviewed",
@@ -39992,17 +39970,6 @@
       "primary_parent": "entity_immune",
       "parents": [
         "entity_immune"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
-      "id": "entity_government_spending",
-      "label": "Government Spending",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
       ],
       "node_type": "entity",
       "verification_status": "unreviewed"
@@ -40965,34 +40932,12 @@
       "verification_status": "unreviewed"
     },
     {
-      "id": "entity_trade",
-      "label": "Trade",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
       "id": "entity_dictatorship",
       "label": "Dictatorship",
       "layer": "unreviewed",
       "primary_parent": "entity_government",
       "parents": [
         "entity_government"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
-      "id": "entity_supply_and_demand",
-      "label": "Supply And Demand",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
       ],
       "node_type": "entity",
       "verification_status": "unreviewed"
@@ -41031,17 +40976,6 @@
       "verification_status": "unreviewed"
     },
     {
-      "id": "entity_interest_rates",
-      "label": "Interest Rates",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
       "id": "entity_adaptation",
       "label": "Adaptation",
       "layer": "unreviewed",
@@ -41059,17 +40993,6 @@
       "primary_parent": "entity_labor",
       "parents": [
         "entity_labor"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
-      "id": "entity_fiscal_policy",
-      "label": "Fiscal Policy",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
       ],
       "node_type": "entity",
       "verification_status": "unreviewed"
@@ -41653,17 +41576,6 @@
       "primary_parent": "entity_invertebrates",
       "parents": [
         "entity_invertebrates"
-      ],
-      "node_type": "entity",
-      "verification_status": "unreviewed"
-    },
-    {
-      "id": "entity_recession",
-      "label": "Recession",
-      "layer": "unreviewed",
-      "primary_parent": "entity_economics",
-      "parents": [
-        "entity_economics"
       ],
       "node_type": "entity",
       "verification_status": "unreviewed"
@@ -42821,11 +42733,6 @@
     {
       "source": "entity_dwarf_planets",
       "target": "entity_pluto",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_natural_satellites",
-      "target": "entity_moons",
       "relation_type": "contains"
     },
     {
@@ -44429,11 +44336,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_digestive",
-      "target": "entity_liver",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_nervous",
       "target": "entity_brain",
       "relation_type": "contains"
@@ -44781,11 +44683,6 @@
     {
       "source": "entity_nuclear_physics",
       "target": "entity_nuclear_reactions",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_relativity_chaos",
-      "target": "entity_mass_energy",
       "relation_type": "contains"
     },
     {
@@ -45636,11 +45533,6 @@
     {
       "source": "entity_extraction",
       "target": "entity_freshwater",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_extraction",
-      "target": "entity_recycling",
       "relation_type": "contains"
     },
     {
@@ -46525,11 +46417,6 @@
     },
     {
       "source": "entity_civil_society",
-      "target": "entity_lobbying",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_civil_society",
       "target": "entity_grassroots",
       "relation_type": "contains"
     },
@@ -47020,11 +46907,6 @@
     },
     {
       "source": "entity_computing",
-      "target": "entity_internet",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_computing",
       "target": "entity_cybersecurity",
       "relation_type": "contains"
     },
@@ -47086,11 +46968,6 @@
     {
       "source": "entity_weapons_tech",
       "target": "entity_cyber_warfare",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_manufacturing",
-      "target": "entity_qa_standards",
       "relation_type": "contains"
     },
     {
@@ -53494,36 +53371,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_phase_changes",
-      "target": "entity_melting_and_freezing",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_phase_changes",
-      "target": "entity_melting_and_freezing",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_phase_changes",
-      "target": "entity_vaporization_and_condensation",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_phase_changes",
-      "target": "entity_vaporization_and_condensation",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_phase_changes",
-      "target": "entity_sublimation_and_deposition",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_phase_changes",
-      "target": "entity_sublimation_and_deposition",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_bits",
       "target": "entity_binary",
       "relation_type": "contains"
@@ -54125,11 +53972,6 @@
     },
     {
       "source": "entity_government",
-      "target": "entity_democracies",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_government",
       "target": "entity_dictatorship",
       "relation_type": "contains"
     },
@@ -54150,7 +53992,7 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_fiscal_policy",
+      "target": "fiscal_policy",
       "relation_type": "contains"
     },
     {
@@ -54185,7 +54027,7 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_government_spending",
+      "target": "government_spending",
       "relation_type": "contains"
     },
     {
@@ -54195,12 +54037,12 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_inflation",
+      "target": "inflation",
       "relation_type": "contains"
     },
     {
       "source": "entity_economics",
-      "target": "entity_interest_rates",
+      "target": "interest_rates",
       "relation_type": "contains"
     },
     {
@@ -54285,7 +54127,7 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_monetary_policy",
+      "target": "monetary_policy",
       "relation_type": "contains"
     },
     {
@@ -54330,7 +54172,7 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_recession",
+      "target": "recession",
       "relation_type": "contains"
     },
     {
@@ -54360,11 +54202,11 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_supply_and_demand",
+      "target": "supply_demand",
       "relation_type": "contains"
     },
     {
-      "source": "entity_trade",
+      "source": "trade_balance",
       "target": "entity_tariffs",
       "relation_type": "contains"
     },
@@ -54420,7 +54262,7 @@
     },
     {
       "source": "entity_economics",
-      "target": "entity_trade",
+      "target": "trade_balance",
       "relation_type": "contains"
     },
     {
@@ -54829,11 +54671,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "guide_start",
-      "target": "guide_start",
-      "relation_type": "contains"
-    },
-    {
       "source": "pillar_ha_culture",
       "target": "entity_media",
       "relation_type": "contains"
@@ -55094,11 +54931,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_materials_branch",
-      "target": "entity_materials_branch",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_computing",
       "target": "entity_computer_architecture",
       "relation_type": "contains"
@@ -55111,6 +54943,11 @@
     {
       "source": "entity_physical_chemistry",
       "target": "entity_thermochemistry",
+      "relation_type": "contains"
+    },
+    {
+      "source": "electric_fields",
+      "target": "entity_faradays_law",
       "relation_type": "contains"
     }
   ],

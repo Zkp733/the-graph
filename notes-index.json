@@ -7843,15 +7843,12 @@
       "title": "Generator interlock",
       "label": "Generator interlock",
       "blocks": [
-        "An interlock lets a portable generator feed the panel without backfeeding the utility. It is a mechanical lock on the breakers.",
-        "Rule. The main and the generator breaker cannot both be on. The interlock enforces that.",
-        "Install. The interlock kit matches the panel. The generator breaker is in a specific slot. Open the panel maker sheet.",
-        "Check. With the main on, the generator breaker cannot close. With the main off, it can.",
-        "Status: seed. Deepen with the panel model and the local code."
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 10
+      "order": 10,
+      "content": "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
     },
     {
       "id": "note_entity_electrical_service_solar_backfeed",
@@ -7892,15 +7889,12 @@
       "title": "Whole-house generator",
       "label": "Whole-house generator",
       "blocks": [
-        "A whole-house generator feeds the panel through a transfer switch. It is not a portable interlock.",
-        "Transfer switch. Automatic or manual. It isolates the utility. Open Generator interlock for the portable case.",
-        "Size. The generator matches the loads you want to run. The transfer switch matches the panel.",
-        "Check. The utility is disconnected when the generator runs. The neutral and ground stay correct.",
-        "Status: seed. Deepen with the generator model and the local code."
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
-      "order": 13
+      "order": 13,
+      "content": "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
     },
     {
       "id": "note_entity_electrical_service_temporary_power",
@@ -10164,16 +10158,13 @@
       "title": "Generator maintenance",
       "label": "Generator maintenance",
       "blocks": [
-        "Generator maintenance keeps the generator ready to run.",
-        "It includes oil changes, air filter changes, spark plug checks, and fuel treatment. It must be done on a schedule. A generator that is not maintained may not start when needed.",
-        "A generator with old oil or a dirty filter will not run well. A generator with untreated fuel may not start after months of sitting.",
-        "It is a check on the generator before an outage.",
-        "Status: condensed. The detail pages cover the schedule and the parts."
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1000,
-      "group": "generator"
+      "group": "generator",
+      "content": "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
     },
     {
       "id": "note_entity_power_electrical_load_shedding",
@@ -10447,19 +10438,13 @@
       "title": "The pieces of a generator setup",
       "label": "The pieces of a generator setup",
       "blocks": [
-        "The pieces of a generator setup.",
-        "The generator. It makes the power.",
-        "The transfer switch or the interlock. It connects the generator safely.",
-        "The wire. It carries the power.",
-        "The ground. It keeps the system safe.",
-        "The fuel. It keeps the generator running.",
-        "Each piece has a page. Open the piece for the rule.",
-        "Status: condensed. The detail pages cover each piece."
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1000,
-      "group": "course"
+      "group": "course",
+      "content": "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away. A permanent install needs a permit and an inspection. Incoming service wires stay live even with the main breaker off."
     },
     {
       "id": "note_entity_electronics_the_order_for_a_board",
@@ -14964,7 +14949,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_induction",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "How a magnetic field induces a voltage",
       "label": "How a magnetic field induces a voltage",
       "blocks": [
@@ -14981,7 +14966,7 @@
     },
     {
       "id": "note_electric_fields_current_creates_field",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "How a current creates a magnetic field",
       "label": "How a current creates a magnetic field",
       "blocks": [
@@ -15077,7 +15062,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_field",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "What a magnetic field is",
       "label": "What a magnetic field is",
       "blocks": [
@@ -15304,7 +15289,7 @@
     },
     {
       "id": "note_electric_fields_faradays_law",
-      "nodeId": "electric_fields",
+      "nodeId": "entity_faradays_law",
       "title": "Faraday's law",
       "label": "Faraday's law",
       "blocks": [
@@ -15352,7 +15337,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_materials",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic materials",
       "label": "Magnetic materials",
       "blocks": [
@@ -18956,7 +18941,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_flux",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic flux",
       "label": "Magnetic flux",
       "blocks": [
@@ -18970,7 +18955,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_flux_density",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic flux density",
       "label": "Magnetic flux density",
       "blocks": [
@@ -18984,7 +18969,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_field_strength",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic field strength",
       "label": "Magnetic field strength",
       "blocks": [
@@ -19054,7 +19039,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_circuit",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic circuit",
       "label": "Magnetic circuit",
       "blocks": [
@@ -19482,7 +19467,7 @@
     },
     {
       "id": "note_electric_fields_magnetic_moment",
-      "nodeId": "electric_fields",
+      "nodeId": "magnetic_fields",
       "title": "Magnetic moment",
       "label": "Magnetic moment",
       "blocks": [
@@ -26722,7 +26707,7 @@
     },
     {
       "id": "note_pillar_matter_class_faradays_law",
-      "nodeId": "entity_electrochemistry",
+      "nodeId": "entity_faradays_law",
       "title": "Faraday's law",
       "label": "Faraday's law",
       "blocks": [
@@ -41614,9 +41599,10 @@
     },
     {
       "id": "note_entity_inflation_what_astro",
-      "nodeId": "entity_inflation",
+      "nodeId": "inflation",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_habitable_zone_what_astro",
@@ -41674,9 +41660,10 @@
     },
     {
       "id": "note_entity_supply_and_demand_what_econ",
-      "nodeId": "entity_supply_and_demand",
+      "nodeId": "supply_demand",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_unemployment_what_econ",
@@ -41704,21 +41691,24 @@
     },
     {
       "id": "note_entity_government_spending_what_econ",
-      "nodeId": "entity_government_spending",
+      "nodeId": "government_spending",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_fiscal_policy_what_econ",
-      "nodeId": "entity_fiscal_policy",
+      "nodeId": "fiscal_policy",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_monetary_policy_what_econ",
-      "nodeId": "entity_monetary_policy",
+      "nodeId": "monetary_policy",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_central_banks_what_econ",
@@ -41728,9 +41718,10 @@
     },
     {
       "id": "note_entity_interest_rates_what_econ",
-      "nodeId": "entity_interest_rates",
+      "nodeId": "interest_rates",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_banks_what_econ",
@@ -41752,9 +41743,10 @@
     },
     {
       "id": "note_entity_trade_what_econ",
-      "nodeId": "entity_trade",
+      "nodeId": "trade_balance",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_tariffs_what_econ",
@@ -41782,27 +41774,7 @@
     },
     {
       "id": "note_entity_recession_what_econ",
-      "nodeId": "entity_recession",
-      "title": "What this is",
-      "updatedAt": null
-    },
-    {
-      "id": "note_entity_democracy_what_gov",
-      "nodeId": "entity_democracies",
-      "title": "What this is",
-      "updatedAt": null,
-      "updatedBy": "Grok"
-    },
-    {
-      "id": "note_entity_monarchy_what_gov",
-      "nodeId": "entity_monarchies",
-      "title": "What this is",
-      "updatedAt": null,
-      "updatedBy": "Grok"
-    },
-    {
-      "id": "note_entity_republic_what_gov",
-      "nodeId": "entity_republics",
+      "nodeId": "recession",
       "title": "What this is",
       "updatedAt": null,
       "updatedBy": "Grok"
@@ -41842,13 +41814,6 @@
       "nodeId": "entity_voting",
       "title": "What this is",
       "updatedAt": null
-    },
-    {
-      "id": "note_entity_political_parties_what_gov",
-      "nodeId": "entity_parties",
-      "title": "What this is",
-      "updatedAt": null,
-      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_property_rights_what_gov",

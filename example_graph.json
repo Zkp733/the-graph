@@ -8877,176 +8877,6 @@
       "tags": []
     },
     {
-      "id": "the_skin",
-      "label": "The Skin",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The skin. The outer layer. It holds what protects the body and what senses the outside.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_muscular_system",
-      "label": "Muscular System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The muscular system. The parts that move. It holds muscles, tendons, and how they pull.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_lymphatic_system",
-      "label": "The Lymphatic System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The lymphatic system. The parts that drain and defend. It holds lymph nodes, vessels, and the fluid that moves through them.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_nervous_system",
-      "label": "The Nervous System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The nervous system. The parts that sense and signal. It holds the brain, the spinal cord, and the nerves.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_immune_system",
-      "label": "The Immune System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The immune system. The parts that fight. It holds cells, organs, and the responses that stop what does not belong.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_skeletal_system",
-      "label": "The Skeletal System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The skeletal system. The parts that support. It holds bones, joints, and the structure they make.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_hormonal_system",
-      "label": "The Hormonal System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The hormonal system. The parts that signal slowly. It holds glands, hormones, and the changes they cause.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_digestive_system",
-      "label": "The Digestive System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The digestive system. The parts that break down food. It holds the stomach, the intestines, and the path from mouth to waste.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_urinary_system",
-      "label": "The Urinary System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The urinary system. The parts that filter and remove. It holds the kidneys, the bladder, and the path the waste takes.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "the_reproductive_system",
-      "label": "The Reproductive System",
-      "node_type": "concept",
-      "primary_parent": "entity_human_anatomy",
-      "confidence": 1,
-      "description": "The reproductive system. The parts that make new life. It holds the organs, the cells, and the process.",
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "life_stages",
       "label": "Life Stages",
       "node_type": "concept",
@@ -9166,27 +8996,10 @@
       "tags": []
     },
     {
-      "id": "vocal_cords",
-      "label": "Vocal Cords",
-      "node_type": "concept",
-      "primary_parent": "entity_respiratory",
-      "confidence": 1,
-      "layer": "verified",
-      "description": "",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "frontal_lobe",
       "label": "Frontal Lobe",
       "node_type": "concept",
-      "primary_parent": "the_nervous_system",
+      "primary_parent": "entity_nervous",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9203,7 +9016,7 @@
       "id": "pituitary_gland",
       "label": "Pituitary Gland",
       "node_type": "concept",
-      "primary_parent": "the_hormonal_system",
+      "primary_parent": "entity_endocrine",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9220,7 +9033,7 @@
       "id": "teeth",
       "label": "Teeth",
       "node_type": "concept",
-      "primary_parent": "the_digestive_system",
+      "primary_parent": "entity_digestive",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9237,7 +9050,7 @@
       "id": "ear_drum",
       "label": "Ear Drum",
       "node_type": "concept",
-      "primary_parent": "the_nervous_system",
+      "primary_parent": "entity_nervous",
       "confidence": 1,
       "layer": "verified",
       "description": "",
@@ -9403,61 +9216,10 @@
       "tags": []
     },
     {
-      "id": "lungs",
-      "label": "Lungs",
-      "node_type": "concept",
-      "primary_parent": "entity_respiratory",
-      "description": "Lungs. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "trachea",
-      "label": "Trachea",
-      "node_type": "concept",
-      "primary_parent": "entity_respiratory",
-      "description": "Trachea. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "diaphragm",
-      "label": "Diaphragm",
-      "node_type": "concept",
-      "primary_parent": "entity_respiratory",
-      "description": "Diaphragm. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
       "id": "thyroid",
       "label": "Thyroid",
       "node_type": "concept",
-      "primary_parent": "the_hormonal_system",
+      "primary_parent": "entity_endocrine",
       "description": "Thyroid. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9474,7 +9236,7 @@
       "id": "adrenal",
       "label": "Adrenal Glands",
       "node_type": "concept",
-      "primary_parent": "the_hormonal_system",
+      "primary_parent": "entity_endocrine",
       "description": "Adrenal Glands. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9491,59 +9253,8 @@
       "id": "pancreas",
       "label": "Pancreas",
       "node_type": "concept",
-      "primary_parent": "the_hormonal_system",
+      "primary_parent": "entity_endocrine",
       "description": "Pancreas. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "heart",
-      "label": "Heart",
-      "node_type": "concept",
-      "primary_parent": "entity_circulatory",
-      "description": "Heart. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "arteries",
-      "label": "Arteries",
-      "node_type": "concept",
-      "primary_parent": "entity_circulatory",
-      "description": "Arteries. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "veins",
-      "label": "Veins",
-      "node_type": "concept",
-      "primary_parent": "entity_circulatory",
-      "description": "Veins. A part of the system.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -9559,7 +9270,7 @@
       "id": "stomach",
       "label": "Stomach",
       "node_type": "concept",
-      "primary_parent": "the_digestive_system",
+      "primary_parent": "entity_digestive",
       "description": "Stomach. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9576,42 +9287,8 @@
       "id": "intestines",
       "label": "Intestines",
       "node_type": "concept",
-      "primary_parent": "the_digestive_system",
+      "primary_parent": "entity_digestive",
       "description": "Intestines. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "liver",
-      "label": "Liver",
-      "node_type": "concept",
-      "primary_parent": "the_digestive_system",
-      "description": "Liver. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "kidneys",
-      "label": "Kidneys",
-      "node_type": "concept",
-      "primary_parent": "the_urinary_system",
-      "description": "Kidneys. A part of the system.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -9627,25 +9304,8 @@
       "id": "bladder",
       "label": "Bladder",
       "node_type": "concept",
-      "primary_parent": "the_urinary_system",
+      "primary_parent": "entity_urinary_system",
       "description": "Bladder. A part of the system.",
-      "confidence": 1,
-      "layer": "verified",
-      "entered_at": "2026-12-21T04:38:43Z",
-      "last_verified": "2026-12-21T04:38:43Z",
-      "verification_status": "verified",
-      "structural_confidence": 0.8,
-      "overview": "",
-      "icon": "",
-      "color": "",
-      "tags": []
-    },
-    {
-      "id": "brain",
-      "label": "Brain",
-      "node_type": "concept",
-      "primary_parent": "the_nervous_system",
-      "description": "Brain. A part of the system.",
       "confidence": 1,
       "layer": "verified",
       "entered_at": "2026-12-21T04:38:43Z",
@@ -9661,7 +9321,7 @@
       "id": "spinal_cord",
       "label": "Spinal Cord",
       "node_type": "concept",
-      "primary_parent": "the_nervous_system",
+      "primary_parent": "entity_nervous",
       "description": "Spinal Cord. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9678,7 +9338,7 @@
       "id": "bones",
       "label": "Bones",
       "node_type": "concept",
-      "primary_parent": "the_skeletal_system",
+      "primary_parent": "entity_skeletal",
       "description": "Bones. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9695,7 +9355,7 @@
       "id": "joints",
       "label": "Joints",
       "node_type": "concept",
-      "primary_parent": "the_skeletal_system",
+      "primary_parent": "entity_skeletal",
       "description": "Joints. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9712,7 +9372,7 @@
       "id": "muscles",
       "label": "Muscles",
       "node_type": "concept",
-      "primary_parent": "the_muscular_system",
+      "primary_parent": "entity_muscular",
       "description": "Muscles. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -9729,7 +9389,7 @@
       "id": "tendons",
       "label": "Tendons",
       "node_type": "concept",
-      "primary_parent": "the_muscular_system",
+      "primary_parent": "entity_muscular",
       "description": "Tendons. A part of the system.",
       "confidence": 1,
       "layer": "verified",
@@ -46736,37 +46396,37 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_skin",
+      "target": "entity_skin",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_lymphatic_system",
+      "target": "entity_lymphatic_system",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_nervous_system",
+      "target": "entity_nervous",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_immune_system",
+      "target": "entity_immune",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_skeletal_system",
+      "target": "entity_skeletal",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_hormonal_system",
+      "target": "entity_endocrine",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_digestive_system",
+      "target": "entity_digestive",
       "relation_type": "contains"
     },
     {
@@ -46776,12 +46436,12 @@
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_urinary_system",
+      "target": "entity_urinary_system",
       "relation_type": "contains"
     },
     {
       "source": "entity_human_anatomy",
-      "target": "the_reproductive_system",
+      "target": "entity_reproductive",
       "relation_type": "contains"
     },
     {
@@ -46820,22 +46480,22 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_nervous_system",
+      "source": "entity_nervous",
       "target": "frontal_lobe",
       "relation_type": "contains"
     },
     {
-      "source": "the_hormonal_system",
+      "source": "entity_endocrine",
       "target": "pituitary_gland",
       "relation_type": "contains"
     },
     {
-      "source": "the_digestive_system",
+      "source": "entity_digestive",
       "target": "teeth",
       "relation_type": "contains"
     },
     {
-      "source": "the_nervous_system",
+      "source": "entity_nervous",
       "target": "ear_drum",
       "relation_type": "contains"
     },
@@ -46895,77 +46555,77 @@
       "relation_type": "contains"
     },
     {
-      "source": "the_hormonal_system",
+      "source": "entity_endocrine",
       "target": "thyroid",
       "relation_type": "contains"
     },
     {
-      "source": "the_hormonal_system",
+      "source": "entity_endocrine",
       "target": "adrenal",
       "relation_type": "contains"
     },
     {
-      "source": "the_hormonal_system",
+      "source": "entity_endocrine",
       "target": "pancreas",
       "relation_type": "contains"
     },
     {
       "source": "entity_circulatory",
-      "target": "heart",
+      "target": "entity_heart",
       "relation_type": "contains"
     },
     {
       "source": "entity_circulatory",
-      "target": "arteries",
+      "target": "entity_arteries",
       "relation_type": "contains"
     },
     {
       "source": "entity_circulatory",
-      "target": "veins",
+      "target": "entity_veins",
       "relation_type": "contains"
     },
     {
-      "source": "the_digestive_system",
+      "source": "entity_digestive",
       "target": "stomach",
       "relation_type": "contains"
     },
     {
-      "source": "the_digestive_system",
+      "source": "entity_digestive",
       "target": "intestines",
       "relation_type": "contains"
     },
     {
-      "source": "the_digestive_system",
-      "target": "liver",
+      "source": "entity_digestive",
+      "target": "entity_liver",
       "relation_type": "contains"
     },
     {
-      "source": "the_urinary_system",
-      "target": "kidneys",
+      "source": "entity_urinary_system",
+      "target": "entity_kidneys",
       "relation_type": "contains"
     },
     {
-      "source": "the_urinary_system",
+      "source": "entity_urinary_system",
       "target": "bladder",
       "relation_type": "contains"
     },
     {
-      "source": "the_nervous_system",
-      "target": "brain",
+      "source": "entity_nervous",
+      "target": "entity_brain",
       "relation_type": "contains"
     },
     {
-      "source": "the_nervous_system",
+      "source": "entity_nervous",
       "target": "spinal_cord",
       "relation_type": "contains"
     },
     {
-      "source": "the_skeletal_system",
+      "source": "entity_skeletal",
       "target": "bones",
       "relation_type": "contains"
     },
     {
-      "source": "the_skeletal_system",
+      "source": "entity_skeletal",
       "target": "joints",
       "relation_type": "contains"
     },
@@ -49546,16 +49206,6 @@
     },
     {
       "source": "entity_communication",
-      "target": "entity_electric_telegraph",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_communication",
-      "target": "entity_radios",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_communication",
       "target": "entity_fiber",
       "relation_type": "contains"
     },
@@ -52115,11 +51765,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "pillar_systems",
-      "target": "entity_telecommunications",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_atomic_structure",
       "target": "entity_atomic_nucleus",
       "relation_type": "contains"
@@ -53975,11 +53620,6 @@
       "relation_type": "contains"
     },
     {
-      "source": "entity_civil_society",
-      "target": "entity_social_movements",
-      "relation_type": "contains"
-    },
-    {
       "source": "entity_corporations",
       "target": "entity_management",
       "relation_type": "contains"
@@ -54022,21 +53662,6 @@
     {
       "source": "entity_government",
       "target": "entity_legislatures",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_healthcare_systems",
-      "target": "entity_public_health",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_healthcare_systems",
-      "target": "entity_pharmaceuticals",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_healthcare_systems",
-      "target": "entity_long_term_care",
       "relation_type": "contains"
     },
     {
@@ -56186,22 +55811,12 @@
     },
     {
       "source": "entity_economy",
-      "target": "entity_markets_money",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_economy",
       "target": "entity_money",
       "relation_type": "contains"
     },
     {
       "source": "entity_occupations",
       "target": "entity_trades",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_occupations",
-      "target": "entity_professions",
       "relation_type": "contains"
     },
     {
@@ -56212,11 +55827,6 @@
     {
       "source": "entity_construction",
       "target": "entity_buildings",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_construction",
-      "target": "entity_roads_bridges",
       "relation_type": "contains"
     },
     {
@@ -56242,11 +55852,6 @@
     {
       "source": "entity_law",
       "target": "entity_civil_law",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_government",
-      "target": "entity_branches",
       "relation_type": "contains"
     },
     {
@@ -56558,11 +56163,6 @@
       "target": "entity_corrective_maintenance"
     },
     {
-      "source": "entity_evolution",
-      "target": "entity_adaptation",
-      "kind": "contains"
-    },
-    {
       "source": "entity_botany",
       "target": "entity_angiosperms",
       "kind": "contains"
@@ -56605,11 +56205,6 @@
     {
       "source": "entity_ecology",
       "target": "entity_community_ecology",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_ecology",
-      "target": "entity_conservation_bio",
       "kind": "contains"
     },
     {
@@ -56673,11 +56268,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_labor",
-      "target": "entity_unemployment",
-      "kind": "contains"
-    },
-    {
       "source": "entity_democracy",
       "target": "entity_voting",
       "kind": "contains"
@@ -56723,11 +56313,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_cells",
-      "target": "entity_cell_types",
-      "kind": "contains"
-    },
-    {
       "source": "entity_development",
       "target": "entity_fetus",
       "kind": "contains"
@@ -56735,11 +56320,6 @@
     {
       "source": "entity_invertebrates",
       "target": "entity_flatworms",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_law",
-      "target": "entity_constitution",
       "kind": "contains"
     },
     {
@@ -56790,61 +56370,6 @@
     {
       "source": "entity_appliances",
       "target": "entity_dryer",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_cell_division",
-      "target": "entity_meiosis",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_cell_division",
-      "target": "entity_mitosis",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_blood",
-      "target": "entity_red_blood_cells",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_blood",
-      "target": "entity_white_blood_cells",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_blood",
-      "target": "entity_platelets",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_databases",
-      "target": "entity_sql",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_labor",
-      "target": "entity_unemployment",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_democracy",
-      "target": "entity_voting",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_inventors",
-      "target": "entity_georg_ohm",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_solar_system",
-      "target": "entity_moons",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_solar_system",
-      "target": "entity_planets",
       "kind": "contains"
     },
     {
@@ -56939,11 +56464,6 @@
     },
     {
       "source": "entity_genetics",
-      "target": "entity_mutation",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_genetics",
       "target": "entity_non_mendelian_inheritance",
       "kind": "contains"
     },
@@ -57003,18 +56523,8 @@
       "kind": "contains"
     },
     {
-      "source": "entity_ecology",
-      "target": "entity_ecology_pop",
-      "kind": "contains"
-    },
-    {
       "source": "entity_cells",
       "target": "entity_prokaryotes",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_cells",
-      "target": "entity_cell_types",
       "kind": "contains"
     },
     {
@@ -57058,16 +56568,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_electronics",
-      "target": "entity_power_supply",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_circuits",
-      "target": "entity_parallel_circuits",
-      "kind": "contains"
-    },
-    {
       "source": "entity_invertebrates",
       "target": "entity_roundworms",
       "kind": "contains"
@@ -57105,11 +56605,6 @@
     {
       "source": "entity_communication",
       "target": "entity_telegraph",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_circuits",
-      "target": "entity_series_circuits",
       "kind": "contains"
     },
     {
@@ -57184,22 +56679,12 @@
     },
     {
       "source": "entity_physiology",
-      "target": "entity_circulatory",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_physiology",
       "target": "entity_excretory",
       "kind": "contains"
     },
     {
       "source": "entity_physiology",
       "target": "entity_skeletal",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_physiology",
-      "target": "entity_respiratory",
       "kind": "contains"
     },
     {
@@ -57303,18 +56788,8 @@
       "kind": "contains"
     },
     {
-      "source": "entity_physics",
-      "target": "entity_thermodynamics_2",
-      "kind": "contains"
-    },
-    {
       "source": "entity_endocrine",
       "target": "entity_adrenal_glands",
-      "kind": "contains"
-    },
-    {
-      "source": "entity_circulatory",
-      "target": "entity_arteries",
       "kind": "contains"
     },
     {
@@ -57473,18 +56948,13 @@
       "kind": "contains"
     },
     {
-      "source": "entity_circulatory",
-      "target": "entity_veins",
-      "kind": "contains"
-    },
-    {
       "source": "entity_respiratory",
       "target": "entity_vocal_cords",
       "kind": "contains"
     },
     {
       "source": "entity_muscular",
-      "target": "the_muscular_system",
+      "target": "entity_muscular",
       "kind": "contains"
     },
     {
@@ -57643,11 +57113,6 @@
       "kind": "contains"
     },
     {
-      "source": "entity_thermodynamics_2",
-      "target": "entity_thermodynamic_laws",
-      "kind": "contains"
-    },
-    {
       "source": "entity_guide",
       "target": "guide_start",
       "kind": "contains"
@@ -57759,16 +57224,6 @@
     },
     {
       "source": "entity_stellar_astronomy",
-      "target": "entity_stars",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_galactic_astronomy",
-      "target": "entity_galaxies",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_stellar_astronomy",
       "target": "entity_the_sun",
       "relation_type": "contains"
     },
@@ -57835,11 +57290,6 @@
     {
       "source": "entity_solid_earth",
       "target": "entity_plate_boundaries",
-      "relation_type": "contains"
-    },
-    {
-      "source": "entity_nervous",
-      "target": "entity_brain",
       "relation_type": "contains"
     },
     {

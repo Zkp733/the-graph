@@ -49039,6 +49039,226 @@
       "content": "Enthalpy, calorimetry, Hess\u2019s law, standard states, and heats of formation.\n\nSource: OpenStax Chemistry 2e, chapter 5.",
       "source": "OpenStax Chemistry 2e / University Physics",
       "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_magnetism_what_this_is_37ece3",
+      "nodeId": "entity_magnetism",
+      "title": "What this is",
+      "label": "What this is",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Magnetism is the force between moving charges. A current produces a magnetic field. A changing magnetic field produces an electric field.",
+        "You meet it in motors, generators, transformers, and the Earth's magnetic field.",
+        "Source: OpenStax University Physics Volume 2, chapter 11."
+      ],
+      "content": "Magnetism is the force between moving charges. A current produces a magnetic field. A changing magnetic field produces an electric field.\n\nYou meet it in motors, generators, transformers, and the Earth's magnetic field.\n\nSource: OpenStax University Physics Volume 2, chapter 11.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_magnetism_the_order_46786e",
+      "nodeId": "entity_magnetism",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with magnetic fields and forces on moving charges.",
+        "Then magnetic force on a current-carrying wire.",
+        "Then torque on a current loop and the magnetic dipole.",
+        "Source: OpenStax University Physics Volume 2, chapter 11."
+      ],
+      "content": "Start with magnetic fields and forces on moving charges.\n\nThen magnetic force on a current-carrying wire.\n\nThen torque on a current loop and the magnetic dipole.\n\nSource: OpenStax University Physics Volume 2, chapter 11.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_magnetism_the_pieces_8a78d4",
+      "nodeId": "entity_magnetism",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Magnetic field, magnetic force, magnetic dipole, and magnetic materials.",
+        "Source: OpenStax University Physics Volume 2, chapter 11."
+      ],
+      "content": "Magnetic field, magnetic force, magnetic dipole, and magnetic materials.\n\nSource: OpenStax University Physics Volume 2, chapter 11.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_magnetic_fields_what_this_is_1a4c00",
+      "nodeId": "magnetic_fields",
+      "title": "What this is",
+      "label": "What this is",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "A magnetic field is the region around a moving charge or a magnetic material where another moving charge feels a force.",
+        "Direction is given by the right-hand rule. Strength is measured in tesla.",
+        "Source: OpenStax University Physics Volume 2, section 11.2."
+      ],
+      "content": "A magnetic field is the region around a moving charge or a magnetic material where another moving charge feels a force.\n\nDirection is given by the right-hand rule. Strength is measured in tesla.\n\nSource: OpenStax University Physics Volume 2, section 11.2.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_faradays_law_what_this_is_7263cb",
+      "nodeId": "entity_faradays_law",
+      "title": "What this is",
+      "label": "What this is",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Faraday's law says a changing magnetic flux through a loop induces an emf in the loop.",
+        "The induced emf equals the negative rate of change of magnetic flux. Lenz's law gives the direction.",
+        "Source: OpenStax University Physics Volume 2, section 13.2."
+      ],
+      "content": "Faraday's law says a changing magnetic flux through a loop induces an emf in the loop.\n\nThe induced emf equals the negative rate of change of magnetic flux. Lenz's law gives the direction.\n\nSource: OpenStax University Physics Volume 2, section 13.2.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_faradays_law_the_order_c4ec8f",
+      "nodeId": "entity_faradays_law",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with magnetic flux.",
+        "Then induced emf and Faraday's law.",
+        "Then Lenz's law and the direction of the induced current.",
+        "Source: OpenStax University Physics Volume 2, chapter 13."
+      ],
+      "content": "Start with magnetic flux.\n\nThen induced emf and Faraday's law.\n\nThen Lenz's law and the direction of the induced current.\n\nSource: OpenStax University Physics Volume 2, chapter 13.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_rotational_motion_torque_and_moment_of_91fb00",
+      "nodeId": "entity_rotational_motion",
+      "title": "Torque and moment of inertia",
+      "label": "Torque and moment of inertia",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Torque is the rotational equivalent of force. It equals force times the lever arm.",
+        "Moment of inertia is the rotational equivalent of mass. It depends on how the mass is distributed around the axis.",
+        "Source: OpenStax University Physics Volume 1, chapter 10."
+      ],
+      "content": "Torque is the rotational equivalent of force. It equals force times the lever arm.\n\nMoment of inertia is the rotational equivalent of mass. It depends on how the mass is distributed around the axis.\n\nSource: OpenStax University Physics Volume 1, chapter 10.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_covalent_bonding_theories_and_5ad464",
+      "nodeId": "entity_covalent",
+      "title": "Bonding theories and formal charge",
+      "label": "Bonding theories and formal charge",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Lewis structures show shared electron pairs. Formal charge helps choose the best structure.",
+        "VSEPR predicts shape from electron-pair repulsion. Hybridization describes the orbitals used in bonding.",
+        "Source: OpenStax Chemistry 2e, sections 7.3\u20137.5."
+      ],
+      "content": "Lewis structures show shared electron pairs. Formal charge helps choose the best structure.\n\nVSEPR predicts shape from electron-pair repulsion. Hybridization describes the orbitals used in bonding.\n\nSource: OpenStax Chemistry 2e, sections 7.3\u20137.5.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_temp_specific_heat_thermal_expansion_33d11d",
+      "nodeId": "entity_temp_specific_heat",
+      "title": "Thermal expansion",
+      "label": "Thermal expansion",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Most materials expand when heated and contract when cooled.",
+        "The change in length is proportional to the original length and the temperature change.",
+        "Source: OpenStax University Physics Volume 2, section 1.3."
+      ],
+      "content": "Most materials expand when heated and contract when cooled.\n\nThe change in length is proportional to the original length and the temperature change.\n\nSource: OpenStax University Physics Volume 2, section 1.3.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_waves_matter_traveling_waves_c37141",
+      "nodeId": "entity_waves_matter",
+      "title": "Traveling waves",
+      "label": "Traveling waves",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "A traveling wave carries energy from one place to another without carrying the medium with it.",
+        "Wave speed depends on the medium. Frequency is set by the source.",
+        "Source: OpenStax University Physics Volume 1, chapter 16."
+      ],
+      "content": "A traveling wave carries energy from one place to another without carrying the medium with it.\n\nWave speed depends on the medium. Frequency is set by the source.\n\nSource: OpenStax University Physics Volume 1, chapter 16.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_temp_specific_heat_where_units_live_23e29b",
+      "nodeId": "entity_temp_specific_heat",
+      "title": "Where units live",
+      "label": "Where units live",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Units, significant figures, and measurement tools live under Methods & Tools.",
+        "This page only notes the cross-link. Do not duplicate the measurement content here."
+      ],
+      "content": "Units, significant figures, and measurement tools live under Methods & Tools.\n\nThis page only notes the cross-link. Do not duplicate the measurement content here.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_circuits_where_circuits_live_4cc450",
+      "nodeId": "entity_circuits",
+      "title": "Where circuits live",
+      "label": "Where circuits live",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "The job of wiring a house, the code, and the products live under Human Activity \u203a Power & Electrical and Circuits.",
+        "The physics of current, resistance, and Ohm's law lives here under Matter & Energy.",
+        "Open the Human Activity branch when the question is about doing the work."
+      ],
+      "content": "The job of wiring a house, the code, and the products live under Human Activity \u203a Power & Electrical and Circuits.\n\nThe physics of current, resistance, and Ohm's law lives here under Matter & Energy.\n\nOpen the Human Activity branch when the question is about doing the work.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_mechanics_where_orbits_live_880073",
+      "nodeId": "entity_mechanics",
+      "title": "Where orbits live",
+      "label": "Where orbits live",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Orbits, Kepler's laws, and tides live under Physical World \u203a Celestial Mechanics.",
+        "This page only notes the cross-link. The physics of gravity is here; the astronomical catalog is there."
+      ],
+      "content": "Orbits, Kepler's laws, and tides live under Physical World \u203a Celestial Mechanics.\n\nThis page only notes the cross-link. The physics of gravity is here; the astronomical catalog is there.",
+      "source": "OpenStax University Physics / Chemistry 2e",
+      "status": "unreviewed"
     }
   ]
 }

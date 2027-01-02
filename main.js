@@ -44,7 +44,7 @@
           nodes: [...fullData.nodes.map(n => ({ ...n })), ...border.nodes],
           links: [...primaryLinks(fullData.links).map(l => ({ ...l })), ...border.links]
         });
-        setStatus("Build 234 — hash links, unsourced mark, phone hint");
+        setStatus("Build 493 · Open Regions to start");
         rebuildLookup();
         startGyro();
         showPhoneHint();

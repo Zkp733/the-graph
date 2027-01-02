@@ -36,7 +36,7 @@
       if (!root) {
         const regions = fullData.nodes.filter(n => n.node_type === "region");
         const unsorted = fullData.nodes.filter(n =>
-          n.node_type !== "region" && n.node_type !== "draft" && n.id !== "draft_center" && (!n.primary_parent || !ix().byId.get(n.primary_parent))
+          n.node_type !== "region" && n.node_type !== "draft" && n.node_type !== "guide" && n.id !== "draft_center" && n.id !== "guide_start" && (!n.primary_parent || !ix().byId.get(n.primary_parent))
         );
         let html = `<div class="nb-row" data-guide="1"><span class="mark">?</span><span>How to use this</span></div>`;
         html += `<div class="nb-section" id="regions-header" style="display:none;"><span id="regions-about-toggle" style="cursor:pointer; color:#fff;">Regions</span> <button id="regions-toggle" title="Show or hide the list" style="background:transparent; color:#8a8a8a; padding:0 4px;">−</button></div>`;

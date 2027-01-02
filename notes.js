@@ -45,18 +45,33 @@
         html += regions.map(r => nodeRow(r)).join("");
         html += `</div>`;
         if (unsorted.length) {
-          html += `<div class="nb-section">Notes to be sorted</div>`;
+          html += `<div class="nb-section" id="tosort-header" style="cursor:pointer;"><span id="tosort-toggle">▸</span> To Sort <span style="color:#888;">(${unsorted.length})</span></div>`;
+          html += `<div id="tosort-list" style="display:none;">`;
           html += unsorted.map(n => nodeRow(n)).join("");
+          html += `</div>`;
         }
       list.innerHTML = html;
         document.getElementById("note-editor-wrap").classList.remove("open");
         const regionsList = document.getElementById("regions-list");
-        document.getElementById("regions-toggle").onclick = (e) => {
-          e.stopPropagation();
-          const open = regionsList.style.display !== "none";
-          regionsList.style.display = open ? "none" : "block";
-          e.target.textContent = open ? "+" : "−";
-        };
+        const regionsToggle = document.getElementById("regions-toggle");
+        if (regionsToggle && regionsList) {
+          regionsToggle.onclick = (e) => {
+            e.stopPropagation();
+            const open = regionsList.style.display !== "none";
+            regionsList.style.display = open ? "none" : "block";
+            e.target.textContent = open ? "+" : "−";
+          };
+        }
+        const tosortToggle = document.getElementById("tosort-toggle");
+        const tosortList = document.getElementById("tosort-list");
+        if (tosortToggle && tosortList) {
+          document.getElementById("tosort-header").onclick = (e) => {
+            e.stopPropagation();
+            const open = tosortList.style.display !== "none";
+            tosortList.style.display = open ? "none" : "block";
+            tosortToggle.textContent = open ? "▸" : "▾";
+          };
+        }
         document.getElementById("regions-about-toggle").onclick = (e) => {
           e.stopPropagation();
           /* about toggle removed */

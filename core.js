@@ -1034,10 +1034,11 @@
     function loadNotesFull() {
       if (notesFullLoaded) return Promise.resolve();
       return fetch("notes-full.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
-        notesFull = data;
+        notesFull = Object.fromEntries((data.notes || []).map(n => [n.id, n]));
         notesFullLoaded = true;
         notebookNotes.forEach(n => {
-          if (n.id && notesFull[n.id]) Object.assign(n, notesFull[n.id]);
+          const full = n.__main && notesFull[n.id];
+          if (full && !(n.blocks || []).some(b => String(b).trim())) Object.assign(n, full);
         });
       }).catch(() => {});
     }

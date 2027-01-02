@@ -7977,7 +7977,7 @@
     },
     {
       "id": "note_entity_power_supplies_power_supplies",
-      "nodeId": "entity_power_supplies",
+      "nodeId": "entity_power_supply",
       "title": "Power supplies",
       "label": "Power supplies",
       "blocks": [
@@ -8176,7 +8176,7 @@
     },
     {
       "id": "note_entity_power_supplies_voltage_regulators",
-      "nodeId": "entity_power_supplies",
+      "nodeId": "entity_power_supply",
       "title": "Voltage regulators",
       "label": "Voltage regulators",
       "blocks": [
@@ -39087,7 +39087,7 @@
     },
     {
       "id": "note_entity_power_supplies_what_tech",
-      "nodeId": "entity_power_supplies",
+      "nodeId": "entity_power_supply",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45405,7 +45405,7 @@
     },
     {
       "id": "note_the_skin_what_anatomy",
-      "nodeId": "the_skin",
+      "nodeId": "entity_skin",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45431,7 +45431,7 @@
     },
     {
       "id": "note_the_lymphatic_system_what_anatomy",
-      "nodeId": "the_lymphatic_system",
+      "nodeId": "entity_lymphatic_system",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45444,7 +45444,7 @@
     },
     {
       "id": "note_the_nervous_system_what_anatomy",
-      "nodeId": "the_nervous_system",
+      "nodeId": "entity_nervous",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45457,7 +45457,7 @@
     },
     {
       "id": "note_the_immune_system_what_anatomy",
-      "nodeId": "the_immune_system",
+      "nodeId": "entity_immune",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45470,7 +45470,7 @@
     },
     {
       "id": "note_the_skeletal_system_what_anatomy",
-      "nodeId": "the_skeletal_system",
+      "nodeId": "entity_skeletal",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45483,7 +45483,7 @@
     },
     {
       "id": "note_the_hormonal_system_what_anatomy",
-      "nodeId": "the_hormonal_system",
+      "nodeId": "entity_endocrine",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45496,7 +45496,7 @@
     },
     {
       "id": "note_the_digestive_system_what_anatomy",
-      "nodeId": "the_digestive_system",
+      "nodeId": "entity_digestive",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45522,7 +45522,7 @@
     },
     {
       "id": "note_the_urinary_system_what_anatomy",
-      "nodeId": "the_urinary_system",
+      "nodeId": "entity_urinary_system",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -45535,7 +45535,7 @@
     },
     {
       "id": "note_the_reproductive_system_what_anatomy",
-      "nodeId": "the_reproductive_system",
+      "nodeId": "entity_reproductive",
       "title": "What this is",
       "label": "What this is",
       "blocks": [
@@ -51554,7 +51554,7 @@
     },
     {
       "id": "note_the_muscular_system_what_ha7",
-      "nodeId": "the_muscular_system",
+      "nodeId": "entity_muscular",
       "title": "What this is",
       "label": "What this is",
       "blocks": [

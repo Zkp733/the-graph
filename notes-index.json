@@ -1735,10 +1735,11 @@
       "blocks": [
         "Frontiers is what is observed but not yet explained, or proposed but not yet confirmed. Dark matter and dark energy are inferred from what galaxies and the expansion do. Quantum gravity is the missing join between gravity and the quantum.",
         "You use it to know the edge. Do not build on a frontier as if it were a law. The evidence and the candidate ideas are the splits. The verdict is still open.",
-        "String Theory lives under Fields & Quantum. It is one approach. It is cross-linked here, not copied. Loop Quantum Gravity is the other named approach under Quantum Gravity.",
-        "An open question becomes a settled node only when the evidence closes it."
+        "String theory and loop quantum gravity are approaches under Quantum Gravity, not separate regions. Dark matter itself lives in Physical World; this page only notes the open question.",
+        "An open question becomes a settled law only after the evidence is strong enough. Until then it stays here.",
+        "Source: OpenStax College Physics; standard particle physics and cosmology references."
       ],
-      "content": "Frontiers is what is observed but not yet explained, or proposed but not yet confirmed. Dark matter and dark energy are inferred from what galaxies and the expansion do. Quantum gravity is the missing join between gravity and the quantum.\n\nYou use it to know the edge. Do not build on a frontier as if it were a law. The evidence and the candidate ideas are the splits. The verdict is still open.\n\nString Theory lives under Fields & Quantum. It is one approach. It is cross-linked here, not copied. Loop Quantum Gravity is the other named approach under Quantum Gravity.\n\nAn open question becomes a settled node only when the evidence closes it."
+      "content": "Frontiers is what is observed but not yet explained, or proposed but not yet confirmed. Dark matter and dark energy are inferred from what galaxies and the expansion do. Quantum gravity is the missing join between gravity and the quantum.\n\nYou use it to know the edge. Do not build on a frontier as if it were a law. The evidence and the candidate ideas are the splits. The verdict is still open.\n\nString theory and loop quantum gravity are approaches under Quantum Gravity, not separate regions. Dark matter itself lives in Physical World; this page only notes the open question.\n\nAn open question becomes a settled law only after the evidence is strong enough. Until then it stays here.\n\nSource: OpenStax College Physics; standard particle physics and cosmology references."
     },
     {
       "id": "page_pw_about",
@@ -33409,7 +33410,15 @@
       "id": "note_entity_chemical_reactions_what_this_is",
       "nodeId": "entity_chemical_reactions",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "blocks": [
+        "A chemical reaction is a process in which one or more substances are converted into different substances. Atoms are rearranged; mass is conserved.",
+        "The main types are synthesis, decomposition, single replacement, double replacement, and combustion. Redox reactions are a cross-cutting category.",
+        "Stoichiometry, limiting reactant, and percent yield are the tools for calculating how much of each substance is involved.",
+        "Source: OpenStax Chemistry 2e, chapters 4 and 7."
+      ],
+      "content": "A chemical reaction is a process in which one or more substances are converted into different substances. Atoms are rearranged; mass is conserved.\n\nThe main types are synthesis, decomposition, single replacement, double replacement, and combustion. Redox reactions are a cross-cutting category.\n\nStoichiometry, limiting reactant, and percent yield are the tools for calculating how much of each substance is involved.\n\nSource: OpenStax Chemistry 2e, chapters 4 and 7.",
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_mixtures_what_this_is",
@@ -34059,7 +34068,14 @@
       "id": "note_entity_cosmic_energy_what_lee3",
       "nodeId": "entity_cosmic_energy",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "blocks": [
+        "Cosmic energy is the energy associated with the large-scale universe: the expansion, cosmic microwave background, dark energy, and the energy released in high-energy astrophysical events.",
+        "It is a cross-link. The detailed physics of dark energy and the expansion live under Frontiers and Physical World. This node is the place to start when the question is about energy at cosmic scales.",
+        "Source: OpenStax College Physics; standard cosmology references."
+      ],
+      "content": "Cosmic energy is the energy associated with the large-scale universe: the expansion, cosmic microwave background, dark energy, and the energy released in high-energy astrophysical events.\n\nIt is a cross-link. The detailed physics of dark energy and the expansion live under Frontiers and Physical World. This node is the place to start when the question is about energy at cosmic scales.\n\nSource: OpenStax College Physics; standard cosmology references.",
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_electrical_what_lee3",
@@ -39459,7 +39475,14 @@
       "id": "note_entity_pure_substances_what_matter4",
       "nodeId": "entity_pure_substances",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "blocks": [
+        "A pure substance has a fixed composition and distinct properties. It is either an element (one type of atom) or a compound (two or more elements chemically bonded).",
+        "It sits under Classification & Properties of Matter, beside Mixtures. Mixtures are not pure substances.",
+        "Source: OpenStax Chemistry 2e, section 1.2."
+      ],
+      "content": "A pure substance has a fixed composition and distinct properties. It is either an element (one type of atom) or a compound (two or more elements chemically bonded).\n\nIt sits under Classification & Properties of Matter, beside Mixtures. Mixtures are not pure substances.\n\nSource: OpenStax Chemistry 2e, section 1.2.",
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_homogeneous_mixtures_what_matter4",
@@ -39475,39 +39498,45 @@
     },
     {
       "id": "note_entity_melting_what_matter4",
-      "nodeId": "entity_melting",
+      "nodeId": "entity_melting_and_freezing",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_freezing_what_matter4",
-      "nodeId": "entity_freezing",
+      "nodeId": "entity_melting_and_freezing",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_vaporization_what_matter4",
-      "nodeId": "entity_vaporization",
+      "nodeId": "entity_vaporization_and_condensation",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_condensation_what_matter4",
-      "nodeId": "entity_condensation",
+      "nodeId": "entity_vaporization_and_condensation",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_sublimation_what_matter4",
-      "nodeId": "entity_sublimation",
+      "nodeId": "entity_sublimation_and_deposition",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_deposition_what_matter4",
-      "nodeId": "entity_deposition",
+      "nodeId": "entity_sublimation_and_deposition",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_binary_what_info4",
@@ -48851,6 +48880,126 @@
       ],
       "content": "Solutions, suspensions, colloids, and the methods used to separate them.\n\nSource: OpenStax Chemistry 2e.",
       "source": "OpenStax / standard physics & chemistry texts",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_gases_gas_laws_731864",
+      "nodeId": "entity_gases",
+      "title": "Gas laws",
+      "label": "Gas laws",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "The ideal gas law relates pressure, volume, amount, and temperature: PV = nRT.",
+        "Boyle\u2019s law, Charles\u2019s law, and Avogadro\u2019s law are special cases.",
+        "Real gases deviate at high pressure or low temperature; the van der Waals equation is a common correction.",
+        "Source: OpenStax Chemistry 2e, section 9.2."
+      ],
+      "content": "The ideal gas law relates pressure, volume, amount, and temperature: PV = nRT.\n\nBoyle\u2019s law, Charles\u2019s law, and Avogadro\u2019s law are special cases.\n\nReal gases deviate at high pressure or low temperature; the van der Waals equation is a common correction.\n\nSource: OpenStax Chemistry 2e, section 9.2.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_solutions_colligative_properties_756d8c",
+      "nodeId": "entity_solutions",
+      "title": "Colligative properties",
+      "label": "Colligative properties",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Colligative properties depend on the number of solute particles, not their identity.",
+        "They include vapor-pressure lowering, boiling-point elevation, freezing-point depression, and osmotic pressure.",
+        "Source: OpenStax Chemistry 2e, section 11.4."
+      ],
+      "content": "Colligative properties depend on the number of solute particles, not their identity.\n\nThey include vapor-pressure lowering, boiling-point elevation, freezing-point depression, and osmotic pressure.\n\nSource: OpenStax Chemistry 2e, section 11.4.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_fluid_dynamics_fluid_statics_and_buoyancy_65bc7e",
+      "nodeId": "entity_fluid_dynamics",
+      "title": "Fluid statics and buoyancy",
+      "label": "Fluid statics and buoyancy",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Fluid statics covers pressure in a fluid at rest, including Pascal\u2019s principle and hydrostatic pressure.",
+        "Buoyancy is the upward force on an object immersed in a fluid, equal to the weight of the displaced fluid (Archimedes\u2019 principle).",
+        "Source: OpenStax University Physics Volume 1, section 14.4."
+      ],
+      "content": "Fluid statics covers pressure in a fluid at rest, including Pascal\u2019s principle and hydrostatic pressure.\n\nBuoyancy is the upward force on an object immersed in a fluid, equal to the weight of the displaced fluid (Archimedes\u2019 principle).\n\nSource: OpenStax University Physics Volume 1, section 14.4.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_nonlinear_chaos_84a31a",
+      "nodeId": "entity_nonlinear",
+      "title": "Chaos",
+      "label": "Chaos",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Chaos is deterministic but sensitive to initial conditions. Small differences grow, so long-term prediction becomes impossible even though the equations are exact.",
+        "It appears in weather, population models, and some mechanical systems.",
+        "Source: standard nonlinear dynamics references; OpenStax University Physics discusses related ideas in complex systems."
+      ],
+      "content": "Chaos is deterministic but sensitive to initial conditions. Small differences grow, so long-term prediction becomes impossible even though the equations are exact.\n\nIt appears in weather, population models, and some mechanical systems.\n\nSource: standard nonlinear dynamics references; OpenStax University Physics discusses related ideas in complex systems.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_thermochemistry_what_this_is_fa6c2c",
+      "nodeId": "entity_thermochemistry",
+      "title": "What this is",
+      "label": "What this is",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Thermochemistry is the study of the heat energy associated with chemical reactions and physical changes.",
+        "It covers enthalpy, calorimetry, Hess\u2019s law, and standard states.",
+        "Source: OpenStax Chemistry 2e, chapter 5."
+      ],
+      "content": "Thermochemistry is the study of the heat energy associated with chemical reactions and physical changes.\n\nIt covers enthalpy, calorimetry, Hess\u2019s law, and standard states.\n\nSource: OpenStax Chemistry 2e, chapter 5.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_thermochemistry_the_order_184e97",
+      "nodeId": "entity_thermochemistry",
+      "title": "The order",
+      "label": "The order",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Start with enthalpy and heat of reaction.",
+        "Then calorimetry.",
+        "Then Hess\u2019s law and standard enthalpies of formation.",
+        "Source: OpenStax Chemistry 2e, chapter 5."
+      ],
+      "content": "Start with enthalpy and heat of reaction.\n\nThen calorimetry.\n\nThen Hess\u2019s law and standard enthalpies of formation.\n\nSource: OpenStax Chemistry 2e, chapter 5.",
+      "source": "OpenStax Chemistry 2e / University Physics",
+      "status": "unreviewed"
+    },
+    {
+      "id": "page_entity_thermochemistry_the_pieces_2de616",
+      "nodeId": "entity_thermochemistry",
+      "title": "The pieces",
+      "label": "The pieces",
+      "createdBy": "Grok",
+      "updatedBy": "Grok",
+      "order": 0,
+      "blocks": [
+        "Enthalpy, calorimetry, Hess\u2019s law, standard states, and heats of formation.",
+        "Source: OpenStax Chemistry 2e, chapter 5."
+      ],
+      "content": "Enthalpy, calorimetry, Hess\u2019s law, standard states, and heats of formation.\n\nSource: OpenStax Chemistry 2e, chapter 5.",
+      "source": "OpenStax Chemistry 2e / University Physics",
       "status": "unreviewed"
     }
   ]

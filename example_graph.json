@@ -43843,6 +43843,15 @@
         "entity_computing"
       ],
       "node_type": "entity"
+    },
+    {
+      "id": "entity_thermochemistry",
+      "label": "Thermochemistry",
+      "primary_parent": "entity_physical_chemistry",
+      "parents": [
+        "entity_physical_chemistry"
+      ],
+      "node_type": "concept"
     }
   ],
   "edges": [
@@ -56930,6 +56939,11 @@
     {
       "source": "entity_doppler_effect",
       "target": "entity_radar",
+      "relation_type": "contains"
+    },
+    {
+      "source": "entity_physical_chemistry",
+      "target": "entity_thermochemistry",
       "relation_type": "contains"
     }
   ],

@@ -483,7 +483,7 @@
       mushroomTip = null;
       (fullData.nodes || []).forEach(n => mushroomOpen.add(n.id));
       applyFilter();
-      setStatus("Mushroom — all open");
+      setStatus("Build 490 · Open Regions to start");
     }
     function expandRegion(node) {
       if (!node || node.node_type !== "region") return;

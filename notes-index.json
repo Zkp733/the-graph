@@ -7111,7 +7111,7 @@
     },
     {
       "id": "note_entity_materials_drywall_and_mold",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Drywall and mold",
       "label": "Drywall and mold",
       "blocks": [
@@ -9304,19 +9304,25 @@
       "title": "Job: Wire a generator",
       "label": "Job: Wire a generator",
       "blocks": [
-        "Wire a generator to a building.",
-        "Photo line: the generator, the transfer switch or interlock, the panel.",
-        "1. Confirm the generator size and the connection method.",
-        "2. Install the transfer switch or the interlock. Do not use a suicide cord.",
-        "3. Run the wire. Size it for the generator output.",
-        "4. Ground the generator. Test the transfer.",
-        "Off course: if there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
-        "Status: condensed. The concept pages cover the transfer switch and the grounding."
+        "What has to be decided: location, load, transfer method, wire size, grounding, and the check.",
+        "1. Location. Portable: outdoors only, 20 feet from the house, exhaust aimed away. Permanent: pad or location that meets the manufacturer clearance and the local code.",
+        "2. Load. List the circuits that will run. Size the generator and the transfer equipment to that load.",
+        "3. Transfer. Interlock or transfer switch. Never backfeed a panel with a cord and a male plug.",
+        "4. Wire. Size from the generator rating and the distance. Use the correct inlet box and cord for a portable.",
+        "5. Grounding. Follow the manufacturer and the NEC for the bonding and grounding arrangement. Do not guess.",
+        "6. Check. Voltage, frequency, and that the transfer opens the utility before the generator closes.",
+        "Off course. If carbon monoxide is possible, stop and move the generator. If the utility and the generator can both be closed, stop and fix the interlock or transfer switch before anything else.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 20,
-      "group": "jobs"
+      "group": "jobs",
+      "content": "What has to be decided: location, load, transfer method, wire size, grounding, and the check.\n\n1. Location. Portable: outdoors only, 20 feet from the house, exhaust aimed away. Permanent: pad or location that meets the manufacturer clearance and the local code.\n\n2. Load. List the circuits that will run. Size the generator and the transfer equipment to that load.\n\n3. Transfer. Interlock or transfer switch. Never backfeed a panel with a cord and a male plug.\n\n4. Wire. Size from the generator rating and the distance. Use the correct inlet box and cord for a portable.\n\n5. Grounding. Follow the manufacturer and the NEC for the bonding and grounding arrangement. Do not guess.\n\n6. Check. Voltage, frequency, and that the transfer opens the utility before the generator closes.\n\nOff course. If carbon monoxide is possible, stop and move the generator. If the utility and the generator can both be closed, stop and fix the interlock or transfer switch before anything else.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_power_electrical_job_transfer_switch",
@@ -9585,19 +9591,21 @@
       "title": "Job: Size a generator",
       "label": "Job: Size a generator",
       "blocks": [
-        "Size a generator for the loads it will run.",
-        "Photo line: the panel, the loads, the generator.",
-        "1. List the loads. Note the starting watts and the running watts.",
-        "2. Add the loads you will run at the same time. Include the largest motor starting wattage.",
-        "3. Choose a generator that covers that total.",
-        "4. Check the outlets and the connection method.",
-        "Off course: if the generator is smaller than the total, stop. Drop loads or choose a larger generator.",
-        "Status: condensed. The concept pages cover the load calculation."
+        "List every load that must run at the same time. Add the running watts. Note the starting watts of the largest motor.",
+        "Choose a generator whose continuous rating covers the running total and whose surge rating covers the largest start.",
+        "Derate for altitude and temperature if the manufacturer says to.",
+        "Off course. If the continuous rating is below the running total, the generator will overload. Stop and pick a larger unit or drop loads.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 19,
-      "group": "jobs"
+      "group": "jobs",
+      "content": "List every load that must run at the same time. Add the running watts. Note the starting watts of the largest motor.\n\nChoose a generator whose continuous rating covers the running total and whose surge rating covers the largest start.\n\nDerate for altitude and temperature if the manufacturer says to.\n\nOff course. If the continuous rating is below the running total, the generator will overload. Stop and pick a larger unit or drop loads.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_home_diy_job_job_hang_a_shelf",
@@ -10016,16 +10024,20 @@
       "title": "Grounding a generator",
       "label": "Grounding a generator",
       "blocks": [
-        "Grounding a generator connects the generator frame to the earth.",
-        "A portable generator that is not connected to a building may not need a ground rod. A generator that is connected to a building must be grounded according to the code and the manufacturer. The neutral bond must be correct.",
-        "A generator that is not grounded when it should be is a shock hazard. A generator that is grounded when it should not be can create a parallel path.",
-        "It is a check on the connection.",
-        "Status: condensed. The detail pages cover the manufacturer instructions and the code."
+        "Follow the manufacturer instructions and the NEC. The bonding and grounding arrangement depends on whether the generator is a separately derived system.",
+        "Do not bond the neutral to the frame and also bond it at the panel unless the system is designed for that.",
+        "Confirm with a meter that the neutral and ground are in the correct relationship before energizing.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 1000,
-      "group": "generator"
+      "group": "generator",
+      "content": "Follow the manufacturer instructions and the NEC. The bonding and grounding arrangement depends on whether the generator is a separately derived system.\n\nDo not bond the neutral to the frame and also bond it at the panel unless the system is designed for that.\n\nConfirm with a meter that the neutral and ground are in the correct relationship before energizing.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_electronics_pull-up_and_pull-down",
@@ -10322,16 +10334,21 @@
       "title": "What a generator must do",
       "label": "What a generator must do",
       "blocks": [
-        "A generator must carry the load and connect safely.",
-        "It must be sized for the loads it will run. It must have a transfer switch or an interlock so it cannot back-feed the utility. It must have protection on its outlets. It must be grounded.",
-        "If the generator is too small, stop. Drop loads or use a larger generator before you connect it.",
-        "If there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
-        "Status: condensed. The detail pages cover the sizing and the transfer switch."
+        "Supply the chosen loads when the utility is out.",
+        "Open the utility before it closes onto the load. Never parallel with the utility unless the equipment is listed for it.",
+        "Stay outdoors for a portable. Keep carbon monoxide away from the house.",
+        "Meet the local code for the permanent install, including permit and inspection.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 5,
-      "group": "generator"
+      "group": "generator",
+      "content": "Supply the chosen loads when the utility is out.\n\nOpen the utility before it closes onto the load. Never parallel with the utility unless the equipment is listed for it.\n\nStay outdoors for a portable. Keep carbon monoxide away from the house.\n\nMeet the local code for the permanent install, including permit and inspection.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_power_electrical_what_a_transfer_switch_must_do",
@@ -10405,19 +10422,24 @@
       "title": "The order for a generator",
       "label": "The order for a generator",
       "blocks": [
-        "The order for connecting a generator.",
-        "1. Calculate the load. Note the starting and the running watts.",
-        "2. Size the generator. It must cover the loads you will run.",
-        "3. Choose the connection. A transfer switch or an interlock. Do not use a suicide cord.",
-        "4. Ground the generator. Follow the manufacturer and the code.",
-        "5. Test the transfer. The utility must be isolated before the generator connects.",
-        "Off course: if there is no transfer switch or interlock, stop. Do not connect the generator to the panel.",
-        "Status: condensed. The job pages cover the specific tasks."
+        "1. Decide portable or permanent.",
+        "2. List the loads and size the unit.",
+        "3. Choose the transfer method (interlock or transfer switch).",
+        "4. Place it so exhaust cannot enter the house.",
+        "5. Wire and ground it per the manufacturer and the NEC.",
+        "6. Test the transfer and the loads.",
+        "7. For a permanent install, get the inspection before regular use.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
       ],
       "createdBy": "Hunter",
       "updatedBy": "Grok",
       "order": 6,
-      "group": "course"
+      "group": "course",
+      "content": "1. Decide portable or permanent.\n\n2. List the loads and size the unit.\n\n3. Choose the transfer method (interlock or transfer switch).\n\n4. Place it so exhaust cannot enter the house.\n\n5. Wire and ground it per the manufacturer and the NEC.\n\n6. Test the transfer and the loads.\n\n7. For a permanent install, get the inspection before regular use.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_power_electrical_the_pieces_of_a_generator_setup",
@@ -28492,7 +28514,7 @@
     },
     {
       "id": "note_pillar_matter_class_mass_defect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Mass defect",
       "label": "Mass defect",
       "blocks": [
@@ -28796,7 +28818,7 @@
     },
     {
       "id": "note_pillar_matter_class_crystal_field_theory",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Crystal field theory",
       "label": "Crystal field theory",
       "blocks": [
@@ -29341,7 +29363,7 @@
     },
     {
       "id": "note_pillar_matter_class_materials_science",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Materials science",
       "label": "Materials science",
       "blocks": [
@@ -29373,7 +29395,7 @@
     },
     {
       "id": "note_pillar_matter_class_ceramic",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ceramic",
       "label": "Ceramic",
       "blocks": [
@@ -29389,7 +29411,7 @@
     },
     {
       "id": "note_pillar_matter_class_composite",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Composite",
       "label": "Composite",
       "blocks": [
@@ -29405,7 +29427,7 @@
     },
     {
       "id": "note_pillar_matter_class_alloy",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Alloy",
       "label": "Alloy",
       "blocks": [
@@ -29421,7 +29443,7 @@
     },
     {
       "id": "note_pillar_matter_class_crystal_structure",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Crystal structure",
       "label": "Crystal structure",
       "blocks": [
@@ -29437,7 +29459,7 @@
     },
     {
       "id": "note_pillar_matter_class_unit_cell",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Unit cell",
       "label": "Unit cell",
       "blocks": [
@@ -29453,7 +29475,7 @@
     },
     {
       "id": "note_pillar_matter_class_lattice",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Lattice",
       "label": "Lattice",
       "blocks": [
@@ -29469,7 +29491,7 @@
     },
     {
       "id": "note_pillar_matter_class_defect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Defect",
       "label": "Defect",
       "blocks": [
@@ -29485,7 +29507,7 @@
     },
     {
       "id": "note_pillar_matter_class_grain",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Grain",
       "label": "Grain",
       "blocks": [
@@ -29501,7 +29523,7 @@
     },
     {
       "id": "note_pillar_matter_class_grain_boundary",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Grain boundary",
       "label": "Grain boundary",
       "blocks": [
@@ -29581,7 +29603,7 @@
     },
     {
       "id": "note_pillar_matter_class_triple_point",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Triple point",
       "label": "Triple point",
       "blocks": [
@@ -29597,7 +29619,7 @@
     },
     {
       "id": "note_pillar_matter_class_critical_point",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Critical point",
       "label": "Critical point",
       "blocks": [
@@ -29613,7 +29635,7 @@
     },
     {
       "id": "note_pillar_matter_class_eutectic",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Eutectic",
       "label": "Eutectic",
       "blocks": [
@@ -29661,7 +29683,7 @@
     },
     {
       "id": "note_pillar_matter_class_interstitial",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Interstitial",
       "label": "Interstitial",
       "blocks": [
@@ -29677,7 +29699,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardening",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardening",
       "label": "Hardening",
       "blocks": [
@@ -29693,7 +29715,7 @@
     },
     {
       "id": "note_pillar_matter_class_annealing",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Annealing",
       "label": "Annealing",
       "blocks": [
@@ -29709,7 +29731,7 @@
     },
     {
       "id": "note_pillar_matter_class_quenching",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Quenching",
       "label": "Quenching",
       "blocks": [
@@ -29725,7 +29747,7 @@
     },
     {
       "id": "note_pillar_matter_class_tempering",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tempering",
       "label": "Tempering",
       "blocks": [
@@ -29741,7 +29763,7 @@
     },
     {
       "id": "note_pillar_matter_class_work_hardening",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Work hardening",
       "label": "Work hardening",
       "blocks": [
@@ -29773,7 +29795,7 @@
     },
     {
       "id": "note_pillar_matter_class_fatigue",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Fatigue",
       "label": "Fatigue",
       "blocks": [
@@ -29789,7 +29811,7 @@
     },
     {
       "id": "note_pillar_matter_class_creep",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Creep",
       "label": "Creep",
       "blocks": [
@@ -29805,7 +29827,7 @@
     },
     {
       "id": "note_pillar_matter_class_fracture",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Fracture",
       "label": "Fracture",
       "blocks": [
@@ -29821,7 +29843,7 @@
     },
     {
       "id": "note_pillar_matter_class_ductile",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ductile",
       "label": "Ductile",
       "blocks": [
@@ -29837,7 +29859,7 @@
     },
     {
       "id": "note_pillar_matter_class_brittle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Brittle",
       "label": "Brittle",
       "blocks": [
@@ -29853,7 +29875,7 @@
     },
     {
       "id": "note_pillar_matter_class_toughness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Toughness",
       "label": "Toughness",
       "blocks": [
@@ -29869,7 +29891,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardness",
       "label": "Hardness",
       "blocks": [
@@ -29885,7 +29907,7 @@
     },
     {
       "id": "note_pillar_matter_class_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Strength",
       "label": "Strength",
       "blocks": [
@@ -29901,7 +29923,7 @@
     },
     {
       "id": "note_pillar_matter_class_stiffness",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stiffness",
       "label": "Stiffness",
       "blocks": [
@@ -29917,7 +29939,7 @@
     },
     {
       "id": "note_pillar_matter_class_yield_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Yield strength",
       "label": "Yield strength",
       "blocks": [
@@ -29933,7 +29955,7 @@
     },
     {
       "id": "note_pillar_matter_class_ultimate_strength",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Ultimate strength",
       "label": "Ultimate strength",
       "blocks": [
@@ -29949,7 +29971,7 @@
     },
     {
       "id": "note_pillar_matter_class_elastic_modulus",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Elastic modulus",
       "label": "Elastic modulus",
       "blocks": [
@@ -29965,7 +29987,7 @@
     },
     {
       "id": "note_pillar_matter_class_poissons_ratio",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Poisson's ratio",
       "label": "Poisson's ratio",
       "blocks": [
@@ -29981,7 +30003,7 @@
     },
     {
       "id": "note_pillar_matter_class_stress",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stress",
       "label": "Stress",
       "blocks": [
@@ -29997,7 +30019,7 @@
     },
     {
       "id": "note_pillar_matter_class_strain",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Strain",
       "label": "Strain",
       "blocks": [
@@ -30013,7 +30035,7 @@
     },
     {
       "id": "note_pillar_matter_class_stress_strain_curve",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Stress-strain curve",
       "label": "Stress-strain curve",
       "blocks": [
@@ -30061,7 +30083,7 @@
     },
     {
       "id": "note_pillar_matter_class_tensile_test",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tensile test",
       "label": "Tensile test",
       "blocks": [
@@ -30093,7 +30115,7 @@
     },
     {
       "id": "note_pillar_matter_class_hardness_test",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Hardness test",
       "label": "Hardness test",
       "blocks": [
@@ -30109,7 +30131,7 @@
     },
     {
       "id": "note_pillar_matter_class_density",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Density",
       "label": "Density",
       "blocks": [
@@ -30125,7 +30147,7 @@
     },
     {
       "id": "note_pillar_matter_class_specific_gravity",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Specific gravity",
       "label": "Specific gravity",
       "blocks": [
@@ -30141,7 +30163,7 @@
     },
     {
       "id": "note_pillar_matter_class_viscosity",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Viscosity",
       "label": "Viscosity",
       "blocks": [
@@ -30189,7 +30211,7 @@
     },
     {
       "id": "note_pillar_matter_class_wetting",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Wetting",
       "label": "Wetting",
       "blocks": [
@@ -30205,7 +30227,7 @@
     },
     {
       "id": "note_pillar_matter_class_contact_angle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Contact angle",
       "label": "Contact angle",
       "blocks": [
@@ -30269,7 +30291,7 @@
     },
     {
       "id": "note_pillar_matter_class_osmosis",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Osmosis",
       "label": "Osmosis",
       "blocks": [
@@ -30285,7 +30307,7 @@
     },
     {
       "id": "note_pillar_matter_class_colloid",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Colloid",
       "label": "Colloid",
       "blocks": [
@@ -30333,7 +30355,7 @@
     },
     {
       "id": "note_pillar_matter_class_surfactant",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Surfactant",
       "label": "Surfactant",
       "blocks": [
@@ -30349,7 +30371,7 @@
     },
     {
       "id": "note_pillar_matter_class_micelle",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Micelle",
       "label": "Micelle",
       "blocks": [
@@ -30365,7 +30387,7 @@
     },
     {
       "id": "note_pillar_matter_class_gel",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Gel",
       "label": "Gel",
       "blocks": [
@@ -30381,7 +30403,7 @@
     },
     {
       "id": "note_pillar_matter_class_foam",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Foam",
       "label": "Foam",
       "blocks": [
@@ -30397,7 +30419,7 @@
     },
     {
       "id": "note_pillar_matter_class_aerosol",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Aerosol",
       "label": "Aerosol",
       "blocks": [
@@ -30413,7 +30435,7 @@
     },
     {
       "id": "note_pillar_matter_class_tyndall_effect",
-      "nodeId": "entity_materials_science",
+      "nodeId": "entity_materials_branch",
       "title": "Tyndall effect",
       "label": "Tyndall effect",
       "blocks": [
@@ -37849,7 +37871,19 @@
       "id": "note_generators_what_tech6",
       "nodeId": "generators",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "blocks": [
+        "A generator converts mechanical energy into electrical energy. In a home or job setting it supplies power when the utility is out.",
+        "A portable generator is moved and connected with a cord and an inlet. A standby or whole-house generator is fixed in place and transfers automatically or by a switch.",
+        "The safety rules are the same: carbon monoxide stays outside, the utility is opened before the generator closes, and a permanent install needs a permit and inspection.",
+        "Carbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.",
+        "Incoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.",
+        "A permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.",
+        "Source: CPSC generator safety guidance; NEC generator and transfer-switch rules."
+      ],
+      "content": "A generator converts mechanical energy into electrical energy. In a home or job setting it supplies power when the utility is out.\n\nA portable generator is moved and connected with a cord and an inlet. A standby or whole-house generator is fixed in place and transfers automatically or by a switch.\n\nThe safety rules are the same: carbon monoxide stays outside, the utility is opened before the generator closes, and a permanent install needs a permit and inspection.\n\nCarbon monoxide kills. Run a portable generator only outdoors, at least 20 feet from the house, with the exhaust aimed away from windows, doors, and vents. Never run it in a garage, basement, crawl space, or porch.\n\nIncoming service wires stay live even with the main breaker off. Do not assume the panel is dead. Confirm with a meter before touching any conductor.\n\nA permanent or whole-house install needs a permit and an inspection. Do not energize the transfer equipment until the inspection is signed off.\n\nSource: CPSC generator safety guidance; NEC generator and transfer-switch rules.",
+      "updatedBy": "Grok",
+      "source": "CPSC generator safety; NEC generator installation rules"
     },
     {
       "id": "note_entity_open_source_what_tech6",
@@ -41754,21 +41788,24 @@
     },
     {
       "id": "note_entity_democracy_what_gov",
-      "nodeId": "entity_democracy",
+      "nodeId": "entity_democracies",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_monarchy_what_gov",
-      "nodeId": "entity_monarchy",
+      "nodeId": "entity_monarchies",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_republic_what_gov",
-      "nodeId": "entity_republic",
+      "nodeId": "entity_republics",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_dictatorship_what_gov",
@@ -41808,9 +41845,10 @@
     },
     {
       "id": "note_entity_political_parties_what_gov",
-      "nodeId": "entity_political_parties",
+      "nodeId": "entity_parties",
       "title": "What this is",
-      "updatedAt": null
+      "updatedAt": null,
+      "updatedBy": "Grok"
     },
     {
       "id": "note_entity_property_rights_what_gov",
